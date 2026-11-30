@@ -1,61 +1,61 @@
 {
- "updated_at": "2026-11-30T15:02:34.308767+00:00",
+ "updated_at": "2026-11-30T15:03:38.964472+00:00",
  "nq": {
-  "price": 26996.25,
-  "change_points": 231.25,
-  "percent_change": 0.86
+  "price": 27017.5,
+  "change_points": 252.5,
+  "percent_change": 0.94
  },
  "gold": {
-  "price": 3653.2,
-  "change_points": -15.3,
-  "percent_change": -0.42
+  "price": 3656.5,
+  "change_points": -12.0,
+  "percent_change": -0.33
  },
  "oil": {
-  "price": 83.83,
-  "change_points": 0.75,
-  "percent_change": 0.9
+  "price": 83.82,
+  "change_points": 0.74,
+  "percent_change": 0.89
  },
  "headlines": [
   {
-   "headline": "Los futuros del Nasdaq suben mientras continúa el rebote de la IA",
-   "headline_en": "Nasdaq futures climb as AI rebound rolls on",
-   "source": "Barchart"
+   "headline": "Wall Street sube el lunes: el Nasdaq avanza 0,9% mientras las acciones de IA se recuperan",
+   "headline_en": "Wall Street rises Monday as AI stocks rebound, Nasdaq up 0.9%",
+   "source": "Investopedia"
   },
   {
-   "headline": "Nvidia cae antes de la comparecencia de Jensen Huang en el Congreso; los chips siguen subiendo",
-   "headline_en": "Nvidia lags before Jensen Huang's Capitol Hill hearings as chip stocks extend rebound",
-   "source": "MetaTradingClub"
+   "headline": "Nvidia cae antes del testimonio de Jensen Huang ante el Congreso",
+   "headline_en": "Nvidia slides ahead of Jensen Huang's congressional testimony",
+   "source": "Investor's Business Daily"
   },
   {
-   "headline": "El Nasdaq subió 2.3% el viernes y cerró su mejor semana en meses",
-   "headline_en": "Nasdaq surged 2.3% on Friday, closing its best week in months",
-   "source": "FXStreet"
+   "headline": "Tesla y SpaceX avanzan en conversaciones de fusión, según The Wall Street Journal",
+   "headline_en": "Tesla and SpaceX move closer to an all-stock merger deal, WSJ reports",
+   "source": "The Wall Street Journal"
   },
   {
-   "headline": "Tesla y SpaceX se acercan a una fusión en acciones, según el WSJ",
-   "headline_en": "Tesla and SpaceX move closer to an all-stock merger, WSJ reports",
-   "source": "Forbes"
+   "headline": "Las acciones de memoria se disparan: Micron y SanDisk suben más de 5%",
+   "headline_en": "Memory stocks surge premarket as Micron and SanDisk climb over 5%",
+   "source": "Investopedia"
   },
   {
-   "headline": "Cyber Monday: se esperan $15,000 millones en ventas, +6.2% interanual",
-   "headline_en": "Cyber Monday sales expected at $15 billion, up 6.2% year over year",
-   "source": "FXStreet"
+   "headline": "El gasto en línea del Black Friday sube 11% hasta $13.100 millones",
+   "headline_en": "Black Friday online spending jumps 11% to $13.1 billion",
+   "source": "Adobe Analytics"
   },
   {
-   "headline": "Semana del empleo: nóminas el viernes y el mercado ya descuenta una subida de la Fed",
-   "headline_en": "Jobs week ahead: November payrolls Friday, Fed hike nearly fully priced",
-   "source": "Barchart"
+   "headline": "La Fed decide la próxima semana; el informe de empleo de noviembre llega el viernes",
+   "headline_en": "Fed decision looms next week as November jobs report lands Friday",
+   "source": "Reuters"
   }
  ],
  "ultima_hora": {
-  "headline": "EE.UU. destruye un dron marítimo iraní que intentaba sembrar minas en el estrecho de Ormuz; el petróleo se dispara",
-  "headline_en": "U.S. destroys Iranian mine-laying sea drone in Strait of Hormuz as oil surges",
-  "source": "U.S. Central Command (CENTCOM)",
+  "headline": "Trump anuncia dos nuevos chips de Nvidia que dejarían obsoleto a Blackwell",
+  "headline_en": "Trump says Nvidia will launch two new chips that will make Blackwell obsolete",
+  "source": "CoinCentral",
   "image": "",
   "images": [
-   "https://boripropdeals.github.io/breaking-visuals/trump-hormuz-estrecho-tanqueros-2026-11-30.jpg",
-   "https://boripropdeals.github.io/breaking-visuals/trump-hormuz-dron-maritimo-2026-11-30.jpg",
-   "https://boripropdeals.github.io/breaking-visuals/trump-hormuz-petroleo-tension-2026-11-30.jpg"
+   "https://raw.githubusercontent.com/boripropdeals/boripropdeals.github.io/main/breaking-visuals/2026-11-30-trump-nvidia-chips-macro.jpg",
+   "https://raw.githubusercontent.com/boripropdeals/boripropdeals.github.io/main/breaking-visuals/2026-11-30-trump-nvidia-chips-fab.jpg",
+   "https://raw.githubusercontent.com/boripropdeals/boripropdeals.github.io/main/breaking-visuals/2026-11-30-trump-nvidia-chips-market.jpg"
   ]
  }
 }
