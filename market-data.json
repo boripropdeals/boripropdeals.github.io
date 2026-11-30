@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-11-30T12:34:33.959819+00:00",
+ "updated_at": "2026-11-30T12:35:05.496832+00:00",
  "nq": {
-  "price": 26996.75,
-  "change_points": 231.75,
-  "percent_change": 0.87
+  "price": 26994.75,
+  "change_points": 229.75,
+  "percent_change": 0.86
  },
  "gold": {
-  "price": 3677.9,
-  "change_points": 9.4,
-  "percent_change": 0.26
+  "price": 3679.3,
+  "change_points": 10.8,
+  "percent_change": 0.29
  },
  "oil": {
   "price": 83.43,
@@ -17,45 +17,45 @@
  },
  "headlines": [
   {
-   "headline": "Los futuros del Nasdaq suben mientras las tecnológicas extienden el rebote",
+   "headline": "Los futuros del Nasdaq suben mientras las tecnológicas extienden sus ganancias",
    "headline_en": "Nasdaq futures rise as tech stocks extend gains",
    "source": "TradingView"
   },
   {
-   "headline": "Wall Street sube con la IA estabilizándose; el empleo del viernes definirá el camino de la Fed",
-   "headline_en": "Wall Street futures rise as AI trade steadies; Friday jobs report looms over Fed path",
-   "source": "Reuters"
+   "headline": "EE.UU. destruye un dron iraní que sembraba minas en el estrecho de Ormuz; el Brent roza los $96",
+   "headline_en": "U.S. destroys Iranian mine-laying vessel in Strait of Hormuz; Brent crude nears $96",
+   "source": "CENTCOM"
   },
   {
-   "headline": "Mejor semana de 2026: Dow y S&P +5.7%, Nasdaq +6.7%; Nvidia subió 20%",
-   "headline_en": "Best week of 2026: Dow and S&P up 5.7%, Nasdaq up 6.7%; Nvidia surged 20%",
+   "headline": "Wall Street reabre tras su mejor semana desde abril: el Nasdaq ganó 6.7%",
+   "headline_en": "Wall Street reopens after its best week since April as Nasdaq gained 6.7%",
    "source": "Stocktwits"
   },
   {
-   "headline": "Jensen Huang testificará el jueves ante el Senado sobre los controles de exportación de chips de IA a China",
-   "headline_en": "Jensen Huang to testify before Senate on Thursday over AI chip export controls to China",
-   "source": "FXStreet"
-  },
-  {
-   "headline": "Asia prolonga el rally: KOSPI +4.8% con fondo de estabilización de $8,100M; Nikkei +2.2%",
-   "headline_en": "Asia extends rally: KOSPI up 4.8% on $8.1bn stabilization fund; Nikkei up 2.2%",
+   "headline": "Inversores esperan el informe de empleo del viernes con una subida de la Fed casi descontada",
+   "headline_en": "Investors await Friday's jobs report with a December Fed hike nearly fully priced in",
    "source": "Reuters"
   },
   {
-   "headline": "El Brent ronda $96 por las disrupciones en Medio Oriente tras el ataque a la refinería de Aramco",
-   "headline_en": "Brent crude near $96 amid Middle East disruptions after Aramco refinery attack",
+   "headline": "Jensen Huang testificará ante el Senado el jueves mientras arranca la GTC de Nvidia",
+   "headline_en": "Nvidia's Jensen Huang to testify before Senate on Thursday as GTC kicks off",
    "source": "TradingView"
+  },
+  {
+   "headline": "La OPEP+ pospone la decisión sobre sus metas de producción para 2027",
+   "headline_en": "OPEC+ postpones decision on 2027 output goals",
+   "source": "Stocktwits"
   }
  ],
  "ultima_hora": {
-  "headline": "Trump exige investigar la revisión del PIB: la llama un error récord",
-  "headline_en": "Trump demands probe into GDP revision, calling it a record-setting error",
-  "source": "CNBC",
+  "headline": "Trump: Nvidia lanzará dos chips nuevos que dejarían obsoleto a Blackwell",
+  "headline_en": "Trump says Nvidia will unveil two new chips that will make Blackwell obsolete",
+  "source": "Reuters",
   "image": "",
   "images": [
-   "https://boripropdeals.github.io/breaking-visuals/2026-11-27-trump-gdp-probe-capitol.jpg",
-   "https://boripropdeals.github.io/breaking-visuals/2026-11-27-trump-gdp-probe-charts.jpg",
-   "https://boripropdeals.github.io/breaking-visuals/2026-11-27-trump-gdp-probe-whitehouse.jpg"
+   "https://boripropdeals.github.io/breaking-visuals/trump-nvidia-chips-fab-2026-11-30.jpg",
+   "https://boripropdeals.github.io/breaking-visuals/trump-nvidia-chips-wafer-2026-11-30.jpg",
+   "https://boripropdeals.github.io/breaking-visuals/trump-nvidia-chips-market-2026-11-30.jpg"
   ]
  }
 }
