@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-11-30T18:34:31.723998+00:00",
+ "updated_at": "2026-11-30T18:35:22.553377+00:00",
  "nq": {
-  "price": 27185.75,
-  "change_points": 420.75,
-  "percent_change": 1.57
+  "price": 27195.5,
+  "change_points": 430.5,
+  "percent_change": 1.61
  },
  "gold": {
-  "price": 3665.8,
-  "change_points": -2.7,
-  "percent_change": -0.07
+  "price": 3666.5,
+  "change_points": -2.0,
+  "percent_change": -0.05
  },
  "oil": {
   "price": 83.25,
@@ -17,45 +17,45 @@
  },
  "headlines": [
   {
-   "headline": "Los futuros del Nasdaq suben ~1% con el rebote de la IA: Micron +5% y Sandisk +7%",
-   "headline_en": "Nasdaq futures climb ~1% as AI rebound rolls on: Micron +5%, Sandisk +7%",
-   "source": "TradingView"
+   "headline": "Nasdaq y S&P 500 suben mientras el rally de IA se extiende y Anthropic se dispara",
+   "headline_en": "Nasdaq, S&P 500 Jump as Market Adds to Last Week's Big Gains Amid AI Rally; Anthropic Shares Surge",
+   "source": "Investopedia"
   },
   {
-   "headline": "Nvidia cae ~2% antes del testimonio de Jensen Huang en el Congreso",
-   "headline_en": "Nvidia slips ~2% ahead of Jensen Huang's congressional testimony",
+   "headline": "El PMI de Chicago sube inesperadamente a 57.4 y Morgan Stanley recomienda comprar acciones",
+   "headline_en": "Chicago PMI Unexpectedly Rises to 57.4; Morgan Stanley Says Buy US Stocks Now",
    "source": "Barchart"
   },
   {
-   "headline": "El informe de empleo de noviembre y la reunión de la Fed, en el foco de la semana",
-   "headline_en": "November jobs report and next week's Fed meeting in focus",
-   "source": "Investopedia"
+   "headline": "Las ventas del Black Friday suben y el Cyber Monday apunta a $15,000 millones",
+   "headline_en": "Black Friday Sales Pop; Cyber Monday Expected to Hit $15 Billion",
+   "source": "Investor's Business Daily"
   },
   {
-   "headline": "Tesla y SpaceX, más cerca de una fusión en acciones antes de fin de año",
-   "headline_en": "Tesla and SpaceX move closer to all-stock merger, deal possible by year-end",
+   "headline": "Tesla y SpaceX avanzan en conversaciones de fusión, según The Wall Street Journal",
+   "headline_en": "Tesla-SpaceX Deal Advancing, Report Says",
    "source": "The Wall Street Journal"
   },
   {
-   "headline": "Microchip sube 5%: escindirá su negocio de centros de datos y eleva su guía",
-   "headline_en": "Microchip jumps 5% on data-center spin-off plan and raised outlook",
-   "source": "Investing.com"
+   "headline": "Nvidia cae antes de las audiencias de Jensen Huang en el Capitolio",
+   "headline_en": "Nvidia Slides Ahead of Jensen Huang's Capitol Hill Hearings",
+   "source": "Investopedia"
   },
   {
-   "headline": "El S&P 500 cerró su mejor semana desde abril de 2025; el Nasdaq ganó 6.7%",
-   "headline_en": "S&P 500 posted its best week since April 2025; Nasdaq gained 6.7%",
-   "source": "Investopedia"
+   "headline": "Las acciones de memoria se disparan: SanDisk sube más de 10%",
+   "headline_en": "Memory Stocks Surge as SanDisk Climbs More Than 10%",
+   "source": "Barchart"
   }
  ],
  "ultima_hora": {
-  "headline": "Trump escala el pulso con Irán: EE. UU. destruye un dron iraní sembraminas en Ormuz y el Brent roza los $96",
-  "headline_en": "Trump escalates standoff with Iran: US destroys Iranian mine-laying drone in Hormuz as Brent nears $96",
-  "source": "Reuters",
+  "headline": "Trump: Nvidia lanzará dos chips nuevos que dejarán obsoleto a Blackwell",
+  "headline_en": "Trump Says Nvidia Will Soon Unveil Two New AI Chips That Will Make Blackwell Obsolete",
+  "source": "Stocktwits",
   "image": "",
   "images": [
-   "https://boripropdeals.github.io/breaking-visuals/2026-11-30-trump-hormuz-tankers-strait.jpg",
-   "https://boripropdeals.github.io/breaking-visuals/2026-11-30-trump-hormuz-warship-patrol.jpg",
-   "https://boripropdeals.github.io/breaking-visuals/2026-11-30-trump-hormuz-mine-sea.jpg"
+   "https://boripropdeals.github.io/breaking-visuals/trump-nvidia-chips-macro-2026-11-30.webp",
+   "https://boripropdeals.github.io/breaking-visuals/trump-nvidia-chips-datacenter-2026-11-30.webp",
+   "https://boripropdeals.github.io/breaking-visuals/trump-nvidia-chips-wafer-2026-11-30.webp"
   ]
  }
 }
