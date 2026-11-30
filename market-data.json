@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-30T22:32:33.726611+00:00",
+ "updated_at": "2026-11-30T22:32:56.696718+00:00",
  "nq": {
   "price": 27085.25,
   "change_points": 320.25,
@@ -17,34 +17,34 @@
  },
  "headlines": [
   {
-   "headline": "Nasdaq y S&P 500 cierran noviembre al alza con el repunte de la IA, pero sufren su peor noviembre desde 2008",
-   "headline_en": "Nasdaq and S&P 500 End November Higher on AI Rebound, but Post Worst November Since 2008",
+   "headline": "Wall Street cierra noviembre al alza: el Nasdaq sube 1.45% con el rebote de la IA, pero registra su peor noviembre desde 2008",
+   "headline_en": "Wall Street ends November higher: Nasdaq jumps 1.45% as AI rebound continues, but posts worst November since 2008",
+   "source": "Reuters"
+  },
+  {
+   "headline": "Alphabet sube 7.35% por sus planes de búsqueda con IA; Summit Therapeutics se dispara 92%",
+   "headline_en": "Alphabet jumps 7.35% on AI search plans; Summit Therapeutics soars 92%",
+   "source": "Motley Fool"
+  },
+  {
+   "headline": "El PMI de Chicago sorprende al alza (57.4) y el dólar toca máximo de 19 meses; la Fed sigue en el centro de la escena",
+   "headline_en": "Chicago PMI surprises to the upside at 57.4 and the dollar hits a 19-month high; the Fed stays in focus",
+   "source": "Barchart"
+  },
+  {
+   "headline": "Tesla y SpaceX avanzan hacia una posible fusión, según The Wall Street Journal",
+   "headline_en": "Tesla and SpaceX move closer to a merger deal, The Wall Street Journal reports",
    "source": "Investopedia"
   },
   {
-   "headline": "SpaceX y Tesla cerca de fusionarse para consolidar el imperio de Musk",
-   "headline_en": "SpaceX and Tesla Close In on Merger to Consolidate Musk's Empire",
+   "headline": "Morgan Stanley recomienda comprar acciones de EE. UU.: la corrección terminó y la Fed no subiría tanto como se teme",
+   "headline_en": "Morgan Stanley says buy U.S. stocks now: the correction is over and the Fed is unlikely to hike as much as feared",
+   "source": "Barchart"
+  },
+  {
+   "headline": "Noviembre, el mes más volátil para las acciones desde abril de 2025",
+   "headline_en": "November was the most volatile month for stocks since April 2025",
    "source": "The Wall Street Journal"
-  },
-  {
-   "headline": "Summit Therapeutics se dispara 92% tras superar a su rival en un ensayo de cáncer",
-   "headline_en": "Summit Therapeutics Surges 92% After Its Cancer Therapy Outperforms Rival in Phase 3 Trial",
-   "source": "The Motley Fool"
-  },
-  {
-   "headline": "Bitcoin cae por debajo de $60,000 y encamina su peor mes desde 2018",
-   "headline_en": "Bitcoin Falls Below $60,000, Heading for Its Worst Month Since 2018",
-   "source": "Blockster"
-  },
-  {
-   "headline": "Morgan Stanley: la corrección bursátil de EE. UU. terminó",
-   "headline_en": "Morgan Stanley Says the US Stock Correction Is Over",
-   "source": "PANews"
-  },
-  {
-   "headline": "Ventas sólidas de Black Friday impulsan a las minoristas al inicio de la semana",
-   "headline_en": "Solid Black Friday Sales Lift Retailers to Start the Week",
-   "source": "eOption"
   }
  ],
  "ultima_hora": {
