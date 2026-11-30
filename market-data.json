@@ -1,50 +1,50 @@
 {
- "updated_at": "2026-11-30T20:33:03.480062+00:00",
+ "updated_at": "2026-11-30T20:33:59.673663+00:00",
  "nq": {
-  "price": 27123.75,
-  "change_points": 358.75,
-  "percent_change": 1.34
+  "price": 27115.0,
+  "change_points": 350.0,
+  "percent_change": 1.31
  },
  "gold": {
-  "price": 3655.4,
-  "change_points": -13.1,
-  "percent_change": -0.36
+  "price": 3654.8,
+  "change_points": -13.7,
+  "percent_change": -0.37
  },
  "oil": {
-  "price": 82.75,
-  "change_points": -0.33,
-  "percent_change": -0.4
+  "price": 82.77,
+  "change_points": -0.31,
+  "percent_change": -0.37
  },
  "headlines": [
   {
-   "headline": "El Nasdaq sube ~1% y la tecnología extiende su rebote de la semana pasada",
-   "headline_en": "Nasdaq rises ~1% as tech stocks extend last week's rebound",
-   "source": "TradingView"
+   "headline": "Nasdaq sube 1% y S&P 500 avanza: el rally de la IA se extiende y Anthropic se dispara 11%",
+   "headline_en": "Nasdaq jumps 1% and S&P 500 climbs as the AI rally extends; Anthropic surges 11%",
+   "source": "Investopedia"
   },
   {
-   "headline": "Anthropic sube 8% y Micron 5%: las acciones de IA lideran la sesión",
-   "headline_en": "Anthropic jumps 8% and Micron 5% as AI stocks lead the session",
-   "source": "TradingView"
+   "headline": "El PMI de Chicago de noviembre sube a 57.4, mejor de lo esperado",
+   "headline_en": "November Chicago PMI rises to 57.4, beating expectations",
+   "source": "Barchart"
   },
   {
-   "headline": "Tesla sube tras reportes de una posible fusión con SpaceX",
-   "headline_en": "Tesla rises on reports of a possible merger with SpaceX",
-   "source": "The Wall Street Journal"
+   "headline": "Morgan Stanley: la corrección terminó; recomienda comprar acciones de EE. UU.",
+   "headline_en": "Morgan Stanley says the correction is over and recommends buying U.S. stocks",
+   "source": "Barchart"
   },
   {
-   "headline": "El PMI de Chicago sube a 57.4, por encima del 55.0 esperado",
-   "headline_en": "Chicago PMI rises to 57.4, beating the 55.0 consensus",
-   "source": "eOption"
+   "headline": "Alphabet se dispara más de 6% y Caterpillar sube 2% mientras la IA lidera el mercado",
+   "headline_en": "Alphabet surges over 6% and Caterpillar climbs 2% as AI leads the market",
+   "source": "Investor's Business Daily"
   },
   {
-   "headline": "Morgan Stanley: la corrección bursátil de EE. UU. terminó",
-   "headline_en": "Morgan Stanley says the US stock correction is over",
-   "source": "PANews"
+   "headline": "Bitcoin cae por debajo de $60,000 y se encamina a su peor mes desde 2018, con -23% en noviembre",
+   "headline_en": "Bitcoin drops below $60,000, headed for its worst month since 2018 with a 23% November decline",
+   "source": "HDFC Sky"
   },
   {
-   "headline": "Cyber Monday: se esperan $15,000 millones en ventas, +6.2% interanual",
-   "headline_en": "Cyber Monday sales expected at $15 billion, up 6.2% year over year",
-   "source": "FXStreet"
+   "headline": "EE. UU. ataca una embarcación iraní no tripulada en el estrecho de Ormuz; el Brent roza los $96",
+   "headline_en": "U.S. strikes an Iranian unmanned vessel in the Strait of Hormuz; Brent crude nears $96",
+   "source": "Upstox"
   }
  ],
  "ultima_hora": {
