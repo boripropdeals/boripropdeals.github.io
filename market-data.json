@@ -1,61 +1,61 @@
 {
- "updated_at": "2026-11-30T14:36:41.540860+00:00",
+ "updated_at": "2026-11-30T14:36:54.347822+00:00",
  "nq": {
-  "price": 26949.5,
-  "change_points": 184.5,
-  "percent_change": 0.69
+  "price": 26942.5,
+  "change_points": 177.5,
+  "percent_change": 0.66
  },
  "gold": {
-  "price": 3638.6,
-  "change_points": -29.9,
-  "percent_change": -0.82
+  "price": 3638.7,
+  "change_points": -29.8,
+  "percent_change": -0.81
  },
  "oil": {
-  "price": 84.8,
-  "change_points": 1.72,
-  "percent_change": 2.07
+  "price": 84.79,
+  "change_points": 1.71,
+  "percent_change": 2.06
  },
  "headlines": [
   {
-   "headline": "Los futuros del Nasdaq suben mientras las tecnológicas extienden sus ganancias",
-   "headline_en": "Nasdaq futures rise as tech stocks extend gains",
-   "source": "TradingView"
+   "headline": "Los futuros del Nasdaq suben mientras continúa el rebote de la IA",
+   "headline_en": "Nasdaq futures climb as AI rebound rolls on",
+   "source": "Barchart"
   },
   {
-   "headline": "EE.UU. destruye un dron iraní que sembraba minas en el estrecho de Ormuz; el Brent roza los $96",
-   "headline_en": "U.S. destroys Iranian mine-laying vessel in Strait of Hormuz; Brent crude nears $96",
-   "source": "CENTCOM"
+   "headline": "Nvidia cae antes de la comparecencia de Jensen Huang en el Congreso; los chips siguen subiendo",
+   "headline_en": "Nvidia lags before Jensen Huang's Capitol Hill hearings as chip stocks extend rebound",
+   "source": "MetaTradingClub"
   },
   {
-   "headline": "Wall Street reabre tras su mejor semana desde abril: el Nasdaq ganó 6.7%",
-   "headline_en": "Wall Street reopens after its best week since April as Nasdaq gained 6.7%",
-   "source": "Stocktwits"
+   "headline": "El Nasdaq subió 2.3% el viernes y cerró su mejor semana en meses",
+   "headline_en": "Nasdaq surged 2.3% on Friday, closing its best week in months",
+   "source": "FXStreet"
   },
   {
-   "headline": "Inversores esperan el informe de empleo del viernes con una subida de la Fed casi descontada",
-   "headline_en": "Investors await Friday's jobs report with a December Fed hike nearly fully priced in",
-   "source": "Reuters"
+   "headline": "Tesla y SpaceX se acercan a una fusión en acciones, según el WSJ",
+   "headline_en": "Tesla and SpaceX move closer to an all-stock merger, WSJ reports",
+   "source": "Forbes"
   },
   {
-   "headline": "Jensen Huang testificará ante el Senado el jueves mientras arranca la GTC de Nvidia",
-   "headline_en": "Nvidia's Jensen Huang to testify before Senate on Thursday as GTC kicks off",
-   "source": "TradingView"
+   "headline": "Cyber Monday: se esperan $15,000 millones en ventas, +6.2% interanual",
+   "headline_en": "Cyber Monday sales expected at $15 billion, up 6.2% year over year",
+   "source": "FXStreet"
   },
   {
-   "headline": "La OPEP+ pospone la decisión sobre sus metas de producción para 2027",
-   "headline_en": "OPEC+ postpones decision on 2027 output goals",
-   "source": "Stocktwits"
+   "headline": "Semana del empleo: nóminas el viernes y el mercado ya descuenta una subida de la Fed",
+   "headline_en": "Jobs week ahead: November payrolls Friday, Fed hike nearly fully priced",
+   "source": "Barchart"
   }
  ],
  "ultima_hora": {
-  "headline": "Trump: Nvidia lanzará dos chips nuevos que dejarían obsoleto a Blackwell",
-  "headline_en": "Trump says Nvidia will unveil two new chips that will make Blackwell obsolete",
-  "source": "Reuters",
+  "headline": "EE.UU. destruye un dron marítimo iraní que intentaba sembrar minas en el estrecho de Ormuz; el petróleo se dispara",
+  "headline_en": "U.S. destroys Iranian mine-laying sea drone in Strait of Hormuz as oil surges",
+  "source": "U.S. Central Command (CENTCOM)",
   "image": "",
   "images": [
-   "https://boripropdeals.github.io/breaking-visuals/trump-nvidia-chips-fab-2026-11-30.jpg",
-   "https://boripropdeals.github.io/breaking-visuals/trump-nvidia-chips-wafer-2026-11-30.jpg",
-   "https://boripropdeals.github.io/breaking-visuals/trump-nvidia-chips-market-2026-11-30.jpg"
+   "https://boripropdeals.github.io/breaking-visuals/trump-hormuz-estrecho-tanqueros-2026-11-30.jpg",
+   "https://boripropdeals.github.io/breaking-visuals/trump-hormuz-dron-maritimo-2026-11-30.jpg",
+   "https://boripropdeals.github.io/breaking-visuals/trump-hormuz-petroleo-tension-2026-11-30.jpg"
   ]
  }
 }
