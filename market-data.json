@@ -1,50 +1,50 @@
 {
- "updated_at": "2026-11-30T12:00:32.369055+00:00",
+ "updated_at": "2026-11-30T12:02:30.725305+00:00",
  "nq": {
-  "price": 27000.0,
-  "change_points": 235.0,
-  "percent_change": 0.88
+  "price": 26981.75,
+  "change_points": 216.75,
+  "percent_change": 0.81
  },
  "gold": {
-  "price": 3683.0,
-  "change_points": 14.5,
-  "percent_change": 0.4
+  "price": 3682.5,
+  "change_points": 14.0,
+  "percent_change": 0.38
  },
  "oil": {
-  "price": 83.66,
-  "change_points": 0.58,
-  "percent_change": 0.7
+  "price": 83.64,
+  "change_points": 0.56,
+  "percent_change": 0.67
  },
  "headlines": [
   {
-   "headline": "Nasdaq sube 2.31% y cierra su mejor semana desde agosto: las acciones de IA se recuperan tras la caída",
-   "headline_en": "Nasdaq jumps 2.31% and posts its best week since August as AI stocks rebound after the sell-off",
-   "source": "Investopedia"
-  },
-  {
-   "headline": "Dow sube casi 600 puntos y logra su mejor semana desde 2022",
-   "headline_en": "Dow climbs nearly 600 points and posts its best week since 2022",
-   "source": "Investopedia"
-  },
-  {
-   "headline": "Amazon gana casi 4% impulsada por las fuertes ventas del Black Friday",
-   "headline_en": "Amazon climbs nearly 4% on strong Black Friday demand",
-   "source": "Motley Fool"
-  },
-  {
-   "headline": "Nvidia cierra en verde pese a reportes de que frenaría pedidos de chips a países del sudeste asiático",
-   "headline_en": "Nvidia finishes higher despite reports it would halt chip orders to some Southeast Asian countries",
-   "source": "Motley Fool"
-  },
-  {
-   "headline": "Bitcoin sube 2.5% y ronda los $62,000 mientras oro y plata también repuntan",
-   "headline_en": "Bitcoin rises 2.5% to near $62,000 as gold and silver also surge",
+   "headline": "Los futuros del Nasdaq suben mientras las tecnológicas extienden el rebote",
+   "headline_en": "Nasdaq futures rise as tech stocks extend gains",
    "source": "TradingView"
   },
   {
-   "headline": "Vertex cae 7.5% tras la FDA ampliar la revisión de su fármaco para enfermedad renal",
-   "headline_en": "Vertex falls 7.5% after FDA extends review of its kidney-disease drug",
+   "headline": "Wall Street sube con la IA estabilizándose; el empleo del viernes definirá el camino de la Fed",
+   "headline_en": "Wall Street futures rise as AI trade steadies; Friday jobs report looms over Fed path",
    "source": "Reuters"
+  },
+  {
+   "headline": "Mejor semana de 2026: Dow y S&P +5.7%, Nasdaq +6.7%; Nvidia subió 20%",
+   "headline_en": "Best week of 2026: Dow and S&P up 5.7%, Nasdaq up 6.7%; Nvidia surged 20%",
+   "source": "Stocktwits"
+  },
+  {
+   "headline": "Jensen Huang testificará el jueves ante el Senado sobre los controles de exportación de chips de IA a China",
+   "headline_en": "Jensen Huang to testify before Senate on Thursday over AI chip export controls to China",
+   "source": "FXStreet"
+  },
+  {
+   "headline": "Asia prolonga el rally: KOSPI +4.8% con fondo de estabilización de $8,100M; Nikkei +2.2%",
+   "headline_en": "Asia extends rally: KOSPI up 4.8% on $8.1bn stabilization fund; Nikkei up 2.2%",
+   "source": "Reuters"
+  },
+  {
+   "headline": "El Brent ronda $96 por las disrupciones en Medio Oriente tras el ataque a la refinería de Aramco",
+   "headline_en": "Brent crude near $96 amid Middle East disruptions after Aramco refinery attack",
+   "source": "TradingView"
   }
  ],
  "ultima_hora": {
