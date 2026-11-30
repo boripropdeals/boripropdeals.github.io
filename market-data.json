@@ -1,13 +1,13 @@
 {
- "updated_at": "2026-11-30T22:02:34.660506+00:00",
+ "updated_at": "2026-11-30T22:02:53.603911+00:00",
  "nq": {
-  "price": 27073.5,
-  "change_points": 308.5,
-  "percent_change": 1.15
+  "price": 27075.5,
+  "change_points": 310.5,
+  "percent_change": 1.16
  },
  "gold": {
-  "price": 3652.6,
-  "change_points": -15.9,
+  "price": 3652.9,
+  "change_points": -15.6,
   "percent_change": -0.43
  },
  "oil": {
@@ -17,34 +17,34 @@
  },
  "headlines": [
   {
-   "headline": "Nasdaq sube ~1% liderado por tecnología e IA; S&P +0.6% y Dow +211 puntos",
-   "headline_en": "Nasdaq jumps ~1% led by tech and AI; S&P up 0.6% and Dow gains 211 points",
-   "source": "CNBC TV18"
+   "headline": "Nasdaq y S&P 500 cierran noviembre al alza con el repunte de la IA, pero sufren su peor noviembre desde 2008",
+   "headline_en": "Nasdaq and S&P 500 End November Higher on AI Rebound, but Post Worst November Since 2008",
+   "source": "Investopedia"
   },
   {
-   "headline": "Micron sube 6.3% y Broadcom 3.6%; Nvidia cae ~2% en toma de ganancias",
-   "headline_en": "Micron jumps 6.3% and Broadcom 3.6%; Nvidia slips ~2% on profit-taking",
-   "source": "Blockster"
-  },
-  {
-   "headline": "Tesla sube ~3.8% por reporte del WSJ de una fusión con SpaceX cercana",
-   "headline_en": "Tesla jumps ~3.8% on WSJ report of a nearing SpaceX merger",
+   "headline": "SpaceX y Tesla cerca de fusionarse para consolidar el imperio de Musk",
+   "headline_en": "SpaceX and Tesla Close In on Merger to Consolidate Musk's Empire",
    "source": "The Wall Street Journal"
   },
   {
-   "headline": "Bitcoin cae por debajo de $60,000 y acumula -23% en noviembre",
-   "headline_en": "Bitcoin falls below $60,000, down ~23% in November",
+   "headline": "Summit Therapeutics se dispara 92% tras superar a su rival en un ensayo de cáncer",
+   "headline_en": "Summit Therapeutics Surges 92% After Its Cancer Therapy Outperforms Rival in Phase 3 Trial",
+   "source": "The Motley Fool"
+  },
+  {
+   "headline": "Bitcoin cae por debajo de $60,000 y encamina su peor mes desde 2018",
+   "headline_en": "Bitcoin Falls Below $60,000, Heading for Its Worst Month Since 2018",
    "source": "Blockster"
   },
   {
-   "headline": "Nasdaq rumbo a su peor noviembre desde 2008 pese al fuerte repunte de la semana pasada",
-   "headline_en": "Nasdaq heads for its worst November since 2008 despite the strong rebound last week",
-   "source": "Reuters"
+   "headline": "Morgan Stanley: la corrección bursátil de EE. UU. terminó",
+   "headline_en": "Morgan Stanley Says the US Stock Correction Is Over",
+   "source": "PANews"
   },
   {
-   "headline": "Cyber Monday: se esperan $15,000 millones en ventas, +6.2% interanual",
-   "headline_en": "Cyber Monday: $15 billion in sales expected, up 6.2% year over year",
-   "source": "FXStreet"
+   "headline": "Ventas sólidas de Black Friday impulsan a las minoristas al inicio de la semana",
+   "headline_en": "Solid Black Friday Sales Lift Retailers to Start the Week",
+   "source": "eOption"
   }
  ],
  "ultima_hora": {
