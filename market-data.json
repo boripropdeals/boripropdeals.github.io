@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-11-30T18:04:34.404642+00:00",
+ "updated_at": "2026-11-30T18:06:03.225016+00:00",
  "nq": {
-  "price": 27183.25,
-  "change_points": 418.25,
-  "percent_change": 1.56
+  "price": 27181.0,
+  "change_points": 416.0,
+  "percent_change": 1.55
  },
  "gold": {
   "price": 3667.6,
@@ -11,51 +11,51 @@
   "percent_change": -0.02
  },
  "oil": {
-  "price": 83.55,
-  "change_points": 0.47,
-  "percent_change": 0.57
+  "price": 83.49,
+  "change_points": 0.41,
+  "percent_change": 0.49
  },
  "headlines": [
   {
-   "headline": "Nasdaq sube con la recuperación de la IA, pero Wall Street cerrará noviembre en rojo",
-   "headline_en": "Nasdaq rises as AI stocks recover, but Wall Street remains set for November losses",
+   "headline": "Los futuros del Nasdaq suben ~1% con el rebote de la IA: Micron +5% y Sandisk +7%",
+   "headline_en": "Nasdaq futures climb ~1% as AI rebound rolls on: Micron +5%, Sandisk +7%",
    "source": "TradingView"
   },
   {
-   "headline": "Las acciones de chips extienden el rebote, pero Nvidia cae antes de las audiencias de Jensen Huang",
-   "headline_en": "Chip stocks extend rebound, but Nvidia lags before Jensen Huang's congressional hearings",
+   "headline": "Nvidia cae ~2% antes del testimonio de Jensen Huang en el Congreso",
+   "headline_en": "Nvidia slips ~2% ahead of Jensen Huang's congressional testimony",
    "source": "Barchart"
   },
   {
-   "headline": "Tesla y SpaceX se acercan a una fusión en acciones, según el WSJ; Tesla sube ~3%",
-   "headline_en": "Tesla and SpaceX move closer to all-stock merger, WSJ reports",
-   "source": "Forbes"
+   "headline": "El informe de empleo de noviembre y la reunión de la Fed, en el foco de la semana",
+   "headline_en": "November jobs report and next week's Fed meeting in focus",
+   "source": "Investopedia"
   },
   {
-   "headline": "Cyber Monday: se esperan $15,000 millones en ventas en línea, +6.2% interanual",
-   "headline_en": "Cyber Monday sales expected to hit $15 billion, up 6.2% year over year",
-   "source": "FXStreet"
+   "headline": "Tesla y SpaceX, más cerca de una fusión en acciones antes de fin de año",
+   "headline_en": "Tesla and SpaceX move closer to all-stock merger, deal possible by year-end",
+   "source": "The Wall Street Journal"
   },
   {
-   "headline": "El informe de empleo de noviembre llega el viernes; el mercado descuenta casi seguro una subida de la Fed",
-   "headline_en": "November jobs report due Friday as markets price in a near-certain Fed rate hike",
-   "source": "Barchart"
+   "headline": "Microchip sube 5%: escindirá su negocio de centros de datos y eleva su guía",
+   "headline_en": "Microchip jumps 5% on data-center spin-off plan and raised outlook",
+   "source": "Investing.com"
   },
   {
-   "headline": "Microchip escindirá su negocio de centros de datos y eleva su guía de ventas",
-   "headline_en": "Microchip to spin off data center business and raises sales outlook",
-   "source": "Barchart"
+   "headline": "El S&P 500 cerró su mejor semana desde abril de 2025; el Nasdaq ganó 6.7%",
+   "headline_en": "S&P 500 posted its best week since April 2025; Nasdaq gained 6.7%",
+   "source": "Investopedia"
   }
  ],
  "ultima_hora": {
-  "headline": "Trump: Nvidia lanzará dos chips nuevos que dejarán obsoleto a Blackwell y hay que proteger a Jensen Huang",
-  "headline_en": "Trump says Nvidia will launch two new chips that will make Blackwell obsolete, defends Jensen Huang",
-  "source": "Stocktwits",
+  "headline": "Trump escala el pulso con Irán: EE. UU. destruye un dron iraní sembraminas en Ormuz y el Brent roza los $96",
+  "headline_en": "Trump escalates standoff with Iran: US destroys Iranian mine-laying drone in Hormuz as Brent nears $96",
+  "source": "Reuters",
   "image": "",
   "images": [
-   "https://boripropdeals.github.io/breaking-visuals/2026-11-30-trump-nvidia-new-chips-chip.jpg",
-   "https://boripropdeals.github.io/breaking-visuals/2026-11-30-trump-nvidia-new-chips-market.jpg",
-   "https://boripropdeals.github.io/breaking-visuals/2026-11-30-trump-nvidia-new-chips-capitol.jpg"
+   "https://boripropdeals.github.io/breaking-visuals/2026-11-30-trump-hormuz-tankers-strait.jpg",
+   "https://boripropdeals.github.io/breaking-visuals/2026-11-30-trump-hormuz-warship-patrol.jpg",
+   "https://boripropdeals.github.io/breaking-visuals/2026-11-30-trump-hormuz-mine-sea.jpg"
   ]
  }
 }
