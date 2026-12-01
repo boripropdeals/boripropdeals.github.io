@@ -1,56 +1,56 @@
 {
-  "updated_at": "2026-12-01T19:02:32.729380+00:00",
-  "nq": {
-    "price": 27494.0,
-    "change_points": 393.5,
-    "percent_change": 1.45
+ "updated_at": "2026-12-01T19:08:32.087423+00:00",
+ "nq": {
+  "price": 27497.25,
+  "change_points": 396.75,
+  "percent_change": 1.46
+ },
+ "gold": {
+  "price": 3632.6,
+  "change_points": -33.2,
+  "percent_change": -0.91
+ },
+ "oil": {
+  "price": 86.4,
+  "change_points": 4.0,
+  "percent_change": 4.85
+ },
+ "headlines": [
+  {
+   "headline": "S&P 500 y Nasdaq abren diciembre al alza; las acciones de IA extienden su recuperación",
+   "headline_en": "S&P 500, Nasdaq open higher as AI stocks continue to recover",
+   "source": "Reuters"
   },
-  "gold": {
-    "price": 3634.4,
-    "change_points": -31.4,
-    "percent_change": -0.86
+  {
+   "headline": "Nvidia sube más de 3% tras anunciar nuevos modelos de IA",
+   "headline_en": "Nvidia jumps more than 3% after unveiling new AI models",
+   "source": "Investor's Business Daily"
   },
-  "oil": {
-    "price": 86.17,
-    "change_points": 3.77,
-    "percent_change": 4.58
+  {
+   "headline": "El petróleo sube más de 4% por los ataques en Medio Oriente",
+   "headline_en": "Oil jumps more than 4% as Middle East attacks threaten exports",
+   "source": "Barron's"
   },
-  "headlines": [
-    {
-      "headline": "S&P 500 y Nasdaq abren diciembre al alza; las acciones de IA extienden su recuperación",
-      "headline_en": "S&P 500, Nasdaq open higher as AI stocks continue to recover",
-      "source": "Reuters"
-    },
-    {
-      "headline": "Nvidia sube más de 3% tras anunciar nuevos modelos de IA",
-      "headline_en": "Nvidia jumps more than 3% after unveiling new AI models",
-      "source": "Investor's Business Daily"
-    },
-    {
-      "headline": "El petróleo sube más de 4% por los ataques en Medio Oriente",
-      "headline_en": "Oil jumps more than 4% as Middle East attacks threaten exports",
-      "source": "Barron's"
-    },
-    {
-      "headline": "Wall Street cerró al alza el lunes, pero noviembre terminó en rojo: su peor mes desde marzo",
-      "headline_en": "Wall Street ends higher Monday, but November posts biggest monthly decline since March",
-      "source": "Zacks"
-    },
-    {
-      "headline": "Marvell Technology reporta resultados tras el cierre; la Fed testifica ante el Congreso",
-      "headline_en": "Marvell Technology reports after the bell; Fed's Bowman testifies before Congress",
-      "source": "Investopedia"
-    }
-  ],
-  "ultima_hora": {
-    "headline": "Trump evalúa que el gobierno de EE. UU. tome una participación en Nvidia",
-    "headline_en": "Trump weighs US government taking an equity stake in Nvidia",
-    "source": "Semafor",
-    "image": "",
-    "images": [
-      "https://boripropdeals.github.io/breaking-visuals/2026-12-01-trump-nvidia-stake-chip.webp",
-      "https://boripropdeals.github.io/breaking-visuals/2026-12-01-trump-nvidia-stake-capitol.webp",
-      "https://boripropdeals.github.io/breaking-visuals/2026-12-01-trump-nvidia-stake-datacenter.webp"
-    ]
+  {
+   "headline": "Wall Street cerró al alza el lunes, pero noviembre terminó en rojo: su peor mes desde marzo",
+   "headline_en": "Wall Street ends higher Monday, but November posts biggest monthly decline since March",
+   "source": "Zacks"
+  },
+  {
+   "headline": "Marvell Technology reporta resultados tras el cierre; la Fed testifica ante el Congreso",
+   "headline_en": "Marvell Technology reports after the bell; Fed's Bowman testifies before Congress",
+   "source": "Investopedia"
   }
+ ],
+ "ultima_hora": {
+  "headline": "Trump evalúa que el gobierno de EE. UU. tome una participación en Nvidia",
+  "headline_en": "Trump weighs US government taking an equity stake in Nvidia",
+  "source": "Semafor",
+  "image": "",
+  "images": [
+   "https://boripropdeals.github.io/breaking-visuals/2026-12-01-trump-nvidia-stake-chip.webp",
+   "https://boripropdeals.github.io/breaking-visuals/2026-12-01-trump-nvidia-stake-capitol.webp",
+   "https://boripropdeals.github.io/breaking-visuals/2026-12-01-trump-nvidia-stake-datacenter.webp"
+  ]
+ }
 }
