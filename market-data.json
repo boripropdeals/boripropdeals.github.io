@@ -1,56 +1,61 @@
 {
- "updated_at": "2026-12-01T19:02:32.729380+00:00",
+ "updated_at": "2026-12-01T19:03:49.845168+00:00",
  "nq": {
-  "price": 27494.0,
-  "change_points": 393.5,
-  "percent_change": 1.45
+  "price": 27498.5,
+  "change_points": 398.0,
+  "percent_change": 1.47
  },
  "gold": {
-  "price": 3634.4,
-  "change_points": -31.4,
-  "percent_change": -0.86
+  "price": 3634.0,
+  "change_points": -31.8,
+  "percent_change": -0.87
  },
  "oil": {
-  "price": 86.17,
-  "change_points": 3.77,
-  "percent_change": 4.58
+  "price": 86.22,
+  "change_points": 3.82,
+  "percent_change": 4.64
  },
  "headlines": [
   {
-   "headline": "S&P 500 y Nasdaq abren diciembre al alza; las acciones de IA extienden su recuperación",
-   "headline_en": "S&P 500, Nasdaq open higher as AI stocks continue to recover",
+   "headline": "Wall Street abre diciembre al alza: el rebote de la IA continúa y los futuros del Nasdaq suben ~0.9%",
+   "headline_en": "Wall Street futures climb as AI shares extend recovery; Nasdaq futures up ~0.9%",
    "source": "Reuters"
   },
   {
-   "headline": "Nvidia sube más de 3% tras anunciar nuevos modelos de IA",
-   "headline_en": "Nvidia jumps more than 3% after unveiling new AI models",
-   "source": "Investor's Business Daily"
+   "headline": "JOLTS: las vacantes suben a 7.739 millones, máximo en dos años y medio y por encima de lo esperado",
+   "headline_en": "US job openings hit near 2-1/2-year high at 7.739 million, above forecasts",
+   "source": "Reuters"
   },
   {
-   "headline": "El petróleo sube más de 4% por los ataques en Medio Oriente",
-   "headline_en": "Oil jumps more than 4% as Middle East attacks threaten exports",
-   "source": "Barron's"
+   "headline": "ISM manufacturero en 55.4, por encima del pronóstico: 11º mes consecutivo en expansión",
+   "headline_en": "ISM manufacturing PMI at 55.4, above forecast; 11th straight month of expansion",
+   "source": "ISM / Reuters"
   },
   {
-   "headline": "Wall Street cerró al alza el lunes, pero noviembre terminó en rojo: su peor mes desde marzo",
-   "headline_en": "Wall Street ends higher Monday, but November posts biggest monthly decline since March",
-   "source": "Zacks"
-  },
-  {
-   "headline": "Marvell Technology reporta resultados tras el cierre; la Fed testifica ante el Congreso",
-   "headline_en": "Marvell Technology reports after the bell; Fed's Bowman testifies before Congress",
+   "headline": "El bono a 10 años supera el 5% y el mercado descuenta casi seguro una subida de 25 pb de la Fed en diciembre",
+   "headline_en": "10-year Treasury yield climbs above 5% as markets price a near-certain 25 bp Fed hike in December",
    "source": "Investopedia"
+  },
+  {
+   "headline": "Marvell reporta resultados tras el cierre; también publican Copart, Okta y NetApp",
+   "headline_en": "Marvell reports earnings after the close; Copart, Okta and NetApp also report today",
+   "source": "Barchart"
+  },
+  {
+   "headline": "El petróleo WTI sube ~3% hasta ~$84 por los ataques en Medio Oriente",
+   "headline_en": "WTI crude jumps ~3% to ~$84 as Middle East attacks threaten oil exports",
+   "source": "Barchart"
   }
  ],
  "ultima_hora": {
-  "headline": "Trump evalúa que el gobierno de EE. UU. tome una participación en Nvidia",
-  "headline_en": "Trump weighs US government taking an equity stake in Nvidia",
-  "source": "Semafor",
+  "headline": "Trump evalúa que EE. UU. tome una participación en Nvidia; la acción sube más de 4%",
+  "headline_en": "Trump weighs US government taking a stake in Nvidia; shares jump over 4%",
+  "source": "Semafor / Bloomberg",
   "image": "",
   "images": [
-   "https://boripropdeals.github.io/breaking-visuals/2026-12-01-trump-nvidia-stake-chip.webp",
-   "https://boripropdeals.github.io/breaking-visuals/2026-12-01-trump-nvidia-stake-capitol.webp",
-   "https://boripropdeals.github.io/breaking-visuals/2026-12-01-trump-nvidia-stake-datacenter.webp"
+   "https://boripropdeals.github.io/breaking-visuals/2026-12-01-trump-nvidia-stake-white-house.jpg",
+   "https://boripropdeals.github.io/breaking-visuals/2026-12-01-trump-nvidia-stake-datacenter.jpg",
+   "https://boripropdeals.github.io/breaking-visuals/2026-12-01-trump-nvidia-stake-chip-capitol.jpg"
   ]
  }
 }
