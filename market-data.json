@@ -1,61 +1,61 @@
 {
- "updated_at": "2026-12-01T13:32:33.780168+00:00",
+ "updated_at": "2026-12-01T13:33:45.688821+00:00",
  "nq": {
-  "price": 27232.25,
-  "change_points": 131.75,
-  "percent_change": 0.49
+  "price": 27239.5,
+  "change_points": 139.0,
+  "percent_change": 0.51
  },
  "gold": {
-  "price": 3681.5,
-  "change_points": 15.7,
-  "percent_change": 0.43
+  "price": 3681.8,
+  "change_points": 16.0,
+  "percent_change": 0.44
  },
  "oil": {
-  "price": 84.59,
-  "change_points": 2.19,
-  "percent_change": 2.66
+  "price": 84.51,
+  "change_points": 2.11,
+  "percent_change": 2.56
  },
  "headlines": [
   {
-   "headline": "Wall Street abre diciembre al alza: las acciones de IA extienden su recuperación",
-   "headline_en": "Wall St futures gain as AI stocks extend recovery",
+   "headline": "El rebote de la IA continúa: los futuros del Nasdaq suben casi 1% y Nvidia se dispara 4%",
+   "headline_en": "AI rebound continues: Nasdaq futures climb nearly 1% as Nvidia jumps 4%",
    "source": "Reuters"
   },
   {
-   "headline": "Los futuros suben tras el peor noviembre desde 2008; Huang comparece ante el Congreso",
-   "headline_en": "Futures rise after worst November since 2008; Huang faces Congress",
-   "source": "Stocktwits"
+   "headline": "Jensen Huang, CEO de Nvidia, testifica hoy a puerta cerrada ante el Congreso",
+   "headline_en": "Nvidia CEO Jensen Huang faces closed-door House interview today",
+   "source": "Investor's Business Daily"
   },
   {
-   "headline": "Bloom Energy se dispara 18% por un posible acuerdo con SpaceX",
-   "headline_en": "Bloom Energy jumps 18% on potential SpaceX deal",
-   "source": "Stocktwits"
+   "headline": "Hoy llegan JOLTS e ISM manufacturero, los datos clave de la mañana",
+   "headline_en": "JOLTS job openings and ISM manufacturing due at 10 a.m. ET",
+   "source": "Barchart"
   },
   {
-   "headline": "El petróleo sube por preocupaciones de suministro en Medio Oriente",
-   "headline_en": "Oil prices rise as Middle East supply disruption concerns persist",
-   "source": "Morningstar"
+   "headline": "Marvell reporta resultados hoy tras subir más de 3% en el premercado",
+   "headline_en": "Marvell reports earnings today after climbing over 3% premarket",
+   "source": "Barchart"
   },
   {
-   "headline": "Las exportaciones de Corea del Sur superan $1 billón por primera vez impulsadas por los chips",
-   "headline_en": "South Korea's exports top $1 trillion for first time as chip shipments surge",
-   "source": "Morningstar"
+   "headline": "El oro sube casi 1% por las tensiones con Irán y el temor a un bloqueo naval",
+   "headline_en": "Gold surges nearly 1% as Iran tensions and U.S. naval blockade fears rise",
+   "source": "StockMarketWatch"
   },
   {
-   "headline": "Los traders dan por segura otra subida de tasas de la Fed el 9 de diciembre",
-   "headline_en": "Traders see another Fed rate hike on December 9 as certain",
-   "source": "Reuters"
+   "headline": "La inflación de la eurozona baja a 3.7% en noviembre, mejor de lo esperado",
+   "headline_en": "Eurozone inflation eases to 3.7% in November, below expectations",
+   "source": "StockMarketWatch"
   }
  ],
  "ultima_hora": {
-  "headline": "Trump evalúa que el gobierno de EE. UU. tome una participación en Nvidia",
-  "headline_en": "Trump floats US government taking an equity stake in Nvidia",
+  "headline": "Trump plantea que el gobierno de EE.UU. tome una participación en Nvidia",
+  "headline_en": "Trump floats U.S. government taking an equity stake in Nvidia",
   "source": "Semafor",
   "image": "",
   "images": [
-   "https://boripropdeals.github.io/breaking-visuals/trump-nvidia-stake-chip-2026-12-01.webp",
-   "https://boripropdeals.github.io/breaking-visuals/trump-nvidia-stake-capitol-2026-12-01.webp",
-   "https://boripropdeals.github.io/breaking-visuals/trump-nvidia-stake-market-2026-12-01.webp"
+   "https://boripropdeals.github.io/breaking-visuals/2026-12-01-trump-nvidia-stake-capitol.webp",
+   "https://boripropdeals.github.io/breaking-visuals/2026-12-01-trump-nvidia-stake-market.webp",
+   "https://boripropdeals.github.io/breaking-visuals/2026-12-01-trump-nvidia-stake-fab.webp"
   ]
  }
 }
