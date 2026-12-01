@@ -1,21 +1,26 @@
 {
- "updated_at": "2026-12-01T21:04:33.230508+00:00",
+ "updated_at": "2026-12-01T21:04:56.798031+00:00",
  "nq": {
-  "price": 27591.25,
-  "change_points": 490.75,
-  "percent_change": 1.81
+  "price": 27573.75,
+  "change_points": 473.25,
+  "percent_change": 1.75
  },
  "gold": {
-  "price": 3638.2,
-  "change_points": -27.6,
-  "percent_change": -0.75
+  "price": 3636.9,
+  "change_points": -28.9,
+  "percent_change": -0.79
  },
  "oil": {
-  "price": 86.26,
-  "change_points": 3.86,
-  "percent_change": 4.68
+  "price": 86.24,
+  "change_points": 3.84,
+  "percent_change": 4.66
  },
  "headlines": [
+  {
+   "headline": "El Nasdaq lidera el alza de diciembre con el repunte de la IA; Nvidia sube más de 3%",
+   "headline_en": "Nasdaq leads December gains as AI rebound continues; Nvidia up more than 3%",
+   "source": "Barchart"
+  },
   {
    "headline": "Las vacantes de empleo suben a 7.74 millones, máximo en dos años y medio",
    "headline_en": "US job openings rise to 7.74 million, highest in nearly 2-1/2 years",
@@ -27,18 +32,18 @@
    "source": "FX Empire"
   },
   {
-   "headline": "El Nasdaq lidera el alza de diciembre con el repunte de la IA; Nvidia sube más de 3%",
-   "headline_en": "Nasdaq leads December gains as AI rebound continues; Nvidia up more than 3%",
-   "source": "Barchart"
+   "headline": "El petróleo repunta más de 4% por los ataques en el estrecho de Ormuz",
+   "headline_en": "Oil surges more than 4% as attacks in the Strait of Hormuz escalate",
+   "source": "Headline Desk"
+  },
+  {
+   "headline": "El rendimiento del bono a 10 años supera el 5% tras los datos fuertes de empleo y manufactura",
+   "headline_en": "10-year Treasury yield climbs above 5% after strong jobs and manufacturing data",
+   "source": "Headline Desk"
   },
   {
    "headline": "Marvell reporta resultados tras el cierre con la IA en el centro",
    "headline_en": "Marvell reports after the close with AI in focus",
-   "source": "Investopedia"
-  },
-  {
-   "headline": "El CEO de Nvidia, Jensen Huang, declara hoy a puerta cerrada ante el Congreso",
-   "headline_en": "Nvidia CEO Jensen Huang testifies behind closed doors before Congress today",
    "source": "Investopedia"
   }
  ],
@@ -48,9 +53,9 @@
   "source": "Semafor",
   "image": "",
   "images": [
-   "https://boripropdeals.github.io/breaking-visuals/2026-12-01-trump-nvidia-stake-chip.webp",
-   "https://boripropdeals.github.io/breaking-visuals/2026-12-01-trump-nvidia-stake-capitol.webp",
-   "https://boripropdeals.github.io/breaking-visuals/2026-12-01-trump-nvidia-stake-datacenter.webp"
+   "https://boripropdeals.github.io/breaking-visuals/trump-nvidia-stake-whitehouse-2026-12-01.jpg",
+   "https://boripropdeals.github.io/breaking-visuals/trump-nvidia-stake-trading-floor-2026-12-01.jpg",
+   "https://boripropdeals.github.io/breaking-visuals/trump-nvidia-stake-chip-2026-12-01.jpg"
   ]
  }
 }
