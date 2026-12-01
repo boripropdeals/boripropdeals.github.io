@@ -1,61 +1,56 @@
 {
- "updated_at": "2026-12-01T17:34:43.674180+00:00",
+ "updated_at": "2026-12-01T17:35:23.543162+00:00",
  "nq": {
-  "price": 27441.75,
-  "change_points": 341.25,
+  "price": 27443.0,
+  "change_points": 342.5,
   "percent_change": 1.26
  },
  "gold": {
-  "price": 3626.7,
-  "change_points": -39.1,
-  "percent_change": -1.07
+  "price": 3625.5,
+  "change_points": -40.3,
+  "percent_change": -1.1
  },
  "oil": {
-  "price": 86.03,
-  "change_points": 3.63,
-  "percent_change": 4.41
+  "price": 86.02,
+  "change_points": 3.62,
+  "percent_change": 4.39
  },
  "headlines": [
   {
-   "headline": "Wall Street abre diciembre al alza: las acciones de IA extienden su recuperación",
-   "headline_en": "Wall Street opens December higher as AI stocks extend their recovery",
+   "headline": "S&P 500 y Nasdaq abren diciembre al alza; las acciones de IA extienden su recuperación",
+   "headline_en": "S&P 500, Nasdaq open higher as AI stocks continue to recover",
    "source": "Reuters"
   },
   {
-   "headline": "Alphabet se dispara más de 7% y lidera el repunte de los chips",
-   "headline_en": "Alphabet jumps over 7% to lead the chip rally",
-   "source": "HeadlineDesk"
+   "headline": "Nvidia sube más de 3% tras anunciar nuevos modelos de IA",
+   "headline_en": "Nvidia jumps more than 3% after unveiling new AI models",
+   "source": "Investor's Business Daily"
   },
   {
-   "headline": "El Nasdaq sube tras cerrar noviembre en rojo; el lunes avanzó 1.5%",
-   "headline_en": "Nasdaq climbs after ending November in the red; Monday gained 1.5%",
+   "headline": "El petróleo sube más de 4% por los ataques en Medio Oriente",
+   "headline_en": "Oil jumps more than 4% as Middle East attacks threaten exports",
+   "source": "Barron's"
+  },
+  {
+   "headline": "Wall Street cerró al alza el lunes, pero noviembre terminó en rojo: su peor mes desde marzo",
+   "headline_en": "Wall Street ends higher Monday, but November posts biggest monthly decline since March",
    "source": "Zacks"
   },
   {
-   "headline": "ISM manufacturero y ofertas de empleo JOLTS, los datos clave de esta mañana",
-   "headline_en": "ISM Manufacturing and JOLTS job openings are this morning's key data",
-   "source": "Yahoo Finance"
-  },
-  {
-   "headline": "Los mercados dan por segura otra subida de tasas de la Fed el 9 de diciembre",
-   "headline_en": "Markets price in another Fed rate hike on December 9",
-   "source": "Reuters"
-  },
-  {
-   "headline": "Marvell, Okta y MongoDB presentan resultados tras el cierre",
-   "headline_en": "Marvell, Okta and MongoDB report earnings after the close",
-   "source": "Yahoo Finance"
+   "headline": "Marvell Technology reporta resultados tras el cierre; la Fed testifica ante el Congreso",
+   "headline_en": "Marvell Technology reports after the bell; Fed's Bowman testifies before Congress",
+   "source": "Investopedia"
   }
  ],
  "ultima_hora": {
   "headline": "Trump evalúa que el gobierno de EE. UU. tome una participación en Nvidia",
-  "headline_en": "Trump floats US government taking an equity stake in Nvidia",
+  "headline_en": "Trump weighs US government taking an equity stake in Nvidia",
   "source": "Semafor",
   "image": "",
   "images": [
-   "https://boripropdeals.github.io/breaking-visuals/trump-nvidia-stake-chip-2026-12-01.webp",
-   "https://boripropdeals.github.io/breaking-visuals/trump-nvidia-stake-capitol-2026-12-01.webp",
-   "https://boripropdeals.github.io/breaking-visuals/trump-nvidia-stake-market-2026-12-01.webp"
+   "https://boripropdeals.github.io/breaking-visuals/2026-12-01-trump-nvidia-stake-chip.webp",
+   "https://boripropdeals.github.io/breaking-visuals/2026-12-01-trump-nvidia-stake-capitol.webp",
+   "https://boripropdeals.github.io/breaking-visuals/2026-12-01-trump-nvidia-stake-datacenter.webp"
   ]
  }
 }
