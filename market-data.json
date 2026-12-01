@@ -1,61 +1,56 @@
 {
- "updated_at": "2026-12-01T14:02:44.282150+00:00",
+ "updated_at": "2026-12-01T14:04:24.096875+00:00",
  "nq": {
-  "price": 27231.25,
-  "change_points": 130.75,
-  "percent_change": 0.48
+  "price": 27228.75,
+  "change_points": 128.25,
+  "percent_change": 0.47
  },
  "gold": {
-  "price": 3675.9,
-  "change_points": 10.1,
-  "percent_change": 0.28
+  "price": 3675.0,
+  "change_points": 9.2,
+  "percent_change": 0.25
  },
  "oil": {
-  "price": 84.91,
-  "change_points": 2.51,
-  "percent_change": 3.05
+  "price": 84.89,
+  "change_points": 2.49,
+  "percent_change": 3.02
  },
  "headlines": [
   {
-   "headline": "Wall Street abre diciembre al alza: las acciones de IA extienden su recuperación",
-   "headline_en": "Wall St futures gain as AI stocks extend recovery",
+   "headline": "Wall Street abre diciembre al alza: los futuros del Nasdaq suben tras el rebote del lunes",
+   "headline_en": "Wall Street opens December higher as Nasdaq futures climb after Monday rebound",
    "source": "Reuters"
   },
   {
-   "headline": "Los futuros suben tras el peor noviembre desde 2008; Huang comparece ante el Congreso",
-   "headline_en": "Futures rise after worst November since 2008; Huang faces Congress",
-   "source": "Stocktwits"
+   "headline": "Nvidia sube más de 3% en premarket antes de la audiencia de Jensen Huang en el Congreso",
+   "headline_en": "Nvidia jumps over 3% in premarket ahead of Jensen Huang House hearing",
+   "source": "Investor's Business Daily"
   },
   {
-   "headline": "Bloom Energy se dispara 18% por un posible acuerdo con SpaceX",
-   "headline_en": "Bloom Energy jumps 18% on potential SpaceX deal",
-   "source": "Stocktwits"
+   "headline": "El Nasdaq cerró el lunes con +1.5% y el S&P 500 con +0.7%, pese a un noviembre en rojo",
+   "headline_en": "Nasdaq closed Monday up 1.5% and S&P 500 up 0.7%, despite a losing November",
+   "source": "Zacks"
   },
   {
-   "headline": "El petróleo sube por preocupaciones de suministro en Medio Oriente",
-   "headline_en": "Oil prices rise as Middle East supply disruption concerns persist",
-   "source": "Morningstar"
+   "headline": "Hoy: ISM manufacturero y JOLTS a las 10:00am ET, claves para la Fed",
+   "headline_en": "Today: ISM Manufacturing and JOLTS at 10:00am ET, key for the Fed",
+   "source": "Investopedia"
   },
   {
-   "headline": "Las exportaciones de Corea del Sur superan $1 billón por primera vez impulsadas por los chips",
-   "headline_en": "South Korea's exports top $1 trillion for first time as chip shipments surge",
-   "source": "Morningstar"
-  },
-  {
-   "headline": "Los traders dan por segura otra subida de tasas de la Fed el 9 de diciembre",
-   "headline_en": "Traders see another Fed rate hike on December 9 as certain",
-   "source": "Reuters"
+   "headline": "Marvell reporta resultados hoy tras el cierre; Anthropic cae en premarket",
+   "headline_en": "Marvell reports earnings after the close today; Anthropic slips premarket",
+   "source": "Investopedia"
   }
  ],
  "ultima_hora": {
-  "headline": "Trump evalúa que el gobierno de EE. UU. tome una participación en Nvidia",
-  "headline_en": "Trump floats US government taking an equity stake in Nvidia",
-  "source": "Semafor",
+  "headline": "Trump evalúa que el gobierno de EE. UU. tome una participación en Nvidia, según reporte",
+  "headline_en": "Trump weighs US government taking a stake in Nvidia, report says",
+  "source": "Bloomberg / Semafor",
   "image": "",
   "images": [
-   "https://boripropdeals.github.io/breaking-visuals/trump-nvidia-stake-chip-2026-12-01.webp",
-   "https://boripropdeals.github.io/breaking-visuals/trump-nvidia-stake-capitol-2026-12-01.webp",
-   "https://boripropdeals.github.io/breaking-visuals/trump-nvidia-stake-market-2026-12-01.webp"
+   "https://boripropdeals.github.io/breaking-visuals/trump-nvidia-stake-whitehouse.jpg",
+   "https://boripropdeals.github.io/breaking-visuals/trump-nvidia-stake-chip.jpg",
+   "https://boripropdeals.github.io/breaking-visuals/trump-nvidia-stake-market.jpg"
   ]
  }
 }
