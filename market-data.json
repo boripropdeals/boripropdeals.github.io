@@ -1,56 +1,61 @@
 {
- "updated_at": "2026-12-01T15:32:37.584146+00:00",
+ "updated_at": "2026-12-01T15:33:59.204196+00:00",
  "nq": {
-  "price": 27221.5,
-  "change_points": 121.0,
-  "percent_change": 0.45
+  "price": 27211.5,
+  "change_points": 111.0,
+  "percent_change": 0.41
  },
  "gold": {
-  "price": 3634.2,
-  "change_points": -31.6,
-  "percent_change": -0.86
+  "price": 3635.3,
+  "change_points": -30.5,
+  "percent_change": -0.83
  },
  "oil": {
-  "price": 86.43,
-  "change_points": 4.03,
-  "percent_change": 4.89
+  "price": 86.54,
+  "change_points": 4.14,
+  "percent_change": 5.02
  },
  "headlines": [
   {
-   "headline": "Wall Street abre diciembre al alza: los futuros del Nasdaq suben tras el rebote del lunes",
-   "headline_en": "Wall Street opens December higher as Nasdaq futures climb after Monday rebound",
+   "headline": "Futuros de Wall Street suben al abrir diciembre; el rebote de la IA continúa",
+   "headline_en": "Wall Street futures climb as December opens; AI rebound continues",
    "source": "Reuters"
   },
   {
-   "headline": "Nvidia sube más de 3% en premarket antes de la audiencia de Jensen Huang en el Congreso",
-   "headline_en": "Nvidia jumps over 3% in premarket ahead of Jensen Huang House hearing",
-   "source": "Investor's Business Daily"
+   "headline": "JOLTS e ISM manufacturero hoy a las 9:00am CT, datos clave para la Fed",
+   "headline_en": "JOLTS and ISM Manufacturing due today at 10:00am ET, key data for the Fed",
+   "source": "Barchart"
   },
   {
-   "headline": "El Nasdaq cerró el lunes con +1.5% y el S&P 500 con +0.7%, pese a un noviembre en rojo",
-   "headline_en": "Nasdaq closed Monday up 1.5% and S&P 500 up 0.7%, despite a losing November",
-   "source": "Zacks"
-  },
-  {
-   "headline": "Hoy: ISM manufacturero y JOLTS a las 10:00am ET, claves para la Fed",
-   "headline_en": "Today: ISM Manufacturing and JOLTS at 10:00am ET, key for the Fed",
+   "headline": "Marvell reporta ganancias tras el cierre; el sector de chips en la mira",
+   "headline_en": "Marvell reports earnings after the close; chip sector in focus",
    "source": "Investopedia"
   },
   {
-   "headline": "Marvell reporta resultados hoy tras el cierre; Anthropic cae en premarket",
-   "headline_en": "Marvell reports earnings after the close today; Anthropic slips premarket",
+   "headline": "El mercado descuenta 95% de probabilidad de subida de 25 puntos base en la Fed de diciembre",
+   "headline_en": "Market prices 95% odds of a 25-basis-point Fed hike in December",
+   "source": "Barchart"
+  },
+  {
+   "headline": "Anthropic cae 2% en premercado tras su racha alcista",
+   "headline_en": "Anthropic shares slip 2% premarket after hot run",
+   "source": "Investopedia"
+  },
+  {
+   "headline": "Petróleo WTI sube 2.3% hasta $84.32 por barril",
+   "headline_en": "WTI crude rises 2.3% to $84.32 a barrel",
    "source": "Investopedia"
   }
  ],
  "ultima_hora": {
-  "headline": "Trump evalúa que el gobierno de EE. UU. tome una participación en Nvidia, según reporte",
-  "headline_en": "Trump weighs US government taking a stake in Nvidia, report says",
-  "source": "Bloomberg / Semafor",
+  "headline": "Trump estudia que el gobierno de EE. UU. tome una participación en Nvidia; la acción sube 4%",
+  "headline_en": "Trump weighs U.S. government taking a stake in Nvidia; shares jump 4%",
+  "source": "Semafor / Bloomberg",
   "image": "",
   "images": [
-   "https://boripropdeals.github.io/breaking-visuals/trump-nvidia-stake-whitehouse.jpg",
-   "https://boripropdeals.github.io/breaking-visuals/trump-nvidia-stake-chip.jpg",
-   "https://boripropdeals.github.io/breaking-visuals/trump-nvidia-stake-market.jpg"
+   "https://boripropdeals.github.io/breaking-visuals/trump-nvidia-stake-whitehouse.webp",
+   "https://boripropdeals.github.io/breaking-visuals/trump-nvidia-stake-trading-floor.webp",
+   "https://boripropdeals.github.io/breaking-visuals/trump-nvidia-stake-chip-closeup.webp"
   ]
  }
 }
