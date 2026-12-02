@@ -1,19 +1,19 @@
 {
- "updated_at": "2026-12-02T13:04:39.751190+00:00",
+ "updated_at": "2026-12-02T13:04:57.152987+00:00",
  "nq": {
-  "price": 27430.0,
-  "change_points": -133.25,
+  "price": 27431.0,
+  "change_points": -132.25,
   "percent_change": -0.48
  },
  "gold": {
-  "price": 3666.8,
-  "change_points": 39.1,
-  "percent_change": 1.08
+  "price": 3666.2,
+  "change_points": 38.5,
+  "percent_change": 1.06
  },
  "oil": {
-  "price": 87.91,
-  "change_points": 1.5,
-  "percent_change": 1.74
+  "price": 87.93,
+  "change_points": 1.52,
+  "percent_change": 1.76
  },
  "headlines": [
   {
@@ -22,40 +22,35 @@
    "source": "Reuters"
   },
   {
-   "headline": "Wall Street cerró al alza el martes: el Nasdaq subió 1.3% a 24,800 puntos",
-   "headline_en": "Wall Street ended higher Tuesday: Nasdaq rose 1.3% to 24,800",
-   "source": "Zacks"
+   "headline": "Warren Buffett muere a los 96 años",
+   "headline_en": "Warren Buffett dies at 96",
+   "source": "TradingView"
   },
   {
-   "headline": "El petróleo sube por la escalada de tensiones en Medio Oriente: Brent a $92.49",
-   "headline_en": "Oil climbs on escalating Middle East tensions: Brent at $92.49",
-   "source": "Zacks"
+   "headline": "Legisladores cuestionan a Jensen Huang por chips de Nvidia desviados a China",
+   "headline_en": "Lawmakers question Nvidia CEO Huang over chips diverted to China",
+   "source": "Morningstar"
   },
   {
-   "headline": "Marvell se desploma 8.4% en preapertura pese a elevar su pronóstico para 2028",
-   "headline_en": "Marvell plunges 8.4% premarket despite raising 2028 forecast",
+   "headline": "Marvell se desploma 8.4% tras resultados y su compra de Lumentum",
+   "headline_en": "Marvell plunges 8.4% after earnings and Lumentum deal",
    "source": "Reuters"
   },
   {
-   "headline": "Muere Warren Buffett, presidente emérito de Berkshire Hathaway",
-   "headline_en": "Warren Buffett dies, Berkshire Hathaway chairman emeritus",
+   "headline": "El petróleo mantiene sus ganancias por la tensión en Ormuz; hoy se publica el empleo privado ADP",
+   "headline_en": "Oil holds gains amid Hormuz tensions; private payrolls data due today",
    "source": "Newsquawk"
-  },
-  {
-   "headline": "Hoy: nóminas privadas ADP de noviembre; Salesforce reporta tras el cierre",
-   "headline_en": "Today: November ADP private payrolls; Salesforce reports after the close",
-   "source": "Yahoo Finance"
   }
  ],
  "ultima_hora": {
-  "headline": "Trump descarta acuerdo con Irán: «No buscamos un acuerdo» y el ataque sigue sobre la mesa",
-  "headline_en": "Trump rules out Iran deal: 'Not looking for an agreement' as attack stays on the table",
-  "source": "Newsquawk",
+  "headline": "Trump descarta cualquier acuerdo con Irán y deja el ataque sobre la mesa",
+  "headline_en": "Trump rules out any deal with Iran as attack stays on the table",
+  "source": "Reuters",
   "image": "",
   "images": [
-   "https://boripropdeals.github.io/breaking-visuals/trump-iran-hormuz-tanker-2026-12-02.webp",
-   "https://boripropdeals.github.io/breaking-visuals/trump-iran-white-house-2026-12-02.webp",
-   "https://boripropdeals.github.io/breaking-visuals/trump-iran-oil-platform-2026-12-02.webp"
+   "https://boripropdeals.github.io/breaking-visuals/2026-12-02-trump-iran-casa-blanca.jpg",
+   "https://boripropdeals.github.io/breaking-visuals/2026-12-02-trump-iran-estrecho-hormuz.jpg",
+   "https://boripropdeals.github.io/breaking-visuals/2026-12-02-trump-iran-petroleo-mercados.jpg"
   ]
  }
 }
