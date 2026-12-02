@@ -1,50 +1,50 @@
 {
- "updated_at": "2026-12-02T19:32:32.126136+00:00",
+ "updated_at": "2026-12-02T19:32:58.915761+00:00",
  "nq": {
-  "price": 27494.25,
-  "change_points": -69.0,
-  "percent_change": -0.25
+  "price": 27484.5,
+  "change_points": -78.75,
+  "percent_change": -0.29
  },
  "gold": {
-  "price": 3691.6,
-  "change_points": 63.9,
-  "percent_change": 1.76
+  "price": 3691.3,
+  "change_points": 63.6,
+  "percent_change": 1.75
  },
  "oil": {
-  "price": 86.84,
-  "change_points": 0.43,
-  "percent_change": 0.5
+  "price": 86.88,
+  "change_points": 0.47,
+  "percent_change": 0.54
  },
  "headlines": [
   {
-   "headline": "El Dow sube mientras el Nasdaq cae por la huida de las acciones tecnológicas",
-   "headline_en": "Dow surges while Nasdaq slides as investors flee tech stocks",
-   "source": "The Motley Fool"
+   "headline": "El Nasdaq cae mientras se pausa el repunte de la IA; Nvidia pierde 3%",
+   "headline_en": "Nasdaq falls as AI recovery pauses; Nvidia drops 3%",
+   "source": "Reuters"
   },
   {
-   "headline": "Warren Buffett falleció ayer a los 96 años",
-   "headline_en": "Warren Buffett died yesterday at age 96",
-   "source": "Investopedia"
+   "headline": "Marvell se desploma 7% tras resultados; Okta y Credo también caen fuerte",
+   "headline_en": "Marvell plunges 7% after earnings; Okta and Credo tumble too",
+   "source": "Reuters"
   },
   {
-   "headline": "Nvidia cae tras el testimonio de su CEO ante el Congreso",
-   "headline_en": "Nvidia falls after its CEO’s testimony before Congress",
-   "source": "Investopedia"
+   "headline": "El CEO de Nvidia, Jensen Huang, testifica ante el Senado por seguridad nacional",
+   "headline_en": "Nvidia CEO Jensen Huang testifies before Senate over national security concerns",
+   "source": "Bloomberg"
   },
   {
-   "headline": "MongoDB se desploma pese a superar las expectativas de Wall Street",
-   "headline_en": "MongoDB plunges despite beating Wall Street expectations",
-   "source": "The Motley Fool"
+   "headline": "El mercado descuenta al 100% una subida de tasas de 25 puntos de la Fed la próxima semana",
+   "headline_en": "Market prices in 100% odds of a 25 bps Fed rate hike next week",
+   "source": "Reuters"
   },
   {
-   "headline": "ADP: se crearon 76,000 empleos en noviembre, por debajo de lo esperado",
-   "headline_en": "ADP: 76,000 jobs added in November, below expectations",
-   "source": "Benzinga"
+   "headline": "Muere Warren Buffett a los 96 años; Berkshire cae 1%",
+   "headline_en": "Warren Buffett dies at 96; Berkshire slips 1%",
+   "source": "Wall Street Journal"
   },
   {
-   "headline": "Los mercados descuentan una subida de tasas de la Fed el 9 de diciembre",
-   "headline_en": "Markets price in a Fed rate hike on December 9",
-   "source": "Benzinga"
+   "headline": "El petróleo sube por las tensiones en Medio Oriente; el informe de empleo del viernes, en foco",
+   "headline_en": "Oil climbs on Middle East tensions; Friday's jobs report in focus",
+   "source": "Reuters"
   }
  ],
  "ultima_hora": {
