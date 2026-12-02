@@ -1,50 +1,50 @@
 {
- "updated_at": "2026-12-02T12:00:32.581740+00:00",
+ "updated_at": "2026-12-02T12:02:33.705680+00:00",
  "nq": {
-  "price": 27376.5,
-  "change_points": -186.75,
-  "percent_change": -0.68
+  "price": 27377.25,
+  "change_points": -186.0,
+  "percent_change": -0.67
  },
  "gold": {
-  "price": 3659.2,
-  "change_points": 31.5,
-  "percent_change": 0.87
+  "price": 3660.4,
+  "change_points": 32.7,
+  "percent_change": 0.9
  },
  "oil": {
-  "price": 87.65,
-  "change_points": 1.24,
-  "percent_change": 1.44
+  "price": 87.7,
+  "change_points": 1.29,
+  "percent_change": 1.49
  },
  "headlines": [
   {
-   "headline": "El Nasdaq cierra con +1.31% en 24,800 y el S&P suma +0.81%: diciembre arranca en verde tras el peor noviembre desde 2008",
-   "headline_en": "Nasdaq closes up 1.31% at 24,800 and S&P gains 0.81% as December starts green after the worst November since 2008",
-   "source": "Investopedia"
+   "headline": "Warren Buffett muere a los 96 años; Berkshire Hathaway pasa a Greg Abel como CEO",
+   "headline_en": "Warren Buffett dies at 96; Berkshire Hathaway passes to Greg Abel as CEO",
+   "source": "Berkshire Hathaway"
   },
   {
-   "headline": "Trump evalúa que el gobierno de EE.UU. tome una participación en Nvidia; la acción sube más de 3%",
-   "headline_en": "Trump weighs US government taking an equity stake in Nvidia; shares rise more than 3%",
-   "source": "Semafor"
+   "headline": "Trump celebra la reforma de permisos como la victoria bipartidista más importante en décadas; el Congreso le envía el proyecto",
+   "headline_en": "Trump hails permitting reform as the most significant bipartisan victory in decades; Congress sends him the bill",
+   "source": "Benzinga"
   },
   {
-   "headline": "El petróleo se dispara casi 5% hasta $86 por los ataques en el estrecho de Ormuz",
-   "headline_en": "Oil surges nearly 5% to $86 on attacks in the Strait of Hormuz",
-   "source": "Barchart"
+   "headline": "Los futuros del Nasdaq caen y el bono a 10 años sube a 5.07% con la subida de la Fed de diciembre ya descontada",
+   "headline_en": "Nasdaq futures fall and the 10-year yield climbs to 5.07% with a December Fed hike fully priced in",
+   "source": "XTB"
   },
   {
-   "headline": "El ISM manufacturero marca 55.4 en noviembre, por encima de lo esperado",
-   "headline_en": "ISM Manufacturing PMI comes in at 55.4 in November, above expectations",
-   "source": "Headline Desk"
+   "headline": "El petróleo se mantiene cerca de $87, con un alza de casi 10% desde ayer por las tensiones en Oriente Medio",
+   "headline_en": "Oil holds near $87, up nearly 10% since yesterday on Middle East tensions",
+   "source": "XTB"
   },
   {
-   "headline": "El rendimiento del bono a 10 años supera el 5% por primera vez en semanas",
-   "headline_en": "10-year Treasury yield tops 5% for the first time in weeks",
-   "source": "TipRanks"
+   "headline": "El reporte de empleo ADP sale hoy antes del NFP del viernes; las vacantes suben a 7.74 millones, máximo en más de dos años",
+   "headline_en": "ADP jobs report due today ahead of Friday NFP; job openings rise to 7.74 million, a more than two-year high",
+   "source": "CNBC TV18"
   },
   {
-   "headline": "AMD se dispara 8% y Anthropic sube 5% en el rally de la IA; Marvell reporta tras el cierre",
-   "headline_en": "AMD jumps 8% and Anthropic gains 5% in the AI rally; Marvell reports after the close",
-   "source": "TipRanks"
+   "headline": "El yen cae por debajo de 160 por dólar, su nivel más débil desde julio, por el alza de los rendimientos en EE.UU.",
+   "headline_en": "Yen slides past 160 per dollar, weakest since July, as US yields rise",
+   "source": "CNBC TV18"
   }
  ],
  "ultima_hora": {
