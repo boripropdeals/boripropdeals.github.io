@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-02T18:32:36.149155+00:00",
+ "updated_at": "2026-12-02T18:32:43.399305+00:00",
  "nq": {
-  "price": 27518.0,
-  "change_points": -45.25,
-  "percent_change": -0.16
+  "price": 27515.0,
+  "change_points": -48.25,
+  "percent_change": -0.18
  },
  "gold": {
-  "price": 3679.7,
-  "change_points": 52.0,
-  "percent_change": 1.43
+  "price": 3679.3,
+  "change_points": 51.6,
+  "percent_change": 1.42
  },
  "oil": {
   "price": 86.66,
@@ -17,34 +17,34 @@
  },
  "headlines": [
   {
-   "headline": "Nasdaq y S&P 500 bajan en la mañana mientras el rebote de la IA se desinfla; el Dow sube",
-   "headline_en": "Nasdaq and S&P 500 slip in morning trade as the AI rebound fizzles; the Dow climbs",
+   "headline": "El Nasdaq cae mientras la pausa en la recuperación de la IA arrastra a Nvidia",
+   "headline_en": "Nasdaq falls as AI recovery pauses; Nvidia slides after Huang testimony",
    "source": "Reuters"
   },
   {
-   "headline": "Nvidia cae ~3.5%: Huang admitió que chips de IA se desviaron a China y el DOJ envió citaciones por contrabando de chips",
-   "headline_en": "Nvidia drops ~3.5% as Huang admits AI chips were diverted to China; DOJ sends subpoenas over chip smuggling",
-   "source": "Newsquawk"
-  },
-  {
-   "headline": "Marvell se desploma ~7% tras resultados y guía débil; Salesforce reporta hoy al cierre",
-   "headline_en": "Marvell slides ~7% after earnings and weak guidance; Salesforce reports after the close",
-   "source": "Reuters"
-  },
-  {
-   "headline": "ADP: el sector privado sumó 76,000 empleos en noviembre, por debajo de los 80,000 esperados",
-   "headline_en": "ADP: private sector added 76,000 jobs in November, below the 80,000 expected",
-   "source": "Reuters"
-  },
-  {
-   "headline": "Muere Warren Buffett, el «Oráculo de Omaha», a los 96 años",
+   "headline": "Muere Warren Buffett, el Oráculo de Omaha, a los 96 años",
    "headline_en": "Warren Buffett, the Oracle of Omaha, dies at 96",
-   "source": "Morningstar"
+   "source": "Dow Jones Newswires"
   },
   {
-   "headline": "El mercado da por hecha una subida de tipos de la Fed el 9 de diciembre; el bono a 10 años ronda el 5.06%",
-   "headline_en": "Markets now price in a Fed rate hike on December 9; the 10-year Treasury yield hovers near 5.06%",
-   "source": "CME FedWatch"
+   "headline": "El petróleo sube por la escalada de tensiones en Oriente Medio",
+   "headline_en": "Oil prices climb as Middle East tensions escalate",
+   "source": "Zacks"
+  },
+  {
+   "headline": "El empleo privado de EE. UU. crece menos de lo esperado en noviembre, según ADP",
+   "headline_en": "US private payrolls rise less than expected in November, ADP reports",
+   "source": "Benzinga"
+  },
+  {
+   "headline": "Marvell se desploma 7% tras sus resultados y arrastra a los chips",
+   "headline_en": "Marvell plunges 7% after earnings, dragging chip stocks lower",
+   "source": "Reuters"
+  },
+  {
+   "headline": "El mercado descuenta una subida de tasas de la Fed la próxima semana; el informe de empleo llega el viernes",
+   "headline_en": "Markets fully price a Fed rate hike next week; jobs report due Friday",
+   "source": "Reuters"
   }
  ],
  "ultima_hora": {
