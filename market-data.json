@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-02T22:02:34.940249+00:00",
+ "updated_at": "2026-12-02T22:02:43.527001+00:00",
  "nq": {
-  "price": 27367.0,
-  "change_points": -196.25,
+  "price": 27366.75,
+  "change_points": -196.5,
   "percent_change": -0.71
  },
  "gold": {
@@ -22,24 +22,24 @@
    "source": "Motley Fool"
   },
   {
-   "headline": "Muere Warren Buffett a los 96 años; Berkshire cae",
-   "headline_en": "Warren Buffett dies at 96; Berkshire slips",
-   "source": "Wall Street Journal"
-  },
-  {
-   "headline": "Nvidia cae tras el testimonio de Huang ante el Congreso",
-   "headline_en": "Nvidia drops after Huang's congressional testimony",
+   "headline": "Nvidia arrastra al Nasdaq antes del testimonio de Jensen Huang en el Senado",
+   "headline_en": "Nvidia weighs on Nasdaq ahead of CEO Jensen Huang Senate testimony",
    "source": "Reuters"
   },
   {
-   "headline": "Marvell se desploma 7% tras resultados; MongoDB cae 16% pese a superar estimaciones",
-   "headline_en": "Marvell plunges 7% after earnings; MongoDB drops 16% despite beating estimates",
-   "source": "Motley Fool"
+   "headline": "ADP: 76,000 empleos privados en noviembre, por debajo de los 80,000 esperados",
+   "headline_en": "ADP private payrolls rise 76K in November, below the 80,000 expected",
+   "source": "Reuters"
   },
   {
-   "headline": "ADP: 76,000 empleos en noviembre, por debajo de los 80,000 esperados",
-   "headline_en": "ADP: 76,000 jobs added in November, below the 80,000 expected",
-   "source": "Reuters"
+   "headline": "Salesforce y Snowflake superan expectativas tras el cierre",
+   "headline_en": "Salesforce and Snowflake beat expectations after the bell",
+   "source": "BBN Times"
+  },
+  {
+   "headline": "Muere Warren Buffett a los 96 años",
+   "headline_en": "Warren Buffett dies at 96",
+   "source": "Associated Press"
   },
   {
    "headline": "El petróleo sube por la escalada de tensiones en Medio Oriente",
