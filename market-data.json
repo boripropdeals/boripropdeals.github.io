@@ -1,45 +1,45 @@
 {
- "updated_at": "2026-12-02T13:32:34.364007+00:00",
+ "updated_at": "2026-12-02T13:33:09.184971+00:00",
  "nq": {
-  "price": 27422.25,
-  "change_points": -141.0,
-  "percent_change": -0.51
+  "price": 27426.25,
+  "change_points": -137.0,
+  "percent_change": -0.5
  },
  "gold": {
-  "price": 3670.3,
-  "change_points": 42.6,
-  "percent_change": 1.17
+  "price": 3671.0,
+  "change_points": 43.3,
+  "percent_change": 1.19
  },
  "oil": {
-  "price": 87.24,
-  "change_points": 0.83,
-  "percent_change": 0.96
+  "price": 87.18,
+  "change_points": 0.77,
+  "percent_change": 0.89
  },
  "headlines": [
   {
-   "headline": "Futuros del Nasdaq caen 1% mientras el rebote de la IA pierde fuerza",
-   "headline_en": "Nasdaq futures slip 1% as AI rebound loses momentum",
-   "source": "Reuters"
-  },
-  {
    "headline": "Warren Buffett muere a los 96 años",
    "headline_en": "Warren Buffett dies at 96",
-   "source": "TradingView"
+   "source": "Investopedia"
   },
   {
-   "headline": "Legisladores cuestionan a Jensen Huang por chips de Nvidia desviados a China",
-   "headline_en": "Lawmakers question Nvidia CEO Huang over chips diverted to China",
-   "source": "Morningstar"
+   "headline": "El petróleo se dispara por la tensión en Oriente Medio y el estrecho de Ormuz",
+   "headline_en": "Oil surges on Middle East tensions and Strait of Hormuz risk",
+   "source": "Investopedia"
   },
   {
-   "headline": "Marvell se desploma 8.4% tras resultados y su compra de Lumentum",
-   "headline_en": "Marvell plunges 8.4% after earnings and Lumentum deal",
-   "source": "Reuters"
+   "headline": "Futuros mixtos: el Nasdaq cae y el Dow sube; el bono a 10 años rinde 5.05%",
+   "headline_en": "Mixed futures: Nasdaq slips, Dow rises; 10-year yield at 5.05%",
+   "source": "Investopedia"
   },
   {
-   "headline": "El petróleo mantiene sus ganancias por la tensión en Ormuz; hoy se publica el empleo privado ADP",
-   "headline_en": "Oil holds gains amid Hormuz tensions; private payrolls data due today",
-   "source": "Newsquawk"
+   "headline": "Marvell cae 7% tras resultados; Nvidia baja antes del testimonio ante el Congreso",
+   "headline_en": "Marvell drops 7% after earnings; Nvidia slips ahead of congressional testimony",
+   "source": "Investopedia"
+  },
+  {
+   "headline": "Hoy: reporte de empleo privado ADP y resultados de Salesforce tras el cierre",
+   "headline_en": "Today: ADP private payrolls report and Salesforce earnings after the close",
+   "source": "Zacks"
   }
  ],
  "ultima_hora": {
