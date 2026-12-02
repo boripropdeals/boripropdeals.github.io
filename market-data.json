@@ -1,19 +1,19 @@
 {
- "updated_at": "2026-12-02T18:02:33.067756+00:00",
+ "updated_at": "2026-12-02T18:04:30.830080+00:00",
  "nq": {
-  "price": 27505.75,
-  "change_points": -57.5,
-  "percent_change": -0.21
+  "price": 27493.25,
+  "change_points": -70.0,
+  "percent_change": -0.25
  },
  "gold": {
-  "price": 3676.0,
-  "change_points": 48.3,
-  "percent_change": 1.33
+  "price": 3677.3,
+  "change_points": 49.6,
+  "percent_change": 1.37
  },
  "oil": {
-  "price": 86.94,
-  "change_points": 0.53,
-  "percent_change": 0.61
+  "price": 86.78,
+  "change_points": 0.37,
+  "percent_change": 0.43
  },
  "headlines": [
   {
@@ -24,12 +24,12 @@
   {
    "headline": "Nvidia cae ~3.5%: Huang admitió que chips de IA se desviaron a China y el DOJ envió citaciones por contrabando de chips",
    "headline_en": "Nvidia drops ~3.5% as Huang admits AI chips were diverted to China; DOJ sends subpoenas over chip smuggling",
-   "source": "Barchart"
+   "source": "Newsquawk"
   },
   {
    "headline": "Marvell se desploma ~7% tras resultados y guía débil; Salesforce reporta hoy al cierre",
    "headline_en": "Marvell slides ~7% after earnings and weak guidance; Salesforce reports after the close",
-   "source": "Investopedia"
+   "source": "Reuters"
   },
   {
    "headline": "ADP: el sector privado sumó 76,000 empleos en noviembre, por debajo de los 80,000 esperados",
