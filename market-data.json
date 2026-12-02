@@ -1,50 +1,50 @@
 {
- "updated_at": "2026-12-02T19:02:32.502058+00:00",
+ "updated_at": "2026-12-02T19:03:40.505112+00:00",
  "nq": {
-  "price": 27490.0,
-  "change_points": -73.25,
-  "percent_change": -0.27
+  "price": 27486.25,
+  "change_points": -77.0,
+  "percent_change": -0.28
  },
  "gold": {
-  "price": 3681.4,
-  "change_points": 53.7,
-  "percent_change": 1.48
+  "price": 3682.0,
+  "change_points": 54.3,
+  "percent_change": 1.5
  },
  "oil": {
-  "price": 86.87,
-  "change_points": 0.46,
-  "percent_change": 0.53
+  "price": 86.82,
+  "change_points": 0.41,
+  "percent_change": 0.47
  },
  "headlines": [
   {
-   "headline": "El Nasdaq cae mientras la pausa en la recuperación de la IA arrastra a Nvidia",
-   "headline_en": "Nasdaq falls as AI recovery pauses; Nvidia slides after Huang testimony",
-   "source": "Reuters"
+   "headline": "El Dow sube mientras el Nasdaq cae por la huida de las acciones tecnológicas",
+   "headline_en": "Dow surges while Nasdaq slides as investors flee tech stocks",
+   "source": "The Motley Fool"
   },
   {
-   "headline": "Muere Warren Buffett, el Oráculo de Omaha, a los 96 años",
-   "headline_en": "Warren Buffett, the Oracle of Omaha, dies at 96",
-   "source": "Dow Jones Newswires"
+   "headline": "Warren Buffett falleció ayer a los 96 años",
+   "headline_en": "Warren Buffett died yesterday at age 96",
+   "source": "Investopedia"
   },
   {
-   "headline": "El petróleo sube por la escalada de tensiones en Oriente Medio",
-   "headline_en": "Oil prices climb as Middle East tensions escalate",
-   "source": "Zacks"
+   "headline": "Nvidia cae tras el testimonio de su CEO ante el Congreso",
+   "headline_en": "Nvidia falls after its CEO’s testimony before Congress",
+   "source": "Investopedia"
   },
   {
-   "headline": "El empleo privado de EE. UU. crece menos de lo esperado en noviembre, según ADP",
-   "headline_en": "US private payrolls rise less than expected in November, ADP reports",
+   "headline": "MongoDB se desploma pese a superar las expectativas de Wall Street",
+   "headline_en": "MongoDB plunges despite beating Wall Street expectations",
+   "source": "The Motley Fool"
+  },
+  {
+   "headline": "ADP: se crearon 76,000 empleos en noviembre, por debajo de lo esperado",
+   "headline_en": "ADP: 76,000 jobs added in November, below expectations",
    "source": "Benzinga"
   },
   {
-   "headline": "Marvell se desploma 7% tras sus resultados y arrastra a los chips",
-   "headline_en": "Marvell plunges 7% after earnings, dragging chip stocks lower",
-   "source": "Reuters"
-  },
-  {
-   "headline": "El mercado descuenta una subida de tasas de la Fed la próxima semana; el informe de empleo llega el viernes",
-   "headline_en": "Markets fully price a Fed rate hike next week; jobs report due Friday",
-   "source": "Reuters"
+   "headline": "Los mercados descuentan una subida de tasas de la Fed el 9 de diciembre",
+   "headline_en": "Markets price in a Fed rate hike on December 9",
+   "source": "Benzinga"
   }
  ],
  "ultima_hora": {
