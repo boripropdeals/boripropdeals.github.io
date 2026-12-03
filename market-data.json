@@ -1,45 +1,45 @@
 {
- "updated_at": "2026-12-03T14:02:52.087597+00:00",
+ "updated_at": "2026-12-03T14:02:58.358182+00:00",
  "nq": {
   "price": 27255.5,
   "change_points": -159.5,
   "percent_change": -0.58
  },
  "gold": {
-  "price": 3785.9,
-  "change_points": 106.4,
-  "percent_change": 2.89
+  "price": 3786.6,
+  "change_points": 107.1,
+  "percent_change": 2.91
  },
  "oil": {
-  "price": 85.18,
-  "change_points": -1.81,
-  "percent_change": -2.08
+  "price": 85.22,
+  "change_points": -1.77,
+  "percent_change": -2.03
  },
  "headlines": [
   {
-   "headline": "Bitcoin se desploma más de 11% por temores de seguridad cuántica y arrastra a los futuros de EE. UU.",
-   "headline_en": "Bitcoin plunges over 11% on quantum security fears, dragging U.S. stock futures lower",
-   "source": "Barchart"
+   "headline": "La NSA advierte sobre la IA y la criptografía cuántica: ciberseguridad se dispara y Bitcoin se desploma",
+   "headline_en": "NSA warning on AI and post-quantum cryptography lifts cybersecurity stocks as Bitcoin plunges",
+   "source": "Investopedia"
   },
   {
-   "headline": "Los futuros de Wall Street caen mientras los inversores esperan el testimonio de Jensen Huang ante el Senado",
-   "headline_en": "Wall Street futures fall as investors await Jensen Huang's Senate testimony",
-   "source": "Reuters"
+   "headline": "Salesforce se desploma ~9% tras sus resultados y su guía débil",
+   "headline_en": "Salesforce shares slump about 9% after earnings beat but weak outlook",
+   "source": "Investopedia"
   },
   {
-   "headline": "Salesforce se desploma 11% en preapertura tras una guía débil pese a superar las ganancias",
-   "headline_en": "Salesforce plunges 11% premarket on weak guidance despite earnings beat",
-   "source": "KuCoin"
+   "headline": "El CEO de Nvidia, Jensen Huang, testifica hoy ante el Comité Bancario del Senado",
+   "headline_en": "Nvidia CEO Jensen Huang to testify today before the Senate Banking Committee",
+   "source": "Investopedia"
   },
   {
-   "headline": "Solicitudes de subsidio por desempleo e ISM de servicios, antes del informe de empleo del viernes",
-   "headline_en": "Jobless claims and ISM Services due ahead of Friday's payrolls report",
-   "source": "Seeking Alpha"
+   "headline": "Los futuros de EE. UU. apuntan a una apertura a la baja; el mercado ya descuenta una subida de la Fed la próxima semana",
+   "headline_en": "US stock futures point to a lower open as markets fully price a Fed rate hike next week",
+   "source": "CNBC TV18"
   },
   {
-   "headline": "El petróleo se mantiene elevado cerca de $86 por las explosiones de tanqueros en el estrecho de Ormuz",
-   "headline_en": "Oil stays elevated near $86 amid tanker blasts in the Strait of Hormuz",
-   "source": "Upstox"
+   "headline": "El oro roza los $3,800 mientras el petróleo cae pese a los ataques de Irán en el estrecho de Ormuz",
+   "headline_en": "Gold nears $3,800 as oil falls despite Iran attacks in the Strait of Hormuz",
+   "source": "Investopedia"
   }
  ],
  "ultima_hora": {
