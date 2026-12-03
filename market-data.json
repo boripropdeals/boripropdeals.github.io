@@ -1,50 +1,50 @@
 {
- "updated_at": "2026-12-03T12:00:37.686382+00:00",
+ "updated_at": "2026-12-03T12:02:23.036628+00:00",
  "nq": {
-  "price": 27188.75,
-  "change_points": -226.25,
-  "percent_change": -0.83
+  "price": 27204.25,
+  "change_points": -210.75,
+  "percent_change": -0.77
  },
  "gold": {
-  "price": 3766.0,
-  "change_points": 86.5,
-  "percent_change": 2.35
+  "price": 3767.1,
+  "change_points": 87.6,
+  "percent_change": 2.38
  },
  "oil": {
-  "price": 85.34,
-  "change_points": -1.65,
-  "percent_change": -1.9
+  "price": 85.39,
+  "change_points": -1.6,
+  "percent_change": -1.84
  },
  "headlines": [
   {
-   "headline": "El Dow sube mientras el Nasdaq cae por la venta de acciones tecnológicas",
-   "headline_en": "Dow surges while Nasdaq slides as investors flee tech stocks",
-   "source": "Motley Fool"
+   "headline": "Bitcoin se desploma más de 10% por temores de seguridad cuántica y arrastra a las acciones cripto",
+   "headline_en": "Bitcoin plunges over 10% on quantum security fears, dragging crypto stocks lower",
+   "source": "Barchart"
   },
   {
-   "headline": "Nvidia arrastra al Nasdaq antes del testimonio de Jensen Huang en el Senado",
-   "headline_en": "Nvidia weighs on Nasdaq ahead of CEO Jensen Huang Senate testimony",
+   "headline": "Futuros de EE. UU. caen antes del testimonio de Jensen Huang ante el Senado",
+   "headline_en": "U.S. stock futures slip ahead of Nvidia CEO Jensen Huang's Senate testimony",
    "source": "Reuters"
   },
   {
-   "headline": "ADP: 76,000 empleos privados en noviembre, por debajo de los 80,000 esperados",
-   "headline_en": "ADP private payrolls rise 76K in November, below the 80,000 expected",
-   "source": "Reuters"
+   "headline": "Nvidia cae en pre-market antes de que Huang defienda los controles de exportación de chips a China",
+   "headline_en": "Nvidia falls in pre-market ahead of Huang testifying on China chip-export controls",
+   "source": "Newsquawk"
   },
   {
-   "headline": "Salesforce y Snowflake superan expectativas tras el cierre",
-   "headline_en": "Salesforce and Snowflake beat expectations after the bell",
-   "source": "BBN Times"
+   "headline": "Salesforce se desploma más de 10% tras decepcionar su previsión; Snowflake sube 8.5%",
+   "headline_en": "Salesforce plunges over 10% after disappointing outlook; Snowflake jumps 8.5%",
+   "source": "Newsquawk"
   },
   {
-   "headline": "Muere Warren Buffett a los 96 años",
-   "headline_en": "Warren Buffett dies at 96",
-   "source": "Associated Press"
+   "headline": "El mercado espera solicitudes de desempleo y el ISM de Servicios antes del reporte de empleo del viernes",
+   "headline_en": "Market awaits jobless claims and ISM Services ahead of Friday's jobs report",
+   "source": "Seeking Alpha"
   },
   {
-   "headline": "El petróleo sube por la escalada de tensiones en Medio Oriente",
-   "headline_en": "Oil climbs as Middle East tensions escalate",
-   "source": "Zacks"
+   "headline": "El Dow busca su octava subida consecutiva mientras los futuros apuntan a una apertura débil",
+   "headline_en": "Dow chases eighth straight gain as futures point to a weak open",
+   "source": "TradingNerve"
   }
  ],
  "ultima_hora": {
