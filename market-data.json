@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-03T17:30:31.786295+00:00",
+ "updated_at": "2026-12-03T17:32:27.726972+00:00",
  "nq": {
-  "price": 27698.75,
-  "change_points": 283.75,
-  "percent_change": 1.04
+  "price": 27721.0,
+  "change_points": 306.0,
+  "percent_change": 1.12
  },
  "gold": {
-  "price": 3768.8,
-  "change_points": 89.3,
-  "percent_change": 2.43
+  "price": 3768.6,
+  "change_points": 89.1,
+  "percent_change": 2.42
  },
  "oil": {
   "price": 85.36,
@@ -17,29 +17,34 @@
  },
  "headlines": [
   {
-   "headline": "Futuros de Wall Street caen con Nvidia en el centro antes del testimonio de Huang ante el Senado",
-   "headline_en": "US stock futures slide as Nvidia’s Huang prepares Senate testimony",
+   "headline": "Los futuros de Wall Street caen mientras Nvidia y el temor por la criptografía pesan en el mercado",
+   "headline_en": "Stock Futures Slide as Investors Focus on Huang Testimony, Cryptography Concerns",
    "source": "Morningstar"
   },
   {
-   "headline": "Bitcoin se desploma cerca de 11% hasta los $53,000 tras la advertencia de la NSA sobre criptografía cuántica",
-   "headline_en": "Bitcoin plunges about 11% to $53,000 after NSA post-quantum encryption warning",
+   "headline": "Bitcoin se desploma ~10% hasta ~$53,000 tras la advertencia de la NSA sobre criptografía post-cuántica",
+   "headline_en": "Bitcoin Plunges About 10% to Near $53,000 After NSA Post-Quantum Encryption Warning",
    "source": "Investopedia"
   },
   {
-   "headline": "Salesforce se desploma cerca de 11% tras resultados y una guía débil para el trimestre",
-   "headline_en": "Salesforce plunges about 11% after earnings and weak quarterly guidance",
-   "source": "Benzinga"
+   "headline": "Salesforce se hunde ~10% tras resultados y guía débil para el cuarto trimestre",
+   "headline_en": "Salesforce Slumps About 10% After Earnings and Weak Fourth-Quarter Guidance",
+   "source": "TradingView"
   },
   {
    "headline": "Las solicitudes de desempleo caen a 181,000, su nivel más bajo desde 1969",
-   "headline_en": "Initial jobless claims fall to 181,000, lowest level since 1969",
-   "source": "Benzinga"
+   "headline_en": "Initial Jobless Claims Fall to 181,000, Lowest Level Since 1969",
+   "source": "Departamento de Trabajo de EE. UU."
   },
   {
-   "headline": "El mercado ya descuenta al 100% una subida de tasas de la Fed en su reunión de la próxima semana",
-   "headline_en": "Markets price in a 100% chance of a Fed rate hike at next week’s meeting",
-   "source": "Benzinga"
+   "headline": "El mercado ya descuenta al 100% una subida de tasas de la Fed en diciembre; el bono a 10 años ronda el 5%",
+   "headline_en": "Markets Price 100% Chance of a Fed Rate Hike in December; 10-Year Yield Near 5%",
+   "source": "KuCoin"
+  },
+  {
+   "headline": "Las acciones de ciberseguridad y computación cuántica se disparan: Cloudflare +11%, CrowdStrike +8.5%",
+   "headline_en": "Cybersecurity and Quantum Stocks Surge: Cloudflare +11%, CrowdStrike +8.5%",
+   "source": "Investopedia"
   }
  ],
  "ultima_hora": {
