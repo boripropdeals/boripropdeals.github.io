@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-03T13:02:43.469345+00:00",
+ "updated_at": "2026-12-03T13:03:03.231218+00:00",
  "nq": {
-  "price": 27034.5,
-  "change_points": -380.5,
+  "price": 27033.5,
+  "change_points": -381.5,
   "percent_change": -1.39
  },
  "gold": {
-  "price": 3782.2,
-  "change_points": 102.7,
-  "percent_change": 2.79
+  "price": 3780.0,
+  "change_points": 100.5,
+  "percent_change": 2.73
  },
  "oil": {
   "price": 85.38,
@@ -17,34 +17,34 @@
  },
  "headlines": [
   {
-   "headline": "Bitcoin se desploma más de 10% por temores de seguridad cuántica y arrastra a las acciones cripto",
-   "headline_en": "Bitcoin plunges over 10% on quantum security fears, dragging crypto stocks lower",
-   "source": "Barchart"
+   "headline": "Los futuros de Wall Street caen antes de la apertura tras un cierre mixto del miércoles",
+   "headline_en": "Wall Street futures fall ahead of the open after Wednesday’s mixed close",
+   "source": "Zacks"
   },
   {
-   "headline": "Futuros de EE. UU. caen antes del testimonio de Jensen Huang ante el Senado",
-   "headline_en": "U.S. stock futures slip ahead of Nvidia CEO Jensen Huang's Senate testimony",
-   "source": "Reuters"
-  },
-  {
-   "headline": "Nvidia cae en pre-market antes de que Huang defienda los controles de exportación de chips a China",
-   "headline_en": "Nvidia falls in pre-market ahead of Huang testifying on China chip-export controls",
+   "headline": "Bitcoin se desploma cerca de 10% por temores de seguridad cuántica",
+   "headline_en": "Bitcoin crashes about 10% on quantum security fears",
    "source": "Newsquawk"
   },
   {
-   "headline": "Salesforce se desploma más de 10% tras decepcionar su previsión; Snowflake sube 8.5%",
-   "headline_en": "Salesforce plunges over 10% after disappointing outlook; Snowflake jumps 8.5%",
+   "headline": "Salesforce se desploma 10% tras resultados; Snowflake sube 8.5%",
+   "headline_en": "Salesforce tumbles 10% after earnings; Snowflake jumps 8.5%",
    "source": "Newsquawk"
   },
   {
-   "headline": "El mercado espera solicitudes de desempleo y el ISM de Servicios antes del reporte de empleo del viernes",
-   "headline_en": "Market awaits jobless claims and ISM Services ahead of Friday's jobs report",
-   "source": "Seeking Alpha"
+   "headline": "El oro supera los $3,700 mientras los inversores buscan refugio",
+   "headline_en": "Gold breaks above $3,700 as investors seek safety",
+   "source": "Longbridge"
   },
   {
-   "headline": "El Dow busca su octava subida consecutiva mientras los futuros apuntan a una apertura débil",
-   "headline_en": "Dow chases eighth straight gain as futures point to a weak open",
-   "source": "TradingNerve"
+   "headline": "ADP: 76,000 empleos privados en noviembre; la Fed subiría tasas la próxima semana",
+   "headline_en": "ADP reports 76,000 private jobs in November; Fed expected to hike rates next week",
+   "source": "Zacks"
+  },
+  {
+   "headline": "Los despidos corporativos en EE. UU. suben a 75,321 en noviembre, máximo desde 2022",
+   "headline_en": "US corporate layoff plans surge to 75,321 in November, highest since 2022",
+   "source": "Longbridge"
   }
  ],
  "ultima_hora": {
