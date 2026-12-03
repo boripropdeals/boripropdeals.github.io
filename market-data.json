@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-03T16:02:31.981758+00:00",
+ "updated_at": "2026-12-03T16:02:38.508656+00:00",
  "nq": {
-  "price": 27529.25,
-  "change_points": 114.25,
+  "price": 27529.0,
+  "change_points": 114.0,
   "percent_change": 0.42
  },
  "gold": {
-  "price": 3782.1,
-  "change_points": 102.6,
-  "percent_change": 2.79
+  "price": 3783.1,
+  "change_points": 103.6,
+  "percent_change": 2.82
  },
  "oil": {
   "price": 84.87,
@@ -17,34 +17,34 @@
  },
  "headlines": [
   {
-   "headline": "Wall Street cae: presión sobre Nvidia y desplome cripto antes del informe de empleo",
-   "headline_en": "Wall Street falls: pressure on Nvidia and crypto rout ahead of jobs data",
-   "source": "Mi Bolsillo"
-  },
-  {
-   "headline": "Bitcoin se desploma más de 10% y toca mínimos no vistos desde fines de 2024",
-   "headline_en": "Bitcoin plunges over 10% to lows not seen since late 2024",
+   "headline": "Los futuros de Wall Street caen con Nvidia en la mira antes del testimonio de Huang en el Senado",
+   "headline_en": "Wall Street futures fall as Nvidia drops ahead of Huang Senate testimony",
    "source": "Reuters"
   },
   {
-   "headline": "Salesforce se hunde 10% tras resultados y una guía débil",
-   "headline_en": "Salesforce sinks 10% after earnings and weak guidance",
-   "source": "Newsquawk"
+   "headline": "Bitcoin se desploma mas de 13% hasta minimos de dos anos por temor a la criptografia cuantica",
+   "headline_en": "Bitcoin plunges over 13% to two-year lows on quantum cryptography fears",
+   "source": "Reuters"
   },
   {
-   "headline": "Jensen Huang testifica hoy ante el Senado sobre chips y China",
-   "headline_en": "Jensen Huang testifies before the Senate today on chips and China",
-   "source": "Newsquawk"
+   "headline": "Salesforce se desploma 10% tras resultados y guia debil",
+   "headline_en": "Salesforce plunges 10% after earnings and weak guidance",
+   "source": "Investopedia"
   },
   {
-   "headline": "El mercado espera el ISM de servicios y las solicitudes de desempleo de hoy",
-   "headline_en": "Markets await ISM Services and jobless claims today",
-   "source": "Newsquawk"
+   "headline": "Las solicitudes de desempleo en EE. UU. caen a 181,000",
+   "headline_en": "U.S. jobless claims fall to 181,000",
+   "source": "Benzinga"
   },
   {
-   "headline": "Asia repunta: Nikkei +1.8% y Kospi +3.5% pese a la caída tecnológica",
-   "headline_en": "Asia rebounds: Nikkei +1.8% and Kospi +3.5% despite the tech selloff",
-   "source": "InvestingLive"
+   "headline": "Acciones de ciberseguridad y cuantica suben tras advertencia de la NSA sobre riesgos de la IA",
+   "headline_en": "Cybersecurity and quantum stocks jump after NSA warning on AI risks",
+   "source": "Investopedia"
+  },
+  {
+   "headline": "ISM Servicios de hoy y el informe de empleo de manana, proximos focos del mercado",
+   "headline_en": "Today ISM Services and tomorrow jobs report are the market next focus",
+   "source": "Newsquawk"
   }
  ],
  "ultima_hora": {
