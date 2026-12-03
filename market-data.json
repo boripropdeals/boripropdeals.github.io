@@ -1,50 +1,50 @@
 {
- "updated_at": "2026-12-03T19:02:35.238722+00:00",
+ "updated_at": "2026-12-03T19:03:50.317358+00:00",
  "nq": {
-  "price": 27617.5,
-  "change_points": 202.5,
+  "price": 27618.0,
+  "change_points": 203.0,
   "percent_change": 0.74
  },
  "gold": {
-  "price": 3777.5,
-  "change_points": 98.0,
-  "percent_change": 2.66
+  "price": 3780.2,
+  "change_points": 100.7,
+  "percent_change": 2.74
  },
  "oil": {
-  "price": 84.85,
-  "change_points": -2.14,
-  "percent_change": -2.46
+  "price": 84.86,
+  "change_points": -2.13,
+  "percent_change": -2.45
  },
  "headlines": [
   {
-   "headline": "La NSA advierte sobre el riesgo cuántico: las acciones de ciberseguridad se disparan y el bitcoin se desploma",
-   "headline_en": "NSA warns on quantum risk: cybersecurity stocks surge as bitcoin plunges",
+   "headline": "Bitcoin se desploma por debajo de $53,000 tras la advertencia de la NSA sobre la IA y la encriptación",
+   "headline_en": "Bitcoin plunges below $53,000 after NSA warning on AI and encryption",
+   "source": "Reuters"
+  },
+  {
+   "headline": "Los futuros de Wall Street caen: Nvidia se hunde antes del testimonio de su CEO en el Senado",
+   "headline_en": "Wall Street futures fall as Nvidia slides ahead of CEO testimony in the Senate",
    "source": "Investopedia"
   },
   {
-   "headline": "Salesforce se desploma casi 10% tras sus resultados y una guía débil para el trimestre",
-   "headline_en": "Salesforce plunges nearly 10% after earnings and weak quarterly guidance",
+   "headline": "Las acciones de ciberseguridad se disparan: Cloudflare sube 11% tras la alerta cuántica de la NSA",
+   "headline_en": "Cybersecurity stocks soar as Cloudflare jumps 11% after NSA quantum warning",
    "source": "Investopedia"
   },
   {
-   "headline": "El CEO de Nvidia testifica hoy ante el Senado; la acción cae cerca de 4%",
-   "headline_en": "Nvidia CEO testifies before the Senate today; shares fall nearly 4%",
+   "headline": "Las solicitudes de desempleo caen a 181,000, mínimo en 58 años; el ISM Servicios sube a 55.8",
+   "headline_en": "Jobless claims fall to 181,000, a 58-year low; ISM Services rises to 55.8",
+   "source": "Barchart"
+  },
+  {
+   "headline": "Salesforce se desploma 9% tras una guía débil; Snowflake repunta tras sus resultados",
+   "headline_en": "Salesforce plunges 9% on weak guidance; Snowflake rallies after earnings",
    "source": "Investopedia"
   },
   {
-   "headline": "El bitcoin cae por debajo de $53,000, su nivel más bajo desde agosto de 2024",
-   "headline_en": "Bitcoin falls below $53,000, its lowest since August 2024",
-   "source": "CNBC TV18"
-  },
-  {
-   "headline": "Las solicitudes de desempleo caen a 181,000, mínimo desde 1969; el mercado ya descuenta una subida de la Fed en diciembre",
-   "headline_en": "Jobless claims fall to 181,000, lowest since 1969; markets fully price a December Fed hike",
-   "source": "Benzinga"
-  },
-  {
-   "headline": "El petróleo cae pese a la tensión en el estrecho de Ormuz; el oro supera los $3,700",
-   "headline_en": "Oil falls despite Strait of Hormuz tensions; gold tops $3,700",
-   "source": "CNBC TV18"
+   "headline": "El oro sube más de 2% hasta $3,769 por la búsqueda de refugio; el dólar toca máximo de 20 meses",
+   "headline_en": "Gold jumps over 2% to $3,769 on safe-haven demand; dollar hits 20-month high",
+   "source": "Barchart"
   }
  ],
  "ultima_hora": {
