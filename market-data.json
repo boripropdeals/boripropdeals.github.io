@@ -1,50 +1,50 @@
 {
- "updated_at": "2026-12-03T16:30:33.888214+00:00",
+ "updated_at": "2026-12-03T16:32:28.622140+00:00",
  "nq": {
-  "price": 27651.0,
-  "change_points": 236.0,
-  "percent_change": 0.86
+  "price": 27695.25,
+  "change_points": 280.25,
+  "percent_change": 1.02
  },
  "gold": {
-  "price": 3784.5,
-  "change_points": 105.0,
-  "percent_change": 2.85
+  "price": 3781.4,
+  "change_points": 101.9,
+  "percent_change": 2.77
  },
  "oil": {
-  "price": 85.39,
-  "change_points": -1.6,
-  "percent_change": -1.84
+  "price": 85.55,
+  "change_points": -1.44,
+  "percent_change": -1.66
  },
  "headlines": [
   {
-   "headline": "Los futuros de Wall Street caen con Nvidia en la mira antes del testimonio de Huang en el Senado",
-   "headline_en": "Wall Street futures fall as Nvidia drops ahead of Huang Senate testimony",
+   "headline": "Los futuros del Nasdaq caen 1.4% antes del testimonio de Jensen Huang, CEO de Nvidia, ante el Senado",
+   "headline_en": "Nasdaq futures fall 1.4% ahead of Nvidia CEO Jensen Huang’s Senate testimony",
    "source": "Reuters"
   },
   {
-   "headline": "Bitcoin se desploma más de 13% hasta mínimos de dos años por temor a la criptografía cuántica",
-   "headline_en": "Bitcoin plunges over 13% to two-year lows on quantum cryptography fears",
+   "headline": "El bitcoin se desploma ~13% hasta ~$51,000, su mínimo en más de dos años, por temores sobre la encriptación y la IA",
+   "headline_en": "Bitcoin plunges ~13% to ~$51,000, its lowest in over two years, on AI encryption fears",
    "source": "Reuters"
   },
   {
-   "headline": "Salesforce se desploma 10% tras resultados y guía débil",
-   "headline_en": "Salesforce plunges 10% after earnings and weak guidance",
-   "source": "Investopedia"
-  },
-  {
-   "headline": "Las solicitudes de desempleo en EE. UU. caen a 181,000",
-   "headline_en": "U.S. jobless claims fall to 181,000",
+   "headline": "Salesforce cae 10.7% antes de la apertura tras una guía débil para el trimestre",
+   "headline_en": "Salesforce drops 10.7% premarket after weak quarterly guidance",
    "source": "Benzinga"
   },
   {
-   "headline": "Acciones de ciberseguridad y cuántica suben tras advertencia de la NSA sobre riesgos de la IA",
-   "headline_en": "Cybersecurity and quantum stocks jump after NSA warning on AI risks",
-   "source": "Investopedia"
+   "headline": "Las solicitudes de desempleo caen a 181,000, su nivel más bajo desde 1969",
+   "headline_en": "Jobless claims fall to 181,000, lowest level since 1969",
+   "source": "U.S. Department of Labor"
   },
   {
-   "headline": "ISM Servicios de hoy y el informe de empleo de mañana, próximos focos del mercado",
-   "headline_en": "Today ISM Services and tomorrow jobs report are the market next focus",
-   "source": "Newsquawk"
+   "headline": "Las acciones de ciberseguridad se disparan tras la advertencia de las grandes tecnológicas sobre la encriptación post-cuántica",
+   "headline_en": "Cybersecurity stocks rally as tech giants warn on post-quantum encryption",
+   "source": "CNBC TV18"
+  },
+  {
+   "headline": "El mercado descuenta 100% de probabilidad de subida de tasas de la Fed la próxima semana",
+   "headline_en": "Markets price in a 100% chance of a Fed rate hike next week",
+   "source": "CME FedWatch"
   }
  ],
  "ultima_hora": {
