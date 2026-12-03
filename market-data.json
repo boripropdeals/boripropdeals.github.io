@@ -1,61 +1,56 @@
 {
- "updated_at": "2026-12-03T13:36:35.886080+00:00",
+ "updated_at": "2026-12-03T13:37:10.194527+00:00",
  "nq": {
-  "price": 27170.75,
-  "change_points": -244.25,
-  "percent_change": -0.89
+  "price": 27164.25,
+  "change_points": -250.75,
+  "percent_change": -0.91
  },
  "gold": {
-  "price": 3794.1,
-  "change_points": 114.6,
-  "percent_change": 3.11
+  "price": 3790.3,
+  "change_points": 110.8,
+  "percent_change": 3.01
  },
  "oil": {
-  "price": 84.87,
-  "change_points": -2.12,
-  "percent_change": -2.44
+  "price": 84.85,
+  "change_points": -2.14,
+  "percent_change": -2.46
  },
  "headlines": [
   {
-   "headline": "Los futuros de Wall Street caen antes de la apertura tras un cierre mixto del miércoles",
-   "headline_en": "Wall Street futures fall ahead of the open after Wednesday’s mixed close",
-   "source": "Zacks"
+   "headline": "Bitcoin se desploma más de 11% por temores de seguridad cuántica y arrastra a los futuros de EE. UU.",
+   "headline_en": "Bitcoin plunges over 11% on quantum security fears, dragging U.S. stock futures lower",
+   "source": "Barchart"
   },
   {
-   "headline": "Bitcoin se desploma cerca de 10% por temores de seguridad cuántica",
-   "headline_en": "Bitcoin crashes about 10% on quantum security fears",
-   "source": "Newsquawk"
+   "headline": "Los futuros de Wall Street caen mientras los inversores esperan el testimonio de Jensen Huang ante el Senado",
+   "headline_en": "Wall Street futures fall as investors await Jensen Huang's Senate testimony",
+   "source": "Reuters"
   },
   {
-   "headline": "Salesforce se desploma 10% tras resultados; Snowflake sube 8.5%",
-   "headline_en": "Salesforce tumbles 10% after earnings; Snowflake jumps 8.5%",
-   "source": "Newsquawk"
+   "headline": "Salesforce se desploma 11% en preapertura tras una guía débil pese a superar las ganancias",
+   "headline_en": "Salesforce plunges 11% premarket on weak guidance despite earnings beat",
+   "source": "KuCoin"
   },
   {
-   "headline": "El oro supera los $3,700 mientras los inversores buscan refugio",
-   "headline_en": "Gold breaks above $3,700 as investors seek safety",
-   "source": "Longbridge"
+   "headline": "Solicitudes de subsidio por desempleo e ISM de servicios, antes del informe de empleo del viernes",
+   "headline_en": "Jobless claims and ISM Services due ahead of Friday's payrolls report",
+   "source": "Seeking Alpha"
   },
   {
-   "headline": "ADP: 76,000 empleos privados en noviembre; la Fed subiría tasas la próxima semana",
-   "headline_en": "ADP reports 76,000 private jobs in November; Fed expected to hike rates next week",
-   "source": "Zacks"
-  },
-  {
-   "headline": "Los despidos corporativos en EE. UU. suben a 75,321 en noviembre, máximo desde 2022",
-   "headline_en": "US corporate layoff plans surge to 75,321 in November, highest since 2022",
-   "source": "Longbridge"
+   "headline": "El petróleo se mantiene elevado cerca de $86 por las explosiones de tanqueros en el estrecho de Ormuz",
+   "headline_en": "Oil stays elevated near $86 amid tanker blasts in the Strait of Hormuz",
+   "source": "Upstox"
   }
  ],
  "ultima_hora": {
-  "headline": "Trump descarta cualquier acuerdo con Irán y deja el ataque sobre la mesa",
-  "headline_en": "Trump rules out any deal with Iran as attack stays on the table",
-  "source": "Reuters",
+  "headline": "Trump exige al Congreso aprobar un presupuesto militar de $1.5 billones: 'No se puede recortar'",
+  "headline_en": "Trump urges Congress to approve a $1.5 trillion military budget: 'It cannot be cut'",
+  "source": "Benzinga",
   "image": "",
   "images": [
-   "https://boripropdeals.github.io/breaking-visuals/2026-12-02-trump-iran-casa-blanca.jpg",
-   "https://boripropdeals.github.io/breaking-visuals/2026-12-02-trump-iran-estrecho-hormuz.jpg",
-   "https://boripropdeals.github.io/breaking-visuals/2026-12-02-trump-iran-petroleo-mercados.jpg"
+   "https://boripropdeals.github.io/breaking-visuals/2026-12-03-trump-presupuesto-militar-capitolio.jpg",
+   "https://boripropdeals.github.io/breaking-visuals/2026-12-03-trump-presupuesto-militar-pentagono.jpg",
+   "https://boripropdeals.github.io/breaking-visuals/2026-12-03-trump-presupuesto-militar-portaaviones.jpg"
   ]
  }
 }
