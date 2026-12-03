@@ -1,50 +1,50 @@
 {
- "updated_at": "2026-12-03T15:02:47.535065+00:00",
+ "updated_at": "2026-12-03T15:03:10.739575+00:00",
  "nq": {
-  "price": 27428.5,
-  "change_points": 13.5,
-  "percent_change": 0.05
+  "price": 27439.5,
+  "change_points": 24.5,
+  "percent_change": 0.09
  },
  "gold": {
-  "price": 3790.3,
-  "change_points": 110.8,
-  "percent_change": 3.01
+  "price": 3791.4,
+  "change_points": 111.9,
+  "percent_change": 3.04
  },
  "oil": {
-  "price": 84.72,
-  "change_points": -2.27,
-  "percent_change": -2.61
+  "price": 84.55,
+  "change_points": -2.44,
+  "percent_change": -2.8
  },
  "headlines": [
   {
-   "headline": "El CEO de Nvidia, Jensen Huang, testifica hoy ante el Senado; las acciones caen cerca de 4% en premarket",
-   "headline_en": "Nvidia CEO Jensen Huang testifies before the Senate today; shares slide nearly 4% premarket",
-   "source": "Morningstar"
+   "headline": "Futuros en rojo: Nvidia cae ~4% antes del testimonio de su CEO Jensen Huang ante el Senado",
+   "headline_en": "Stock futures slide as Nvidia drops ~4% ahead of CEO Jensen Huang's Senate testimony",
+   "source": "Morningstar / Dow Jones Newswires"
   },
   {
-   "headline": "La NSA advierte del riesgo de la IA para el cifrado; las acciones de ciberseguridad se disparan (Cloudflare +11%, Palo Alto +10%)",
-   "headline_en": "NSA warns of AI cracking risks to encryption; cybersecurity stocks surge (Cloudflare +11%, Palo Alto +10%)",
+   "headline": "La NSA urge migrar a criptografía post-cuántica: la ciberseguridad se dispara y Bitcoin se desploma",
+   "headline_en": "NSA urges shift to post-quantum cryptography: cybersecurity stocks surge as Bitcoin slumps",
    "source": "Investopedia"
   },
   {
-   "headline": "Bitcoin se desploma cerca de 13% hasta $51,200, su nivel más bajo desde noviembre de 2024",
-   "headline_en": "Bitcoin plunges nearly 13% to $51,200, its lowest since November 2024",
+   "headline": "Bitcoin cae ~13% hasta ~$51,200, su mínimo desde noviembre de 2024",
+   "headline_en": "Bitcoin tumbles ~13% to around $51,200, lowest since November 2024",
    "source": "Morningstar"
   },
   {
-   "headline": "Salesforce cae cerca de 9% tras resultados y una guía débil para el trimestre",
-   "headline_en": "Salesforce falls nearly 9% after earnings and weak quarterly guidance",
+   "headline": "Salesforce se desploma ~10% tras una guía débil para el próximo trimestre",
+   "headline_en": "Salesforce slumps ~10% after weak guidance for next quarter",
    "source": "Investopedia"
   },
   {
-   "headline": "Los futuros de Wall Street caen: el Nasdaq baja 1.4% y el S&P 500 un 1.3% antes de la apertura",
-   "headline_en": "US stock futures slide: Nasdaq down 1.4% and S&P 500 down 1.3% before the open",
-   "source": "Morningstar"
+   "headline": "Wall Street cierra mixto: el Dow sube 0.6% por séptimo día seguido; el Nasdaq cae 0.5%",
+   "headline_en": "Wall Street ends mixed: Dow rises 0.6% for a seventh straight day; Nasdaq falls 0.5%",
+   "source": "Zacks"
   },
   {
-   "headline": "Wall Street cerró mixto el miércoles (Dow +0.63%, Nasdaq -0.45%); hoy se esperan las solicitudes de desempleo y el ISM Servicios",
-   "headline_en": "Wall Street ends mixed Wednesday (Dow +0.63%, Nasdaq -0.45%); jobless claims and ISM Services due today",
-   "source": "Devdiscourse"
+   "headline": "Petróleo cerca de $94 por tensiones en el Estrecho de Ormuz; hoy se publican las solicitudes de desempleo y el ISM Servicios",
+   "headline_en": "Oil near $94 on Strait of Hormuz tensions; jobless claims and ISM Services due today",
+   "source": "Upstox / Newsquawk"
   }
  ],
  "ultima_hora": {
