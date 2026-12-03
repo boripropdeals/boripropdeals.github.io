@@ -1,45 +1,50 @@
 {
- "updated_at": "2026-12-03T14:33:00.303374+00:00",
+ "updated_at": "2026-12-03T14:33:31.662550+00:00",
  "nq": {
-  "price": 27277.5,
-  "change_points": -137.5,
+  "price": 27278.25,
+  "change_points": -136.75,
   "percent_change": -0.5
  },
  "gold": {
-  "price": 3765.6,
-  "change_points": 86.1,
-  "percent_change": 2.34
+  "price": 3766.6,
+  "change_points": 87.1,
+  "percent_change": 2.37
  },
  "oil": {
-  "price": 85.05,
-  "change_points": -1.94,
-  "percent_change": -2.23
+  "price": 84.98,
+  "change_points": -2.01,
+  "percent_change": -2.31
  },
  "headlines": [
   {
-   "headline": "La NSA advierte sobre la IA y la criptografía cuántica: ciberseguridad se dispara y Bitcoin se desploma",
-   "headline_en": "NSA warning on AI and post-quantum cryptography lifts cybersecurity stocks as Bitcoin plunges",
+   "headline": "El CEO de Nvidia, Jensen Huang, testifica hoy ante el Senado; las acciones caen cerca de 4% en premarket",
+   "headline_en": "Nvidia CEO Jensen Huang testifies before the Senate today; shares slide nearly 4% premarket",
+   "source": "Morningstar"
+  },
+  {
+   "headline": "La NSA advierte del riesgo de la IA para el cifrado; las acciones de ciberseguridad se disparan (Cloudflare +11%, Palo Alto +10%)",
+   "headline_en": "NSA warns of AI cracking risks to encryption; cybersecurity stocks surge (Cloudflare +11%, Palo Alto +10%)",
    "source": "Investopedia"
   },
   {
-   "headline": "Salesforce se desploma ~9% tras sus resultados y su guía débil",
-   "headline_en": "Salesforce shares slump about 9% after earnings beat but weak outlook",
+   "headline": "Bitcoin se desploma cerca de 13% hasta $51,200, su nivel más bajo desde noviembre de 2024",
+   "headline_en": "Bitcoin plunges nearly 13% to $51,200, its lowest since November 2024",
+   "source": "Morningstar"
+  },
+  {
+   "headline": "Salesforce cae cerca de 9% tras resultados y una guía débil para el trimestre",
+   "headline_en": "Salesforce falls nearly 9% after earnings and weak quarterly guidance",
    "source": "Investopedia"
   },
   {
-   "headline": "El CEO de Nvidia, Jensen Huang, testifica hoy ante el Comité Bancario del Senado",
-   "headline_en": "Nvidia CEO Jensen Huang to testify today before the Senate Banking Committee",
-   "source": "Investopedia"
+   "headline": "Los futuros de Wall Street caen: el Nasdaq baja 1.4% y el S&P 500 un 1.3% antes de la apertura",
+   "headline_en": "US stock futures slide: Nasdaq down 1.4% and S&P 500 down 1.3% before the open",
+   "source": "Morningstar"
   },
   {
-   "headline": "Los futuros de EE. UU. apuntan a una apertura a la baja; el mercado ya descuenta una subida de la Fed la próxima semana",
-   "headline_en": "US stock futures point to a lower open as markets fully price a Fed rate hike next week",
-   "source": "CNBC TV18"
-  },
-  {
-   "headline": "El oro roza los $3,800 mientras el petróleo cae pese a los ataques de Irán en el estrecho de Ormuz",
-   "headline_en": "Gold nears $3,800 as oil falls despite Iran attacks in the Strait of Hormuz",
-   "source": "Investopedia"
+   "headline": "Wall Street cerró mixto el miércoles (Dow +0.63%, Nasdaq -0.45%); hoy se esperan las solicitudes de desempleo y el ISM Servicios",
+   "headline_en": "Wall Street ends mixed Wednesday (Dow +0.63%, Nasdaq -0.45%); jobless claims and ISM Services due today",
+   "source": "Devdiscourse"
   }
  ],
  "ultima_hora": {
