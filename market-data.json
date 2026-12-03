@@ -1,19 +1,19 @@
 {
- "updated_at": "2026-12-03T20:06:34.021984+00:00",
+ "updated_at": "2026-12-03T20:06:44.237489+00:00",
  "nq": {
-  "price": 27592.5,
-  "change_points": 177.5,
-  "percent_change": 0.65
+  "price": 27591.25,
+  "change_points": 176.25,
+  "percent_change": 0.64
  },
  "gold": {
-  "price": 3789.0,
-  "change_points": 109.5,
-  "percent_change": 2.98
+  "price": 3788.7,
+  "change_points": 109.2,
+  "percent_change": 2.97
  },
  "oil": {
-  "price": 84.21,
-  "change_points": -2.78,
-  "percent_change": -3.2
+  "price": 84.26,
+  "change_points": -2.73,
+  "percent_change": -3.14
  },
  "headlines": [
   {
@@ -48,14 +48,14 @@
   }
  ],
  "ultima_hora": {
-  "headline": "Trump exige al Congreso aprobar un presupuesto militar de $1.5 billones: 'No se puede recortar'",
-  "headline_en": "Trump urges Congress to approve a $1.5 trillion military budget: 'It cannot be cut'",
-  "source": "Benzinga",
+  "headline": "Trump exige fin a la investigación de Nvidia mientras Huang testifica en el Senado; ambos partidos acuerdan citar a la junta",
+  "headline_en": "Trump demands an end to the Nvidia inquiry as Huang testifies in the Senate; both parties agree to subpoena the board",
+  "source": "The Inference",
   "image": "",
   "images": [
-   "https://boripropdeals.github.io/breaking-visuals/2026-12-03-trump-presupuesto-militar-capitolio.jpg",
-   "https://boripropdeals.github.io/breaking-visuals/2026-12-03-trump-presupuesto-militar-pentagono.jpg",
-   "https://boripropdeals.github.io/breaking-visuals/2026-12-03-trump-presupuesto-militar-portaaviones.jpg"
+   "https://boripropdeals.github.io/breaking-visuals/2026-12-03-trump-nvidia-investigacion-capitolio.jpg",
+   "https://boripropdeals.github.io/breaking-visuals/2026-12-03-trump-nvidia-investigacion-chip.jpg",
+   "https://boripropdeals.github.io/breaking-visuals/2026-12-03-trump-nvidia-investigacion-bolsa.jpg"
   ]
  }
 }
