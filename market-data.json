@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-03T22:04:39.106534+00:00",
+ "updated_at": "2026-12-03T22:04:57.334361+00:00",
  "nq": {
-  "price": 27652.5,
-  "change_points": 237.5,
-  "percent_change": 0.87
+  "price": 27652.0,
+  "change_points": 237.0,
+  "percent_change": 0.86
  },
  "gold": {
   "price": 3758.3,
@@ -17,24 +17,19 @@
  },
  "headlines": [
   {
-   "headline": "La NSA advierte del riesgo cuántico: las acciones de ciberseguridad se disparan y el bitcoin se desploma ~10% hasta ~$53,000, su mínimo en dos años",
-   "headline_en": "NSA warns of quantum risk: cybersecurity stocks soar and bitcoin plunges ~10% to ~$53,000, a two-year low",
-   "source": "Reuters"
+   "headline": "La NSA advierte del riesgo cuántico: las acciones de ciberseguridad se disparan y el bitcoin cae a ~$52,000, su mínimo desde 2024",
+   "headline_en": "NSA warns of quantum risk: cybersecurity stocks soar and bitcoin falls to ~$52,000, its lowest since 2024",
+   "source": "Investopedia"
   },
   {
-   "headline": "El CEO de Nvidia, Jensen Huang, testifica ante el Senado por los chips enviados a China; los semiconductores rebotan",
-   "headline_en": "Nvidia CEO Jensen Huang testifies before the Senate over chips shipped to China; semiconductor stocks rebound",
+   "headline": "El CEO de Nvidia, Jensen Huang, testifica ante el Senado por los chips enviados a China; la acción cierra con una caída de ~1%",
+   "headline_en": "Nvidia CEO Jensen Huang testifies before the Senate over chips shipped to China; shares end down ~1%",
+   "source": "Investopedia"
+  },
+  {
+   "headline": "Salesforce se desploma ~9% tras una guía de ingresos más débil de lo esperado; C3.ai se hunde ~27%",
+   "headline_en": "Salesforce slides ~9% after weaker-than-expected revenue guidance; C3.ai plunges ~27%",
    "source": "The Motley Fool"
-  },
-  {
-   "headline": "Salesforce se desploma ~9% tras una guía de ingresos más débil de lo esperado; C3.ai se hunde ~30%",
-   "headline_en": "Salesforce slides ~9% after weaker-than-expected revenue guidance; C3.ai plunges ~30%",
-   "source": "The Motley Fool"
-  },
-  {
-   "headline": "El ISM de servicios sube a 55.8, por encima de lo esperado, con nuevos pedidos en 61.9",
-   "headline_en": "ISM Services rises to 55.8, above expectations, with new orders at 61.9",
-   "source": "Newsquawk"
   },
   {
    "headline": "Las solicitudes de desempleo caen a ~181,000, su nivel más bajo desde 1969",
@@ -42,9 +37,14 @@
    "source": "AP"
   },
   {
-   "headline": "El mercado descuenta una subida de tasas de la Fed de 25 puntos básicos en la reunión del 8-9 de diciembre",
-   "headline_en": "Markets price in a 25-basis-point Fed rate hike at the December 8-9 meeting",
-   "source": "Investopedia"
+   "headline": "El ISM de servicios sube a 55.8, por encima de lo esperado, con nuevos pedidos en 61.9",
+   "headline_en": "ISM Services rises to 55.8, above expectations, with new orders at 61.9",
+   "source": "Newsquawk"
+  },
+  {
+   "headline": "Cierre mixto: el Nasdaq sube 0.34% y el S&P 500 0.06%, mientras el Dow cae 0.20%; el mercado descuenta una subida de tasas de 25 puntos básicos la próxima semana",
+   "headline_en": "Mixed close: Nasdaq gains 0.34% and S&P 500 0.06% while the Dow falls 0.20%; markets price a 25-basis-point Fed hike next week",
+   "source": "TipRanks"
   }
  ],
  "ultima_hora": {
