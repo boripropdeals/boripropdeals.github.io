@@ -1,50 +1,50 @@
 {
- "updated_at": "2026-12-03T18:32:32.526995+00:00",
+ "updated_at": "2026-12-03T18:32:40.597530+00:00",
  "nq": {
-  "price": 27655.0,
-  "change_points": 240.0,
-  "percent_change": 0.88
+  "price": 27648.25,
+  "change_points": 233.25,
+  "percent_change": 0.85
  },
  "gold": {
-  "price": 3767.9,
-  "change_points": 88.4,
-  "percent_change": 2.4
+  "price": 3767.4,
+  "change_points": 87.9,
+  "percent_change": 2.39
  },
  "oil": {
-  "price": 84.81,
-  "change_points": -2.18,
-  "percent_change": -2.51
+  "price": 84.79,
+  "change_points": -2.2,
+  "percent_change": -2.53
  },
  "headlines": [
   {
-   "headline": "Los futuros de Wall Street caen por Nvidia y el temor a la criptografía",
-   "headline_en": "Stock futures slide as Nvidia and cryptography fears weigh",
-   "source": "Morningstar / Dow Jones"
-  },
-  {
-   "headline": "Bitcoin se desploma 13% a mínimos de dos años tras la advertencia de la NSA",
-   "headline_en": "Bitcoin tumbles 13% to two-year lows after NSA encryption warning",
-   "source": "Reuters"
-  },
-  {
-   "headline": "La ciberseguridad se dispara: Cloudflare y Palo Alto suben más de 10%",
-   "headline_en": "Cybersecurity stocks surge as Cloudflare and Palo Alto jump over 10%",
+   "headline": "La NSA advierte sobre el riesgo cuántico: las acciones de ciberseguridad se disparan y el bitcoin se desploma",
+   "headline_en": "NSA warns on quantum risk: cybersecurity stocks surge as bitcoin plunges",
    "source": "Investopedia"
   },
   {
-   "headline": "Salesforce cae 10% tras resultados y una guía débil para el trimestre",
-   "headline_en": "Salesforce slumps 10% after earnings and weak quarterly guidance",
+   "headline": "Salesforce se desploma casi 10% tras sus resultados y una guía débil para el trimestre",
+   "headline_en": "Salesforce plunges nearly 10% after earnings and weak quarterly guidance",
    "source": "Investopedia"
   },
   {
-   "headline": "Las solicitudes de desempleo caen a 181,000, mínimo desde 1969",
-   "headline_en": "Jobless claims fall to 181,000, lowest since 1969",
+   "headline": "El CEO de Nvidia testifica hoy ante el Senado; la acción cae cerca de 4%",
+   "headline_en": "Nvidia CEO testifies before the Senate today; shares fall nearly 4%",
+   "source": "Investopedia"
+  },
+  {
+   "headline": "El bitcoin cae por debajo de $53,000, su nivel más bajo desde agosto de 2024",
+   "headline_en": "Bitcoin falls below $53,000, its lowest since August 2024",
+   "source": "CNBC TV18"
+  },
+  {
+   "headline": "Las solicitudes de desempleo caen a 181,000, mínimo desde 1969; el mercado ya descuenta una subida de la Fed en diciembre",
+   "headline_en": "Jobless claims fall to 181,000, lowest since 1969; markets fully price a December Fed hike",
    "source": "Benzinga"
   },
   {
-   "headline": "El mercado descuenta 100% de probabilidad de una subida de tasas de la Fed en diciembre",
-   "headline_en": "Markets price 100% odds of a Fed rate hike in December",
-   "source": "Benzinga"
+   "headline": "El petróleo cae pese a la tensión en el estrecho de Ormuz; el oro supera los $3,700",
+   "headline_en": "Oil falls despite Strait of Hormuz tensions; gold tops $3,700",
+   "source": "CNBC TV18"
   }
  ],
  "ultima_hora": {
