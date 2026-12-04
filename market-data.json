@@ -1,50 +1,50 @@
 {
- "updated_at": "2026-12-04T13:02:58.534635+00:00",
+ "updated_at": "2026-12-04T13:04:50.512531+00:00",
  "nq": {
-  "price": 27232.75,
-  "change_points": -423.75,
-  "percent_change": -1.53
+  "price": 27253.0,
+  "change_points": -403.5,
+  "percent_change": -1.46
  },
  "gold": {
-  "price": 3674.7,
-  "change_points": -96.2,
-  "percent_change": -2.55
+  "price": 3675.4,
+  "change_points": -95.5,
+  "percent_change": -2.53
  },
  "oil": {
-  "price": 82.3,
-  "change_points": -2.06,
-  "percent_change": -2.44
+  "price": 82.33,
+  "change_points": -2.03,
+  "percent_change": -2.41
  },
  "headlines": [
   {
-   "headline": "Los futuros del Nasdaq caen más de 2% por las dudas sobre OpenAI y el auge de la IA",
-   "headline_en": "Nasdaq futures tumble over 2% as OpenAI report rekindles AI concerns",
+   "headline": "Futuros del Nasdaq caen más de 2% tras reporte de que OpenAI no alcanza sus metas de ingresos",
+   "headline_en": "Nasdaq futures tumble over 2% on report OpenAI is falling short of its revenue targets",
    "source": "Reuters"
   },
   {
-   "headline": "El informe de empleo de noviembre se publica hoy y definirá el camino de la Fed",
-   "headline_en": "November jobs report due today, a key clue for the Fed’s next move",
+   "headline": "Reporte de empleo de noviembre sale hoy a las 7:30am CT, antes de la reunión de la Fed",
+   "headline_en": "November jobs report due today at 8:30am ET ahead of the Fed meeting",
    "source": "Barchart"
   },
   {
-   "headline": "El mercado descuenta al 100% una subida de tasas de la Fed la próxima semana",
-   "headline_en": "Markets price in a 100% chance of a Fed rate hike next week",
-   "source": "Benzinga"
+   "headline": "Bitcoin cae por debajo de $51,000 y extiende su desplome",
+   "headline_en": "Bitcoin drops below $51,000, extending its selloff",
+   "source": "Longbridge"
   },
   {
-   "headline": "Las acciones de chips se desploman en premercado: AMD −6%, Intel −5%, Nvidia −4%",
-   "headline_en": "Chipmakers sink in premarket: AMD −6%, Intel −5%, Nvidia −4%",
-   "source": "Barchart"
+   "headline": "Oro cae 2.5% a $3,677.50 ante un dólar firme previo al reporte de empleo",
+   "headline_en": "Gold falls 2.5% to $3,677.50 as dollar firms ahead of payrolls",
+   "source": "Reuters"
   },
   {
-   "headline": "Bitcoin cae a $52,000, mínimo de 28 meses, en medio de una liquidación de $200,000 millones",
-   "headline_en": "Bitcoin slides to $52,000, a 28-month low, amid a $200 billion crypto sell-off",
-   "source": "Cointelegraph"
+   "headline": "Chips se desploman en premercado: AMD, Marvell e Intel caen más de 5%",
+   "headline_en": "Chipmakers plunge in premarket: AMD, Marvell and Intel down over 5%",
+   "source": "Reuters"
   },
   {
-   "headline": "SentinelOne sube 14% tras superar las expectativas en sus resultados",
-   "headline_en": "SentinelOne jumps 14% after beating earnings expectations",
-   "source": "TradingView"
+   "headline": "Anthropic se une al Nasdaq-100 el 21 de diciembre",
+   "headline_en": "Anthropic joins the Nasdaq-100 on December 21",
+   "source": "Nasdaq"
   }
  ],
  "ultima_hora": {
