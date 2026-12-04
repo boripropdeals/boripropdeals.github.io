@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-04T20:02:33.936644+00:00",
+ "updated_at": "2026-12-04T20:02:39.907893+00:00",
  "nq": {
-  "price": 27028.0,
-  "change_points": -628.5,
+  "price": 27028.5,
+  "change_points": -628.0,
   "percent_change": -2.27
  },
  "gold": {
-  "price": 3808.8,
-  "change_points": 37.9,
-  "percent_change": 1.01
+  "price": 3808.7,
+  "change_points": 37.8,
+  "percent_change": 1.0
  },
  "oil": {
   "price": 83.22,
@@ -17,34 +17,29 @@
  },
  "headlines": [
   {
-   "headline": "EE.UU. perdió 6,000 empleos en noviembre, muy por debajo de lo esperado; el desempleo baja a 4.0%",
-   "headline_en": "U.S. lost 6,000 jobs in November, far below expectations; unemployment edges down to 4.0%",
-   "source": "Reuters"
+   "headline": "El Nasdaq se desploma casi 2% por la venta masiva de Nvidia y AMD",
+   "headline_en": "Nasdaq plunges nearly 2% as Nvidia and AMD lead AI sell-off",
+   "source": "The Motley Fool"
   },
   {
-   "headline": "OpenAI se queda corta en sus metas de ingresos y el Nasdaq cae casi 2%; Nvidia y AMD se desploman",
-   "headline_en": "OpenAI falls short of revenue targets and the Nasdaq drops nearly 2%; Nvidia and AMD plunge",
+   "headline": "OpenAI no alcanza sus metas de ingresos y reaviva el temor al gasto en IA",
+   "headline_en": "OpenAI misses revenue targets, reigniting AI spending fears",
    "source": "The Wall Street Journal"
   },
   {
-   "headline": "Nvidia retrasa su presentación trimestral y arrastra a los semiconductores",
-   "headline_en": "Nvidia delays its quarterly filing, dragging semiconductor stocks lower",
-   "source": "Reuters"
+   "headline": "EE.UU. perdió 6,000 empleos en noviembre, muy por debajo de lo esperado",
+   "headline_en": "U.S. economy unexpectedly lost 6,000 jobs in November",
+   "source": "The Motley Fool"
   },
   {
-   "headline": "Bitcoin cae cerca de $50,000, su mínimo en dos años, por temores sobre la criptografía",
-   "headline_en": "Bitcoin falls near $50,000, a two-year low, on encryption security fears",
-   "source": "Reuters"
+   "headline": "Bitcoin cae a $52,000, mínimo de 28 meses, por temores de computación cuántica",
+   "headline_en": "Bitcoin slides to $52,000, a 28-month low, amid quantum AI fears",
+   "source": "Cointelegraph"
   },
   {
-   "headline": "El FTSE 100 supera los 11,000 puntos por primera vez en su historia",
-   "headline_en": "FTSE 100 tops 11,000 points for the first time in history",
-   "source": "The Guardian"
-  },
-  {
-   "headline": "Ciberseguridad se dispara: Palo Alto y CrowdStrike suben más de 13% por el impulso a la encriptación post-cuántica",
-   "headline_en": "Cybersecurity soars: Palo Alto and CrowdStrike jump over 13% on post-quantum encryption push",
-   "source": "Zacks"
+   "headline": "Las bolsas asiáticas caen: el Nikkei pierde 2.70% y Corea 5.01%",
+   "headline_en": "Asian markets slide: Nikkei down 2.70%, Korea down 5.01%",
+   "source": "TalkMarkets"
   }
  ],
  "ultima_hora": {
