@@ -1,61 +1,56 @@
 {
- "updated_at": "2026-12-04T21:02:37.113792+00:00",
+ "updated_at": "2026-12-04T21:04:27.677407+00:00",
  "nq": {
-  "price": 26952.25,
-  "change_points": -704.25,
-  "percent_change": -2.55
+  "price": 26947.0,
+  "change_points": -709.5,
+  "percent_change": -2.57
  },
  "gold": {
-  "price": 3809.7,
-  "change_points": 38.8,
-  "percent_change": 1.03
+  "price": 3808.3,
+  "change_points": 37.4,
+  "percent_change": 0.99
  },
  "oil": {
-  "price": 83.16,
-  "change_points": -1.2,
-  "percent_change": -1.42
+  "price": 83.2,
+  "change_points": -1.16,
+  "percent_change": -1.38
  },
  "headlines": [
   {
-   "headline": "El Nasdaq se desploma casi 2% por la venta masiva de Nvidia y AMD",
-   "headline_en": "Nasdaq Plunges Nearly 2% as Nvidia and AMD Lead AI Sell-Off",
+   "headline": "Nasdaq cae casi 2% por la venta masiva de Nvidia y AMD",
+   "headline_en": "Nasdaq plunges nearly 2% as Nvidia and AMD lead AI sell-off",
    "source": "The Motley Fool"
   },
   {
-   "headline": "EE.UU. perdió 6,000 empleos en noviembre, muy por debajo de lo esperado; el desempleo baja a 4.0%",
-   "headline_en": "U.S. Economy Unexpectedly Shed 6,000 Jobs in November; Unemployment Edges Down to 4.0%",
+   "headline": "EE. UU. perdió 6,000 empleos en noviembre, muy por debajo de lo esperado",
+   "headline_en": "U.S. economy unexpectedly shed 6,000 jobs in November",
    "source": "Reuters"
   },
   {
-   "headline": "OpenAI queda por debajo de sus metas internas de ingresos y reaviva las dudas sobre el auge de la IA",
-   "headline_en": "OpenAI Falls Short of Internal Revenue Targets, Rekindling AI Spending Fears",
+   "headline": "OpenAI se queda atrás de sus metas de ingresos y golpea al sector de IA",
+   "headline_en": "OpenAI falling behind internal revenue targets, hitting AI trade",
    "source": "The Wall Street Journal"
   },
   {
-   "headline": "Nvidia retrasa su informe trimestral por primera vez en su historia",
-   "headline_en": "Nvidia Delays Quarterly Filing for the First Time in Its History",
+   "headline": "Nvidia retrasa su reporte trimestral por primera vez en su historia",
+   "headline_en": "Nvidia delays quarterly filing for the first time",
    "source": "Reuters"
   },
   {
-   "headline": "Bitcoin cae a su mínimo en dos años, cerca de los $50,000",
-   "headline_en": "Bitcoin Hits Two-Year Low Near $50,000",
+   "headline": "Bitcoin cae cerca de $50,000, su mínimo en dos años",
+   "headline_en": "Bitcoin falls near $50,000, lowest in two years",
    "source": "Reuters"
-  },
-  {
-   "headline": "El FTSE 100 marca récord por encima de 11,000 mientras la Fed se prepara para decidir",
-   "headline_en": "FTSE 100 Hits Record Above 11,000 as Fed Rate Decision Looms",
-   "source": "The Guardian"
   }
  ],
  "ultima_hora": {
-  "headline": "Trump revela que el presidente de la Fed, Warsh, lo llamó esta mañana y pide bajar las tasas",
-  "headline_en": "Trump says Fed Chair Warsh called him this morning and urges lower interest rates",
-  "source": "Reuters",
+  "headline": "Trump da un giro sobre Huang: dice que los republicanos pueden investigar al jefe de Nvidia y que podría «cambiar de opinión muy fácilmente»",
+  "headline_en": "Trump flip-flops on Nvidia CEO Huang, says Republicans can investigate him and he could «very easily change my mind»",
+  "source": "The New York Times (vía Benzinga)",
   "image": "",
   "images": [
-   "https://boripropdeals.github.io/breaking-visuals/2026-12-03-trump-warsh-llamada-despacho.jpg",
-   "https://boripropdeals.github.io/breaking-visuals/2026-12-03-trump-warsh-tasas-mercado.jpg",
-   "https://boripropdeals.github.io/breaking-visuals/2026-12-03-trump-warsh-fed-edificio.jpg"
+   "https://boripropdeals.github.io/breaking-visuals/2026-12-04-trump-huang-capitol-chip.webp",
+   "https://boripropdeals.github.io/breaking-visuals/2026-12-04-trump-huang-market-crash.webp",
+   "https://boripropdeals.github.io/breaking-visuals/2026-12-04-trump-huang-white-house.webp"
   ]
  }
 }
