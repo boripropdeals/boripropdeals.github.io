@@ -1,50 +1,50 @@
 {
- "updated_at": "2026-12-04T14:03:33.313136+00:00",
+ "updated_at": "2026-12-04T14:04:14.578581+00:00",
  "nq": {
-  "price": 27268.5,
-  "change_points": -388.0,
-  "percent_change": -1.4
+  "price": 27272.0,
+  "change_points": -384.5,
+  "percent_change": -1.39
  },
  "gold": {
-  "price": 3733.7,
-  "change_points": -37.2,
-  "percent_change": -0.99
+  "price": 3736.6,
+  "change_points": -34.3,
+  "percent_change": -0.91
  },
  "oil": {
-  "price": 82.54,
-  "change_points": -1.82,
-  "percent_change": -2.16
+  "price": 82.53,
+  "change_points": -1.83,
+  "percent_change": -2.17
  },
  "headlines": [
   {
-   "headline": "Futuros del Nasdaq caen más de 2% por dudas sobre los ingresos de OpenAI",
-   "headline_en": "Nasdaq futures tumble over 2% as OpenAI revenue concerns rattle the AI trade",
+   "headline": "Nasdaq cae casi 2% tras reporte de que OpenAI no alcanza sus metas de ingresos",
+   "headline_en": "Nasdaq tumbles nearly 2% as OpenAI falls short of revenue targets",
    "source": "Reuters"
   },
   {
-   "headline": "El informe de empleo de noviembre llega hoy y puede definir el rumbo de la Fed",
-   "headline_en": "November jobs report due today could shape the Fed's next move",
+   "headline": "Informe de empleo de noviembre hoy a las 8:30am ET, clave para la Fed",
+   "headline_en": "November jobs report due today at 8:30am ET, key for Fed policy",
+   "source": "Investopedia"
+  },
+  {
+   "headline": "Bitcoin cae a ~$51,000, mínimo de 28 meses, por temores de IA cuántica",
+   "headline_en": "Bitcoin slides to ~$51,000, a 28-month low, amid quantum AI fears",
+   "source": "Cointelegraph"
+  },
+  {
+   "headline": "Oro cae 2.5% a $3,677.50 antes del informe de empleo",
+   "headline_en": "Gold falls 2.5% to $3,677.50 ahead of payrolls report",
    "source": "Reuters"
   },
   {
-   "headline": "El sector servicios de EE. UU. se expandió de nuevo en noviembre, con el ISM en 55.8",
-   "headline_en": "U.S. services activity expanded again in November, ISM at 55.8",
-   "source": "Dow Jones"
+   "headline": "SentinelOne sube tras resultados; Veeva cae 8.3% en preapertura",
+   "headline_en": "SentinelOne climbs after earnings; Veeva drops 8.3% premarket",
+   "source": "TradingView"
   },
   {
-   "headline": "Las bolsas de Asia caen con fuerza: el KOSPI pierde 5% y el Nikkei 2.7%",
-   "headline_en": "Asian stocks slide sharply as KOSPI drops 5% and Nikkei falls 2.7%",
-   "source": "Swingfolio"
-  },
-  {
-   "headline": "El oro cae 2.6% y la plata 5.4% en la mañana del viernes",
-   "headline_en": "Gold drops 2.6% and silver slides 5.4% on Friday morning",
-   "source": "Swingfolio"
-  },
-  {
-   "headline": "Anthropic entra al Nasdaq-100 semanas después de su debut bursátil",
-   "headline_en": "Anthropic fast-tracked into the Nasdaq-100 weeks after its market debut",
-   "source": "Dow Jones"
+   "headline": "Anthropic entra al Nasdaq-100 el 21 de diciembre",
+   "headline_en": "Anthropic joins the Nasdaq-100 on December 21",
+   "source": "Nasdaq"
   }
  ],
  "ultima_hora": {
