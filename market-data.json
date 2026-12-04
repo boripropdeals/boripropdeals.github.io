@@ -1,50 +1,50 @@
 {
- "updated_at": "2026-12-04T15:02:37.285544+00:00",
+ "updated_at": "2026-12-04T15:03:09.376141+00:00",
  "nq": {
-  "price": 27134.5,
-  "change_points": -522.0,
-  "percent_change": -1.89
+  "price": 27113.5,
+  "change_points": -543.0,
+  "percent_change": -1.96
  },
  "gold": {
-  "price": 3758.3,
-  "change_points": -12.6,
-  "percent_change": -0.33
+  "price": 3758.1,
+  "change_points": -12.8,
+  "percent_change": -0.34
  },
  "oil": {
-  "price": 82.48,
-  "change_points": -1.88,
-  "percent_change": -2.23
+  "price": 82.49,
+  "change_points": -1.87,
+  "percent_change": -2.22
  },
  "headlines": [
   {
-   "headline": "EE. UU. pierde 6,000 empleos en noviembre y el desempleo baja a ~4% antes de la decisión de la Fed",
-   "headline_en": "U.S. loses 6,000 jobs in November as unemployment edges down to around 4% ahead of Fed decision",
-   "source": "Investopedia"
-  },
-  {
-   "headline": "Los futuros del Nasdaq caen casi 2% por el frenazo de ingresos de OpenAI",
-   "headline_en": "Nasdaq futures tumble nearly 2% as OpenAI revenue stalls",
+   "headline": "OpenAI se queda corta en sus metas de ingresos y arrastra al Nasdaq",
+   "headline_en": "OpenAI falls short of revenue targets, dragging Nasdaq futures down",
    "source": "The Wall Street Journal"
   },
   {
-   "headline": "Nvidia cae cerca de 5% tras el testimonio de Jensen Huang en el Senado",
-   "headline_en": "Nvidia falls nearly 5% after Jensen Huang's Senate testimony",
-   "source": "InvestingLive"
+   "headline": "EE.UU. pierde empleos en noviembre y el desempleo baja levemente",
+   "headline_en": "U.S. loses jobs in November as unemployment rate edges lower",
+   "source": "Investopedia"
   },
   {
-   "headline": "Anthropic se une al Nasdaq-100 el 21 de diciembre tras su histórica salida a bolsa",
-   "headline_en": "Anthropic to join Nasdaq-100 on Dec. 21 after record IPO",
-   "source": "Nasdaq"
+   "headline": "La Fed subiría las tasas 25 puntos la próxima semana, casi descontado al 100%",
+   "headline_en": "Fed expected to hike rates 25 basis points next week, nearly fully priced in",
+   "source": "Reuters"
   },
   {
-   "headline": "Bitcoin cae a $52,000, mínimo de 28 meses, por temores de computación cuántica",
-   "headline_en": "Bitcoin slides to $52,000, a 28-month low, on quantum computing fears",
-   "source": "Cointelegraph"
+   "headline": "Las acciones de chips se desploman: AMD, Marvell e Intel caen más de 5%",
+   "headline_en": "Chip stocks plunge: AMD, Marvell and Intel fall more than 5%",
+   "source": "Reuters"
   },
   {
-   "headline": "Las solicitudes de desempleo caen a su mínimo en 58 años: 181,000",
-   "headline_en": "Jobless claims fall to 58-year low of 181,000",
+   "headline": "Bitcoin cae otro 4% y el oro retrocede 2.5% antes del dato de empleo",
+   "headline_en": "Bitcoin drops another 4% and gold falls 2.5% ahead of jobs data",
    "source": "Barchart"
+  },
+  {
+   "headline": "Anthropic entrará al Nasdaq-100 el 21 de diciembre tras su histórica salida a bolsa",
+   "headline_en": "Anthropic to join Nasdaq-100 on December 21 after record IPO",
+   "source": "Nasdaq"
   }
  ],
  "ultima_hora": {
