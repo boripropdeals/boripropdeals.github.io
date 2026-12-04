@@ -1,13 +1,13 @@
 {
- "updated_at": "2026-12-04T22:02:38.785116+00:00",
+ "updated_at": "2026-12-04T22:02:48.356555+00:00",
  "nq": {
   "price": 26906.75,
   "change_points": -749.75,
   "percent_change": -2.71
  },
  "gold": {
-  "price": 3816.9,
-  "change_points": 46.0,
+  "price": 3817.0,
+  "change_points": 46.1,
   "percent_change": 1.22
  },
  "oil": {
@@ -17,33 +17,33 @@
  },
  "headlines": [
   {
-   "headline": "El Nasdaq se desploma casi 2% mientras Nvidia y AMD lideran la venta masiva de IA",
-   "headline_en": "Nasdaq Plunges Nearly 2% as Nvidia and AMD Lead AI Sell-Off",
+   "headline": "El Nasdaq se desploma casi 2% con Nvidia y AMD liderando la venta masiva de IA",
+   "headline_en": "Nasdaq plunges nearly 2% as Nvidia and AMD lead AI sell-off",
    "source": "The Motley Fool"
   },
   {
-   "headline": "EE. UU. perdió 6,000 empleos en noviembre, muy por debajo de lo esperado; el desempleo bajó a 4.0%",
-   "headline_en": "U.S. Economy Unexpectedly Shed 6,000 Jobs in November; Unemployment Falls to 4.0%",
+   "headline": "EE.UU. perdió 6,000 empleos en noviembre, muy por debajo de lo esperado; el desempleo baja a 4%",
+   "headline_en": "U.S. economy unexpectedly shed 6,000 jobs in November; unemployment falls to 4%",
    "source": "Reuters"
   },
   {
    "headline": "OpenAI se queda atrás de sus metas internas de ingresos, según el Wall Street Journal",
-   "headline_en": "OpenAI Falling Behind Internal Revenue Targets, Wall Street Journal Reports",
-   "source": "The Wall Street Journal"
-  },
-  {
-   "headline": "Nvidia retrasa su informe trimestral y sus acciones se desploman",
-   "headline_en": "Nvidia Delays Quarterly Filing, Shares Slide",
+   "headline_en": "OpenAI falling behind internal revenue targets, Wall Street Journal reports",
    "source": "Reuters"
   },
   {
-   "headline": "Bitcoin cae a su nivel más bajo en dos años, cerca de los $50,000",
-   "headline_en": "Bitcoin Hits Two-Year Low, Nearing $50,000",
+   "headline": "Nvidia retrasa su reporte trimestral y la acción cae más de 7%",
+   "headline_en": "Nvidia delays quarterly filing as shares slide over 7%",
    "source": "Reuters"
   },
   {
-   "headline": "Las acciones de ciberseguridad se disparan tras el impulso del gobierno a la encriptación post-cuántica",
-   "headline_en": "Cybersecurity Stocks Soar as U.S. Urges Shift to Post-Quantum Encryption",
+   "headline": "Bitcoin cae a su mínimo en dos años, cerca de $50,000",
+   "headline_en": "Bitcoin hits lowest in two years, nearing $50,000",
+   "source": "Reuters"
+  },
+  {
+   "headline": "Ciberseguridad se dispara: Palo Alto y CrowdStrike suben más de 13% por el impulso post-cuántico",
+   "headline_en": "Cybersecurity stocks soar as Palo Alto and CrowdStrike jump over 13% on post-quantum push",
    "source": "Zacks"
   }
  ],
