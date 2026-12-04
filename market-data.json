@@ -1,49 +1,49 @@
 {
- "updated_at": "2026-12-04T15:32:32.954440+00:00",
+ "updated_at": "2026-12-04T15:32:48.208214+00:00",
  "nq": {
-  "price": 26979.75,
-  "change_points": -676.75,
-  "percent_change": -2.45
+  "price": 26968.5,
+  "change_points": -688.0,
+  "percent_change": -2.49
  },
  "gold": {
-  "price": 3744.9,
-  "change_points": -26.0,
+  "price": 3744.7,
+  "change_points": -26.2,
   "percent_change": -0.69
  },
  "oil": {
-  "price": 81.68,
-  "change_points": -2.68,
-  "percent_change": -3.18
+  "price": 81.71,
+  "change_points": -2.65,
+  "percent_change": -3.14
  },
  "headlines": [
   {
-   "headline": "OpenAI se queda corta en sus metas de ingresos y arrastra al Nasdaq",
-   "headline_en": "OpenAI falls short of revenue targets, dragging Nasdaq futures down",
+   "headline": "OpenAI queda por debajo de sus metas de ingresos y arrastra al Nasdaq: los futuros caen ~2% y las acciones de chips se desploman",
+   "headline_en": "OpenAI falls short of revenue targets, dragging Nasdaq futures down ~2% as chip stocks plunge",
    "source": "The Wall Street Journal"
   },
   {
-   "headline": "EE.UU. pierde empleos en noviembre y el desempleo baja levemente",
-   "headline_en": "U.S. loses jobs in November as unemployment rate edges lower",
+   "headline": "EE.UU. perdió 6,000 empleos en noviembre, muy por debajo de lo esperado; el desempleo baja a 4.0%",
+   "headline_en": "U.S. shed 6,000 jobs in November, far below expectations, as unemployment falls to 4.0%",
+   "source": "Reuters"
+  },
+  {
+   "headline": "La Fed decide la próxima semana y el mercado ya descuenta una subida de tasas del 0.25%",
+   "headline_en": "Fed decides next week as markets price in a 0.25% rate hike",
+   "source": "Reuters"
+  },
+  {
+   "headline": "SentinelOne sube tras superar expectativas en sus resultados trimestrales",
+   "headline_en": "SentinelOne jumps after beating quarterly earnings expectations",
    "source": "Investopedia"
   },
   {
-   "headline": "La Fed subiría las tasas 25 puntos la próxima semana, casi descontado al 100%",
-   "headline_en": "Fed expected to hike rates 25 basis points next week, nearly fully priced in",
+   "headline": "Bitcoin cae otro 4% y el oro retrocede 2.5% ante un dólar firme previo al reporte de empleo",
+   "headline_en": "Bitcoin slides another 4% and gold drops 2.5% as dollar firms ahead of jobs report",
    "source": "Reuters"
   },
   {
-   "headline": "Las acciones de chips se desploman: AMD, Marvell e Intel caen más de 5%",
-   "headline_en": "Chip stocks plunge: AMD, Marvell and Intel fall more than 5%",
-   "source": "Reuters"
-  },
-  {
-   "headline": "Bitcoin cae otro 4% y el oro retrocede 2.5% antes del dato de empleo",
-   "headline_en": "Bitcoin drops another 4% and gold falls 2.5% ahead of jobs data",
-   "source": "Barchart"
-  },
-  {
-   "headline": "Anthropic entrará al Nasdaq-100 el 21 de diciembre tras su histórica salida a bolsa",
-   "headline_en": "Anthropic to join Nasdaq-100 on December 21 after record IPO",
+   "headline": "Anthropic, rival de OpenAI, entrará al Nasdaq-100 el 21 de diciembre",
+   "headline_en": "Anthropic, OpenAI rival, joins the Nasdaq-100 on December 21",
    "source": "Nasdaq"
   }
  ],
