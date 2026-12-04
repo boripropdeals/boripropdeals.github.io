@@ -1,13 +1,13 @@
 {
- "updated_at": "2026-12-04T12:02:32.932438+00:00",
+ "updated_at": "2026-12-04T12:02:48.263705+00:00",
  "nq": {
-  "price": 27158.25,
-  "change_points": -498.25,
+  "price": 27157.5,
+  "change_points": -499.0,
   "percent_change": -1.8
  },
  "gold": {
-  "price": 3680.2,
-  "change_points": -90.7,
+  "price": 3679.9,
+  "change_points": -91.0,
   "percent_change": -2.41
  },
  "oil": {
@@ -17,34 +17,34 @@
  },
  "headlines": [
   {
-   "headline": "La NSA advierte del riesgo cuántico: las acciones de ciberseguridad se disparan y el bitcoin cae a ~$52,000, su mínimo desde 2024",
-   "headline_en": "NSA warns of quantum risk: cybersecurity stocks soar and bitcoin falls to ~$52,000, its lowest since 2024",
-   "source": "Investopedia"
+   "headline": "Los futuros del Nasdaq caen más de 2% tras revelarse que OpenAI no cumple sus metas de ingresos",
+   "headline_en": "Nasdaq futures tumble over 2% as OpenAI falls short of its revenue targets",
+   "source": "Reuters"
   },
   {
-   "headline": "El CEO de Nvidia, Jensen Huang, testifica ante el Senado por los chips enviados a China; la acción cierra con una caída de ~1%",
-   "headline_en": "Nvidia CEO Jensen Huang testifies before the Senate over chips shipped to China; shares end down ~1%",
-   "source": "Investopedia"
+   "headline": "El informe de empleo de noviembre se publica hoy y definirá las apuestas sobre la Fed",
+   "headline_en": "November jobs report due today, set to shape Fed rate expectations",
+   "source": "Barchart"
   },
   {
-   "headline": "Salesforce se desploma ~9% tras una guía de ingresos más débil de lo esperado; C3.ai se hunde ~27%",
-   "headline_en": "Salesforce slides ~9% after weaker-than-expected revenue guidance; C3.ai plunges ~27%",
-   "source": "The Motley Fool"
+   "headline": "Bitcoin cae a $52,000, su mínimo en 28 meses, por temores sobre la IA y la seguridad cuántica",
+   "headline_en": "Bitcoin slides to $52,000, a 28-month low, on AI and quantum security fears",
+   "source": "Reuters"
   },
   {
-   "headline": "Las solicitudes de desempleo caen a ~181,000, su nivel más bajo desde 1969",
-   "headline_en": "Jobless claims fall to ~181,000, lowest since 1969",
-   "source": "AP"
+   "headline": "Las acciones de chips se desploman en premercado: AMD −6%, Nvidia −4%",
+   "headline_en": "Chip stocks plunge in premarket: AMD −6%, Nvidia −4%",
+   "source": "Barchart"
   },
   {
-   "headline": "El ISM de servicios sube a 55.8, por encima de lo esperado, con nuevos pedidos en 61.9",
-   "headline_en": "ISM Services rises to 55.8, above expectations, with new orders at 61.9",
-   "source": "Newsquawk"
+   "headline": "Trump pide a la Fed bajar las tasas tras una llamada con el presidente Warsh",
+   "headline_en": "Trump urges Fed to cut rates after call with Chair Warsh",
+   "source": "Politico"
   },
   {
-   "headline": "Cierre mixto: el Nasdaq sube 0.34% y el S&P 500 0.06%, mientras el Dow cae 0.20%; el mercado descuenta una subida de tasas de 25 puntos básicos la próxima semana",
-   "headline_en": "Mixed close: Nasdaq gains 0.34% and S&P 500 0.06% while the Dow falls 0.20%; markets price a 25-basis-point Fed hike next week",
-   "source": "TipRanks"
+   "headline": "SentinelOne sube 14% en premercado tras superar expectativas en sus resultados",
+   "headline_en": "SentinelOne surges 14% in premarket after beating earnings expectations",
+   "source": "TradingView"
   }
  ],
  "ultima_hora": {
