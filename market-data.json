@@ -1,45 +1,50 @@
 {
- "updated_at": "2026-12-04T20:32:32.978137+00:00",
+ "updated_at": "2026-12-04T20:34:03.869657+00:00",
  "nq": {
-  "price": 26918.5,
-  "change_points": -738.0,
-  "percent_change": -2.67
+  "price": 26863.5,
+  "change_points": -793.0,
+  "percent_change": -2.87
  },
  "gold": {
-  "price": 3810.4,
-  "change_points": 39.5,
-  "percent_change": 1.05
+  "price": 3808.3,
+  "change_points": 37.4,
+  "percent_change": 0.99
  },
  "oil": {
-  "price": 83.01,
-  "change_points": -1.35,
-  "percent_change": -1.6
+  "price": 82.95,
+  "change_points": -1.41,
+  "percent_change": -1.67
  },
  "headlines": [
   {
    "headline": "El Nasdaq se desploma casi 2% por la venta masiva de Nvidia y AMD",
-   "headline_en": "Nasdaq plunges nearly 2% as Nvidia and AMD lead AI sell-off",
+   "headline_en": "Nasdaq Plunges Nearly 2% as Nvidia and AMD Lead AI Sell-Off",
    "source": "The Motley Fool"
   },
   {
-   "headline": "OpenAI no alcanza sus metas de ingresos y reaviva el temor al gasto en IA",
-   "headline_en": "OpenAI misses revenue targets, reigniting AI spending fears",
+   "headline": "EE.UU. perdió 6,000 empleos en noviembre, muy por debajo de lo esperado; el desempleo baja a 4.0%",
+   "headline_en": "U.S. Economy Unexpectedly Shed 6,000 Jobs in November; Unemployment Edges Down to 4.0%",
+   "source": "Reuters"
+  },
+  {
+   "headline": "OpenAI queda por debajo de sus metas internas de ingresos y reaviva las dudas sobre el auge de la IA",
+   "headline_en": "OpenAI Falls Short of Internal Revenue Targets, Rekindling AI Spending Fears",
    "source": "The Wall Street Journal"
   },
   {
-   "headline": "EE.UU. perdió 6,000 empleos en noviembre, muy por debajo de lo esperado",
-   "headline_en": "U.S. economy unexpectedly lost 6,000 jobs in November",
-   "source": "The Motley Fool"
+   "headline": "Nvidia retrasa su informe trimestral por primera vez en su historia",
+   "headline_en": "Nvidia Delays Quarterly Filing for the First Time in Its History",
+   "source": "Reuters"
   },
   {
-   "headline": "Bitcoin cae a $52,000, mínimo de 28 meses, por temores de computación cuántica",
-   "headline_en": "Bitcoin slides to $52,000, a 28-month low, amid quantum AI fears",
-   "source": "Cointelegraph"
+   "headline": "Bitcoin cae a su mínimo en dos años, cerca de los $50,000",
+   "headline_en": "Bitcoin Hits Two-Year Low Near $50,000",
+   "source": "Reuters"
   },
   {
-   "headline": "Las bolsas asiáticas caen: el Nikkei pierde 2.70% y Corea 5.01%",
-   "headline_en": "Asian markets slide: Nikkei down 2.70%, Korea down 5.01%",
-   "source": "TalkMarkets"
+   "headline": "El FTSE 100 marca récord por encima de 11,000 mientras la Fed se prepara para decidir",
+   "headline_en": "FTSE 100 Hits Record Above 11,000 as Fed Rate Decision Looms",
+   "source": "The Guardian"
   }
  ],
  "ultima_hora": {
