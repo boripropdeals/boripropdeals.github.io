@@ -1,49 +1,49 @@
 {
- "updated_at": "2026-12-04T12:32:33.278550+00:00",
+ "updated_at": "2026-12-04T12:32:36.853474+00:00",
  "nq": {
   "price": 27210.5,
   "change_points": -446.0,
   "percent_change": -1.61
  },
  "gold": {
-  "price": 3671.6,
-  "change_points": -99.3,
+  "price": 3671.8,
+  "change_points": -99.1,
   "percent_change": -2.63
  },
  "oil": {
-  "price": 82.17,
-  "change_points": -2.19,
-  "percent_change": -2.6
+  "price": 82.16,
+  "change_points": -2.2,
+  "percent_change": -2.61
  },
  "headlines": [
   {
-   "headline": "Los futuros del Nasdaq caen más de 2% tras revelarse que OpenAI no cumple sus metas de ingresos",
-   "headline_en": "Nasdaq futures tumble over 2% as OpenAI falls short of its revenue targets",
+   "headline": "Los futuros del Nasdaq caen más de 2% por las dudas sobre OpenAI y el auge de la IA",
+   "headline_en": "Nasdaq futures tumble over 2% as OpenAI report rekindles AI concerns",
    "source": "Reuters"
   },
   {
-   "headline": "El informe de empleo de noviembre se publica hoy y definirá las apuestas sobre la Fed",
-   "headline_en": "November jobs report due today, set to shape Fed rate expectations",
+   "headline": "El informe de empleo de noviembre se publica hoy y definirá el camino de la Fed",
+   "headline_en": "November jobs report due today, a key clue for the Fed’s next move",
    "source": "Barchart"
   },
   {
-   "headline": "Bitcoin cae a $52,000, su mínimo en 28 meses, por temores sobre la IA y la seguridad cuántica",
-   "headline_en": "Bitcoin slides to $52,000, a 28-month low, on AI and quantum security fears",
-   "source": "Reuters"
+   "headline": "El mercado descuenta al 100% una subida de tasas de la Fed la próxima semana",
+   "headline_en": "Markets price in a 100% chance of a Fed rate hike next week",
+   "source": "Benzinga"
   },
   {
-   "headline": "Las acciones de chips se desploman en premercado: AMD −6%, Nvidia −4%",
-   "headline_en": "Chip stocks plunge in premarket: AMD −6%, Nvidia −4%",
+   "headline": "Las acciones de chips se desploman en premercado: AMD −6%, Intel −5%, Nvidia −4%",
+   "headline_en": "Chipmakers sink in premarket: AMD −6%, Intel −5%, Nvidia −4%",
    "source": "Barchart"
   },
   {
-   "headline": "Trump pide a la Fed bajar las tasas tras una llamada con el presidente Warsh",
-   "headline_en": "Trump urges Fed to cut rates after call with Chair Warsh",
-   "source": "Politico"
+   "headline": "Bitcoin cae a $52,000, mínimo de 28 meses, en medio de una liquidación de $200,000 millones",
+   "headline_en": "Bitcoin slides to $52,000, a 28-month low, amid a $200 billion crypto sell-off",
+   "source": "Cointelegraph"
   },
   {
-   "headline": "SentinelOne sube 14% en premercado tras superar expectativas en sus resultados",
-   "headline_en": "SentinelOne surges 14% in premarket after beating earnings expectations",
+   "headline": "SentinelOne sube 14% tras superar las expectativas en sus resultados",
+   "headline_en": "SentinelOne jumps 14% after beating earnings expectations",
    "source": "TradingView"
   }
  ],
