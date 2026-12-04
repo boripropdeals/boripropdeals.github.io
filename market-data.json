@@ -1,28 +1,28 @@
 {
- "updated_at": "2026-12-04T18:32:32.756617+00:00",
+ "updated_at": "2026-12-04T18:33:08.291681+00:00",
  "nq": {
-  "price": 26954.75,
-  "change_points": -701.75,
-  "percent_change": -2.54
+  "price": 26975.25,
+  "change_points": -681.25,
+  "percent_change": -2.46
  },
  "gold": {
-  "price": 3780.9,
-  "change_points": 10.0,
-  "percent_change": 0.27
+  "price": 3781.5,
+  "change_points": 10.6,
+  "percent_change": 0.28
  },
  "oil": {
-  "price": 82.88,
-  "change_points": -1.48,
-  "percent_change": -1.75
+  "price": 82.92,
+  "change_points": -1.44,
+  "percent_change": -1.71
  },
  "headlines": [
   {
-   "headline": "Nasdaq se desploma casi 2% por la venta masiva de Nvidia y AMD",
-   "headline_en": "Nasdaq plunges nearly 2% as Nvidia and AMD lead AI sell-off",
-   "source": "The Motley Fool"
+   "headline": "Nasdaq se desploma por la venta masiva de Nvidia y la duda sobre la IA",
+   "headline_en": "Nasdaq tumbles as Nvidia sell-off and AI doubts hit tech",
+   "source": "Reuters"
   },
   {
-   "headline": "EE. UU. perdió 6,000 empleos en noviembre, mucho menos de lo esperado",
+   "headline": "EE. UU. perdió 6,000 empleos en noviembre, muy por debajo de lo esperado",
    "headline_en": "U.S. economy unexpectedly lost 6,000 jobs in November",
    "source": "Reuters"
   },
@@ -32,19 +32,19 @@
    "source": "The Wall Street Journal"
   },
   {
-   "headline": "Nvidia retrasa su informe trimestral y las acciones caen",
-   "headline_en": "Nvidia delays quarterly filing, shares slide",
+   "headline": "Nvidia retrasa su informe trimestral y la acción cae casi 8%",
+   "headline_en": "Nvidia delays quarterly filing, shares slide nearly 8%",
    "source": "Reuters"
   },
   {
-   "headline": "Bitcoin cae cerca de 50,000 dólares, su mínimo en dos años",
+   "headline": "Bitcoin cae cerca de $50,000, su mínimo en dos años",
    "headline_en": "Bitcoin slides near $50,000, its lowest in two years",
    "source": "Reuters"
   },
   {
-   "headline": "Acciones de ciberseguridad se disparan por el impulso a la encriptación post-cuántica",
-   "headline_en": "Cybersecurity stocks soar on post-quantum encryption push",
-   "source": "Zacks"
+   "headline": "Bolsas asiáticas caen hasta 5% ante las dudas sobre el negocio de la IA",
+   "headline_en": "Asian markets fall as much as 5% on AI doubts",
+   "source": "Bloomberg Línea"
   }
  ],
  "ultima_hora": {
