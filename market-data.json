@@ -1,50 +1,50 @@
 {
- "updated_at": "2026-12-04T17:02:32.034970+00:00",
+ "updated_at": "2026-12-04T17:02:43.221367+00:00",
  "nq": {
-  "price": 27088.5,
-  "change_points": -568.0,
+  "price": 27090.0,
+  "change_points": -566.5,
   "percent_change": -2.05
  },
  "gold": {
-  "price": 3790.2,
-  "change_points": 19.3,
-  "percent_change": 0.51
+  "price": 3790.7,
+  "change_points": 19.8,
+  "percent_change": 0.53
  },
  "oil": {
-  "price": 83.17,
-  "change_points": -1.19,
-  "percent_change": -1.41
+  "price": 83.15,
+  "change_points": -1.21,
+  "percent_change": -1.43
  },
  "headlines": [
   {
-   "headline": "OpenAI se queda corta de su meta de ingresos del cuarto trimestre y arrastra al Nasdaq: los futuros caen cerca de 2% y los chips se desploman",
-   "headline_en": "OpenAI falls short of its Q4 revenue target, dragging Nasdaq futures down nearly 2% as chip stocks plunge",
+   "headline": "EE. UU. perdió 6,000 empleos en noviembre y el desempleo bajó a 4%",
+   "headline_en": "U.S. lost 6,000 jobs in November as unemployment slipped to 4%",
+   "source": "Morningstar / Dow Jones Newswires"
+  },
+  {
+   "headline": "OpenAI se queda corta en ingresos y arrastra al Nasdaq: los futuros caen 2.1%",
+   "headline_en": "OpenAI revenue shortfall drags Nasdaq futures down 2.1%",
    "source": "The Wall Street Journal"
   },
   {
-   "headline": "EE. UU. perdió 6,000 empleos en noviembre, muy por debajo de lo esperado; el desempleo bajó a 4.0%",
-   "headline_en": "U.S. shed 6,000 jobs in November, far below expectations; unemployment fell to 4.0%",
-   "source": "Reuters"
+   "headline": "Bitcoin cae a mínimo de 28 meses por temores sobre la seguridad cuántica",
+   "headline_en": "Bitcoin falls to 28-month low on quantum encryption security fears",
+   "source": "Morningstar"
   },
   {
-   "headline": "La Fed se encamina a subir las tasas la próxima semana pese al débil reporte de empleo; Trump insiste en bajarlas",
-   "headline_en": "Fed still expected to hike rates next week despite the weak jobs report; Trump keeps pushing for cuts",
-   "source": "Reuters"
+   "headline": "La Fed se encamina a subir las tasas el 9 de diciembre pese al llamado de Trump a bajarlas",
+   "headline_en": "Fed expected to hike rates on December 9 despite Trump call for lower rates",
+   "source": "Zacks / CME FedWatch"
   },
   {
-   "headline": "Bitcoin cae otro 4% hasta cerca de $51,000 tras desplomarse 12% el jueves",
-   "headline_en": "Bitcoin drops another 4% to about $51,000 after Thursday's 12% plunge",
-   "source": "CoinDesk"
-  },
-  {
-   "headline": "Anthropic entrará al Nasdaq-100 el 21 de diciembre tras la mayor IPO de la historia",
-   "headline_en": "Anthropic to join the Nasdaq-100 on Dec. 21 after the biggest IPO on record",
-   "source": "Nasdaq"
-  },
-  {
-   "headline": "SentinelOne sube tras superar las expectativas en sus resultados trimestrales",
-   "headline_en": "SentinelOne climbs after beating expectations in its quarterly results",
+   "headline": "SentinelOne se dispara tras resultados sólidos y una guía mejorada",
+   "headline_en": "SentinelOne shares surge after strong results and raised guidance",
    "source": "Investopedia"
+  },
+  {
+   "headline": "El petróleo cae más de 2% ante menores temores por la oferta global",
+   "headline_en": "Oil prices fall more than 2% as global supply concerns ease",
+   "source": "Morningstar / Dow Jones Newswires"
   }
  ],
  "ultima_hora": {
