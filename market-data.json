@@ -1,50 +1,50 @@
 {
- "updated_at": "2026-12-04T17:32:32.453201+00:00",
+ "updated_at": "2026-12-04T17:32:45.518456+00:00",
  "nq": {
-  "price": 27078.0,
-  "change_points": -578.5,
-  "percent_change": -2.09
+  "price": 27067.0,
+  "change_points": -589.5,
+  "percent_change": -2.13
  },
  "gold": {
-  "price": 3793.6,
-  "change_points": 22.7,
-  "percent_change": 0.6
+  "price": 3793.9,
+  "change_points": 23.0,
+  "percent_change": 0.61
  },
  "oil": {
-  "price": 82.84,
-  "change_points": -1.52,
-  "percent_change": -1.8
+  "price": 82.83,
+  "change_points": -1.53,
+  "percent_change": -1.81
  },
  "headlines": [
   {
-   "headline": "EE. UU. perdió 6,000 empleos en noviembre y el desempleo bajó a 4%",
-   "headline_en": "U.S. lost 6,000 jobs in November as unemployment slipped to 4%",
-   "source": "Morningstar / Dow Jones Newswires"
+   "headline": "EE. UU. perdió empleos en noviembre y el reporte de nóminas sacude a Wall Street",
+   "headline_en": "U.S. economy unexpectedly shed jobs in November as payrolls report rattles Wall Street",
+   "source": "Reuters"
   },
   {
-   "headline": "OpenAI se queda corta en ingresos y arrastra al Nasdaq: los futuros caen 2.1%",
-   "headline_en": "OpenAI revenue shortfall drags Nasdaq futures down 2.1%",
-   "source": "The Wall Street Journal"
+   "headline": "Los futuros del Nasdaq caen tras el reporte de OpenAI: la duda sobre la IA vuelve a pesar",
+   "headline_en": "Nasdaq futures slide as OpenAI report rekindles AI concerns",
+   "source": "Reuters"
   },
   {
-   "headline": "Bitcoin cae a mínimo de 28 meses por temores sobre la seguridad cuántica",
-   "headline_en": "Bitcoin falls to 28-month low on quantum encryption security fears",
-   "source": "Morningstar"
+   "headline": "Nvidia retrasa su informe trimestral y arrastra a los chips: AMD cae más de 5%",
+   "headline_en": "Nvidia delays quarterly filing, dragging chip stocks lower",
+   "source": "Reuters"
   },
   {
-   "headline": "La Fed se encamina a subir las tasas el 9 de diciembre pese al llamado de Trump a bajarlas",
-   "headline_en": "Fed expected to hike rates on December 9 despite Trump call for lower rates",
-   "source": "Zacks / CME FedWatch"
+   "headline": "Bitcoin cae cerca de $50,000, su nivel más bajo en dos años",
+   "headline_en": "Bitcoin slides near $50,000, its lowest in two years",
+   "source": "Reuters"
   },
   {
-   "headline": "SentinelOne se dispara tras resultados sólidos y una guía mejorada",
-   "headline_en": "SentinelOne shares surge after strong results and raised guidance",
-   "source": "Investopedia"
+   "headline": "Palo Alto y CrowdStrike se disparan tras resultados; SentinelOne sube 12%",
+   "headline_en": "Palo Alto and CrowdStrike surge on earnings; SentinelOne jumps 12%",
+   "source": "Zacks"
   },
   {
-   "headline": "El petróleo cae más de 2% ante menores temores por la oferta global",
-   "headline_en": "Oil prices fall more than 2% as global supply concerns ease",
-   "source": "Morningstar / Dow Jones Newswires"
+   "headline": "La Fed se perfila a subir tasas el 9 de diciembre pese a la presión por recortes",
+   "headline_en": "Fed expected to raise rates on December 9 despite pressure for cuts",
+   "source": "Politico"
   }
  ],
  "ultima_hora": {
