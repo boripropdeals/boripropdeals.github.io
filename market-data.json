@@ -1,50 +1,50 @@
 {
- "updated_at": "2026-12-07T20:00:34.304833+00:00",
+ "updated_at": "2026-12-07T20:02:27.478277+00:00",
  "nq": {
   "price": 26410.25,
   "change_points": -527.5,
   "percent_change": -1.96
  },
  "gold": {
-  "price": 3792.6,
-  "change_points": 9.3,
-  "percent_change": 0.25
+  "price": 3794.4,
+  "change_points": 11.1,
+  "percent_change": 0.29
  },
  "oil": {
-  "price": 81.44,
-  "change_points": -1.71,
-  "percent_change": -2.06
+  "price": 81.45,
+  "change_points": -1.7,
+  "percent_change": -2.04
  },
  "headlines": [
   {
-   "headline": "Tesla y SpaceX ponen fin a las conversaciones de fusión; la acción cae 11.5%",
-   "headline_en": "Tesla and SpaceX end merger talks; shares drop 11.5%",
+   "headline": "Tesla se desploma 11% tras romper las conversaciones de fusión con SpaceX",
+   "headline_en": "Tesla tumbles 11% as merger talks with SpaceX collapse",
    "source": "Reuters"
   },
   {
-   "headline": "Nvidia se desploma por investigación del DOJ y el retraso de su informe trimestral",
-   "headline_en": "Nvidia plunges on DOJ probe and delayed quarterly filing",
+   "headline": "Nvidia cae otro 6% entre la investigación del DOJ y el retraso de su reporte trimestral",
+   "headline_en": "Nvidia slides another 6% amid DOJ probe and delayed quarterly filing",
    "source": "Reuters"
   },
   {
-   "headline": "El Nasdaq abre con caída de ~1% por dudas sobre la IA antes de la decisión de la Fed",
-   "headline_en": "Nasdaq opens ~1% lower on AI doubts ahead of Fed decision",
-   "source": "Kitco News"
+   "headline": "El Nasdaq cae más de 2% por las dudas sobre la rentabilidad de la IA antes de la Fed",
+   "headline_en": "Nasdaq drops over 2% as AI profitability doubts deepen ahead of Fed meeting",
+   "source": "Zacks"
   },
   {
-   "headline": "La Fed subiría las tasas 25 puntos básicos el miércoles, con 97% de probabilidad",
-   "headline_en": "Fed expected to hike rates 25 basis points Wednesday, with 97% probability",
-   "source": "Reuters"
+   "headline": "La Fed decide el miércoles: el mercado descuenta una subida de 25 puntos básicos con ~97% de probabilidad",
+   "headline_en": "Fed decides Wednesday: markets price a 25bp rate hike at ~97% probability",
+   "source": "CME FedWatch"
   },
   {
-   "headline": "Bitcoin se recupera por encima de $48,000 tras caer a ~$41,000 el fin de semana",
-   "headline_en": "Bitcoin recovers above $48,000 after dropping to ~$41,000 over the weekend",
-   "source": "Investopedia"
+   "headline": "Nasdaq y NYSE estrenan la sesión de 23 horas: la bolsa de EE. UU. ya opera casi todo el día",
+   "headline_en": "Nasdaq and NYSE launch 23-hour trading session",
+   "source": "Stock Analysis"
   },
   {
-   "headline": "Nasdaq y NYSE estrenan sesión bursátil de 23 horas al día",
-   "headline_en": "Nasdaq and NYSE launch 23-hour trading day",
-   "source": "Morningstar"
+   "headline": "Bitcoin recupera los $48,000 tras caer a $41,000 el fin de semana",
+   "headline_en": "Bitcoin rebounds above $48,000 after weekend drop to $41,000",
+   "source": "Stock Analysis"
   }
  ],
  "ultima_hora": {
