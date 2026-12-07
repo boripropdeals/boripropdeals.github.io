@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T22:32:33.740345+00:00",
+ "updated_at": "2026-12-07T22:32:57.852278+00:00",
  "nq": {
   "price": 26503.5,
   "change_points": -434.25,
@@ -17,34 +17,29 @@
  },
  "headlines": [
   {
-   "headline": "El Nasdaq 100 cae 1.7% mientras Tesla se desploma 11% y Nvidia extiende su caída",
-   "headline_en": "Nasdaq 100 falls 1.7% as Tesla sinks 11% and Nvidia extends slide",
-   "source": "Reuters"
+   "headline": "El Nasdaq se desploma por la polémica de Nvidia y la advertencia de Anthropic sobre la IA",
+   "headline_en": "Nasdaq tumbles as Nvidia CEO controversy and Anthropic AI slowdown warning rattle Wall Street",
+   "source": "Motley Fool"
   },
   {
-   "headline": "Nvidia cae otro 6% por la investigación del DOJ y el retraso de su reporte 10-Q",
-   "headline_en": "Nvidia drops another 6% as DOJ investigation and delayed 10-Q filing weigh on shares",
+   "headline": "Tesla se hunde 11% tras romperse las conversaciones de fusión con SpaceX",
+   "headline_en": "Tesla sinks 11% as Tesla and SpaceX end merger talks",
+   "source": "Stock Analysis"
+  },
+  {
+   "headline": "Nvidia cae 6% tras retrasar su reporte trimestral y la investigación del Departamento de Justicia",
+   "headline_en": "Nvidia slides as delayed quarterly filing and DOJ probe add pressure",
    "source": "Barchart"
-  },
-  {
-   "headline": "Tesla termina las conversaciones de fusión con SpaceX y cae 11%",
-   "headline_en": "Tesla ends merger talks with SpaceX, shares slide 11%",
-   "source": "Reuters"
   },
   {
    "headline": "La Fed decide el miércoles: el mercado espera una subida de 25 puntos básicos",
-   "headline_en": "Fed decides Wednesday: markets expect a 25-basis-point hike",
-   "source": "Reuters"
+   "headline_en": "Fed decision Wednesday: markets expect a 25-basis-point hike",
+   "source": "Stock Analysis"
   },
   {
-   "headline": "Eli Lilly sube tras el éxito de su nuevo fármaco contra la obesidad, retatrutide",
-   "headline_en": "Eli Lilly rises after trial success of next-generation obesity drug retatrutide",
-   "source": "Reuters"
-  },
-  {
-   "headline": "Bitcoin cae a su mínimo en casi 3 años por temores sobre la computación cuántica",
-   "headline_en": "Bitcoin slides to a new 2.75-year low on quantum computing fears",
-   "source": "Barchart"
+   "headline": "Wall Street estrena la negociación de acciones 23 horas al día",
+   "headline_en": "U.S. stocks begin 23-hour trading as Nasdaq and NYSE Arca launch overnight session",
+   "source": "Stock Analysis"
   }
  ],
  "ultima_hora": {
