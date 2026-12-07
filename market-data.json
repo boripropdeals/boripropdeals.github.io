@@ -1,50 +1,50 @@
 {
- "updated_at": "2026-12-07T20:32:33.126185+00:00",
+ "updated_at": "2026-12-07T20:32:50.862107+00:00",
  "nq": {
-  "price": 26456.5,
-  "change_points": -481.25,
-  "percent_change": -1.79
+  "price": 26451.5,
+  "change_points": -486.25,
+  "percent_change": -1.81
  },
  "gold": {
-  "price": 3799.0,
-  "change_points": 15.7,
-  "percent_change": 0.41
+  "price": 3799.1,
+  "change_points": 15.8,
+  "percent_change": 0.42
  },
  "oil": {
-  "price": 81.4,
-  "change_points": -1.75,
-  "percent_change": -2.1
+  "price": 81.39,
+  "change_points": -1.76,
+  "percent_change": -2.12
  },
  "headlines": [
-  {
-   "headline": "Tesla se desploma 11% tras romper las conversaciones de fusión con SpaceX",
-   "headline_en": "Tesla tumbles 11% as merger talks with SpaceX collapse",
-   "source": "Reuters"
-  },
-  {
-   "headline": "Nvidia cae otro 6% entre la investigación del DOJ y el retraso de su reporte trimestral",
-   "headline_en": "Nvidia slides another 6% amid DOJ probe and delayed quarterly filing",
-   "source": "Reuters"
-  },
-  {
-   "headline": "El Nasdaq cae más de 2% por las dudas sobre la rentabilidad de la IA antes de la Fed",
-   "headline_en": "Nasdaq drops over 2% as AI profitability doubts deepen ahead of Fed meeting",
-   "source": "Zacks"
-  },
   {
    "headline": "La Fed decide el miércoles: el mercado descuenta una subida de 25 puntos básicos con ~97% de probabilidad",
    "headline_en": "Fed decides Wednesday: markets price a 25bp rate hike at ~97% probability",
    "source": "CME FedWatch"
   },
   {
-   "headline": "Nasdaq y NYSE estrenan la sesión de 23 horas: la bolsa de EE. UU. ya opera casi todo el día",
-   "headline_en": "Nasdaq and NYSE launch 23-hour trading session",
-   "source": "Stock Analysis"
+   "headline": "Nvidia cae tras retrasar su informe trimestral en medio del escándalo sobre sus chips",
+   "headline_en": "Nvidia slides after delaying its quarterly filing amid the chip scandal",
+   "source": "Barchart"
   },
   {
-   "headline": "Bitcoin recupera los $48,000 tras caer a $41,000 el fin de semana",
-   "headline_en": "Bitcoin rebounds above $48,000 after weekend drop to $41,000",
-   "source": "Stock Analysis"
+   "headline": "Tesla cae tras abandonarse la fusión planeada con SpaceX",
+   "headline_en": "Tesla slides as planned SpaceX merger is abandoned",
+   "source": "Barchart"
+  },
+  {
+   "headline": "Las bolsas de EE. UU. estrenan la negociación 23 horas al día, cinco días a la semana",
+   "headline_en": "US exchanges launch 23-hour trading sessions, five days a week",
+   "source": "Reuters"
+  },
+  {
+   "headline": "MOD se dispara 35% por reportes de conversaciones de compra con Samsung por $15,000 millones",
+   "headline_en": "MOD shares surge 35% on report of $15 billion Samsung takeover talks",
+   "source": "Confluence Trading Tools"
+  },
+  {
+   "headline": "Sandisk se desploma 12% tras la rebaja de Micron y la venta de chips se extiende",
+   "headline_en": "Sandisk tumbles 12% after Micron downgrade as chip selloff spreads",
+   "source": "Confluence Trading Tools"
   }
  ],
  "ultima_hora": {
