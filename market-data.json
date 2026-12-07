@@ -1,61 +1,61 @@
 {
- "updated_at": "2026-12-07T19:02:33.878086+00:00",
+ "updated_at": "2026-12-07T19:03:36.982404+00:00",
  "nq": {
-  "price": 26450.0,
-  "change_points": -487.75,
-  "percent_change": -1.81
+  "price": 26460.0,
+  "change_points": -477.75,
+  "percent_change": -1.77
  },
  "gold": {
-  "price": 3786.4,
-  "change_points": 3.1,
-  "percent_change": 0.08
+  "price": 3785.5,
+  "change_points": 2.2,
+  "percent_change": 0.06
  },
  "oil": {
-  "price": 82.04,
-  "change_points": -1.11,
-  "percent_change": -1.33
+  "price": 81.99,
+  "change_points": -1.16,
+  "percent_change": -1.4
  },
  "headlines": [
   {
-   "headline": "La Fed decide el miércoles: el mercado descuenta una subida de 25 puntos básicos",
-   "headline_en": "Fed decides Wednesday: markets price in a 25-basis-point rate hike",
-   "source": "Reuters"
+   "headline": "Tesla y SpaceX ponen fin a las conversaciones de fusión; la acción cae 11.5%",
+   "headline_en": "Tesla and SpaceX end merger talks; shares plunge 11.5%",
+   "source": "Stock Analysis"
   },
   {
-   "headline": "Nvidia cae ~6% y arrastra a los chips; el DOJ investiga a una exejecutiva de Megaspeed por presuntos envíos a China",
-   "headline_en": "Nvidia falls ~6% and drags chips lower; DOJ probes former Megaspeed executive over alleged China shipments",
-   "source": "Reuters"
+   "headline": "Nvidia se desploma por investigación del DOJ y el retraso de su informe trimestral",
+   "headline_en": "Nvidia sinks on DOJ probe and delayed quarterly filing",
+   "source": "Zacks"
   },
   {
-   "headline": "Tesla cae ~10% tras romper las conversaciones de fusión con SpaceX",
-   "headline_en": "Tesla falls ~10% after ending merger talks with SpaceX",
-   "source": "Reuters"
+   "headline": "El Nasdaq abre con caída de ~1% por dudas sobre la IA antes de la decisión de la Fed",
+   "headline_en": "Nasdaq opens down ~1% on AI doubts ahead of Fed decision",
+   "source": "BigGo Finance"
   },
   {
-   "headline": "Wall Street estrena la negociación de 23 horas: las bolsas de EE. UU. ya operan casi todo el día",
-   "headline_en": "Wall Street launches 23-hour trading: U.S. exchanges now operate nearly around the clock",
-   "source": "Reuters"
+   "headline": "La Fed subiría las tasas 25 puntos básicos el miércoles, con 97% de probabilidad",
+   "headline_en": "Fed expected to hike rates 25 basis points Wednesday, with 97% odds",
+   "source": "Ladder Street"
   },
   {
-   "headline": "Bitcoin se recupera a ~$48,000 tras caer a ~$41,000 durante el fin de semana",
-   "headline_en": "Bitcoin recovers to ~$48,000 after dropping to ~$41,000 over the weekend",
-   "source": "Investopedia"
+   "headline": "Bitcoin se recupera por encima de $48,000 tras caer a ~$41,000 el fin de semana",
+   "headline_en": "Bitcoin rebounds above $48,000 after sliding to ~$41,000 over the weekend",
+   "source": "Stock Analysis"
   },
   {
-   "headline": "Blue Origin recauda más de $10,000 millones en su primera ronda externa y se valora en más de $140,000 millones",
-   "headline_en": "Blue Origin raises over $10 billion in first external round, valued at more than $140 billion",
-   "source": "Seeking Alpha"
+   "headline": "Nasdaq y NYSE estrenan sesión bursátil de 23 horas al día",
+   "headline_en": "Nasdaq and NYSE launch 23-hour trading sessions",
+   "source": "Stock Analysis"
   }
  ],
  "ultima_hora": {
-  "headline": "Trump exige a la Fed un recorte 'gigante' de tasas días antes de la subida que el mercado descuenta",
-  "headline_en": "Trump demands a 'giant' Fed rate cut days before the hike markets expect",
+  "headline": "Trump exige un recorte «gigante» de tasas días antes de que la Fed suba",
+  "headline_en": "Trump demands a «giant» rate cut days before the Fed is expected to hike",
   "source": "The Wall Street Journal",
   "image": "",
   "images": [
-   "https://boripropdeals.github.io/breaking-visuals/trump-fed-rate-cut-white-house-2026-12-07.webp",
-   "https://boripropdeals.github.io/breaking-visuals/trump-fed-rate-cut-fed-building-2026-12-07.webp",
-   "https://boripropdeals.github.io/breaking-visuals/trump-fed-rate-cut-market-screens-2026-12-07.webp"
+   "https://boripropdeals.github.io/breaking-visuals/trump-fed-edificio-reserva-federal.webp",
+   "https://boripropdeals.github.io/breaking-visuals/trump-fed-trump-podium-banderas.webp",
+   "https://boripropdeals.github.io/breaking-visuals/trump-fed-mercados-caida.webp"
   ]
  }
 }
