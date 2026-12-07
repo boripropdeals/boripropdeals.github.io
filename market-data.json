@@ -1,61 +1,61 @@
 {
- "updated_at": "2026-12-07T12:02:31.685776+00:00",
+ "updated_at": "2026-12-07T12:03:59.582790+00:00",
  "nq": {
-  "price": 26823.75,
-  "change_points": -114.0,
-  "percent_change": -0.42
+  "price": 26836.75,
+  "change_points": -101.0,
+  "percent_change": -0.37
  },
  "gold": {
-  "price": 3787.6,
-  "change_points": 4.3,
-  "percent_change": 0.11
+  "price": 3790.3,
+  "change_points": 7.0,
+  "percent_change": 0.19
  },
  "oil": {
-  "price": 83.15,
-  "change_points": 0.0,
-  "percent_change": 0.0
+  "price": 83.21,
+  "change_points": 0.06,
+  "percent_change": 0.07
  },
  "headlines": [
   {
-   "headline": "El Nasdaq se desploma casi 2% con Nvidia y AMD liderando la venta masiva de IA",
-   "headline_en": "Nasdaq plunges nearly 2% as Nvidia and AMD lead AI sell-off",
-   "source": "The Motley Fool"
+   "headline": "Los futuros, mixtos mientras Wall Street espera la decisión de la Fed del miércoles y el IPC del jueves",
+   "headline_en": "Futures mixed as Wall Street awaits the Fed decision Wednesday and CPI Thursday",
+   "source": "TipRanks"
   },
   {
-   "headline": "EE.UU. perdió 6,000 empleos en noviembre, muy por debajo de lo esperado; el desempleo baja a 4%",
-   "headline_en": "U.S. economy unexpectedly shed 6,000 jobs in November; unemployment falls to 4%",
+   "headline": "Nvidia arrastra al Nasdaq: la venta masiva de IA se extiende tras el desplome del viernes",
+   "headline_en": "Nvidia drags Nasdaq lower as AI sell-off extends after Friday's rout",
    "source": "Reuters"
   },
   {
-   "headline": "OpenAI se queda atrás de sus metas internas de ingresos, según el Wall Street Journal",
-   "headline_en": "OpenAI falling behind internal revenue targets, Wall Street Journal reports",
-   "source": "Reuters"
+   "headline": "Nasdaq y NYSE estrenan el trading 23 horas al día, 5 días a la semana",
+   "headline_en": "Nasdaq and NYSE launch 23-hour trading, 5 days a week",
+   "source": "CoinCentral"
   },
   {
-   "headline": "Nvidia retrasa su reporte trimestral y la acción cae más de 7%",
-   "headline_en": "Nvidia delays quarterly filing as shares slide over 7%",
-   "source": "Reuters"
+   "headline": "Cinco bancos centrales deciden esta semana; el mercado da por hecho una subida de la Fed de 25 puntos",
+   "headline_en": "Five central banks decide this week; markets price in a 25-point Fed hike",
+   "source": "XTB"
   },
   {
-   "headline": "Bitcoin cae a su mínimo en dos años, cerca de $50,000",
-   "headline_en": "Bitcoin hits lowest in two years, nearing $50,000",
-   "source": "Reuters"
+   "headline": "Bitcoin rebota más de 5% tras la caída de la semana pasada",
+   "headline_en": "Bitcoin rebounds over 5% after last week's slide",
+   "source": "XTB"
   },
   {
-   "headline": "Ciberseguridad se dispara: Palo Alto y CrowdStrike suben más de 13% por el impulso post-cuántico",
-   "headline_en": "Cybersecurity stocks soar as Palo Alto and CrowdStrike jump over 13% on post-quantum push",
-   "source": "Zacks"
+   "headline": "Nvidia tiene hasta el miércoles para presentar su reporte retrasado; Huang testifica el jueves",
+   "headline_en": "Nvidia faces Wednesday deadline for delayed filing; Huang testifies Thursday",
+   "source": "XTB"
   }
  ],
  "ultima_hora": {
-  "headline": "Trump defiende a Huang: «Odiaría ver lo que le pasaría a Nvidia sin él»",
-  "headline_en": "Trump defends Huang: 'I'd hate to see what would happen to Nvidia without him'",
-  "source": "The Motley Fool",
+  "headline": "Trump exige un «recorte gigante» de tasas días antes de que la Fed decida",
+  "headline_en": "Trump demands a 'giant' rate cut days before the Fed decides",
+  "source": "Stocktwits",
   "image": "",
   "images": [
-   "https://boripropdeals.github.io/breaking-visuals/2026-12-04-trump-defiende-huang-casa-blanca.webp",
-   "https://boripropdeals.github.io/breaking-visuals/2026-12-04-trump-defiende-huang-chip-nvidia.webp",
-   "https://boripropdeals.github.io/breaking-visuals/2026-12-04-trump-defiende-huang-wall-street.webp"
+   "https://boripropdeals.github.io/breaking-visuals/2026-12-07-trump-recorte-gigante-fed-edificio.webp",
+   "https://boripropdeals.github.io/breaking-visuals/2026-12-07-trump-recorte-gigante-bolsa.webp",
+   "https://boripropdeals.github.io/breaking-visuals/2026-12-07-trump-recorte-gigante-podio.webp"
   ]
  }
 }
