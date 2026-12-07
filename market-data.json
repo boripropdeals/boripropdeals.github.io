@@ -1,19 +1,19 @@
 {
- "updated_at": "2026-12-07T12:32:32.628894+00:00",
+ "updated_at": "2026-12-07T12:32:46.152686+00:00",
  "nq": {
-  "price": 26728.0,
-  "change_points": -209.75,
-  "percent_change": -0.78
+  "price": 26718.75,
+  "change_points": -219.0,
+  "percent_change": -0.81
  },
  "gold": {
-  "price": 3785.0,
-  "change_points": 1.7,
-  "percent_change": 0.04
+  "price": 3785.1,
+  "change_points": 1.8,
+  "percent_change": 0.05
  },
  "oil": {
-  "price": 83.26,
-  "change_points": 0.11,
-  "percent_change": 0.13
+  "price": 83.25,
+  "change_points": 0.1,
+  "percent_change": 0.12
  },
  "headlines": [
   {
@@ -22,9 +22,9 @@
    "source": "TipRanks"
   },
   {
-   "headline": "Nvidia arrastra al Nasdaq: la venta masiva de IA se extiende tras el desplome del viernes",
-   "headline_en": "Nvidia drags Nasdaq lower as AI sell-off extends after Friday's rout",
-   "source": "Reuters"
+   "headline": "Alivio para Nvidia: el Departamento de Justicia dice no tener evidencia de delito y los futuros subieron el domingo",
+   "headline_en": "Nvidia relief: DOJ says no evidence of criminal wrongdoing; futures rose Sunday evening",
+   "source": "Investing"
   },
   {
    "headline": "Nasdaq y NYSE estrenan el trading 23 horas al día, 5 días a la semana",
