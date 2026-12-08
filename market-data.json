@@ -1,45 +1,50 @@
 {
- "updated_at": "2026-12-08T20:00:36.623973+00:00",
+ "updated_at": "2026-12-08T20:02:25.889025+00:00",
  "nq": {
-  "price": 26699.0,
-  "change_points": 208.25,
-  "percent_change": 0.79
+  "price": 26695.0,
+  "change_points": 204.25,
+  "percent_change": 0.77
  },
  "gold": {
-  "price": 3792.0,
-  "change_points": 7.2,
-  "percent_change": 0.19
+  "price": 3791.2,
+  "change_points": 6.4,
+  "percent_change": 0.17
  },
  "oil": {
-  "price": 82.01,
-  "change_points": 0.42,
-  "percent_change": 0.51
+  "price": 82.0,
+  "change_points": 0.41,
+  "percent_change": 0.5
  },
  "headlines": [
   {
-   "headline": "La Fed inicia su reunión de dos días; el mercado espera una subida de 25 puntos básicos mañana",
-   "headline_en": "Fed kicks off two-day meeting; markets expect a 25-basis-point hike on Wednesday",
-   "source": "Reuters"
+   "headline": "La Fed inicia su reunión: se espera una subida de 25 puntos básicos mañana",
+   "headline_en": "Fed begins two-day meeting; 25-basis-point hike expected Wednesday",
+   "source": "Investopedia"
   },
   {
-   "headline": "Tesla amplía su caída tras el colapso de las conversaciones de fusión con SpaceX",
+   "headline": "Tesla extiende su caída tras el colapso de la fusión con SpaceX",
    "headline_en": "Tesla extends sell-off after SpaceX merger talks collapse",
    "source": "The Motley Fool"
   },
   {
-   "headline": "Nvidia rebota antes del plazo del miércoles para su informe trimestral retrasado",
-   "headline_en": "Nvidia rebounds ahead of Wednesday deadline for delayed quarterly filing",
+   "headline": "Nvidia rebota tras su desplome; vence el plazo de su 10-Q el 9 de diciembre",
+   "headline_en": "Nvidia rebounds after plunge as Dec. 9 10-Q deadline looms",
    "source": "FinanceFeeds"
   },
   {
-   "headline": "Toll Brothers decepciona y evidencia la debilidad de la demanda de vivienda",
-   "headline_en": "Toll Brothers miss highlights weak housing demand",
-   "source": "TheStreet"
+   "headline": "Los mercados se recuperan tras la venta masiva del lunes",
+   "headline_en": "Stocks rebound Tuesday after Monday's tech-led sell-off",
+   "source": "Reuters"
   },
   {
-   "headline": "Wall Street rebota tras la venta del lunes; las grandes tecnológicas lideran la recuperación",
-   "headline_en": "Wall Street rebounds after Monday sell-off as hyperscalers lead the recovery",
-   "source": "Reuters"
+   "headline": "Trump finaliza la regla que abre los 401(k) a los mercados privados",
+   "headline_en": "Trump administration finalizes rule opening 401(k)s to private markets",
+   "source": "WSJ"
+  },
+  {
+   "headline": "Aumentan las probabilidades de cierre del gobierno ante la fecha límite del 11 de diciembre",
+   "headline_en": "Government shutdown odds rise as Dec. 11 funding deadline nears",
+   "source": "USA TODAY"
   }
  ],
  "ultima_hora": {
