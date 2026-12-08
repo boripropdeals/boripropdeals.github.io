@@ -1,61 +1,56 @@
 {
- "updated_at": "2026-12-08T19:32:33.673725+00:00",
+ "updated_at": "2026-12-08T19:33:24.927631+00:00",
  "nq": {
-  "price": 26736.0,
-  "change_points": 245.25,
-  "percent_change": 0.93
+  "price": 26744.25,
+  "change_points": 253.5,
+  "percent_change": 0.96
  },
  "gold": {
-  "price": 3793.9,
-  "change_points": 9.1,
-  "percent_change": 0.24
+  "price": 3795.5,
+  "change_points": 10.7,
+  "percent_change": 0.28
  },
  "oil": {
-  "price": 82.2,
-  "change_points": 0.61,
-  "percent_change": 0.75
+  "price": 82.17,
+  "change_points": 0.58,
+  "percent_change": 0.71
  },
  "headlines": [
   {
-   "headline": "La Fed inicia su reunión de dos días: se espera una subida de 25 puntos base mañana",
-   "headline_en": "Fed begins two-day meeting: a 25-basis-point hike is expected tomorrow",
-   "source": "Investopedia"
-  },
-  {
-   "headline": "Los futuros rebotan tras la venta masiva del lunes; Nvidia recupera parte de sus pérdidas",
-   "headline_en": "Futures rebound after Monday’s tech selloff; Nvidia recovers some losses",
+   "headline": "La Fed inicia su reunión de dos días; el mercado espera una subida de 25 puntos básicos mañana",
+   "headline_en": "Fed kicks off two-day meeting; markets expect a 25-basis-point hike on Wednesday",
    "source": "Reuters"
   },
   {
-   "headline": "Tesla y SpaceX cancelan sus conversaciones de fusión; Tesla se hundió 10.4% el lunes",
-   "headline_en": "Tesla and SpaceX call off merger talks; Tesla sank 10.4% on Monday",
-   "source": "TipRanks"
+   "headline": "Tesla amplía su caída tras el colapso de las conversaciones de fusión con SpaceX",
+   "headline_en": "Tesla extends sell-off after SpaceX merger talks collapse",
+   "source": "The Motley Fool"
   },
   {
-   "headline": "Nvidia retrasa su informe trimestral ante la SEC; la fecha límite es el miércoles",
-   "headline_en": "Nvidia delays its quarterly filing with the SEC; Wednesday is the deadline",
-   "source": "TradingView"
+   "headline": "Nvidia rebota antes del plazo del miércoles para su informe trimestral retrasado",
+   "headline_en": "Nvidia rebounds ahead of Wednesday deadline for delayed quarterly filing",
+   "source": "FinanceFeeds"
   },
   {
-   "headline": "Bitcoin rebota cerca de $47,600 tras caer el fin de semana a ~$40,876, mínimo de 35 meses",
-   "headline_en": "Bitcoin rebounds near $47,600 after plunging to about $40,876 over the weekend, a 35-month low",
-   "source": "Active Investors Club"
+   "headline": "Toll Brothers decepciona y evidencia la debilidad de la demanda de vivienda",
+   "headline_en": "Toll Brothers miss highlights weak housing demand",
+   "source": "TheStreet"
   },
   {
-   "headline": "Suben las probabilidades de cierre del gobierno: el financiamiento vence el 11 de diciembre",
-   "headline_en": "Government shutdown odds rise as funding expires December 11",
-   "source": "USA TODAY"
+   "headline": "Wall Street rebota tras la venta del lunes; las grandes tecnológicas lideran la recuperación",
+   "headline_en": "Wall Street rebounds after Monday sell-off as hyperscalers lead the recovery",
+   "source": "Reuters"
   }
  ],
  "ultima_hora": {
-  "headline": "Trump abre los 401(k) a los mercados privados: la regla queda finalizada hoy",
-  "headline_en": "Trump administration finalizes rule to open 401(k)s to private markets",
-  "source": "WSJ",
+  "headline": "Trump amenaza con cortar la ayuda militar a Ucrania y retirar tropas si el Congreso no aprueba el presupuesto",
+  "headline_en": "Trump threatens to cut Ukraine military funding and withdraw US troops if Congress fails to pass funding package",
+  "source": "Financial Times",
   "image": "",
   "images": [
-   "https://boripropdeals.github.io/breaking-visuals/trump-401k-capitol-nest-egg-2026-12-08.webp",
-   "https://boripropdeals.github.io/breaking-visuals/trump-401k-private-markets-skyline-2026-12-08.webp",
-   "https://boripropdeals.github.io/breaking-visuals/trump-401k-retirement-couple-2026-12-08.webp"
+   "https://boripropdeals.github.io/breaking-visuals/trump-capitol-shutdown-2026-12-08.webp",
+   "https://boripropdeals.github.io/breaking-visuals/trump-white-house-2026-12-08.webp",
+   "https://boripropdeals.github.io/breaking-visuals/trump-ukraine-aid-cargo-2026-12-08.webp"
   ]
  }
 }
