@@ -1,45 +1,50 @@
 {
- "updated_at": "2026-12-08T15:32:32.618966+00:00",
+ "updated_at": "2026-12-08T15:33:55.848396+00:00",
  "nq": {
-  "price": 26608.25,
-  "change_points": 117.5,
-  "percent_change": 0.44
+  "price": 26592.0,
+  "change_points": 101.25,
+  "percent_change": 0.38
  },
  "gold": {
-  "price": 3803.2,
-  "change_points": 18.4,
-  "percent_change": 0.49
+  "price": 3800.0,
+  "change_points": 15.2,
+  "percent_change": 0.4
  },
  "oil": {
-  "price": 81.8,
-  "change_points": 0.21,
-  "percent_change": 0.26
+  "price": 81.73,
+  "change_points": 0.14,
+  "percent_change": 0.17
  },
  "headlines": [
   {
-   "headline": "La Fed inicia su reunión de dos días: se espera una subida de 25 puntos básicos mañana",
-   "headline_en": "Fed begins two-day meeting; quarter-point hike expected Wednesday",
-   "source": "Investopedia"
+   "headline": "La Fed inicia hoy su reunión de dos días; el mercado da por segura una subida de 25 puntos mañana",
+   "headline_en": "Fed kicks off two-day meeting today; markets price a 25-basis-point hike tomorrow as near-certain",
+   "source": "Reuters"
   },
   {
-   "headline": "El Nasdaq cayó 1.5% el lunes por la venta de tecnológicas; los futuros rebotan hoy",
-   "headline_en": "Nasdaq fell 1.5% Monday in tech selloff; futures rebound Tuesday",
+   "headline": "Los futuros rebotan tras la venta del lunes: el Nasdaq sube 0.7% antes de la apertura",
+   "headline_en": "Futures rebound after Monday's sell-off as Nasdaq gains 0.7% before the open",
+   "source": "Reuters"
+  },
+  {
+   "headline": "Tesla se desploma 10.4% tras colapsar las conversaciones de fusión con SpaceX",
+   "headline_en": "Tesla plunges 10.4% after SpaceX merger talks collapse",
    "source": "TradingView"
   },
   {
-   "headline": "Tesla se desplomó 10.4% tras colapsar las negociaciones de fusión con SpaceX",
-   "headline_en": "Tesla plunged 10.4% as Tesla-SpaceX merger talks collapse",
-   "source": "Stock Analysis"
+   "headline": "Nvidia rebota tras perder 16% en cuatro sesiones; su informe 10-Q retrasado vence mañana",
+   "headline_en": "Nvidia rebounds after shedding 16% in four sessions; delayed 10-Q filing due Wednesday",
+   "source": "Reuters"
   },
   {
-   "headline": "Nvidia cayó 5.7% por su reporte trimestral retrasado; rebota hoy antes de la fecha límite del miércoles",
-   "headline_en": "Nvidia fell 5.7% on delayed quarterly filing; rebounds ahead of Wednesday deadline",
-   "source": "Investopedia"
+   "headline": "La productividad de EE. UU. se revisa al 4.9% en el tercer trimestre, su ritmo más rápido desde 2020",
+   "headline_en": "US productivity revised up to 4.9% in Q3, fastest pace since 2020",
+   "source": "Reuters"
   },
   {
-   "headline": "Lululemon y Synopsys reportan ganancias hoy tras el cierre; Broadcom y Costco esta semana",
-   "headline_en": "Lululemon and Synopsys report earnings after the bell; Broadcom and Costco later this week",
-   "source": "TipRanks"
+   "headline": "El petróleo cae por tercer día pese a los ataques a tanqueros cerca del estrecho de Ormuz",
+   "headline_en": "Oil falls for a third day despite tanker attacks near the Strait of Hormuz",
+   "source": "Reuters"
   }
  ],
  "ultima_hora": {
