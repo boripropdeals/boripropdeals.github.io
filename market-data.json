@@ -1,50 +1,50 @@
 {
- "updated_at": "2026-12-08T18:30:33.678629+00:00",
+ "updated_at": "2026-12-08T18:32:23.970622+00:00",
  "nq": {
-  "price": 26672.5,
-  "change_points": 181.75,
-  "percent_change": 0.69
+  "price": 26676.75,
+  "change_points": 186.0,
+  "percent_change": 0.7
  },
  "gold": {
-  "price": 3800.4,
-  "change_points": 15.6,
+  "price": 3800.3,
+  "change_points": 15.5,
   "percent_change": 0.41
  },
  "oil": {
-  "price": 81.79,
-  "change_points": 0.2,
-  "percent_change": 0.25
+  "price": 81.76,
+  "change_points": 0.17,
+  "percent_change": 0.21
  },
  "headlines": [
   {
-   "headline": "La Fed inicia su reunión de dos días; se espera una subida de 25 puntos básicos mañana",
-   "headline_en": "Fed begins two-day meeting; quarter-point hike expected Wednesday",
-   "source": "Investopedia"
-  },
-  {
-   "headline": "Wall Street rebota: el Nasdaq sube 0.5% mientras Nvidia se recupera",
-   "headline_en": "Wall Street rebounds as Nasdaq gains 0.5% with Nvidia bouncing back",
-   "source": "Associated Press"
-  },
-  {
-   "headline": "Tesla sigue cayendo tras el colapso de las conversaciones de fusión con SpaceX",
-   "headline_en": "Tesla keeps falling after SpaceX merger talks collapse",
-   "source": "Investopedia"
-  },
-  {
-   "headline": "Nvidia rebota tras cuatro sesiones de caída y una pérdida de más de 16%",
-   "headline_en": "Nvidia rebounds after four-session slide and a drop of more than 16%",
+   "headline": "La Fed inicia su reunión de dos días; el mercado espera una subida de 25 puntos básicos mañana",
+   "headline_en": "Fed kicks off two-day meeting; markets expect a 25-basis-point rate hike tomorrow",
    "source": "Reuters"
   },
   {
-   "headline": "Bitcoin se recupera cerca de $48,000 tras desplomarse a su mínimo en casi tres años",
-   "headline_en": "Bitcoin rebounds near $48,000 after plunging to a near three-year low",
-   "source": "Active Investors Club"
+   "headline": "Los futuros suben tras la venta de acciones de IA; Nvidia rebota tras perder más de 16% en cuatro sesiones",
+   "headline_en": "Futures edge higher after AI selloff; Nvidia rebounds after losing over 16% in four sessions",
+   "source": "Reuters"
   },
   {
-   "headline": "Toll Brothers cae tras incumplir las estimaciones de ganancias",
-   "headline_en": "Toll Brothers slides after profit misses estimates",
+   "headline": "Tesla y SpaceX cancelan las conversaciones de fusión; Tesla se desplomó 10.4% el lunes",
+   "headline_en": "Tesla and SpaceX call off merger talks; Tesla plunged 10.4% on Monday",
    "source": "Investopedia"
+  },
+  {
+   "headline": "Trump finaliza la regla que abre los 401(k) a los mercados privados",
+   "headline_en": "Trump administration finalizes rule opening 401(k)s to private markets",
+   "source": "WSJ"
+  },
+  {
+   "headline": "Nvidia retrasa su reporte trimestral ante la SEC; el plazo vence el miércoles",
+   "headline_en": "Nvidia delays quarterly filing with the SEC; Wednesday deadline looms",
+   "source": "Barchart"
+  },
+  {
+   "headline": "Bitcoin se recupera hacia los 48,000 dólares tras caer a mínimos de casi tres años",
+   "headline_en": "Bitcoin rebounds toward $48,000 after plunging to a near three-year low",
+   "source": "Active Investors Club"
   }
  ],
  "ultima_hora": {
