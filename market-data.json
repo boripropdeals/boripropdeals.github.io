@@ -1,61 +1,56 @@
 {
- "updated_at": "2026-12-08T15:02:36.829505+00:00",
+ "updated_at": "2026-12-08T15:04:11.074004+00:00",
  "nq": {
-  "price": 26802.25,
-  "change_points": 311.5,
-  "percent_change": 1.18
+  "price": 26791.75,
+  "change_points": 301.0,
+  "percent_change": 1.14
  },
  "gold": {
-  "price": 3809.9,
-  "change_points": 25.1,
-  "percent_change": 0.66
+  "price": 3809.3,
+  "change_points": 24.5,
+  "percent_change": 0.65
  },
  "oil": {
-  "price": 81.99,
-  "change_points": 0.4,
-  "percent_change": 0.49
+  "price": 82.1,
+  "change_points": 0.51,
+  "percent_change": 0.63
  },
  "headlines": [
   {
-   "headline": "La Fed inicia hoy su reunión de dos días; el mercado espera una subida de 25 puntos básicos mañana",
-   "headline_en": "Fed kicks off its two-day meeting today; markets expect a 25-basis-point hike tomorrow",
+   "headline": "La Fed inicia su reunión de dos días: se espera una subida de 25 puntos básicos mañana",
+   "headline_en": "Fed begins two-day meeting; quarter-point hike expected Wednesday",
    "source": "Investopedia"
   },
   {
-   "headline": "Tesla cae 10.4% tras colapsar las negociaciones de fusión con SpaceX",
-   "headline_en": "Tesla tumbles 10.4% as merger talks with SpaceX collapse",
+   "headline": "El Nasdaq cayó 1.5% el lunes por la venta de tecnológicas; los futuros rebotan hoy",
+   "headline_en": "Nasdaq fell 1.5% Monday in tech selloff; futures rebound Tuesday",
    "source": "TradingView"
   },
   {
-   "headline": "Nvidia rebota tras caer 5.7% antes del plazo del miércoles para su informe trimestral retrasado",
-   "headline_en": "Nvidia rebounds after 5.7% slide ahead of Wednesday deadline for its delayed quarterly filing",
-   "source": "Reuters"
+   "headline": "Tesla se desplomó 10.4% tras colapsar las negociaciones de fusión con SpaceX",
+   "headline_en": "Tesla plunged 10.4% as Tesla-SpaceX merger talks collapse",
+   "source": "Stock Analysis"
   },
   {
-   "headline": "Los futuros del Nasdaq suben 0.7% tras la caída del lunes por las dudas sobre la IA",
-   "headline_en": "Nasdaq futures rise 0.7% after Monday’s AI-led selloff",
-   "source": "Barchart"
-  },
-  {
-   "headline": "El petróleo cae por tercer día pese a los ataques a petroleros cerca del estrecho de Ormuz",
-   "headline_en": "Oil falls for a third straight day despite tanker attacks near the Strait of Hormuz",
+   "headline": "Nvidia cayó 5.7% por su reporte trimestral retrasado; rebota hoy antes de la fecha límite del miércoles",
+   "headline_en": "Nvidia fell 5.7% on delayed quarterly filing; rebounds ahead of Wednesday deadline",
    "source": "Investopedia"
   },
   {
-   "headline": "Bitcoin se recupera levemente tras caer por debajo de $50,000",
-   "headline_en": "Bitcoin steadies after dipping below $50,000",
-   "source": "Investopedia"
+   "headline": "Lululemon y Synopsys reportan ganancias hoy tras el cierre; Broadcom y Costco esta semana",
+   "headline_en": "Lululemon and Synopsys report earnings after the bell; Broadcom and Costco later this week",
+   "source": "TipRanks"
   }
  ],
  "ultima_hora": {
-  "headline": "Trump amenaza con retirar tropas de Europa y Asia y cortar la ayuda a Ucrania si el gobierno cierra",
-  "headline_en": "Trump threatens to pull US troops from Europe and Asia and halt Ukraine aid if the government shuts down",
-  "source": "Reuters",
+  "headline": "Trump amenaza con cortar toda la ayuda a Ucrania y retirar tropas de Europa si hay cierre de gobierno",
+  "headline_en": "Trump threatens to cut all Ukraine aid and pull troops from Europe if government shuts down",
+  "source": "The Wall Street Journal",
   "image": "",
   "images": [
-   "https://boripropdeals.github.io/breaking-visuals/2026-12-08-trump-cierre-capitolio.webp",
-   "https://boripropdeals.github.io/breaking-visuals/2026-12-08-trump-cierre-tropas-avion.webp",
-   "https://boripropdeals.github.io/breaking-visuals/2026-12-08-trump-cierre-casa-blanca.webp"
+   "https://boripropdeals.github.io/breaking-visuals/2026-12-08-trump-ucrania-ayuda-capitolio.webp",
+   "https://boripropdeals.github.io/breaking-visuals/2026-12-08-trump-ucrania-ayuda-tropas.webp",
+   "https://boripropdeals.github.io/breaking-visuals/2026-12-08-trump-ucrania-ayuda-kyiv.webp"
   ]
  }
 }
