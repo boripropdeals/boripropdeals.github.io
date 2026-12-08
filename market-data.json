@@ -1,19 +1,19 @@
 {
- "updated_at": "2026-12-08T18:24:36.657931+00:00",
+ "updated_at": "2026-12-08T18:26:35.201505+00:00",
  "nq": {
-  "price": 26709.25,
-  "change_points": 218.5,
-  "percent_change": 0.82
+  "price": 26703.0,
+  "change_points": 212.25,
+  "percent_change": 0.8
  },
  "gold": {
-  "price": 3796.7,
-  "change_points": 11.9,
-  "percent_change": 0.31
+  "price": 3797.0,
+  "change_points": 12.2,
+  "percent_change": 0.32
  },
  "oil": {
-  "price": 81.86,
-  "change_points": 0.27,
-  "percent_change": 0.33
+  "price": 81.84,
+  "change_points": 0.25,
+  "percent_change": 0.31
  },
  "headlines": [
   {
