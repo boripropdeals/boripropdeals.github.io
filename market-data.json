@@ -1,49 +1,49 @@
 {
- "updated_at": "2026-12-08T20:32:31.327395+00:00",
+ "updated_at": "2026-12-08T20:32:39.543820+00:00",
  "nq": {
-  "price": 26730.75,
-  "change_points": 240.0,
-  "percent_change": 0.91
+  "price": 26729.25,
+  "change_points": 238.5,
+  "percent_change": 0.9
  },
  "gold": {
-  "price": 3789.2,
-  "change_points": 4.4,
-  "percent_change": 0.12
+  "price": 3789.0,
+  "change_points": 4.2,
+  "percent_change": 0.11
  },
  "oil": {
-  "price": 82.14,
-  "change_points": 0.55,
-  "percent_change": 0.67
+  "price": 82.13,
+  "change_points": 0.54,
+  "percent_change": 0.66
  },
  "headlines": [
   {
-   "headline": "La Fed inicia su reunión: se espera una subida de 25 puntos básicos mañana",
-   "headline_en": "Fed begins two-day meeting; 25-basis-point hike expected Wednesday",
+   "headline": "La Fed inicia su última reunión de 2026: se espera una subida de 25 puntos básicos mañana",
+   "headline_en": "Fed begins final 2026 meeting: 25-basis-point hike expected tomorrow",
    "source": "Investopedia"
   },
   {
-   "headline": "Tesla extiende su caída tras el colapso de la fusión con SpaceX",
-   "headline_en": "Tesla extends sell-off after SpaceX merger talks collapse",
-   "source": "The Motley Fool"
+   "headline": "Wall Street rebota tras la venta del lunes, con Nvidia recuperando terreno",
+   "headline_en": "Wall Street rebounds after Monday selloff as Nvidia recovers",
+   "source": "Edward Jones"
   },
   {
-   "headline": "Nvidia rebota tras su desplome; vence el plazo de su 10-Q el 9 de diciembre",
-   "headline_en": "Nvidia rebounds after plunge as Dec. 9 10-Q deadline looms",
-   "source": "FinanceFeeds"
+   "headline": "Tesla amplía su caída tras cancelarse la fusión con SpaceX",
+   "headline_en": "Tesla extends slide after SpaceX merger talks collapse",
+   "source": "TipRanks"
   },
   {
-   "headline": "Los mercados se recuperan tras la venta masiva del lunes",
-   "headline_en": "Stocks rebound Tuesday after Monday's tech-led sell-off",
-   "source": "Reuters"
+   "headline": "Nvidia retrasa su informe trimestral y su CEO comparecerá ante el Congreso",
+   "headline_en": "Nvidia delays quarterly filing as CEO faces Congress grilling",
+   "source": "Saxo"
   },
   {
-   "headline": "Trump finaliza la regla que abre los 401(k) a los mercados privados",
-   "headline_en": "Trump administration finalizes rule opening 401(k)s to private markets",
-   "source": "WSJ"
+   "headline": "Bitcoin se sostiene cerca de $48,000 tras caer a su mínimo en casi 3 años",
+   "headline_en": "Bitcoin holds near $48,000 after hitting near 3-year low",
+   "source": "Investopedia"
   },
   {
-   "headline": "Aumentan las probabilidades de cierre del gobierno ante la fecha límite del 11 de diciembre",
-   "headline_en": "Government shutdown odds rise as Dec. 11 funding deadline nears",
+   "headline": "Suben las probabilidades de cierre del gobierno: el financiamiento vence el 11 de diciembre",
+   "headline_en": "Government shutdown odds rise as funding expires December 11",
    "source": "USA TODAY"
   }
  ],
