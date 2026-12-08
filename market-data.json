@@ -1,50 +1,50 @@
 {
- "updated_at": "2026-12-08T13:02:43.061951+00:00",
+ "updated_at": "2026-12-08T13:03:28.890438+00:00",
  "nq": {
-  "price": 26694.0,
-  "change_points": 203.25,
+  "price": 26694.25,
+  "change_points": 203.5,
   "percent_change": 0.77
  },
  "gold": {
-  "price": 3790.9,
-  "change_points": 6.1,
-  "percent_change": 0.16
+  "price": 3793.8,
+  "change_points": 9.0,
+  "percent_change": 0.24
  },
  "oil": {
-  "price": 82.38,
-  "change_points": 0.79,
-  "percent_change": 0.97
+  "price": 82.34,
+  "change_points": 0.75,
+  "percent_change": 0.92
  },
  "headlines": [
   {
-   "headline": "La Fed inicia su reunión de dos días; el mercado espera una subida de 25 puntos básicos el miércoles",
-   "headline_en": "The Fed kicks off its two-day meeting; markets expect a 25-basis-point hike on Wednesday",
+   "headline": "La Fed inicia su reunión de dos días; el mercado descuenta una subida de 25 puntos base el miércoles",
+   "headline_en": "Fed kicks off two-day meeting; markets price in a 25-basis-point hike on Wednesday",
    "source": "Reuters"
   },
   {
-   "headline": "Los futuros rebotan tras la venta masiva del lunes: el Nasdaq cayó 1.49%",
-   "headline_en": "Futures rebound after Monday sell-off as the Nasdaq fell 1.49 percent",
+   "headline": "Los futuros del Nasdaq rebotan 0.9% tras la caída del lunes por las dudas sobre la IA",
+   "headline_en": "Nasdaq futures rebound 0.9% after Monday’s sell-off on AI doubts",
+   "source": "Yahoo Finance"
+  },
+  {
+   "headline": "Colapsan las conversaciones de fusión entre Tesla y SpaceX; Tesla se hundió 10.4% el lunes",
+   "headline_en": "Tesla-SpaceX merger talks collapse; Tesla sank 10.4% on Monday",
    "source": "TipRanks"
   },
   {
-   "headline": "Colapsan las negociaciones de fusión Tesla-SpaceX; Tesla se desplomó 10.4% el lunes",
-   "headline_en": "Tesla-SpaceX merger talks collapse; Tesla sank 10.4 percent on Monday",
-   "source": "TipRanks"
-  },
-  {
-   "headline": "Nvidia en la mira antes del plazo del miércoles para su informe trimestral retrasado",
-   "headline_en": "Nvidia in focus ahead of Wednesday deadline for its delayed quarterly report",
-   "source": "Barchart"
-  },
-  {
-   "headline": "El petróleo cae por tercer día pese a los ataques a petroleros cerca del estrecho de Ormuz",
-   "headline_en": "Oil falls for a third day despite tanker attacks near the Strait of Hormuz",
+   "headline": "Nvidia rebota en el premercado tras caer 5.7%; su plazo para el informe 10-Q vence el miércoles",
+   "headline_en": "Nvidia rebounds in premarket after 5.7% drop; its 10-Q filing deadline is Wednesday",
    "source": "Reuters"
   },
   {
-   "headline": "Toll Brothers cae en premarket tras incumplir las estimaciones de ganancias",
-   "headline_en": "Toll Brothers slides premarket after missing profit estimates",
+   "headline": "El Nasdaq cayó 1.49% el lunes, su tercer día consecutivo en rojo",
+   "headline_en": "Nasdaq fell 1.49% on Monday, its third straight day of losses",
    "source": "TipRanks"
+  },
+  {
+   "headline": "El gobierno de EE. UU. se encamina a otro cierre; el financiamiento se agota el viernes",
+   "headline_en": "US government heads toward another shutdown as funding runs out Friday",
+   "source": "Reuters"
   }
  ],
  "ultima_hora": {
