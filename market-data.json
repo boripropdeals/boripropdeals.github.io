@@ -1,50 +1,50 @@
 {
- "updated_at": "2026-12-08T16:30:35.468251+00:00",
+ "updated_at": "2026-12-08T16:32:19.518018+00:00",
  "nq": {
-  "price": 26518.5,
-  "change_points": 27.75,
-  "percent_change": 0.1
+  "price": 26536.0,
+  "change_points": 45.25,
+  "percent_change": 0.17
  },
  "gold": {
-  "price": 3800.9,
-  "change_points": 16.1,
-  "percent_change": 0.43
+  "price": 3801.3,
+  "change_points": 16.5,
+  "percent_change": 0.44
  },
  "oil": {
-  "price": 81.34,
-  "change_points": -0.25,
-  "percent_change": -0.31
+  "price": 81.42,
+  "change_points": -0.17,
+  "percent_change": -0.21
  },
  "headlines": [
   {
-   "headline": "La Fed inicia su reunión: se espera una subida de tasas de 25 puntos el miércoles",
-   "headline_en": "Fed meeting begins: a 25-basis-point rate hike is expected on Wednesday",
+   "headline": "La Fed inicia su reunión de dos días; se espera una subida de 25 puntos básicos mañana",
+   "headline_en": "Fed begins two-day meeting; 25-basis-point hike expected tomorrow",
    "source": "Investopedia"
   },
   {
-   "headline": "Tesla se desploma 10% tras colapsar las conversaciones de fusión con SpaceX",
-   "headline_en": "Tesla plunges 10% as merger talks with SpaceX collapse",
+   "headline": "Los futuros rebotan tras la caída del lunes; el Nasdaq sube casi 1%",
+   "headline_en": "Futures rebound after Monday selloff; Nasdaq up nearly 1%",
+   "source": "Reuters"
+  },
+  {
+   "headline": "Tesla se desploma 10.4% tras colapsar las conversaciones de fusión con SpaceX",
+   "headline_en": "Tesla plunges 10.4% as SpaceX merger talks collapse",
    "source": "Investopedia"
   },
   {
-   "headline": "Nvidia cae 5.7% por el retraso de su informe trimestral y rebota en premarket",
-   "headline_en": "Nvidia falls 5.7% on delayed quarterly filing, rebounds in premarket",
-   "source": "TipRanks"
+   "headline": "Nvidia rebota tras perder más de 16% en cuatro sesiones; vence el plazo de su reporte 10-Q",
+   "headline_en": "Nvidia rebounds after losing over 16% in four sessions; 10-Q filing deadline looms",
+   "source": "Reuters"
   },
   {
-   "headline": "Toll Brothers cae tras no cumplir las estimaciones de ganancias",
-   "headline_en": "Toll Brothers slides after missing earnings estimates",
+   "headline": "Bitcoin se recupera cerca de $48,000 tras caer a su mínimo en 35 meses el fin de semana",
+   "headline_en": "Bitcoin recovers near $48,000 after plunging to a 35-month low over the weekend",
+   "source": "Active Investors Club"
+  },
+  {
+   "headline": "Toll Brothers cae en premercado tras incumplir estimados; el petróleo baja pese a ataques a petroleros",
+   "headline_en": "Toll Brothers slides premarket after earnings miss; oil falls despite tanker attacks",
    "source": "Investopedia"
-  },
-  {
-   "headline": "Bitcoin se estabiliza cerca de $48,000 tras los mínimos del fin de semana",
-   "headline_en": "Bitcoin steadies near $48,000 after weekend lows",
-   "source": "Investopedia"
-  },
-  {
-   "headline": "El petróleo, volátil por los ataques a petroleros en el estrecho de Ormuz",
-   "headline_en": "Oil volatile amid tanker attacks near the Strait of Hormuz",
-   "source": "TipRanks"
   }
  ],
  "ultima_hora": {
