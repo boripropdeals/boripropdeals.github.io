@@ -1,61 +1,61 @@
 {
- "updated_at": "2026-12-08T17:02:33.881510+00:00",
+ "updated_at": "2026-12-08T17:03:29.192587+00:00",
  "nq": {
-  "price": 26575.25,
-  "change_points": 84.5,
-  "percent_change": 0.32
+  "price": 26589.0,
+  "change_points": 98.25,
+  "percent_change": 0.37
  },
  "gold": {
-  "price": 3794.5,
-  "change_points": 9.7,
-  "percent_change": 0.26
+  "price": 3795.6,
+  "change_points": 10.8,
+  "percent_change": 0.29
  },
  "oil": {
-  "price": 81.67,
-  "change_points": 0.08,
-  "percent_change": 0.1
+  "price": 81.71,
+  "change_points": 0.12,
+  "percent_change": 0.15
  },
  "headlines": [
   {
    "headline": "La Fed inicia su reunión de dos días; se espera una subida de 25 puntos básicos mañana",
-   "headline_en": "Fed begins two-day meeting; 25-basis-point hike expected tomorrow",
+   "headline_en": "Fed begins two-day meeting; quarter-point hike expected Wednesday",
    "source": "Investopedia"
   },
   {
-   "headline": "Los futuros rebotan tras la caída del lunes; el Nasdaq sube casi 1%",
-   "headline_en": "Futures rebound after Monday selloff; Nasdaq up nearly 1%",
-   "source": "Reuters"
+   "headline": "Tesla se desploma 10% tras el colapso de las conversaciones de fusión con SpaceX",
+   "headline_en": "Tesla plunges 10% as SpaceX merger talks collapse",
+   "source": "Zacks"
   },
   {
-   "headline": "Tesla se desploma 10.4% tras colapsar las conversaciones de fusión con SpaceX",
-   "headline_en": "Tesla plunges 10.4% as SpaceX merger talks collapse",
+   "headline": "El Nasdaq cae 1.5% por las dudas sobre la IA que arrastran a la tecnología",
+   "headline_en": "Nasdaq drops 1.5% as renewed AI jitters drag tech stocks lower",
+   "source": "TradingView"
+  },
+  {
+   "headline": "Las acciones rebotan y el Nasdaq sube 1% tras la caída del lunes",
+   "headline_en": "US stocks open higher, Nasdaq up 1% after Monday's slide",
+   "source": "Odaily"
+  },
+  {
+   "headline": "Toll Brothers cae tras incumplir las estimaciones de ganancias",
+   "headline_en": "Toll Brothers slides after profit misses estimates",
    "source": "Investopedia"
   },
   {
-   "headline": "Nvidia rebota tras perder más de 16% en cuatro sesiones; vence el plazo de su reporte 10-Q",
-   "headline_en": "Nvidia rebounds after losing over 16% in four sessions; 10-Q filing deadline looms",
-   "source": "Reuters"
-  },
-  {
-   "headline": "Bitcoin se recupera cerca de $48,000 tras caer a su mínimo en 35 meses el fin de semana",
-   "headline_en": "Bitcoin recovers near $48,000 after plunging to a 35-month low over the weekend",
-   "source": "Active Investors Club"
-  },
-  {
-   "headline": "Toll Brothers cae en premercado tras incumplir estimados; el petróleo baja pese a ataques a petroleros",
-   "headline_en": "Toll Brothers slides premarket after earnings miss; oil falls despite tanker attacks",
-   "source": "Investopedia"
+   "headline": "El petróleo cae por tercer día pese a los ataques a petroleros en el estrecho de Ormuz",
+   "headline_en": "Oil falls for a third day despite tanker attacks near Strait of Hormuz",
+   "source": "WikiFX"
   }
  ],
  "ultima_hora": {
-  "headline": "Trump amenaza con cortar toda la ayuda a Ucrania y retirar tropas de Europa si hay cierre de gobierno",
-  "headline_en": "Trump threatens to cut all Ukraine aid and pull troops from Europe if government shuts down",
-  "source": "The Wall Street Journal",
+  "headline": "Trump abre los 401(k) a los mercados privados: la regla queda finalizada hoy",
+  "headline_en": "Trump administration finalizes rule to open 401(k)s to private markets",
+  "source": "WSJ",
   "image": "",
   "images": [
-   "https://boripropdeals.github.io/breaking-visuals/2026-12-08-trump-ucrania-ayuda-capitolio.webp",
-   "https://boripropdeals.github.io/breaking-visuals/2026-12-08-trump-ucrania-ayuda-tropas.webp",
-   "https://boripropdeals.github.io/breaking-visuals/2026-12-08-trump-ucrania-ayuda-kyiv.webp"
+   "https://boripropdeals.github.io/breaking-visuals/trump-401k-capitol-nest-egg-2026-12-08.webp",
+   "https://boripropdeals.github.io/breaking-visuals/trump-401k-private-markets-skyline-2026-12-08.webp",
+   "https://boripropdeals.github.io/breaking-visuals/trump-401k-retirement-couple-2026-12-08.webp"
   ]
  }
 }
