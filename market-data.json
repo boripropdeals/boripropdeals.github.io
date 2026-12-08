@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-08T21:32:32.890905+00:00",
+ "updated_at": "2026-12-08T21:32:43.488301+00:00",
  "nq": {
-  "price": 26695.0,
-  "change_points": 204.25,
+  "price": 26694.0,
+  "change_points": 203.25,
   "percent_change": 0.77
  },
  "gold": {
-  "price": 3781.8,
-  "change_points": -3.0,
-  "percent_change": -0.08
+  "price": 3781.4,
+  "change_points": -3.4,
+  "percent_change": -0.09
  },
  "oil": {
   "price": 82.33,
@@ -17,40 +17,40 @@
  },
  "headlines": [
   {
-   "headline": "La Fed inicia su última reunión de 2026: se espera una subida de 25 puntos básicos mañana",
-   "headline_en": "Fed begins final 2026 meeting: 25-basis-point hike expected tomorrow",
-   "source": "Investopedia"
+   "headline": "Tesla extiende su caída tras romper las conversaciones de fusión con SpaceX",
+   "headline_en": "Tesla extends sell-off after SpaceX merger talks collapse",
+   "source": "Reuters"
   },
   {
-   "headline": "Wall Street rebota tras la venta del lunes, con Nvidia recuperando terreno",
-   "headline_en": "Wall Street rebounds after Monday selloff as Nvidia recovers",
-   "source": "Edward Jones"
+   "headline": "Nasdaq y S&P repuntan con Microsoft y Meta antes de la decisión de la Fed",
+   "headline_en": "Nasdaq and S&P edge higher as Microsoft and Meta lead recovery ahead of Fed decision",
+   "source": "Reuters"
   },
   {
-   "headline": "Tesla amplía su caída tras cancelarse la fusión con SpaceX",
-   "headline_en": "Tesla extends slide after SpaceX merger talks collapse",
-   "source": "TipRanks"
+   "headline": "La Fed inicia su reunión de dos días; el mercado espera una subida de 25 puntos básicos el miércoles",
+   "headline_en": "Fed kicks off two-day meeting; markets expect a 25-basis-point hike on Wednesday",
+   "source": "Reuters"
   },
   {
-   "headline": "Nvidia retrasa su informe trimestral y su CEO comparecerá ante el Congreso",
-   "headline_en": "Nvidia delays quarterly filing as CEO faces Congress grilling",
-   "source": "Saxo"
+   "headline": "Nvidia retrasa su informe trimestral y acumula una caída de más de 16% en cuatro sesiones",
+   "headline_en": "Nvidia delays quarterly filing and extends slide, down over 16% in four sessions",
+   "source": "TradingView"
   },
   {
-   "headline": "Bitcoin se sostiene cerca de $48,000 tras caer a su mínimo en casi 3 años",
-   "headline_en": "Bitcoin holds near $48,000 after hitting near 3-year low",
-   "source": "Investopedia"
+   "headline": "Toll Brothers falla estimaciones y muestra una demanda de vivienda débil",
+   "headline_en": "Toll Brothers misses estimates as housing demand weakens",
+   "source": "TheStreet"
   },
   {
-   "headline": "Suben las probabilidades de cierre del gobierno: el financiamiento vence el 11 de diciembre",
-   "headline_en": "Government shutdown odds rise as funding expires December 11",
-   "source": "USA TODAY"
+   "headline": "Las bolsas de EE. UU. estrenan negociación de 23 horas, un hito histórico",
+   "headline_en": "U.S. exchanges launch historic 23-hour trading",
+   "source": "Zacks"
   }
  ],
  "ultima_hora": {
-  "headline": "Trump amenaza con cortar la ayuda militar a Ucrania y retirar tropas si el Congreso no aprueba el presupuesto",
-  "headline_en": "Trump threatens to cut Ukraine military funding and withdraw US troops if Congress fails to pass funding package",
-  "source": "Financial Times",
+  "headline": "Hegseth prepara orden para cortar toda la ayuda a Ucrania y retirar tropas de Europa si hay cierre de gobierno",
+  "headline_en": "Hegseth drafts order to halt all Ukraine aid and pull troops from Europe if government shuts down",
+  "source": "The Wall Street Journal",
   "image": "",
   "images": [
    "https://boripropdeals.github.io/breaking-visuals/trump-capitol-shutdown-2026-12-08.webp",
