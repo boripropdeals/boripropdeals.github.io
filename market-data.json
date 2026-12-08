@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-08T14:32:36.851530+00:00",
+ "updated_at": "2026-12-08T14:32:41.939435+00:00",
  "nq": {
-  "price": 26613.0,
-  "change_points": 122.25,
+  "price": 26613.5,
+  "change_points": 122.75,
   "percent_change": 0.46
  },
  "gold": {
@@ -17,34 +17,34 @@
  },
  "headlines": [
   {
-   "headline": "La Fed inicia hoy su reunión: se espera una subida de 25 puntos básicos mañana",
-   "headline_en": "Fed kicks off its December meeting today; a 25bp rate hike is expected tomorrow",
+   "headline": "La Fed inicia hoy su reunión de dos días; el mercado espera una subida de 25 puntos básicos mañana",
+   "headline_en": "Fed kicks off its two-day meeting today; markets expect a 25-basis-point hike tomorrow",
    "source": "Investopedia"
   },
   {
-   "headline": "Los futuros del Nasdaq suben tras la caída del lunes y la IA se estabiliza",
-   "headline_en": "Nasdaq futures rise as AI stocks steady after Monday sell-off",
+   "headline": "Tesla cae 10.4% tras colapsar las negociaciones de fusión con SpaceX",
+   "headline_en": "Tesla tumbles 10.4% as merger talks with SpaceX collapse",
+   "source": "TradingView"
+  },
+  {
+   "headline": "Nvidia rebota tras caer 5.7% antes del plazo del miércoles para su informe trimestral retrasado",
+   "headline_en": "Nvidia rebounds after 5.7% slide ahead of Wednesday deadline for its delayed quarterly filing",
+   "source": "Reuters"
+  },
+  {
+   "headline": "Los futuros del Nasdaq suben 0.7% tras la caída del lunes por las dudas sobre la IA",
+   "headline_en": "Nasdaq futures rise 0.7% after Monday’s AI-led selloff",
+   "source": "Barchart"
+  },
+  {
+   "headline": "El petróleo cae por tercer día pese a los ataques a petroleros cerca del estrecho de Ormuz",
+   "headline_en": "Oil falls for a third straight day despite tanker attacks near the Strait of Hormuz",
    "source": "Investopedia"
   },
   {
-   "headline": "Tesla sigue cayendo tras cancelarse la fusión con SpaceX",
-   "headline_en": "Tesla extends slide after SpaceX merger talks collapse",
+   "headline": "Bitcoin se recupera levemente tras caer por debajo de $50,000",
+   "headline_en": "Bitcoin steadies after dipping below $50,000",
    "source": "Investopedia"
-  },
-  {
-   "headline": "Nvidia rebota antes de la fecha límite de su informe trimestral del miércoles",
-   "headline_en": "Nvidia bounces ahead of Wednesday deadline for its delayed quarterly report",
-   "source": "Investopedia"
-  },
-  {
-   "headline": "Toll Brothers cae tras resultados débiles y menos contratos firmados",
-   "headline_en": "Toll Brothers slides on weak earnings and fewer signed contracts",
-   "source": "StockInvest.us"
-  },
-  {
-   "headline": "Las exportaciones de China se disparan 30% en noviembre y baten récord de superávit",
-   "headline_en": "China exports surge 30% in November, posting a record trade surplus",
-   "source": "Morningstar"
   }
  ],
  "ultima_hora": {
