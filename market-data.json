@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-08T12:00:36.449156+00:00",
+ "updated_at": "2026-12-08T12:02:20.633384+00:00",
  "nq": {
-  "price": 26666.0,
-  "change_points": 175.25,
-  "percent_change": 0.66
+  "price": 26674.0,
+  "change_points": 183.25,
+  "percent_change": 0.69
  },
  "gold": {
-  "price": 3807.5,
-  "change_points": 22.7,
-  "percent_change": 0.6
+  "price": 3809.1,
+  "change_points": 24.3,
+  "percent_change": 0.64
  },
  "oil": {
   "price": 82.48,
@@ -17,29 +17,34 @@
  },
  "headlines": [
   {
-   "headline": "El Nasdaq se desploma por la polémica de Nvidia y la advertencia de Anthropic sobre la IA",
-   "headline_en": "Nasdaq tumbles as Nvidia CEO controversy and Anthropic AI slowdown warning rattle Wall Street",
-   "source": "Motley Fool"
+   "headline": "La Fed inicia su reunión de dos días; el mercado espera una subida de 25 puntos básicos el miércoles",
+   "headline_en": "The Fed kicks off its two-day meeting; markets expect a 25-basis-point hike on Wednesday",
+   "source": "Reuters"
   },
   {
-   "headline": "Tesla se hunde 11% tras romperse las conversaciones de fusión con SpaceX",
-   "headline_en": "Tesla sinks 11% as Tesla and SpaceX end merger talks",
-   "source": "Stock Analysis"
+   "headline": "Los futuros rebotan tras la venta masiva del lunes: el Nasdaq cayó 1.49%",
+   "headline_en": "Futures rebound after Monday sell-off as the Nasdaq fell 1.49 percent",
+   "source": "TipRanks"
   },
   {
-   "headline": "Nvidia cae 6% tras retrasar su reporte trimestral y la investigación del Departamento de Justicia",
-   "headline_en": "Nvidia slides as delayed quarterly filing and DOJ probe add pressure",
+   "headline": "Colapsan las negociaciones de fusión Tesla-SpaceX; Tesla se desplomó 10.4% el lunes",
+   "headline_en": "Tesla-SpaceX merger talks collapse; Tesla sank 10.4 percent on Monday",
+   "source": "TipRanks"
+  },
+  {
+   "headline": "Nvidia en la mira antes del plazo del miércoles para su informe trimestral retrasado",
+   "headline_en": "Nvidia in focus ahead of Wednesday deadline for its delayed quarterly report",
    "source": "Barchart"
   },
   {
-   "headline": "La Fed decide el miércoles: el mercado espera una subida de 25 puntos básicos",
-   "headline_en": "Fed decision Wednesday: markets expect a 25-basis-point hike",
-   "source": "Stock Analysis"
+   "headline": "El petróleo cae por tercer día pese a los ataques a petroleros cerca del estrecho de Ormuz",
+   "headline_en": "Oil falls for a third day despite tanker attacks near the Strait of Hormuz",
+   "source": "Reuters"
   },
   {
-   "headline": "Wall Street estrena la negociación de acciones 23 horas al día",
-   "headline_en": "U.S. stocks begin 23-hour trading as Nasdaq and NYSE Arca launch overnight session",
-   "source": "Stock Analysis"
+   "headline": "Toll Brothers cae en premarket tras incumplir las estimaciones de ganancias",
+   "headline_en": "Toll Brothers slides premarket after missing profit estimates",
+   "source": "TipRanks"
   }
  ],
  "ultima_hora": {
