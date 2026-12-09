@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-09T20:34:32.568005+00:00",
+ "updated_at": "2026-12-09T20:35:38.333326+00:00",
  "nq": {
-  "price": 26486.75,
-  "change_points": -226.25,
+  "price": 26487.25,
+  "change_points": -225.75,
   "percent_change": -0.85
  },
  "gold": {
-  "price": 3792.0,
-  "change_points": -5.1,
-  "percent_change": -0.13
+  "price": 3788.9,
+  "change_points": -8.2,
+  "percent_change": -0.22
  },
  "oil": {
   "price": 81.7,
@@ -17,39 +17,39 @@
  },
  "headlines": [
   {
-   "headline": "La Fed sube las tasas 25 puntos base a 4.00%-4.25% por unanimidad; las proyecciones y la conferencia de Warsh centran la atención",
-   "headline_en": "The Fed raises rates 25 basis points to 4.00%-4.25% unanimously; the projections and Warsh press conference take center stage",
-   "source": "USA Today"
+   "headline": "Chewy se dispara casi 30% tras elevar su pronóstico de ventas; Petco se desploma 24%",
+   "headline_en": "Chewy soars nearly 30% after raising its sales outlook; Petco plunges 24%",
+   "source": "Motley Fool"
   },
   {
-   "headline": "Nvidia vence hoy el plazo para presentar su reporte trimestral retrasado",
-   "headline_en": "Nvidia faces its deadline today to file its delayed quarterly report",
+   "headline": "Micron sube 10.5% al expirar la restricción de recompra de acciones del CHIPS Act",
+   "headline_en": "Micron jumps 10.5% as its CHIPS Act buyback restriction expires",
+   "source": "Motley Fool"
+  },
+  {
+   "headline": "Microsoft cae cerca de 4% por el mayor escrutinio regulatorio europeo sobre Azure",
+   "headline_en": "Microsoft falls nearly 4% on increased EU regulatory scrutiny of Azure",
+   "source": "Motley Fool"
+  },
+  {
+   "headline": "Nvidia vence hoy el plazo para presentar su reporte trimestral retrasado; Broadcom reporta tras el cierre",
+   "headline_en": "Nvidia faces today's deadline to file its delayed quarterly report; Broadcom reports after the bell",
    "source": "Reuters"
   },
   {
-   "headline": "Synopsys sube más de 8% tras superar expectativas; Modexus se dispara 24% por la compra de Samsung",
-   "headline_en": "Synopsys jumps over 8% after beating expectations; Modexus surges 24% on the Samsung deal",
-   "source": "HDFC Sky"
-  },
-  {
-   "headline": "Las ventas de viviendas existentes en noviembre caen a su nivel más bajo desde 2010",
-   "headline_en": "Existing home sales in November fall to their lowest level since 2010",
-   "source": "USA Today"
-  },
-  {
-   "headline": "Broadcom y Adobe reportan esta noche; el IPC de noviembre llega el jueves",
-   "headline_en": "Broadcom and Adobe report tonight; November CPI arrives Thursday",
-   "source": "Reuters"
-  },
-  {
-   "headline": "El rendimiento del bono a 10 años baja de 5% antes de la decisión de la Fed",
-   "headline_en": "The 10-year Treasury yield slips below 5% ahead of the Fed decision",
+   "headline": "El banco central de Nueva Zelanda sube su tasa a 3% y anticipa más alzas",
+   "headline_en": "New Zealand's central bank raises its cash rate to 3% and signals more hikes likely",
    "source": "Bloomberg"
+  },
+  {
+   "headline": "Bitcoin vuelve a superar los $50,000 con un salto de 5.7%",
+   "headline_en": "Bitcoin jumps 5.7% back above $50,000",
+   "source": "eRegal"
   }
  ],
  "ultima_hora": {
   "headline": "La Fed sube las tasas 25 puntos base a 4.00%-4.25% y desafía el pedido de recorte de Trump",
-  "headline_en": "The Fed raises rates 25 basis points to 4.00%-4.25%, defying Trump’s call for a cut",
+  "headline_en": "The Fed raises rates 25 basis points to 4.00%-4.25%, defying Trump's call for a cut",
   "source": "USA Today",
   "image": "",
   "images": [
