@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-09T18:32:38.798263+00:00",
+ "updated_at": "2026-12-09T18:33:30.196766+00:00",
  "nq": {
-  "price": 26766.25,
-  "change_points": 53.25,
-  "percent_change": 0.2
+  "price": 26751.75,
+  "change_points": 38.75,
+  "percent_change": 0.15
  },
  "gold": {
-  "price": 3800.0,
-  "change_points": 2.9,
-  "percent_change": 0.08
+  "price": 3800.4,
+  "change_points": 3.3,
+  "percent_change": 0.09
  },
  "oil": {
   "price": 82.12,
@@ -17,33 +17,33 @@
  },
  "headlines": [
   {
-   "headline": "La Fed decide hoy: se espera una subida de 25 puntos base hasta 4.00%-4.25%",
-   "headline_en": "Fed decides today: 25bp hike expected to 4.00%-4.25%",
-   "source": "USA TODAY"
+   "headline": "La Fed decide hoy a la 1:00pm CT: se espera un alza de 25 puntos base a 4.00%-4.25%",
+   "headline_en": "The Fed decides today at 1:00pm CT: a 25-basis-point hike to 4.00%-4.25% is expected",
+   "source": "USA Today"
   },
   {
-   "headline": "Nvidia enfrenta hoy el plazo límite para presentar su reporte trimestral retrasado",
-   "headline_en": "Nvidia faces today’s deadline to file its delayed quarterly report",
+   "headline": "Nvidia vence hoy el plazo para presentar su reporte trimestral retrasado",
+   "headline_en": "Nvidia faces todays deadline to file its delayed quarterly report",
    "source": "Reuters"
   },
   {
-   "headline": "Lululemon recorta su proyección y anuncia que sale del negocio de calzado; cae en preapertura",
-   "headline_en": "Lululemon cuts outlook and exits footwear; slides premarket",
-   "source": "StockInvest.us"
+   "headline": "Lululemon cae casi 9% tras recortar su pronóstico y anunciar que abandona el calzado",
+   "headline_en": "Lululemon slides almost 9% after cutting its outlook and saying it will exit footwear",
+   "source": "The Motley Fool"
   },
   {
-   "headline": "Chewy se dispara casi 30% tras elevar su proyección de ventas",
-   "headline_en": "Chewy soars nearly 30% after raising its sales outlook",
-   "source": "Motley Fool"
+   "headline": "Chewy se dispara casi 30% tras elevar su pronóstico de ventas",
+   "headline_en": "Chewy soars almost 30% after raising its sales outlook",
+   "source": "The Motley Fool"
   },
   {
-   "headline": "Los futuros del Nasdaq caen por las dudas sobre la IA antes de la decisión de la Fed",
-   "headline_en": "Nasdaq futures fall on AI worries ahead of Fed decision",
-   "source": "GGMA"
+   "headline": "Micron sube 10% al expirar una restricción de recompra; Microsoft cae por escrutinio regulatorio en Europa",
+   "headline_en": "Micron jumps 10% as a buyback restriction expires; Microsoft falls on regulatory scrutiny in Europe",
+   "source": "The Motley Fool"
   },
   {
-   "headline": "Broadcom y Adobe reportan esta noche tras el cierre; el IPC de noviembre llega mañana",
-   "headline_en": "Broadcom and Adobe report tonight after the bell; November CPI due Thursday",
+   "headline": "Broadcom y Adobe reportan esta noche; el IPC de noviembre llega el jueves",
+   "headline_en": "Broadcom and Adobe report tonight; November CPI arrives Thursday",
    "source": "Reuters"
   }
  ],
