@@ -1,29 +1,29 @@
 {
- "updated_at": "2026-12-09T21:02:37.753067+00:00",
+ "updated_at": "2026-12-09T21:03:27.094545+00:00",
  "nq": {
-  "price": 26733.75,
-  "change_points": 20.75,
-  "percent_change": 0.08
+  "price": 26750.25,
+  "change_points": 37.25,
+  "percent_change": 0.14
  },
  "gold": {
-  "price": 3867.4,
-  "change_points": 70.3,
-  "percent_change": 1.85
+  "price": 3869.4,
+  "change_points": 72.3,
+  "percent_change": 1.9
  },
  "oil": {
-  "price": 82.06,
-  "change_points": -0.23,
-  "percent_change": -0.28
+  "price": 82.08,
+  "change_points": -0.21,
+  "percent_change": -0.26
  },
  "headlines": [
   {
    "headline": "Chewy se dispara casi 30% tras elevar su pronóstico de ventas; Petco se desploma 24%",
-   "headline_en": "Chewy soars nearly 30% after raising its sales outlook; Petco plunges 24%",
+   "headline_en": "Chewy soars almost 30% after raising its sales outlook; Petco plunges 24%",
    "source": "Motley Fool"
   },
   {
    "headline": "Micron sube 10.5% al expirar la restricción de recompra de acciones del CHIPS Act",
-   "headline_en": "Micron jumps 10.5% as its CHIPS Act buyback restriction expires",
+   "headline_en": "Micron jumps 10.5% as CHIPS Act buyback restriction expires",
    "source": "Motley Fool"
   },
   {
@@ -33,18 +33,18 @@
   },
   {
    "headline": "Nvidia vence hoy el plazo para presentar su reporte trimestral retrasado; Broadcom reporta tras el cierre",
-   "headline_en": "Nvidia faces today's deadline to file its delayed quarterly report; Broadcom reports after the bell",
+   "headline_en": "Nvidia faces deadline today to file its delayed quarterly report; Broadcom reports after the bell",
    "source": "Reuters"
   },
   {
-   "headline": "El banco central de Nueva Zelanda sube su tasa a 3% y anticipa más alzas",
-   "headline_en": "New Zealand's central bank raises its cash rate to 3% and signals more hikes likely",
-   "source": "Bloomberg"
+   "headline": "La Fed ve dos alzas más en 2027 y recortes recién en 2028, según sus nuevas proyecciones",
+   "headline_en": "Fed officials see two more hikes in 2027, with cuts not arriving until 2028",
+   "source": "TradingView"
   },
   {
-   "headline": "Bitcoin vuelve a superar los $50,000 con un salto de 5.7%",
-   "headline_en": "Bitcoin jumps 5.7% back above $50,000",
-   "source": "eRegal"
+   "headline": "Bitcoin y el oro caen tras la subida de tasas de la Fed",
+   "headline_en": "Bitcoin and gold fall after the Fed rate hike",
+   "source": "TradingView"
   }
  ],
  "ultima_hora": {
