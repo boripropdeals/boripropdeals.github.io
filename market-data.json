@@ -1,19 +1,19 @@
 {
- "updated_at": "2026-12-09T14:32:34.000182+00:00",
+ "updated_at": "2026-12-09T14:33:27.148014+00:00",
  "nq": {
-  "price": 26635.25,
-  "change_points": -77.75,
-  "percent_change": -0.29
+  "price": 26632.75,
+  "change_points": -80.25,
+  "percent_change": -0.3
  },
  "gold": {
-  "price": 3808.0,
-  "change_points": 10.9,
+  "price": 3808.3,
+  "change_points": 11.2,
   "percent_change": 0.29
  },
  "oil": {
-  "price": 82.88,
-  "change_points": 0.59,
-  "percent_change": 0.72
+  "price": 82.81,
+  "change_points": 0.52,
+  "percent_change": 0.63
  },
  "headlines": [
   {
@@ -22,24 +22,29 @@
    "source": "Reuters"
   },
   {
-   "headline": "Futuros del Nasdaq caen cerca de 1% antes de la Fed; Nvidia, en la mira por su reporte retrasado",
-   "headline_en": "Nasdaq futures fall about 1% ahead of the Fed; Nvidia in focus over its delayed filing",
+   "headline": "Futuros del Nasdaq caen cerca de 1% antes de la Fed; Nvidia, en la mira por su reporte 10-Q retrasado",
+   "headline_en": "Nasdaq futures fall about 1% ahead of the Fed; Nvidia in focus over its delayed 10-Q filing",
    "source": "Morningstar"
   },
   {
-   "headline": "Wall Street rebotó el martes: el Dow sumó 318 puntos y el Nasdaq 0.84%, rompiendo una racha de tres días",
-   "headline_en": "Wall Street rebounded Tuesday: the Dow added 318 points and the Nasdaq 0.84%, ending a three-day slide",
-   "source": "Reuters"
+   "headline": "Lululemon se desploma y anuncia su salida del calzado tras recortar su pronóstico por tercera vez",
+   "headline_en": "Lululemon slides and exits footwear after cutting its outlook for a third time",
+   "source": "Investopedia"
+  },
+  {
+   "headline": "Synopsys y AeroVironment se disparan tras resultados sólidos y buenos pronósticos",
+   "headline_en": "Synopsys and AeroVironment jump on strong results and forecasts",
+   "source": "Investopedia"
   },
   {
    "headline": "Broadcom y Adobe reportan hoy tras el cierre; mañana llega el IPC de noviembre",
    "headline_en": "Broadcom and Adobe report after the bell today; November CPI lands tomorrow",
-   "source": "The Wall Street Journal"
+   "source": "Investopedia"
   },
   {
-   "headline": "El dólar, cerca de máximos de 21 meses, y el bono a 10 años por encima del 5% antes de la Fed",
-   "headline_en": "Dollar near 21-month highs and the 10-year yield above 5% ahead of the Fed",
-   "source": "Reuters"
+   "headline": "El banco central de Nueva Zelanda sube su tasa a 3% y anticipa más alzas",
+   "headline_en": "New Zealand central bank raises its cash rate to 3% and signals more hikes likely",
+   "source": "Bloomberg"
   }
  ],
  "ultima_hora": {
