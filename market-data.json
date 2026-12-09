@@ -1,13 +1,13 @@
 {
- "updated_at": "2026-12-09T16:02:42.709223+00:00",
+ "updated_at": "2026-12-09T16:02:58.722913+00:00",
  "nq": {
-  "price": 26890.0,
-  "change_points": 177.0,
-  "percent_change": 0.66
+  "price": 26887.25,
+  "change_points": 174.25,
+  "percent_change": 0.65
  },
  "gold": {
-  "price": 3816.5,
-  "change_points": 19.4,
+  "price": 3816.3,
+  "change_points": 19.2,
   "percent_change": 0.51
  },
  "oil": {
@@ -17,34 +17,34 @@
  },
  "headlines": [
   {
-   "headline": "La Fed decide hoy: el mercado descuenta una subida de 25 pb a 4.00–4.25% con ~95% de probabilidad",
-   "headline_en": "The Fed decides today: markets price a 25bp hike to 4.00–4.25% at ~95% odds",
-   "source": "USA TODAY"
+   "headline": "La Fed decide hoy: se espera una subida de 25 puntos base, a 4.00%-4.25%",
+   "headline_en": "Fed decides today: a 25-basis-point hike to 4.00%-4.25% is expected",
+   "source": "Investopedia"
   },
   {
-   "headline": "Los futuros del Nasdaq caen por las dudas sobre la IA antes de la decisión de la Fed",
-   "headline_en": "Nasdaq futures fall on AI worries ahead of the Fed decision",
+   "headline": "Nvidia debe entregar hoy su informe trimestral retrasado ante la SEC",
+   "headline_en": "Nvidia must file its delayed quarterly report with the SEC today",
    "source": "Barchart"
   },
   {
-   "headline": "Nvidia: hoy vence el plazo para presentar su informe trimestral 10-Q retrasado",
-   "headline_en": "Nvidia faces today's deadline to file its delayed quarterly 10-Q report",
+   "headline": "Broadcom reporta resultados esta noche tras el cierre del mercado",
+   "headline_en": "Broadcom reports earnings tonight after the market close",
+   "source": "Investopedia"
+  },
+  {
+   "headline": "Lululemon cae ~5% tras resultados decepcionantes y guía débil",
+   "headline_en": "Lululemon sinks ~5% after disappointing results and weak outlook",
+   "source": "Investopedia"
+  },
+  {
+   "headline": "Bitcoin sube más de 6% tras el veto de Anthropic a romper criptografía con Claude",
+   "headline_en": "Bitcoin jumps over 6% after Anthropic bans using Claude to break cryptography",
    "source": "Barchart"
-  },
-  {
-   "headline": "Lululemon se desploma y abandona el calzado tras recortar su pronóstico por tercera vez",
-   "headline_en": "Lululemon slides and exits footwear after cutting its outlook for a third time",
-   "source": "StockInvest.us"
-  },
-  {
-   "headline": "Broadcom y Adobe reportan esta noche; el IPC de noviembre llega el jueves",
-   "headline_en": "Broadcom and Adobe report tonight; November CPI arrives Thursday",
-   "source": "StockInvest.us"
   },
   {
    "headline": "El banco central de Nueva Zelanda sube su tasa a 3% y anticipa más alzas",
-   "headline_en": "New Zealand's central bank raises its rate to 3% and signals more hikes ahead",
-   "source": "GGMA"
+   "headline_en": "New Zealand central bank raises its cash rate to 3% and signals more hikes ahead",
+   "source": "Bloomberg"
   }
  ],
  "ultima_hora": {
