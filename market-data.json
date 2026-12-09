@@ -1,13 +1,13 @@
 {
- "updated_at": "2026-12-09T12:02:50.138213+00:00",
+ "updated_at": "2026-12-09T12:04:16.336861+00:00",
  "nq": {
-  "price": 26462.0,
-  "change_points": -251.0,
-  "percent_change": -0.94
+  "price": 26453.25,
+  "change_points": -259.75,
+  "percent_change": -0.97
  },
  "gold": {
-  "price": 3801.3,
-  "change_points": 4.2,
+  "price": 3801.1,
+  "change_points": 4.0,
   "percent_change": 0.11
  },
  "oil": {
@@ -17,45 +17,45 @@
  },
  "headlines": [
   {
-   "headline": "La Fed inicia su reunión final del año; se espera una subida de 25 puntos básicos mañana miércoles",
-   "headline_en": "The Fed kicks off its final meeting of the year; a 25-basis-point hike is expected Wednesday",
-   "source": "FinanceFeeds"
+   "headline": "La Fed decide hoy: se espera una subida de 25 puntos básicos, a 4.00–4.25%",
+   "headline_en": "Fed decides today: a 25-basis-point hike to 4.00–4.25% is widely expected",
+   "source": "Reuters"
   },
   {
-   "headline": "El Nasdaq rebota y Nvidia se recupera tras dos sesiones de ventas",
-   "headline_en": "Nasdaq rebounds as Nvidia recovers after two sessions of selling",
-   "source": "FinanceFeeds"
+   "headline": "Los futuros del Nasdaq caen ~1% por la incertidumbre sobre la IA antes del reporte de Nvidia",
+   "headline_en": "Nasdaq futures fall ~1% on AI worries ahead of Nvidia's filing deadline",
+   "source": "Reuters"
   },
   {
-   "headline": "Tesla extiende su caída tras el colapso de la fusión con SpaceX",
-   "headline_en": "Tesla extends its slide after the SpaceX merger collapse",
-   "source": "The Motley Fool"
+   "headline": "Nvidia enfrenta hoy la fecha límite para presentar su reporte trimestral retrasado",
+   "headline_en": "Nvidia faces today's deadline to file its delayed quarterly report",
+   "source": "Morningstar"
   },
   {
-   "headline": "Nvidia retrasa su informe trimestral 10-Q; el plazo vence el 9 de diciembre",
-   "headline_en": "Nvidia delays its quarterly 10-Q filing; the deadline expires December 9",
-   "source": "FinanceFeeds"
+   "headline": "Lululemon se desploma en preapertura tras recortar su pronóstico y anunciar su salida del calzado",
+   "headline_en": "Lululemon slides premarket after cutting its outlook and exiting footwear",
+   "source": "StockInvest.us"
   },
   {
-   "headline": "Broadcom reporta resultados mañana, el mismo día de la decisión de la Fed",
-   "headline_en": "Broadcom reports earnings tomorrow, the same day as the Fed decision",
-   "source": "CEO Frontier"
+   "headline": "Synopsys y AeroVironment se disparan en preapertura tras buenos resultados",
+   "headline_en": "Synopsys and AeroVironment jump premarket on strong results",
+   "source": "Benzinga"
   },
   {
-   "headline": "Suben las probabilidades de un cierre del gobierno; el financiamiento vence el 11 de diciembre",
-   "headline_en": "Government shutdown odds rise as funding expires December 11",
-   "source": "USA Today"
+   "headline": "Broadcom y Adobe reportan esta noche tras el cierre; el IPC de noviembre llega mañana",
+   "headline_en": "Broadcom and Adobe report tonight after the bell; November CPI arrives Thursday",
+   "source": "TipRanks"
   }
  ],
  "ultima_hora": {
-  "headline": "Hegseth prepara orden para cortar toda la ayuda a Ucrania y retirar tropas de Europa si hay cierre de gobierno",
-  "headline_en": "Hegseth drafts order to halt all Ukraine aid and pull troops from Europe if government shuts down",
-  "source": "The Wall Street Journal",
+  "headline": "Trump presiona directo a la Fed: exige por email bajar las tasas el día de la decisión",
+  "headline_en": "Trump pressures the Fed directly: emails governors demanding lower rates on decision day",
+  "source": "Associated Press",
   "image": "",
   "images": [
-   "https://boripropdeals.github.io/breaking-visuals/trump-capitol-shutdown-2026-12-08.webp",
-   "https://boripropdeals.github.io/breaking-visuals/trump-white-house-2026-12-08.webp",
-   "https://boripropdeals.github.io/breaking-visuals/trump-ukraine-aid-cargo-2026-12-08.webp"
+   "https://boripropdeals.github.io/breaking-visuals/trump-fed-building-2026-12-09.webp",
+   "https://boripropdeals.github.io/breaking-visuals/trump-fed-trading-floor-2026-12-09.webp",
+   "https://boripropdeals.github.io/breaking-visuals/trump-fed-white-house-2026-12-09.webp"
   ]
  }
 }
