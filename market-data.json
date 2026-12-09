@@ -1,61 +1,61 @@
 {
- "updated_at": "2026-12-09T15:04:34.528898+00:00",
+ "updated_at": "2026-12-09T15:05:59.452059+00:00",
  "nq": {
-  "price": 26876.0,
-  "change_points": 163.0,
-  "percent_change": 0.61
+  "price": 26872.5,
+  "change_points": 159.5,
+  "percent_change": 0.6
  },
  "gold": {
-  "price": 3815.7,
-  "change_points": 18.6,
-  "percent_change": 0.49
+  "price": 3818.3,
+  "change_points": 21.2,
+  "percent_change": 0.56
  },
  "oil": {
-  "price": 83.19,
-  "change_points": 0.9,
-  "percent_change": 1.09
+  "price": 83.14,
+  "change_points": 0.85,
+  "percent_change": 1.03
  },
  "headlines": [
   {
-   "headline": "La Fed decide hoy: el mercado da por casi segura una subida de 25 puntos base, a 4.00%-4.25%",
-   "headline_en": "Fed decides today: markets price a near-certain 25-basis-point hike, to 4.00%-4.25%",
+   "headline": "La Fed decide hoy: el mercado da por segura una subida de 25 puntos básicos",
+   "headline_en": "The Fed decides today: markets price a near-certain 25-basis-point hike",
    "source": "Reuters"
   },
   {
-   "headline": "Futuros del Nasdaq caen cerca de 1% antes de la Fed; Nvidia, en la mira por su reporte 10-Q retrasado",
-   "headline_en": "Nasdaq futures fall about 1% ahead of the Fed; Nvidia in focus over its delayed 10-Q filing",
-   "source": "Morningstar"
+   "headline": "Los futuros del NQ caen más de 1% antes de la Fed por la venta en chips e IA",
+   "headline_en": "NQ futures fall over 1% ahead of the Fed as chip and AI stocks sell off",
+   "source": "Reuters"
   },
   {
-   "headline": "Lululemon se desploma y anuncia su salida del calzado tras recortar su pronóstico por tercera vez",
-   "headline_en": "Lululemon slides and exits footwear after cutting its outlook for a third time",
-   "source": "Investopedia"
+   "headline": "Nvidia vence hoy el plazo para entregar su informe 10-Q retrasado",
+   "headline_en": "Nvidia faces today's deadline to file its delayed 10-Q report",
+   "source": "Reuters"
   },
   {
-   "headline": "Synopsys y AeroVironment se disparan tras resultados sólidos y buenos pronósticos",
-   "headline_en": "Synopsys and AeroVironment jump on strong results and forecasts",
-   "source": "Investopedia"
+   "headline": "Broadcom y Adobe presentan resultados hoy tras el cierre",
+   "headline_en": "Broadcom and Adobe report earnings today after the close",
+   "source": "Reuters"
   },
   {
-   "headline": "Broadcom y Adobe reportan hoy tras el cierre; mañana llega el IPC de noviembre",
-   "headline_en": "Broadcom and Adobe report after the bell today; November CPI lands tomorrow",
-   "source": "Investopedia"
+   "headline": "Lululemon se desploma en premercado tras recortar su guía y anuncia que abandona el calzado",
+   "headline_en": "Lululemon plunges premarket after cutting guidance and saying it will exit footwear",
+   "source": "CNBC"
   },
   {
-   "headline": "El banco central de Nueva Zelanda sube su tasa a 3% y anticipa más alzas",
-   "headline_en": "New Zealand central bank raises its cash rate to 3% and signals more hikes likely",
-   "source": "Bloomberg"
+   "headline": "El Banco de Canadá también subiría hoy sus tasas, hasta el 2.75%",
+   "headline_en": "The Bank of Canada is also expected to hike rates today, to 2.75%",
+   "source": "Reuters"
   }
  ],
  "ultima_hora": {
-  "headline": "Trump presiona directo a la Fed: exige recortes de tasas horas antes de la decisión",
-  "headline_en": "Trump pressures the Fed directly: demands rate cuts hours before the decision",
+  "headline": "Trump presiona directo a la Fed: exige bajar las tasas horas antes de la decisión",
+  "headline_en": "Trump pressures the Fed directly, demanding rate cuts hours before the decision",
   "source": "CNBC",
   "image": "",
   "images": [
-   "https://boripropdeals.github.io/breaking-visuals/2026-12-09-trump-fed-edificio-reserva-federal.webp",
-   "https://boripropdeals.github.io/breaking-visuals/2026-12-09-trump-fed-dolar-tasas.webp",
-   "https://boripropdeals.github.io/breaking-visuals/2026-12-09-trump-fed-casa-blanca.webp"
+   "https://boripropdeals.github.io/breaking-visuals/trump-fed-white-house-2026-12-09-0905.webp",
+   "https://boripropdeals.github.io/breaking-visuals/trump-fed-building-2026-12-09-0905.webp",
+   "https://boripropdeals.github.io/breaking-visuals/trump-fed-trading-floor-2026-12-09-0905.webp"
   ]
  }
 }
