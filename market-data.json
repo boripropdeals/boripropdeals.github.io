@@ -1,19 +1,19 @@
 {
- "updated_at": "2026-12-09T19:00:39.239297+00:00",
+ "updated_at": "2026-12-09T19:02:51.692539+00:00",
  "nq": {
-  "price": 26781.25,
-  "change_points": 68.25,
+  "price": 26782.25,
+  "change_points": 69.25,
   "percent_change": 0.26
  },
  "gold": {
-  "price": 3805.3,
-  "change_points": 8.2,
+  "price": 3805.6,
+  "change_points": 8.5,
   "percent_change": 0.22
  },
  "oil": {
-  "price": 82.19,
-  "change_points": -0.1,
-  "percent_change": -0.12
+  "price": 82.3,
+  "change_points": 0.01,
+  "percent_change": 0.01
  },
  "headlines": [
   {
@@ -23,7 +23,7 @@
   },
   {
    "headline": "Nvidia vence hoy el plazo para presentar su reporte trimestral retrasado",
-   "headline_en": "Nvidia faces todays deadline to file its delayed quarterly report",
+   "headline_en": "Nvidia faces its deadline today to file its delayed quarterly report",
    "source": "Reuters"
   },
   {
