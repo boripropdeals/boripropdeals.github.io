@@ -1,50 +1,50 @@
 {
- "updated_at": "2026-12-09T15:32:37.947362+00:00",
+ "updated_at": "2026-12-09T15:33:16.048997+00:00",
  "nq": {
-  "price": 26866.0,
-  "change_points": 153.0,
-  "percent_change": 0.57
+  "price": 26873.75,
+  "change_points": 160.75,
+  "percent_change": 0.6
  },
  "gold": {
-  "price": 3831.6,
-  "change_points": 34.5,
-  "percent_change": 0.91
+  "price": 3830.3,
+  "change_points": 33.2,
+  "percent_change": 0.87
  },
  "oil": {
-  "price": 82.97,
-  "change_points": 0.68,
-  "percent_change": 0.83
+  "price": 83.02,
+  "change_points": 0.73,
+  "percent_change": 0.89
  },
  "headlines": [
   {
-   "headline": "La Fed decide hoy: el mercado da por segura una subida de 25 puntos básicos",
-   "headline_en": "The Fed decides today: markets price a near-certain 25-basis-point hike",
-   "source": "Reuters"
+   "headline": "La Fed decide hoy: el mercado descuenta una subida de 25 pb a 4.00–4.25% con ~95% de probabilidad",
+   "headline_en": "The Fed decides today: markets price a 25bp hike to 4.00–4.25% at ~95% odds",
+   "source": "USA TODAY"
   },
   {
-   "headline": "Los futuros del NQ caen más de 1% antes de la Fed por la venta en chips e IA",
-   "headline_en": "NQ futures fall over 1% ahead of the Fed as chip and AI stocks sell off",
-   "source": "Reuters"
+   "headline": "Los futuros del Nasdaq caen por las dudas sobre la IA antes de la decisión de la Fed",
+   "headline_en": "Nasdaq futures fall on AI worries ahead of the Fed decision",
+   "source": "Barchart"
   },
   {
-   "headline": "Nvidia vence hoy el plazo para entregar su informe 10-Q retrasado",
-   "headline_en": "Nvidia faces today's deadline to file its delayed 10-Q report",
-   "source": "Reuters"
+   "headline": "Nvidia: hoy vence el plazo para presentar su informe trimestral 10-Q retrasado",
+   "headline_en": "Nvidia faces today's deadline to file its delayed quarterly 10-Q report",
+   "source": "Barchart"
   },
   {
-   "headline": "Broadcom y Adobe presentan resultados hoy tras el cierre",
-   "headline_en": "Broadcom and Adobe report earnings today after the close",
-   "source": "Reuters"
+   "headline": "Lululemon se desploma y abandona el calzado tras recortar su pronóstico por tercera vez",
+   "headline_en": "Lululemon slides and exits footwear after cutting its outlook for a third time",
+   "source": "StockInvest.us"
   },
   {
-   "headline": "Lululemon se desploma en premercado tras recortar su guía y anuncia que abandona el calzado",
-   "headline_en": "Lululemon plunges premarket after cutting guidance and saying it will exit footwear",
-   "source": "CNBC"
+   "headline": "Broadcom y Adobe reportan esta noche; el IPC de noviembre llega el jueves",
+   "headline_en": "Broadcom and Adobe report tonight; November CPI arrives Thursday",
+   "source": "StockInvest.us"
   },
   {
-   "headline": "El Banco de Canadá también subiría hoy sus tasas, hasta el 2.75%",
-   "headline_en": "The Bank of Canada is also expected to hike rates today, to 2.75%",
-   "source": "Reuters"
+   "headline": "El banco central de Nueva Zelanda sube su tasa a 3% y anticipa más alzas",
+   "headline_en": "New Zealand's central bank raises its rate to 3% and signals more hikes ahead",
+   "source": "GGMA"
   }
  ],
  "ultima_hora": {
