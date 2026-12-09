@@ -1,24 +1,24 @@
 {
- "updated_at": "2026-12-09T19:32:35.257438+00:00",
+ "updated_at": "2026-12-09T19:33:13.619432+00:00",
  "nq": {
-  "price": 26612.5,
-  "change_points": -100.5,
+  "price": 26612.25,
+  "change_points": -100.75,
   "percent_change": -0.38
  },
  "gold": {
-  "price": 3760.3,
-  "change_points": -36.8,
+  "price": 3760.1,
+  "change_points": -37.0,
   "percent_change": -0.97
  },
  "oil": {
-  "price": 82.15,
-  "change_points": -0.14,
-  "percent_change": -0.17
+  "price": 82.07,
+  "change_points": -0.22,
+  "percent_change": -0.27
  },
  "headlines": [
   {
-   "headline": "La Fed decide hoy a la 1:00pm CT: se espera un alza de 25 puntos base a 4.00%-4.25%",
-   "headline_en": "The Fed decides today at 1:00pm CT: a 25-basis-point hike to 4.00%-4.25% is expected",
+   "headline": "La Fed sube las tasas 25 puntos base a 4.00%-4.25% por unanimidad; las proyecciones y la conferencia de Warsh centran la atención",
+   "headline_en": "The Fed raises rates 25 basis points to 4.00%-4.25% unanimously; the projections and Warsh press conference take center stage",
    "source": "USA Today"
   },
   {
@@ -27,35 +27,35 @@
    "source": "Reuters"
   },
   {
-   "headline": "Lululemon cae casi 9% tras recortar su pronóstico y anunciar que abandona el calzado",
-   "headline_en": "Lululemon slides almost 9% after cutting its outlook and saying it will exit footwear",
-   "source": "The Motley Fool"
+   "headline": "Synopsys sube más de 8% tras superar expectativas; Modexus se dispara 24% por la compra de Samsung",
+   "headline_en": "Synopsys jumps over 8% after beating expectations; Modexus surges 24% on the Samsung deal",
+   "source": "HDFC Sky"
   },
   {
-   "headline": "Chewy se dispara casi 30% tras elevar su pronóstico de ventas",
-   "headline_en": "Chewy soars almost 30% after raising its sales outlook",
-   "source": "The Motley Fool"
-  },
-  {
-   "headline": "Micron sube 10% al expirar una restricción de recompra; Microsoft cae por escrutinio regulatorio en Europa",
-   "headline_en": "Micron jumps 10% as a buyback restriction expires; Microsoft falls on regulatory scrutiny in Europe",
-   "source": "The Motley Fool"
+   "headline": "Las ventas de viviendas existentes en noviembre caen a su nivel más bajo desde 2010",
+   "headline_en": "Existing home sales in November fall to their lowest level since 2010",
+   "source": "USA Today"
   },
   {
    "headline": "Broadcom y Adobe reportan esta noche; el IPC de noviembre llega el jueves",
    "headline_en": "Broadcom and Adobe report tonight; November CPI arrives Thursday",
    "source": "Reuters"
+  },
+  {
+   "headline": "El rendimiento del bono a 10 años baja de 5% antes de la decisión de la Fed",
+   "headline_en": "The 10-year Treasury yield slips below 5% ahead of the Fed decision",
+   "source": "Bloomberg"
   }
  ],
  "ultima_hora": {
-  "headline": "Trump presiona directo a la Fed: exige bajar las tasas horas antes de la decisión",
-  "headline_en": "Trump pressures the Fed directly, demanding rate cuts hours before the decision",
-  "source": "CNBC",
+  "headline": "La Fed sube las tasas 25 puntos base a 4.00%-4.25% y desafía el pedido de recorte de Trump",
+  "headline_en": "The Fed raises rates 25 basis points to 4.00%-4.25%, defying Trump’s call for a cut",
+  "source": "USA Today",
   "image": "",
   "images": [
-   "https://boripropdeals.github.io/breaking-visuals/trump-fed-white-house-2026-12-09-0905.webp",
-   "https://boripropdeals.github.io/breaking-visuals/trump-fed-building-2026-12-09-0905.webp",
-   "https://boripropdeals.github.io/breaking-visuals/trump-fed-trading-floor-2026-12-09-0905.webp"
+   "https://boripropdeals.github.io/breaking-visuals/trump-fed-hike-eccles-2026-12-09-1331.webp",
+   "https://boripropdeals.github.io/breaking-visuals/trump-fed-hike-trading-floor-2026-12-09-1331.webp",
+   "https://boripropdeals.github.io/breaking-visuals/trump-fed-hike-white-house-2026-12-09-1331.webp"
   ]
  }
 }
