@@ -1,50 +1,50 @@
 {
- "updated_at": "2026-12-09T17:32:36.099737+00:00",
+ "updated_at": "2026-12-09T17:32:51.313240+00:00",
  "nq": {
-  "price": 26775.0,
-  "change_points": 62.0,
-  "percent_change": 0.23
+  "price": 26780.25,
+  "change_points": 67.25,
+  "percent_change": 0.25
  },
  "gold": {
-  "price": 3809.5,
-  "change_points": 12.4,
-  "percent_change": 0.33
+  "price": 3809.0,
+  "change_points": 11.9,
+  "percent_change": 0.31
  },
  "oil": {
-  "price": 82.35,
-  "change_points": 0.06,
-  "percent_change": 0.07
+  "price": 82.34,
+  "change_points": 0.05,
+  "percent_change": 0.06
  },
  "headlines": [
   {
-   "headline": "La Fed decide hoy a la 1:00pm CT: se espera una subida de 25 puntos base, a 4.00–4.25%",
-   "headline_en": "Fed decides today at 1:00pm CT: a 25bp hike to 4.00–4.25% is expected",
-   "source": "Reuters"
+   "headline": "La Fed decide hoy: se espera una subida de 25 puntos básicos, a 4.00%-4.25%",
+   "headline_en": "Fed decides today: a 25-basis-point hike to 4.00%-4.25% is widely expected",
+   "source": "USA TODAY"
   },
   {
-   "headline": "Ventas de casas en EE. UU. caen en noviembre a su nivel más bajo desde 2010",
-   "headline_en": "U.S. home sales fall in November to lowest level since 2010",
-   "source": "USA Today"
-  },
-  {
-   "headline": "Nvidia repunta y el Nasdaq recupera terreno; hoy vence el plazo para entregar su informe 10-Q retrasado",
-   "headline_en": "Nvidia rebounds and Nasdaq recovers ground; deadline to file delayed 10-Q is today",
+   "headline": "Nvidia enfrenta hoy el plazo límite para presentar su reporte trimestral retrasado",
+   "headline_en": "Nvidia faces today’s deadline to file its delayed quarterly report",
    "source": "Barchart"
   },
   {
-   "headline": "Lululemon cae tras recortar su pronóstico y anunciar que abandona el calzado",
-   "headline_en": "Lululemon slides after cutting outlook and announcing footwear exit",
-   "source": "Investopedia"
+   "headline": "Lululemon recorta su previsión y abandona el calzado; la acción cae más de 8%",
+   "headline_en": "Lululemon cuts its outlook and exits footwear; shares slide over 8%",
+   "source": "Barchart"
   },
   {
-   "headline": "Broadcom y Adobe reportan esta noche tras el cierre; el IPC de noviembre llega el jueves",
-   "headline_en": "Broadcom and Adobe report tonight after the bell; November CPI arrives Thursday",
-   "source": "Investopedia"
+   "headline": "Los futuros del Nasdaq caen por las dudas sobre la IA antes de la decisión de la Fed",
+   "headline_en": "Nasdaq futures fall on AI worries ahead of the Fed decision",
+   "source": "Barchart"
   },
   {
-   "headline": "El banco central de Nueva Zelanda sube su tasa a 3% y anticipa más alzas",
-   "headline_en": "New Zealand central bank raises rate to 3% and signals more hikes ahead",
-   "source": "RBNZ"
+   "headline": "Broadcom y Adobe reportan esta noche tras el cierre; el IPC de noviembre sale mañana",
+   "headline_en": "Broadcom and Adobe report tonight after the close; November CPI lands tomorrow",
+   "source": "StockInvest.us"
+  },
+  {
+   "headline": "Las ventas de casas en noviembre caen a su nivel más bajo desde 2010 por las tasas altas",
+   "headline_en": "November home sales plunge to their lowest since 2010 as high mortgage rates bite",
+   "source": "USA TODAY"
   }
  ],
  "ultima_hora": {
