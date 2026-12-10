@@ -1,19 +1,19 @@
 {
- "updated_at": "2026-12-10T13:38:33.283646+00:00",
+ "updated_at": "2026-12-10T13:39:07.539832+00:00",
  "nq": {
-  "price": 26728.0,
-  "change_points": -156.25,
-  "percent_change": -0.58
+  "price": 26731.25,
+  "change_points": -153.0,
+  "percent_change": -0.57
  },
  "gold": {
-  "price": 3827.2,
-  "change_points": 25.4,
-  "percent_change": 0.67
+  "price": 3828.6,
+  "change_points": 26.8,
+  "percent_change": 0.7
  },
  "oil": {
-  "price": 82.88,
-  "change_points": 0.87,
-  "percent_change": 1.06
+  "price": 82.9,
+  "change_points": 0.89,
+  "percent_change": 1.09
  },
  "headlines": [
   {
@@ -48,14 +48,14 @@
   }
  ],
  "ultima_hora": {
-  "headline": "Trump acusa a la Fed de intentar 'matar' la economía tras la subida de tasas",
-  "headline_en": "Trump accuses the Fed of trying to 'kill' the economy after the rate hike",
+  "headline": "Trump acusa a la Fed de 'hacer todo lo posible para matar' la economía tras la subida de tasas",
+  "headline_en": "Trump accuses the Fed of 'doing everything possible to kill' the economy after the rate hike",
   "source": "USA Today",
   "image": "",
   "images": [
-   "https://boripropdeals.github.io/breaking-visuals/trump-fed-kill-economy-capitol-2026-12-10-0731.webp",
-   "https://boripropdeals.github.io/breaking-visuals/trump-fed-kill-economy-charts-2026-12-10-0731.webp",
-   "https://boripropdeals.github.io/breaking-visuals/trump-fed-kill-economy-podium-2026-12-10-0731.webp"
+   "https://boripropdeals.github.io/breaking-visuals/trump-fed-lashout-white-house-2026-12-09-1601.webp",
+   "https://boripropdeals.github.io/breaking-visuals/trump-fed-lashout-eccles-2026-12-09-1601.webp",
+   "https://boripropdeals.github.io/breaking-visuals/trump-fed-lashout-trading-floor-2026-12-09-1601.webp"
   ]
  }
 }
