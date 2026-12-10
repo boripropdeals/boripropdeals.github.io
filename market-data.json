@@ -1,19 +1,19 @@
 {
- "updated_at": "2026-12-10T16:40:35.992647+00:00",
+ "updated_at": "2026-12-10T16:40:56.893822+00:00",
  "nq": {
-  "price": 26409.0,
-  "change_points": -475.25,
-  "percent_change": -1.77
+  "price": 26398.0,
+  "change_points": -486.25,
+  "percent_change": -1.81
  },
  "gold": {
-  "price": 3762.7,
-  "change_points": -39.1,
-  "percent_change": -1.03
+  "price": 3761.7,
+  "change_points": -40.1,
+  "percent_change": -1.05
  },
  "oil": {
-  "price": 81.59,
-  "change_points": -0.42,
-  "percent_change": -0.51
+  "price": 81.58,
+  "change_points": -0.43,
+  "percent_change": -0.52
  },
  "headlines": [
   {
@@ -48,14 +48,14 @@
   }
  ],
  "ultima_hora": {
-  "headline": "Trump ataca a la Fed tras la subida de tasas: 'Estoy decepcionado' con Warsh",
-  "headline_en": "Trump slams Fed after rate hike: 'I'm disappointed' in Warsh",
-  "source": "Reuters",
+  "headline": "Trump acusa a la Fed de 'hacer todo lo posible para matar' la economía tras la subida de tasas",
+  "headline_en": "Trump accuses the Fed of 'doing everything possible to kill' the economy after the rate hike",
+  "source": "USA Today",
   "image": "",
   "images": [
-   "https://boripropdeals.github.io/breaking-visuals/2026-12-10-trump-fed-casa-blanca.webp",
-   "https://boripropdeals.github.io/breaking-visuals/2026-12-10-trump-fed-reserva-federal.webp",
-   "https://boripropdeals.github.io/breaking-visuals/2026-12-10-trump-fed-mercados-caen.webp"
+   "https://boripropdeals.github.io/breaking-visuals/trump-fed-lashout-white-house-2026-12-09-1601.webp",
+   "https://boripropdeals.github.io/breaking-visuals/trump-fed-lashout-eccles-2026-12-09-1601.webp",
+   "https://boripropdeals.github.io/breaking-visuals/trump-fed-lashout-trading-floor-2026-12-09-1601.webp"
   ]
  }
 }
