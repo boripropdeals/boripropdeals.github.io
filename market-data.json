@@ -1,50 +1,50 @@
 {
- "updated_at": "2026-12-10T14:02:33.782684+00:00",
+ "updated_at": "2026-12-10T14:02:48.130373+00:00",
  "nq": {
-  "price": 26526.5,
-  "change_points": -357.75,
-  "percent_change": -1.33
+  "price": 26522.75,
+  "change_points": -361.5,
+  "percent_change": -1.34
  },
  "gold": {
-  "price": 3800.9,
-  "change_points": -0.9,
-  "percent_change": -0.02
+  "price": 3799.6,
+  "change_points": -2.2,
+  "percent_change": -0.06
  },
  "oil": {
-  "price": 82.52,
-  "change_points": 0.51,
-  "percent_change": 0.62
+  "price": 82.48,
+  "change_points": 0.47,
+  "percent_change": 0.57
  },
  "headlines": [
   {
-   "headline": "Nscale pausa la construcción de su centro de datos de IA; los futuros del Nasdaq caen cerca de 1%",
-   "headline_en": "Nscale pauses construction of its AI data center; Nasdaq futures fall nearly 1%",
-   "source": "Barchart"
+   "headline": "La inflación de noviembre se enfría: el IPC sube 3.7% interanual, en línea con lo esperado",
+   "headline_en": "November inflation cools: CPI rises 3.7% year over year, in line with expectations",
+   "source": "Investopedia"
   },
   {
-   "headline": "El IPC de noviembre sale hoy a las 8:30am ET; el consenso apunta a una lectura plana",
-   "headline_en": "November CPI is released today at 8:30am ET; consensus points to a flat reading",
-   "source": "Barchart"
+   "headline": "Los futuros caen tras la subida de tasas de la Fed; el Nasdaq pierde 0.8% antes de la apertura",
+   "headline_en": "Stock futures fall after the Fed rate hike; Nasdaq down 0.8% premarket",
+   "source": "Investopedia"
   },
   {
-   "headline": "Broadcom sube tras superar estimaciones; sus ventas de chips de IA se disparan 245%",
-   "headline_en": "Broadcom jumps after beating estimates; its AI chip sales soar 245%",
-   "source": "CNBC"
+   "headline": "Broadcom sube tras resultados: sus ventas de chips de IA se disparan 245%",
+   "headline_en": "Broadcom rises on earnings as AI chip sales soar 245%",
+   "source": "Investopedia"
   },
   {
-   "headline": "Nvidia presenta su 10-Q retrasado y revela investigaciones de la SEC, el DOJ y Comercio",
-   "headline_en": "Nvidia files its delayed 10-Q and discloses SEC, DOJ and Commerce investigations",
-   "source": "CNBC"
+   "headline": "Nvidia presenta su 10-Q retrasado y Huang comparece hoy ante el Comité de Inteligencia de la Cámara",
+   "headline_en": "Nvidia files delayed 10-Q as Huang appears before House Intelligence Committee today",
+   "source": "Investopedia"
   },
   {
-   "headline": "Adobe cae cerca de 5% en premarket tras guiar ingresos de FY2027 por debajo de lo esperado",
-   "headline_en": "Adobe falls nearly 5% premarket after guiding FY2027 revenue below expectations",
-   "source": "AskMelon"
+   "headline": "Adobe cae 5% por una guía débil para 2027; Costco reporta resultados tras el cierre",
+   "headline_en": "Adobe drops 5% on weak 2027 guidance; Costco reports earnings after the close",
+   "source": "Morningstar"
   },
   {
-   "headline": "Bitcoin ronda los $48,800 tras la subida de tasas de la Fed",
-   "headline_en": "Bitcoin hovers near $48,800 after the Fed's rate hike",
-   "source": "Eurasia Business News"
+   "headline": "El gobierno de EE. UU. se acerca a un cierre tras fracasar una votación en el Senado",
+   "headline_en": "U.S. government edges toward shutdown after Senate vote fails",
+   "source": "Morningstar"
   }
  ],
  "ultima_hora": {
