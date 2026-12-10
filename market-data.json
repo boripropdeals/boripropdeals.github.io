@@ -1,50 +1,50 @@
 {
- "updated_at": "2026-12-10T16:04:34.437373+00:00",
+ "updated_at": "2026-12-10T16:05:15.319228+00:00",
  "nq": {
-  "price": 26532.75,
-  "change_points": -351.5,
-  "percent_change": -1.31
+  "price": 26485.75,
+  "change_points": -398.5,
+  "percent_change": -1.48
  },
  "gold": {
-  "price": 3764.3,
-  "change_points": -37.5,
-  "percent_change": -0.99
+  "price": 3762.2,
+  "change_points": -39.6,
+  "percent_change": -1.04
  },
  "oil": {
-  "price": 81.5,
-  "change_points": -0.51,
-  "percent_change": -0.62
+  "price": 81.51,
+  "change_points": -0.5,
+  "percent_change": -0.61
  },
  "headlines": [
   {
-   "headline": "IPC de noviembre: 3.7% interanual, en línea con lo esperado; la inflación subyacente sube a 2.9%",
-   "headline_en": "November CPI: 3.7% year over year, in line with expectations; core inflation rises to 2.9%",
-   "source": "WSJ"
+   "headline": "IPC de noviembre sale en línea con lo esperado: 3.7% interanual",
+   "headline_en": "November CPI comes in as expected at 3.7% year over year",
+   "source": "Investopedia"
   },
   {
-   "headline": "Los futuros del Nasdaq caen: Nscale pausa su centro de datos y sacude el optimismo por la IA",
-   "headline_en": "Nasdaq futures slip as Nscale pauses data center project, rattling AI trade",
+   "headline": "Los futuros del Nasdaq caen: Nscale pausa su centro de datos de IA y sacude el optimismo por la IA",
+   "headline_en": "Nasdaq futures slip as Nscale pauses AI data center, rattling the AI trade",
    "source": "Barchart"
-  },
-  {
-   "headline": "Nvidia revela en su 10-Q retrasado investigaciones de la SEC, el DOJ y Comercio por Megaspeed",
-   "headline_en": "Nvidia discloses SEC, DOJ and Commerce probes over Megaspeed in delayed 10-Q",
-   "source": "CNBC"
-  },
-  {
-   "headline": "Broadcom supera previsiones: sus ventas de chips de IA se disparan 245%",
-   "headline_en": "Broadcom beats estimates as AI chip sales surge 245%",
-   "source": "CNBC"
-  },
-  {
-   "headline": "Adobe cae más de 5% tras dar una guía débil para el año fiscal 2027",
-   "headline_en": "Adobe slides over 5% after weak fiscal 2027 guidance",
-   "source": "Morningstar"
   },
   {
    "headline": "La Fed subió las tasas a 4.00%-4.25% y proyecta dos alzas más en 2027",
    "headline_en": "Fed raised rates to 4.00%-4.25% and projects two more hikes in 2027",
-   "source": "Reuters"
+   "source": "Morningstar"
+  },
+  {
+   "headline": "Broadcom se dispara tras superar estimaciones: sus ventas de chips de IA suben 245%",
+   "headline_en": "Broadcom surges after earnings beat as AI chip sales jump 245%",
+   "source": "CNBC"
+  },
+  {
+   "headline": "Nvidia cae tras revelar en su 10-Q tardío investigaciones de la SEC, el DOJ y Comercio",
+   "headline_en": "Nvidia falls after delayed 10-Q discloses SEC, DOJ and Commerce probes",
+   "source": "CNBC"
+  },
+  {
+   "headline": "Adobe cae más de 5% tras recortar su guía para el año fiscal 2027",
+   "headline_en": "Adobe slides over 5% after cutting fiscal 2027 guidance",
+   "source": "MetaTradingClub"
   }
  ],
  "ultima_hora": {
