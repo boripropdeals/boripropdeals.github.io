@@ -1,61 +1,61 @@
 {
- "updated_at": "2026-12-10T18:32:37.027198+00:00",
+ "updated_at": "2026-12-10T18:34:07.703631+00:00",
  "nq": {
-  "price": 26183.25,
-  "change_points": -701.0,
-  "percent_change": -2.61
+  "price": 26150.25,
+  "change_points": -734.0,
+  "percent_change": -2.73
  },
  "gold": {
-  "price": 3747.4,
-  "change_points": -54.4,
-  "percent_change": -1.43
+  "price": 3746.5,
+  "change_points": -55.3,
+  "percent_change": -1.45
  },
  "oil": {
-  "price": 81.73,
-  "change_points": -0.28,
-  "percent_change": -0.34
+  "price": 81.77,
+  "change_points": -0.24,
+  "percent_change": -0.29
  },
  "headlines": [
   {
-   "headline": "El IPC de noviembre sale como se esperaba: 3.7% general y 2.9% subyacente",
-   "headline_en": "November CPI comes in as expected: headline 3.7%, core 2.9%",
-   "source": "Investopedia"
+   "headline": "La inflación se mantiene en 3.7% y la Fed sube tasas: Wall Street cae con fuerza",
+   "headline_en": "Sticky inflation at 3.7% as Fed hikes rates: Wall Street slides sharply",
+   "source": "FXStreet"
   },
   {
-   "headline": "Nscale pausa un megaproyecto de centro de datos y sacude el comercio de IA",
-   "headline_en": "Nscale pauses data-center construction, rattling the AI trade",
+   "headline": "La Fed sube tasas 25 puntos a 4.00–4.25% y señala más alzas en 2027",
+   "headline_en": "Fed raises rates 25 bps to 4.00–4.25% and signals more hikes in 2027",
+   "source": "USA Today"
+  },
+  {
+   "headline": "Nscale pausa un centro de datos de $45,000 millones y sacude el comercio de IA; Caterpillar cae 6%",
+   "headline_en": "Nscale halts a $45B data center, rattling the AI trade; Caterpillar falls 6%",
    "source": "Barchart"
   },
   {
-   "headline": "Los futuros caen mientras la Fed restrictiva y las dudas sobre la IA pesan en el ánimo",
-   "headline_en": "Stock futures slide as AI worries, hawkish Fed drag on sentiment",
-   "source": "Morningstar"
+   "headline": "Solicitudes de desempleo cerca de mínimos de 4 años; el mercado laboral se mantiene fuerte",
+   "headline_en": "Jobless claims near 4-year lows as the labor market stays strong",
+   "source": "Zacks"
   },
   {
-   "headline": "Broadcom supera previsiones y sus ventas de chips de IA se disparan 245%",
-   "headline_en": "Broadcom beats estimates as AI chip sales surge 245%",
-   "source": "CNBC"
+   "headline": "Riesgo de cierre del gobierno este viernes si el Congreso no acuerda el presupuesto",
+   "headline_en": "Government shutdown looms Friday if Congress fails to agree on spending",
+   "source": "Barchart"
   },
   {
-   "headline": "Nvidia revela investigaciones de la SEC, el DOJ y Comercio en su 10-Q retrasado",
-   "headline_en": "Nvidia discloses SEC, DOJ and Commerce probes in delayed 10-Q",
-   "source": "CNBC"
-  },
-  {
-   "headline": "Adobe cae más de 5% tras decepcionar con su guía para 2027",
-   "headline_en": "Adobe slides over 5% after weak fiscal 2027 guidance",
-   "source": "MetaTradingClub"
+   "headline": "Jensen Huang testifica hoy en el Capitolio en medio de investigaciones sobre Nvidia",
+   "headline_en": "Nvidia CEO Jensen Huang testifies on Capitol Hill amid Megaspeed probes",
+   "source": "Zacks"
   }
  ],
  "ultima_hora": {
-  "headline": "Trump acusa a la Fed de 'hacer todo lo posible para matar' la economía tras la subida de tasas",
-  "headline_en": "Trump accuses the Fed of 'doing everything possible to kill' the economy after the rate hike",
-  "source": "USA Today",
+  "headline": "Trump critica la subida de tasas de la Fed y defiende a Warsh: 'Quiero las tasas más bajas del mundo'",
+  "headline_en": "Trump slams Fed rate hike, backs Warsh: 'I want the lowest rates in the world'",
+  "source": "Reuters",
   "image": "",
   "images": [
-   "https://boripropdeals.github.io/breaking-visuals/trump-fed-lashout-white-house-2026-12-09-1601.webp",
-   "https://boripropdeals.github.io/breaking-visuals/trump-fed-lashout-eccles-2026-12-09-1601.webp",
-   "https://boripropdeals.github.io/breaking-visuals/trump-fed-lashout-trading-floor-2026-12-09-1601.webp"
+   "https://boripropdeals.github.io/breaking-visuals/trump-fed-warsh-white-house-2026-12-10-1231.webp",
+   "https://boripropdeals.github.io/breaking-visuals/trump-fed-warsh-eccles-2026-12-10-1231.webp",
+   "https://boripropdeals.github.io/breaking-visuals/trump-fed-warsh-trading-floor-2026-12-10-1231.webp"
   ]
  }
 }
