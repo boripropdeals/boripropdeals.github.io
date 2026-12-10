@@ -1,61 +1,61 @@
 {
- "updated_at": "2026-12-10T13:34:33.674043+00:00",
+ "updated_at": "2026-12-10T13:36:26.976918+00:00",
  "nq": {
-  "price": 26706.25,
-  "change_points": -178.0,
-  "percent_change": -0.66
+  "price": 26726.0,
+  "change_points": -158.25,
+  "percent_change": -0.59
  },
  "gold": {
-  "price": 3822.6,
-  "change_points": 20.8,
-  "percent_change": 0.55
+  "price": 3829.1,
+  "change_points": 27.3,
+  "percent_change": 0.72
  },
  "oil": {
-  "price": 82.9,
-  "change_points": 0.89,
-  "percent_change": 1.09
+  "price": 82.77,
+  "change_points": 0.76,
+  "percent_change": 0.93
  },
  "headlines": [
   {
-   "headline": "Los futuros del Nasdaq caen ~1% por la preocupación por la IA y el tono duro de la Fed",
-   "headline_en": "Nasdaq futures slide ~1% as AI worries and hawkish Fed drag sentiment",
-   "source": "Reuters"
+   "headline": "Nscale pausa la construcción de su centro de datos de IA; los futuros del Nasdaq caen cerca de 1%",
+   "headline_en": "Nscale pauses construction of its AI data center; Nasdaq futures fall nearly 1%",
+   "source": "Barchart"
   },
   {
-   "headline": "El IPC de noviembre de EE. UU. se publica hoy a las 8:30 a. m. ET y definirá el rumbo del mercado",
-   "headline_en": "U.S. November CPI due today at 8:30 a.m. ET and will set the market direction",
+   "headline": "El IPC de noviembre sale hoy a las 8:30am ET; el consenso apunta a una lectura plana",
+   "headline_en": "November CPI is released today at 8:30am ET; consensus points to a flat reading",
+   "source": "Barchart"
+  },
+  {
+   "headline": "Broadcom sube tras superar estimaciones; sus ventas de chips de IA se disparan 245%",
+   "headline_en": "Broadcom jumps after beating estimates; its AI chip sales soar 245%",
    "source": "CNBC"
   },
   {
-   "headline": "Broadcom supera las expectativas: sus ventas de chips de IA se disparan 245%",
-   "headline_en": "Broadcom beats estimates as AI chip sales surge 245%",
+   "headline": "Nvidia presenta su 10-Q retrasado y revela investigaciones de la SEC, el DOJ y Comercio",
+   "headline_en": "Nvidia files its delayed 10-Q and discloses SEC, DOJ and Commerce investigations",
    "source": "CNBC"
   },
   {
-   "headline": "Nvidia advierte sobre retrasos de financiamiento en sus socios de nube; Nscale pausa su campus de IA",
-   "headline_en": "Nvidia warns of financing delays at neocloud partners; Nscale pauses its AI campus",
-   "source": "Reuters"
+   "headline": "Adobe cae cerca de 5% en premarket tras guiar ingresos de FY2027 por debajo de lo esperado",
+   "headline_en": "Adobe falls nearly 5% premarket after guiding FY2027 revenue below expectations",
+   "source": "AskMelon"
   },
   {
-   "headline": "Adobe cae 5% en preapertura tras una guía de ventas por debajo de lo esperado",
-   "headline_en": "Adobe falls 5% premarket after sales guidance comes in below estimates",
-   "source": "Benzinga"
-  },
-  {
-   "headline": "La Fed subió 25 pb a 4.00%-4.25% y proyecta dos subidas más en 2027",
-   "headline_en": "Fed hiked 25 bp to 4.00%-4.25% and projects two more hikes in 2027",
-   "source": "USA Today"
+   "headline": "Bitcoin ronda los $48,800 tras la subida de tasas de la Fed",
+   "headline_en": "Bitcoin hovers near $48,800 after the Fed's rate hike",
+   "source": "Eurasia Business News"
   }
  ],
  "ultima_hora": {
-  "headline": "Trump acusa a la Fed de 'hacer todo lo posible para matar' la economía tras la subida de tasas",
-  "headline_en": "Trump accuses the Fed of 'doing everything possible to kill' the economy after the rate hike",
+  "headline": "Trump acusa a la Fed de intentar 'matar' la economía tras la subida de tasas",
+  "headline_en": "Trump accuses the Fed of trying to 'kill' the economy after the rate hike",
   "source": "USA Today",
   "image": "",
   "images": [
-   "https://boripropdeals.github.io/breaking-visuals/trump-fed-lashout-white-house-2026-12-09-1601.webp",
-   "https://boripropdeals.github.io/breaking-visuals/trump-fed-lashout-eccles-2026-12-09-1601.webp",
-   "https://boripropdeals.github.io/breaking-visuals/trump-fed-lashout-trading-floor-2026-12-09-1601.webp"
+   "https://boripropdeals.github.io/breaking-visuals/trump-fed-kill-economy-capitol-2026-12-10-0731.webp",
+   "https://boripropdeals.github.io/breaking-visuals/trump-fed-kill-economy-charts-2026-12-10-0731.webp",
+   "https://boripropdeals.github.io/breaking-visuals/trump-fed-kill-economy-podium-2026-12-10-0731.webp"
   ]
  }
 }
