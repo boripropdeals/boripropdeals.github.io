@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-10T21:32:32.720176+00:00",
+ "updated_at": "2026-12-10T21:32:49.669551+00:00",
  "nq": {
-  "price": 25941.75,
-  "change_points": -942.5,
-  "percent_change": -3.51
+  "price": 25944.25,
+  "change_points": -940.0,
+  "percent_change": -3.5
  },
  "gold": {
-  "price": 3711.4,
-  "change_points": -90.4,
-  "percent_change": -2.38
+  "price": 3711.1,
+  "change_points": -90.7,
+  "percent_change": -2.39
  },
  "oil": {
   "price": 81.44,
@@ -18,33 +18,33 @@
  "headlines": [
   {
    "headline": "El Dow se desploma más de 1,300 puntos en su peor sesión desde noviembre",
-   "headline_en": "Dow plunges over 1,300 points in its worst session since November",
-   "source": "New York Post"
+   "headline_en": "Dow plunges more than 1,300 points in its worst session since November",
+   "source": "Benzinga"
   },
   {
    "headline": "La inflación se mantiene terca: el IPC de noviembre queda en 3.7% anual y el núcleo en 2.9%",
-   "headline_en": "Sticky inflation: November CPI at 3.7% year-over-year, core at 2.9%",
-   "source": "Zacks"
+   "headline_en": "Inflation stays stubborn: November CPI holds at 3.7% year over year, core at 2.9%",
+   "source": "U.S. Bureau of Labor Statistics"
   },
   {
    "headline": "Nvidia cae 5% tras revelar investigaciones de la SEC y el DOJ en su 10-Q retrasado",
-   "headline_en": "Nvidia falls 5% after delayed 10-Q discloses SEC, DOJ probes",
-   "source": "XTB"
-  },
-  {
-   "headline": "Nscale pausa un centro de datos de IA de $45,000 millones; Caterpillar cae 6%",
-   "headline_en": "Nscale halts a $45B AI data center; Caterpillar falls 6%",
-   "source": "Motley Fool"
-  },
-  {
-   "headline": "Broadcom sube tras disparar sus ventas de chips de IA un 245%",
-   "headline_en": "Broadcom jumps as AI chip sales surge 245%",
+   "headline_en": "Nvidia falls 5% after delayed 10-Q reveals SEC and DOJ investigations",
    "source": "CNBC"
   },
   {
-   "headline": "El déficit fiscal de EE.UU. crece 28%: $183,000 millones solo en noviembre",
-   "headline_en": "US budget deficit grows 28%: $183 billion in November alone",
-   "source": "The Apex Index"
+   "headline": "Nscale pausa un centro de datos de IA; Caterpillar cae 6%",
+   "headline_en": "Nscale pauses AI data center project; Caterpillar drops 6%",
+   "source": "Barchart"
+  },
+  {
+   "headline": "Broadcom sube tras disparar sus ventas de chips de IA un 245%",
+   "headline_en": "Broadcom rises as AI chip sales surge 245%",
+   "source": "CNBC"
+  },
+  {
+   "headline": "El déficit fiscal de EE.UU. crece 28%: 183,000 millones de dólares solo en noviembre",
+   "headline_en": "U.S. budget deficit grows 28%: $183 billion in November alone",
+   "source": "U.S. Treasury Department"
   }
  ],
  "ultima_hora": {
