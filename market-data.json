@@ -1,50 +1,50 @@
 {
- "updated_at": "2026-12-10T20:34:33.890871+00:00",
+ "updated_at": "2026-12-10T20:35:09.548328+00:00",
  "nq": {
-  "price": 26066.25,
-  "change_points": -818.0,
-  "percent_change": -3.04
+  "price": 26065.5,
+  "change_points": -818.75,
+  "percent_change": -3.05
  },
  "gold": {
-  "price": 3721.5,
-  "change_points": -80.3,
-  "percent_change": -2.11
+  "price": 3719.4,
+  "change_points": -82.4,
+  "percent_change": -2.17
  },
  "oil": {
-  "price": 81.7,
-  "change_points": -0.31,
-  "percent_change": -0.38
+  "price": 81.68,
+  "change_points": -0.33,
+  "percent_change": -0.4
  },
  "headlines": [
   {
-   "headline": "La inflación de noviembre cumple lo esperado: el IPC sube 3.7% interanual y baja 0.1% en el mes",
-   "headline_en": "November CPI meets expectations: inflation up 3.7% year over year, down 0.1% on the month",
+   "headline": "El Dow se desploma más de 1,300 puntos en su peor sesión desde noviembre",
+   "headline_en": "Dow plunges over 1,300 points in its worst session since November",
+   "source": "New York Post"
+  },
+  {
+   "headline": "La inflación se mantiene terca: el IPC de noviembre queda en 3.7% anual y el núcleo en 2.9%",
+   "headline_en": "Sticky inflation: November CPI at 3.7% year-over-year, core at 2.9%",
    "source": "Zacks"
   },
   {
-   "headline": "La Fed subió las tasas a 4.25% y proyecta más alzas en 2027 tras el voto unánime",
-   "headline_en": "Fed raised rates to 4.25% and projects more hikes in 2027 after unanimous vote",
-   "source": "USA Today"
-  },
-  {
-   "headline": "El Nasdaq cae casi 2%: Nvidia se desploma 4% por la investigación de la SEC y el DOJ sobre Megaspeed",
-   "headline_en": "Nasdaq falls nearly 2%: Nvidia drops 4% as SEC and DOJ investigate Megaspeed matters",
+   "headline": "Nvidia cae 5% tras revelar investigaciones de la SEC y el DOJ en su 10-Q retrasado",
+   "headline_en": "Nvidia falls 5% after delayed 10-Q discloses SEC, DOJ probes",
    "source": "XTB"
   },
   {
-   "headline": "Broadcom sube 4% tras dispararse sus ventas de chips de IA un 245%",
-   "headline_en": "Broadcom jumps 4% as AI chip sales surge 245%",
-   "source": "MetaTradingClub"
-  },
-  {
-   "headline": "Caterpillar cae 6% por la pausa en la construcción de un centro de datos de IA",
-   "headline_en": "Caterpillar falls 6% on pause in AI data center construction",
+   "headline": "Nscale pausa un centro de datos de IA de $45,000 millones; Caterpillar cae 6%",
+   "headline_en": "Nscale halts a $45B AI data center; Caterpillar falls 6%",
    "source": "Motley Fool"
   },
   {
-   "headline": "Bitcoin cae 6% y pierde los $48,000 tras el dato de inflación y la Fed dura",
-   "headline_en": "Bitcoin drops 6% below $48,000 after inflation data and hawkish Fed",
-   "source": "FXStreet"
+   "headline": "Broadcom sube tras disparar sus ventas de chips de IA un 245%",
+   "headline_en": "Broadcom jumps as AI chip sales surge 245%",
+   "source": "CNBC"
+  },
+  {
+   "headline": "El déficit fiscal de EE.UU. crece 28%: $183,000 millones solo en noviembre",
+   "headline_en": "US budget deficit grows 28%: $183 billion in November alone",
+   "source": "The Apex Index"
   }
  ],
  "ultima_hora": {
