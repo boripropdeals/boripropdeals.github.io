@@ -1,50 +1,50 @@
 {
- "updated_at": "2026-12-11T20:02:35.035375+00:00",
+ "updated_at": "2026-12-11T20:02:42.502389+00:00",
  "nq": {
   "price": 26376.25,
   "change_points": 361.25,
   "percent_change": 1.39
  },
  "gold": {
-  "price": 3742.9,
-  "change_points": -2.9,
-  "percent_change": -0.08
+  "price": 3741.7,
+  "change_points": -4.1,
+  "percent_change": -0.11
  },
  "oil": {
-  "price": 77.1,
-  "change_points": -4.81,
-  "percent_change": -5.87
+  "price": 77.11,
+  "change_points": -4.8,
+  "percent_change": -5.86
  },
  "headlines": [
   {
-   "headline": "Wall Street rebota tras el desplome del jueves: Nasdaq +1.4%, S&P 500 +0.9% y Dow +0.5% a media tarde",
-   "headline_en": "Wall Street rebounds after Thursday rout: Nasdaq up 1.4%, S&P 500 up 0.9%, Dow up 0.5% by mid-afternoon",
+   "headline": "Wall Street rebota tras el desplome del jueves: Nasdaq +1.5%, S&P 500 +0.9% a media tarde",
+   "headline_en": "Wall Street rebounds after Thursday rout: Nasdaq up 1.5%, S&P 500 up 0.9% by mid-afternoon",
    "source": "Motley Fool"
   },
   {
-   "headline": "Micron salta más de 7% y Meta cerca de 5.5%: la tecnología lidera la recuperación",
-   "headline_en": "Micron jumps over 7% and Meta about 5.5% as tech leads the recovery",
-   "source": "Motley Fool"
+   "headline": "Micron y Broadcom saltan cerca de 7% y Meta 5%: los chips lideran la recuperación",
+   "headline_en": "Micron and Broadcom jump about 7% and Meta 5% as chips lead the recovery",
+   "source": "Trade and Ticker"
   },
   {
-   "headline": "El petróleo se hunde cerca de 6% tras la salida de Netanyahu en Israel; energía es el sector más castigado",
-   "headline_en": "Oil sinks about 6% after Netanyahu ouster in Israel; energy is the hardest-hit sector",
+   "headline": "El petróleo se hunde cerca de 6% y las aerolíneas vuelan; energía es el sector más castigado",
+   "headline_en": "Oil sinks about 6% and airlines soar; energy is the hardest-hit sector",
    "source": "Reuters"
   },
   {
-   "headline": "Goolsbee dice que la inflación se estancó y apoya subir tasas; Waller y Cook hablan esta tarde",
-   "headline_en": "Goolsbee says inflation has stalled and backs a rate hike; Waller and Cook speak this afternoon",
-   "source": "Investrade"
+   "headline": "Goolsbee dice que la inflación se estancó; Waller y Cook hablan esta tarde",
+   "headline_en": "Goolsbee says inflation progress has stalled; Waller and Cook speak this afternoon",
+   "source": "Trade and Ticker"
   },
   {
    "headline": "Trump dice que EE. UU. extenderá la tregua comercial con China más allá del 10 de enero",
    "headline_en": "Trump says US will extend China trade truce past January 10 expiry",
-   "source": "Finpresso"
+   "source": "Associated Press"
   },
   {
-   "headline": "El S&P 500 sigue al borde de corrección tras caer 2.9% el jueves, su peor sesión desde noviembre",
-   "headline_en": "S&P 500 stays near correction territory after Thursday 2.9% drop, its worst session since November",
-   "source": "Zacks"
+   "headline": "GameStop cae 13% tras anunciar venta de acciones y RH recorta su panorama",
+   "headline_en": "GameStop falls 13% after share-sale filing and RH cuts its outlook",
+   "source": "XTB"
   }
  ],
  "ultima_hora": {
