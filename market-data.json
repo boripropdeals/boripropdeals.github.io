@@ -1,50 +1,50 @@
 {
- "updated_at": "2026-12-11T17:30:32.508008+00:00",
+ "updated_at": "2026-12-11T17:32:19.977439+00:00",
  "nq": {
-  "price": 26400.0,
-  "change_points": 385.0,
-  "percent_change": 1.48
+  "price": 26388.25,
+  "change_points": 373.25,
+  "percent_change": 1.43
  },
  "gold": {
-  "price": 3735.2,
-  "change_points": -10.6,
-  "percent_change": -0.28
+  "price": 3735.1,
+  "change_points": -10.7,
+  "percent_change": -0.29
  },
  "oil": {
-  "price": 77.14,
-  "change_points": -4.77,
-  "percent_change": -5.82
+  "price": 77.03,
+  "change_points": -4.88,
+  "percent_change": -5.96
  },
  "headlines": [
   {
-   "headline": "Wall Street rebota el viernes tras el desplome del jueves: Nasdaq +1.0%, S&P 500 +0.6% y Dow +0.5%",
-   "headline_en": "Wall Street rebounds Friday after Thursday rout: Nasdaq up 1.0%, S&P 500 up 0.6%, Dow up 0.5%",
-   "source": "CNBC"
+   "headline": "Wall Street rebota el viernes tras el desplome: Nasdaq +1.2%, S&P 500 +0.8% y Dow +0.5%",
+   "headline_en": "Wall Street rebounds Friday after rout: Nasdaq up 1.2%, S&P 500 up 0.8%, Dow up 0.5%",
+   "source": "Investor's Business Daily"
   },
   {
-   "headline": "Los chips lideran la recuperación tras la venta masiva por temores de financiamiento de la IA",
-   "headline_en": "Chips lead the recovery after selloff on AI financing fears",
-   "source": "CNBC"
+   "headline": "Broadcom, Micron y Meta lideran la recuperación de los chips tras la venta masiva por temores de financiamiento de la IA",
+   "headline_en": "Broadcom, Micron and Meta lead chip recovery after selloff on AI financing fears",
+   "source": "Investor's Business Daily"
   },
   {
-   "headline": "El petróleo WTI se hunde más de 6% y las aerolíneas se disparan",
-   "headline_en": "WTI oil plunges more than 6% as airline stocks soar",
-   "source": "Investopedia"
-  },
-  {
-   "headline": "Trump dice que EE. UU. extenderá la tregua comercial con China más allá del 10 de enero y que Pekín comprará más soja",
-   "headline_en": "Trump says US will extend China trade truce past January 10 and Beijing will buy more soybeans",
-   "source": "Associated Press"
-  },
-  {
-   "headline": "El mercado digiere la subida de la Fed a 4.00%-4.25% y un IPC de noviembre en 3.7% con núcleo en 2.9%",
-   "headline_en": "Markets digest Fed hike to 4.00%-4.25% and November CPI at 3.7% with core at 2.9%",
-   "source": "Associated Press"
-  },
-  {
-   "headline": "Rendimiento del bono a 10 años cerca de 4.92% tras tocar 4.99% y VIX en 26.23 tras la venta masiva",
-   "headline_en": "10-year Treasury yield near 4.92% after touching 4.99%, VIX at 26.23 after selloff",
+   "headline": "El petróleo WTI se hunde cerca de 6.5% a unos $76, mínimo desde agosto, y las aerolíneas se disparan",
+   "headline_en": "WTI oil plunges about 6.5% to near $76, lowest since August, as airline stocks soar",
    "source": "Reuters"
+  },
+  {
+   "headline": "Pese al rebote, los índices van camino a pérdidas semanales de 2.8% o más tras la subida de la Fed",
+   "headline_en": "Despite rebound, indexes head for weekly losses of 2.8% or more after Fed hike",
+   "source": "Schaeffer's Research"
+  },
+  {
+   "headline": "Rendimientos caen pese al tono duro de Goolsbee y Barkin; el mercado digiere la Fed en 4.00%-4.25%",
+   "headline_en": "Yields fall despite hawkish Goolsbee and Barkin as markets digest Fed at 4.00%-4.25%",
+   "source": "ForexLive"
+  },
+  {
+   "headline": "China confirma que Xi irá al G20 en Miami, pero guarda silencio sobre extender la tregua comercial con EE. UU.",
+   "headline_en": "China confirms Xi will attend G20 in Miami, stays mum on extending US trade truce",
+   "source": "AFP"
   }
  ],
  "ultima_hora": {
