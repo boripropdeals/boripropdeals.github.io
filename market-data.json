@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-11T14:02:33.383311+00:00",
+ "updated_at": "2026-12-11T14:02:38.559399+00:00",
  "nq": {
-  "price": 26048.5,
-  "change_points": 33.5,
-  "percent_change": 0.13
+  "price": 26052.0,
+  "change_points": 37.0,
+  "percent_change": 0.14
  },
  "gold": {
   "price": 3745.8,
@@ -11,34 +11,34 @@
   "percent_change": 0.0
  },
  "oil": {
-  "price": 77.69,
-  "change_points": -4.22,
-  "percent_change": -5.15
+  "price": 77.65,
+  "change_points": -4.26,
+  "percent_change": -5.2
  },
  "headlines": [
   {
-   "headline": "Futuros de EE. UU. revierten pérdidas y suben levemente tras el desplome de ~3% del jueves por la Fed y dudas en IA",
-   "headline_en": "US stock futures reverse losses to inch higher after Thursday ~3% selloff on Fed hike and AI fears",
+   "headline": "Futuros de EE. UU. revierten pérdidas y suben levemente tras el desplome de cerca de 3% del jueves por la Fed y dudas en IA",
+   "headline_en": "US stock futures reverse losses to inch higher after Thursday near-3% selloff on Fed hike and AI fears",
    "source": "Reuters"
   },
   {
    "headline": "Varios funcionarios de la Fed hablarán hoy tras la subida de tasas, con Warsh advirtiendo que la inflación sigue demasiado alta",
-   "headline_en": "Several Fed officials speak today after rate hike, as Warsh warns inflation remains too high",
+   "headline_en": "Several Fed officials speak today after the rate hike, as Warsh warns inflation remains too high",
    "source": "Investopedia"
   },
   {
-   "headline": "Petróleo cae cerca de 5% después de que la Cámara votó frenar la guerra con Irán sin autorización del Congreso",
-   "headline_en": "Oil falls about 5% after House votes to halt Iran war without congressional approval",
+   "headline": "Petróleo cae cerca de 5% tras nuevos desarrollos en Medio Oriente y el voto de la Cámara sobre la guerra con Irán",
+   "headline_en": "Oil falls about 5% amid Middle East developments and House vote on Iran war",
    "source": "Investopedia"
   },
   {
-   "headline": "Inflación de noviembre en 3.7% anual y núcleo en máximo de 14 meses refuerzan apuestas de más subidas en 2027",
-   "headline_en": "November inflation at 3.7% year over year and core at 14-month high fuel bets on more 2027 hikes",
+   "headline": "Inflación de noviembre en 3.7% anual refuerza apuestas de más subidas de tasas en 2027",
+   "headline_en": "November inflation at 3.7% year over year fuels bets on more rate hikes in 2027",
    "source": "TipRanks"
   },
   {
    "headline": "Trump extenderá la tregua comercial con China más allá del 10 de enero, antes de reunirse con Xi en el G20",
-   "headline_en": "Trump will extend US-China trade truce beyond January 10, ahead of Xi meeting at G20",
+   "headline_en": "Trump will extend the US-China trade truce beyond January 10, ahead of Xi meeting at G20",
    "source": "Finpresso"
   },
   {
