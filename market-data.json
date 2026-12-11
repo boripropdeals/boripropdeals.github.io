@@ -1,30 +1,40 @@
 {
- "updated_at": "2026-12-11T13:30:32.962519+00:00",
+ "updated_at": "2026-12-11T13:32:13.873872+00:00",
  "nq": {
-  "price": 26124.0,
-  "change_points": 109.0,
-  "percent_change": 0.42
+  "price": 26105.75,
+  "change_points": 90.75,
+  "percent_change": 0.35
  },
  "gold": {
-  "price": 3748.3,
-  "change_points": 2.5,
-  "percent_change": 0.07
+  "price": 3749.3,
+  "change_points": 3.5,
+  "percent_change": 0.09
  },
  "oil": {
-  "price": 77.9,
-  "change_points": -4.01,
-  "percent_change": -4.9
+  "price": 77.93,
+  "change_points": -3.98,
+  "percent_change": -4.86
  },
  "headlines": [
   {
-   "headline": "Futuros de EE. UU. revierten pérdidas y suben levemente tras el desplome de ~3% del jueves por dudas en IA",
-   "headline_en": "US stock futures reverse losses to inch higher after Thursday ~3% AI-driven selloff",
+   "headline": "Futuros de EE. UU. revierten pérdidas y suben levemente tras el desplome de ~3% del jueves por la Fed y dudas en IA",
+   "headline_en": "US stock futures reverse losses to inch higher after Thursday ~3% selloff on Fed hike and AI fears",
    "source": "Reuters"
   },
   {
-   "headline": "Nasdaq-100 futuro sube ~0.5% en premarket; inversores cautelosos por financiamiento de IA y tasas más altas",
-   "headline_en": "Nasdaq 100 futures up ~0.5% premarket as investors stay cautious on AI financing and higher rates",
-   "source": "Reuters"
+   "headline": "Varios funcionarios de la Fed hablarán hoy tras la subida de tasas, con Warsh advirtiendo que la inflación sigue demasiado alta",
+   "headline_en": "Several Fed officials speak today after rate hike, as Warsh warns inflation remains too high",
+   "source": "Investopedia"
+  },
+  {
+   "headline": "Petróleo cae cerca de 5% después de que la Cámara votó frenar la guerra con Irán sin autorización del Congreso",
+   "headline_en": "Oil falls about 5% after House votes to halt Iran war without congressional approval",
+   "source": "Investopedia"
+  },
+  {
+   "headline": "Inflación de noviembre en 3.7% anual y núcleo en máximo de 14 meses refuerzan apuestas de más subidas en 2027",
+   "headline_en": "November inflation at 3.7% year over year and core at 14-month high fuel bets on more 2027 hikes",
+   "source": "TipRanks"
   },
   {
    "headline": "Trump extenderá la tregua comercial con China más allá del 10 de enero, antes de reunirse con Xi en el G20",
@@ -32,19 +42,9 @@
    "source": "Finpresso"
   },
   {
-   "headline": "IPC subyacente de noviembre en máximo de 14 meses refuerza expectativas de más subidas de la Fed en 2027",
-   "headline_en": "November core CPI at 14-month high reinforces expectations of further Fed hikes in 2027",
-   "source": "CCFGroup"
-  },
-  {
-   "headline": "La financiación del gobierno vence a medianoche; el Senado votará extenderla hasta el 19 de marzo",
-   "headline_en": "Government funding expires at midnight; Senate to vote on extension through March 19",
-   "source": "Narrowit"
-  },
-  {
-   "headline": "Petróleo cae más de 5% tras voto de la Cámara para frenar la guerra con Irán; Netanyahu fuera en Israel",
-   "headline_en": "Oil tumbles over 5% after US House votes to curb Iran war; Netanyahu ousted in Israel",
-   "source": "Investrade"
+   "headline": "Bitcoin cae por debajo de $47,000 mientras la subida de la Fed golpea los activos de riesgo",
+   "headline_en": "Bitcoin below $47,000 as Fed rate hike sends risk assets tumbling",
+   "source": "Dow Jones"
   }
  ],
  "ultima_hora": {
