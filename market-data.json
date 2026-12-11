@@ -1,25 +1,25 @@
 {
- "updated_at": "2026-12-11T21:00:36.102361+00:00",
+ "updated_at": "2026-12-11T21:02:17.796955+00:00",
  "nq": {
-  "price": 26320.25,
-  "change_points": 305.25,
-  "percent_change": 1.17
+  "price": 26300.0,
+  "change_points": 285.0,
+  "percent_change": 1.1
  },
  "gold": {
-  "price": 3743.1,
-  "change_points": -2.7,
-  "percent_change": -0.07
+  "price": 3741.6,
+  "change_points": -4.2,
+  "percent_change": -0.11
  },
  "oil": {
-  "price": 77.08,
-  "change_points": -4.83,
-  "percent_change": -5.9
+  "price": 77.07,
+  "change_points": -4.84,
+  "percent_change": -5.91
  },
  "headlines": [
   {
-   "headline": "Wall Street rebota tras el desplome del jueves: Nasdaq +1.5%, S&P 500 +0.9% y Dow +0.5%",
-   "headline_en": "Wall Street rebounds after Thursday rout: Nasdaq up 1.5%, S&P 500 up 0.9%, Dow up 0.5%",
-   "source": "Motley Fool"
+   "headline": "Wall Street rebota tras el desplome del jueves: Nasdaq +1.4%, S&P 500 +0.9% y Dow +0.5%",
+   "headline_en": "Wall Street rebounds after Thursday rout: Nasdaq up 1.4%, S&P 500 up 0.9%, Dow up 0.5%",
+   "source": "Reuters"
   },
   {
    "headline": "Micron salta más de 7% y Meta 5.5%: la tecnología lidera la recuperación",
@@ -27,8 +27,8 @@
    "source": "Motley Fool"
   },
   {
-   "headline": "El petróleo se hunde cerca de 6%; ExxonMobil y Chevron caen más de 5%",
-   "headline_en": "Oil sinks about 6%; ExxonMobil and Chevron fall over 5% each",
+   "headline": "El petróleo se hunde cerca de 6% tras la salida de Netanyahu; ExxonMobil y Chevron caen más de 5%",
+   "headline_en": "Oil sinks about 6% after Netanyahu ouster; ExxonMobil and Chevron fall over 5% each",
    "source": "Reuters"
   },
   {
@@ -37,13 +37,13 @@
    "source": "Finpresso"
   },
   {
-   "headline": "Goolsbee advierte que la inflación se estancó y apoya subir tasas; la Fed proyecta más alzas en 2027",
-   "headline_en": "Goolsbee warns inflation has stalled and backs a rate hike; Fed projects more hikes in 2027",
+   "headline": "Goolsbee advierte que la inflación se estancó y apoya subir tasas; Waller y Cook hablan esta tarde",
+   "headline_en": "Goolsbee warns inflation has stalled and backs a rate hike; Waller and Cook speak this afternoon",
    "source": "Hammerstone Markets"
   },
   {
-   "headline": "El S&P 500 sigue cerca de territorio de corrección tras caer 2.9% el jueves, su peor sesión desde noviembre",
-   "headline_en": "S&P 500 remains near correction territory after Thursday 2.9% drop, worst session since November",
+   "headline": "El S&P 500 sigue cerca de territorio de corrección tras caer 2.9% el jueves, con vencimiento de fondos del gobierno a medianoche",
+   "headline_en": "S&P 500 remains near correction territory after Thursday 2.9% drop, with government funding deadline at midnight",
    "source": "Zacks"
   }
  ],
