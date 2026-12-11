@@ -1,35 +1,35 @@
 {
- "updated_at": "2026-12-11T12:30:34.146505+00:00",
+ "updated_at": "2026-12-11T12:32:33.084267+00:00",
  "nq": {
-  "price": 26135.75,
-  "change_points": 120.75,
-  "percent_change": 0.46
+  "price": 26110.5,
+  "change_points": 95.5,
+  "percent_change": 0.37
  },
  "gold": {
-  "price": 3752.2,
-  "change_points": 6.4,
-  "percent_change": 0.17
+  "price": 3752.5,
+  "change_points": 6.7,
+  "percent_change": 0.18
  },
  "oil": {
-  "price": 77.16,
-  "change_points": -4.75,
-  "percent_change": -5.8
+  "price": 77.17,
+  "change_points": -4.74,
+  "percent_change": -5.79
  },
  "headlines": [
   {
-   "headline": "Futuros de EE. UU. tambalean tras el desplome de ~3% del jueves por dudas en IA y tasas más altas",
-   "headline_en": "US futures wobble after Thursday ~3% selloff on AI doubts and higher rates",
+   "headline": "Futuros de EE. UU. tambalean tras el desplome de ~3% del jueves por dudas en IA y temor a más subidas de tasas",
+   "headline_en": "US futures wobble after Thursday ~3% selloff on AI doubts and rate-hike fears",
    "source": "Reuters"
   },
   {
-   "headline": "Warsh dice que la inflación sigue demasiado alta tras la subida de la Fed; el mercado teme más alzas en 2027",
-   "headline_en": "Warsh says inflation is still too high after Fed hike; markets fear more 2027 increases",
-   "source": "Reuters"
+   "headline": "Nscale, respaldada por Nvidia, frena la construcción del centro de datos de Anthropic tras fallar el financiamiento",
+   "headline_en": "Nvidia-backed Nscale halts Anthropic data centre construction after financing fails",
+   "source": "Premarket Daily"
   },
   {
    "headline": "Trump extenderá la tregua comercial con China más allá del 10 de enero, antes de reunirse con Xi en el G20",
    "headline_en": "Trump will extend US-China trade truce beyond January 10, ahead of Xi meeting at G20",
-   "source": "Reuters"
+   "source": "Finpresso"
   },
   {
    "headline": "La financiación del gobierno vence a medianoche; el Senado votará extenderla hasta el 19 de marzo",
@@ -37,14 +37,14 @@
    "source": "Narrowit"
   },
   {
-   "headline": "Chips mixtos en premarket: Nvidia sube 0.5%, Broadcom baja 0.3% y Dell se desploma 6.2%",
-   "headline_en": "Chips mixed premarket: Nvidia up 0.5%, Broadcom down 0.3%, Dell slides 6.2%",
-   "source": "Reuters"
+   "headline": "IPC subyacente de noviembre en máximo de 14 meses refuerza las expectativas de más subidas de la Fed",
+   "headline_en": "November core CPI at 14-month high reinforces expectations of further Fed hikes",
+   "source": "CCFGroup"
   },
   {
-   "headline": "RH cae 11.7% antes de la apertura tras decepcionar con sus resultados trimestrales",
-   "headline_en": "RH drops 11.7% premarket after disappointing quarterly results",
-   "source": "Reuters"
+   "headline": "Nasdaq anunciará tras el cierre su reconstitución anual del Nasdaq-100",
+   "headline_en": "Nasdaq to announce annual Nasdaq-100 reconstitution after the close",
+   "source": "Narrowit"
   }
  ],
  "ultima_hora": {
