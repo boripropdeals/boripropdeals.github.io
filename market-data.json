@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-11T18:00:31.940556+00:00",
+ "updated_at": "2026-12-11T18:02:18.011595+00:00",
  "nq": {
-  "price": 26437.25,
-  "change_points": 422.25,
-  "percent_change": 1.62
+  "price": 26451.25,
+  "change_points": 436.25,
+  "percent_change": 1.68
  },
  "gold": {
-  "price": 3738.6,
-  "change_points": -7.2,
-  "percent_change": -0.19
+  "price": 3737.1,
+  "change_points": -8.7,
+  "percent_change": -0.23
  },
  "oil": {
   "price": 77.25,
@@ -17,34 +17,34 @@
  },
  "headlines": [
   {
-   "headline": "Wall Street rebota el viernes tras el desplome: Nasdaq +1.2%, S&P 500 +0.8% y Dow +0.5%",
-   "headline_en": "Wall Street rebounds Friday after rout: Nasdaq up 1.2%, S&P 500 up 0.8%, Dow up 0.5%",
-   "source": "Investor's Business Daily"
+   "headline": "Wall Street rebota al mediodía tras el desplome: Nasdaq +1.6%, S&P 500 +0.8% y Dow +0.6%",
+   "headline_en": "Wall Street rebounds at midday after rout: Nasdaq up 1.6%, S&P 500 up 0.8%, Dow up 0.6%",
+   "source": "Associated Press"
   },
   {
-   "headline": "Broadcom, Micron y Meta lideran la recuperación de los chips tras la venta masiva por temores de financiamiento de la IA",
-   "headline_en": "Broadcom, Micron and Meta lead chip recovery after selloff on AI financing fears",
-   "source": "Investor's Business Daily"
-  },
-  {
-   "headline": "El petróleo WTI se hunde cerca de 6.5% a unos $76, mínimo desde agosto, y las aerolíneas se disparan",
-   "headline_en": "WTI oil plunges about 6.5% to near $76, lowest since August, as airline stocks soar",
+   "headline": "El petróleo se hunde más de 5% tras el voto de la Cámara para frenar la guerra con Irán y la salida de Netanyahu",
+   "headline_en": "Oil plunges over 5% after House votes to curb Iran war and Netanyahu is ousted",
    "source": "Reuters"
   },
   {
-   "headline": "Pese al rebote, los índices van camino a pérdidas semanales de 2.8% o más tras la subida de la Fed",
-   "headline_en": "Despite rebound, indexes head for weekly losses of 2.8% or more after Fed hike",
-   "source": "Schaeffer's Research"
+   "headline": "Las aerolíneas se disparan con el crudo barato: United +11% y American +10%",
+   "headline_en": "Airlines soar on cheaper crude: United up 11%, American up 10%",
+   "source": "Associated Press"
   },
   {
-   "headline": "Rendimientos caen pese al tono duro de Goolsbee y Barkin; el mercado digiere la Fed en 4.00%-4.25%",
-   "headline_en": "Yields fall despite hawkish Goolsbee and Barkin as markets digest Fed at 4.00%-4.25%",
-   "source": "ForexLive"
+   "headline": "Goolsbee advierte de un ajuste más agresivo de la Fed y enfría parte del rebote",
+   "headline_en": "Goolsbee warns of more aggressive Fed tightening, tempering the rebound",
+   "source": "Sell The News"
   },
   {
-   "headline": "China confirma que Xi irá al G20 en Miami, pero guarda silencio sobre extender la tregua comercial con EE. UU.",
-   "headline_en": "China confirms Xi will attend G20 in Miami, stays mum on extending US trade truce",
-   "source": "AFP"
+   "headline": "China confirma que Xi viajará a Florida, pero no confirma extender la tregua comercial que anunció Trump",
+   "headline_en": "China confirms Xi will travel to Florida, does not confirm extending trade truce Trump announced",
+   "source": "Associated Press"
+  },
+  {
+   "headline": "Los chips de IA se estabilizan tras la venta masiva por temores de financiamiento; Micron y Meta lideran",
+   "headline_en": "AI chips steady after selloff on financing fears; Micron and Meta lead",
+   "source": "Reuters"
   }
  ],
  "ultima_hora": {
