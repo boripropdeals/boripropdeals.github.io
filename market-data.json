@@ -1,40 +1,40 @@
 {
- "updated_at": "2026-12-11T19:30:34.743396+00:00",
+ "updated_at": "2026-12-11T19:32:31.294809+00:00",
  "nq": {
-  "price": 26387.0,
-  "change_points": 372.0,
-  "percent_change": 1.43
+  "price": 26341.0,
+  "change_points": 326.0,
+  "percent_change": 1.25
  },
  "gold": {
-  "price": 3743.5,
-  "change_points": -2.3,
-  "percent_change": -0.06
+  "price": 3740.3,
+  "change_points": -5.5,
+  "percent_change": -0.15
  },
  "oil": {
-  "price": 77.22,
-  "change_points": -4.69,
-  "percent_change": -5.73
+  "price": 77.12,
+  "change_points": -4.79,
+  "percent_change": -5.85
  },
  "headlines": [
   {
-   "headline": "Wall Street rebota al mediodía tras el desplome del jueves: Nasdaq +1.1%, S&P 500 +0.7% y Dow +0.5%",
-   "headline_en": "Wall Street rebounds at midday after Thursday rout: Nasdaq up 1.1%, S&P 500 up 0.7%, Dow up 0.5%",
+   "headline": "Wall Street rebota tras el desplome del jueves: Nasdaq +1.4%, S&P 500 +0.9% y Dow +0.5% a media tarde",
+   "headline_en": "Wall Street rebounds after Thursday rout: Nasdaq up 1.4%, S&P 500 up 0.9%, Dow up 0.5% by mid-afternoon",
+   "source": "Motley Fool"
+  },
+  {
+   "headline": "Micron salta más de 7% y Meta cerca de 5.5%: la tecnología lidera la recuperación",
+   "headline_en": "Micron jumps over 7% and Meta about 5.5% as tech leads the recovery",
+   "source": "Motley Fool"
+  },
+  {
+   "headline": "El petróleo se hunde cerca de 6% tras la salida de Netanyahu en Israel; energía es el sector más castigado",
+   "headline_en": "Oil sinks about 6% after Netanyahu ouster in Israel; energy is the hardest-hit sector",
    "source": "Reuters"
   },
   {
-   "headline": "Micron y Broadcom suben más de 6% y Meta cerca de 5%: los chips lideran la recuperación",
-   "headline_en": "Micron and Broadcom climb over 6% and Meta about 5% as chips lead the recovery",
-   "source": "Reuters"
-  },
-  {
-   "headline": "El petróleo cae más de 5% y el Brent baja de $85, mínimo desde agosto, tras el voto sobre Irán y la salida de Netanyahu",
-   "headline_en": "Oil drops over 5% and Brent falls below $85, lowest since August, after Iran vote and Netanyahu ouster",
-   "source": "Reuters"
-  },
-  {
-   "headline": "El Senado avanza 85-14 el stopgap de financiamiento; el plazo vence hoy a las 11:59 p.m. ET",
-   "headline_en": "Senate advances funding stopgap 85-14; deadline expires tonight at 11:59 p.m. ET",
-   "source": "OrbitLens"
+   "headline": "Goolsbee dice que la inflación se estancó y apoya subir tasas; Waller y Cook hablan esta tarde",
+   "headline_en": "Goolsbee says inflation has stalled and backs a rate hike; Waller and Cook speak this afternoon",
+   "source": "Investrade"
   },
   {
    "headline": "Trump dice que EE. UU. extenderá la tregua comercial con China más allá del 10 de enero",
@@ -42,9 +42,9 @@
    "source": "Finpresso"
   },
   {
-   "headline": "GameStop se desploma cerca de 15% tras anunciar la venta de hasta 600 millones de acciones nuevas",
-   "headline_en": "GameStop plunges about 15% after filing to sell up to 600 million new shares",
-   "source": "Investopedia"
+   "headline": "El S&P 500 sigue al borde de corrección tras caer 2.9% el jueves, su peor sesión desde noviembre",
+   "headline_en": "S&P 500 stays near correction territory after Thursday 2.9% drop, its worst session since November",
+   "source": "Zacks"
   }
  ],
  "ultima_hora": {
