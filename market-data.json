@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-11T13:00:38.292107+00:00",
+ "updated_at": "2026-12-11T13:02:28.025661+00:00",
  "nq": {
-  "price": 26060.5,
-  "change_points": 45.5,
-  "percent_change": 0.17
+  "price": 26066.0,
+  "change_points": 51.0,
+  "percent_change": 0.2
  },
  "gold": {
-  "price": 3745.1,
-  "change_points": -0.7,
-  "percent_change": -0.02
+  "price": 3742.8,
+  "change_points": -3.0,
+  "percent_change": -0.08
  },
  "oil": {
   "price": 77.81,
@@ -17,14 +17,14 @@
  },
  "headlines": [
   {
-   "headline": "Futuros de EE. UU. tambalean tras el desplome de ~3% del jueves por dudas en IA y temor a más subidas de tasas",
-   "headline_en": "US futures wobble after Thursday ~3% selloff on AI doubts and rate-hike fears",
+   "headline": "Futuros de EE. UU. revierten pérdidas y suben levemente tras el desplome de ~3% del jueves por dudas en IA",
+   "headline_en": "US stock futures reverse losses to inch higher after Thursday ~3% AI-driven selloff",
    "source": "Reuters"
   },
   {
-   "headline": "Nscale, respaldada por Nvidia, frena la construcción del centro de datos de Anthropic tras fallar el financiamiento",
-   "headline_en": "Nvidia-backed Nscale halts Anthropic data centre construction after financing fails",
-   "source": "Premarket Daily"
+   "headline": "Nasdaq-100 futuro sube ~0.5% en premarket; inversores cautelosos por financiamiento de IA y tasas más altas",
+   "headline_en": "Nasdaq 100 futures up ~0.5% premarket as investors stay cautious on AI financing and higher rates",
+   "source": "Reuters"
   },
   {
    "headline": "Trump extenderá la tregua comercial con China más allá del 10 de enero, antes de reunirse con Xi en el G20",
@@ -32,19 +32,19 @@
    "source": "Finpresso"
   },
   {
+   "headline": "IPC subyacente de noviembre en máximo de 14 meses refuerza expectativas de más subidas de la Fed en 2027",
+   "headline_en": "November core CPI at 14-month high reinforces expectations of further Fed hikes in 2027",
+   "source": "CCFGroup"
+  },
+  {
    "headline": "La financiación del gobierno vence a medianoche; el Senado votará extenderla hasta el 19 de marzo",
    "headline_en": "Government funding expires at midnight; Senate to vote on extension through March 19",
    "source": "Narrowit"
   },
   {
-   "headline": "IPC subyacente de noviembre en máximo de 14 meses refuerza las expectativas de más subidas de la Fed",
-   "headline_en": "November core CPI at 14-month high reinforces expectations of further Fed hikes",
-   "source": "CCFGroup"
-  },
-  {
-   "headline": "Nasdaq anunciará tras el cierre su reconstitución anual del Nasdaq-100",
-   "headline_en": "Nasdaq to announce annual Nasdaq-100 reconstitution after the close",
-   "source": "Narrowit"
+   "headline": "Petróleo cae más de 5% tras voto de la Cámara para frenar la guerra con Irán; Netanyahu fuera en Israel",
+   "headline_en": "Oil tumbles over 5% after US House votes to curb Iran war; Netanyahu ousted in Israel",
+   "source": "Investrade"
   }
  ],
  "ultima_hora": {
