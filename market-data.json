@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-11T20:30:34.584260+00:00",
+ "updated_at": "2026-12-11T20:32:21.135044+00:00",
  "nq": {
-  "price": 26306.5,
-  "change_points": 291.5,
-  "percent_change": 1.12
+  "price": 26299.0,
+  "change_points": 284.0,
+  "percent_change": 1.09
  },
  "gold": {
   "price": 3741.6,
@@ -11,40 +11,40 @@
   "percent_change": -0.11
  },
  "oil": {
-  "price": 76.92,
-  "change_points": -4.99,
-  "percent_change": -6.09
+  "price": 76.86,
+  "change_points": -5.05,
+  "percent_change": -6.17
  },
  "headlines": [
   {
-   "headline": "Wall Street rebota tras el desplome del jueves: Nasdaq +1.5%, S&P 500 +0.9% a media tarde",
-   "headline_en": "Wall Street rebounds after Thursday rout: Nasdaq up 1.5%, S&P 500 up 0.9% by mid-afternoon",
+   "headline": "Wall Street rebota tras el desplome del jueves: Nasdaq +1.5%, S&P 500 +0.9% y Dow +0.5%",
+   "headline_en": "Wall Street rebounds after Thursday rout: Nasdaq up 1.5%, S&P 500 up 0.9%, Dow up 0.5%",
    "source": "Motley Fool"
   },
   {
-   "headline": "Micron y Broadcom saltan cerca de 7% y Meta 5%: los chips lideran la recuperación",
-   "headline_en": "Micron and Broadcom jump about 7% and Meta 5% as chips lead the recovery",
-   "source": "Trade and Ticker"
+   "headline": "Micron salta más de 7% y Meta 5.5%: la tecnología lidera la recuperación",
+   "headline_en": "Micron jumps over 7% and Meta 5.5% as tech leads the recovery",
+   "source": "Motley Fool"
   },
   {
-   "headline": "El petróleo se hunde cerca de 6% y las aerolíneas vuelan; energía es el sector más castigado",
-   "headline_en": "Oil sinks about 6% and airlines soar; energy is the hardest-hit sector",
+   "headline": "El petróleo se hunde cerca de 6%; ExxonMobil y Chevron caen más de 5%",
+   "headline_en": "Oil sinks about 6%; ExxonMobil and Chevron fall over 5% each",
    "source": "Reuters"
-  },
-  {
-   "headline": "Goolsbee dice que la inflación se estancó; Waller y Cook hablan esta tarde",
-   "headline_en": "Goolsbee says inflation progress has stalled; Waller and Cook speak this afternoon",
-   "source": "Trade and Ticker"
   },
   {
    "headline": "Trump dice que EE. UU. extenderá la tregua comercial con China más allá del 10 de enero",
    "headline_en": "Trump says US will extend China trade truce past January 10 expiry",
-   "source": "Associated Press"
+   "source": "Finpresso"
   },
   {
-   "headline": "GameStop cae 13% tras anunciar venta de acciones y RH recorta su panorama",
-   "headline_en": "GameStop falls 13% after share-sale filing and RH cuts its outlook",
-   "source": "XTB"
+   "headline": "Goolsbee advierte que la inflación se estancó y apoya subir tasas; la Fed proyecta más alzas en 2027",
+   "headline_en": "Goolsbee warns inflation has stalled and backs a rate hike; Fed projects more hikes in 2027",
+   "source": "Hammerstone Markets"
+  },
+  {
+   "headline": "El S&P 500 sigue cerca de territorio de corrección tras caer 2.9% el jueves, su peor sesión desde noviembre",
+   "headline_en": "S&P 500 remains near correction territory after Thursday 2.9% drop, worst session since November",
+   "source": "Zacks"
   }
  ],
  "ultima_hora": {
