@@ -1,50 +1,50 @@
 {
- "updated_at": "2026-12-11T22:00:34.550754+00:00",
+ "updated_at": "2026-12-11T22:02:15.317355+00:00",
  "nq": {
-  "price": 26343.75,
-  "change_points": 328.75,
-  "percent_change": 1.26
+  "price": 26346.75,
+  "change_points": 331.75,
+  "percent_change": 1.28
  },
  "gold": {
-  "price": 3754.5,
-  "change_points": 8.7,
-  "percent_change": 0.23
+  "price": 3753.6,
+  "change_points": 7.8,
+  "percent_change": 0.21
  },
  "oil": {
-  "price": 76.94,
-  "change_points": -4.97,
-  "percent_change": -6.07
+  "price": 76.93,
+  "change_points": -4.98,
+  "percent_change": -6.08
  },
  "headlines": [
   {
-   "headline": "Wall Street se estabiliza tras el desplome del jueves: Nasdaq +0.9% y S&P 500 +0.3% en la tarde, Dow ligeramente en rojo",
-   "headline_en": "Wall Street steadies after Thursday rout: Nasdaq up 0.9% and S&P 500 up 0.3% in afternoon trade, Dow slightly lower",
-   "source": "The Boom Bust"
+   "headline": "Wall Street cierra mixto: Nasdaq +1.1% y S&P 500 +0.3% por rebote de chips, Dow -0.3%",
+   "headline_en": "Wall Street closes mixed: Nasdaq up 1.1% and S&P 500 up 0.3% on chip rebound, Dow down 0.3%",
+   "source": "Investopedia"
   },
   {
-   "headline": "El petróleo se hunde cerca de 6% a unos $77 tras reportes de una resolución de la Cámara para terminar la guerra en Irán",
-   "headline_en": "Oil sinks about 6% to around $77 after reports of House resolution to end Iran war",
-   "source": "WaveRider"
+   "headline": "Nvidia y Broadcom lideran la recuperación de semiconductores tras el desplome del jueves",
+   "headline_en": "Nvidia and Broadcom lead chip stock rebound after Thursday selloff",
+   "source": "Investopedia"
   },
   {
-   "headline": "Micron y Meta lideran el rebote tecnológico tras la venta masiva por temores de financiamiento de IA",
-   "headline_en": "Micron and Meta lead tech rebound after AI funding-fear selloff",
-   "source": "CNBC"
+   "headline": "El petróleo se hunde cerca de 6% a unos $77 y las aerolíneas se disparan",
+   "headline_en": "Oil sinks about 6% to around $77 as airline shares soar",
+   "source": "Investopedia"
   },
   {
-   "headline": "Trump dice que EE. UU. extenderá la tregua comercial con China más allá de su vencimiento el 10 de enero",
+   "headline": "Micron sube más de 7% y Meta cerca de 5.5% en el rebote tecnológico",
+   "headline_en": "Micron climbs over 7% and Meta jumps about 5.5% in tech rebound",
+   "source": "Motley Fool"
+  },
+  {
+   "headline": "Pese al rebote, S&P 500 y Dow cierran la semana con pérdidas de más de 3%",
+   "headline_en": "Despite Friday bounce, S&P 500 and Dow finish week down more than 3%",
+   "source": "Investopedia"
+  },
+  {
+   "headline": "Trump dice que EE. UU. extenderá la tregua comercial con China más allá del 10 de enero",
    "headline_en": "Trump says US will extend China trade truce past January 10 expiry",
    "source": "Finpresso"
-  },
-  {
-   "headline": "Trump culpa a la Fed por borrar $2.3 billones del mercado y califica su política de tasas de locura",
-   "headline_en": "Trump blames Fed for $2.3 trillion stock wipeout, calls rate policy insane",
-   "source": "TipRanks"
-  },
-  {
-   "headline": "Los índices van camino a pérdidas semanales de más de 3% pese al rebote del viernes",
-   "headline_en": "Major indexes on track for weekly losses over 3% despite Friday rebound",
-   "source": "Dim Sum Daily"
   }
  ],
  "ultima_hora": {
