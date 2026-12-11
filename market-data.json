@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-11T19:02:33.130293+00:00",
+ "updated_at": "2026-12-11T19:02:42.143806+00:00",
  "nq": {
-  "price": 26452.0,
-  "change_points": 437.0,
-  "percent_change": 1.68
+  "price": 26453.75,
+  "change_points": 438.75,
+  "percent_change": 1.69
  },
  "gold": {
-  "price": 3745.4,
-  "change_points": -0.4,
-  "percent_change": -0.01
+  "price": 3745.9,
+  "change_points": 0.1,
+  "percent_change": 0.0
  },
  "oil": {
   "price": 77.32,
@@ -17,24 +17,24 @@
  },
  "headlines": [
   {
-   "headline": "Wall Street rebota al mediodía tras el desplome del jueves: Nasdaq +1.6%, S&P 500 +0.9% y Dow +0.6%",
-   "headline_en": "Wall Street rebounds at midday after Thursday rout: Nasdaq up 1.6%, S&P 500 up 0.9%, Dow up 0.6%",
-   "source": "Motley Fool"
+   "headline": "Wall Street rebota al mediodía tras el desplome del jueves: Nasdaq +1.1%, S&P 500 +0.7% y Dow +0.5%",
+   "headline_en": "Wall Street rebounds at midday after Thursday rout: Nasdaq up 1.1%, S&P 500 up 0.7%, Dow up 0.5%",
+   "source": "Reuters"
   },
   {
-   "headline": "Micron sube más de 7% y Meta más de 5%: las tecnológicas lideran la recuperación",
-   "headline_en": "Micron climbs over 7% and Meta over 5% as tech shares lead the recovery",
-   "source": "Motley Fool"
+   "headline": "Micron y Broadcom suben más de 6% y Meta cerca de 5%: los chips lideran la recuperación",
+   "headline_en": "Micron and Broadcom climb over 6% and Meta about 5% as chips lead the recovery",
+   "source": "Reuters"
   },
   {
-   "headline": "El petróleo se hunde cerca de 6% tras la salida de Netanyahu y la desescalada con Irán",
-   "headline_en": "Oil sinks about 6% after Netanyahu ousted and Iran de-escalation",
-   "source": "BBN Times"
+   "headline": "El petróleo cae más de 5% y el Brent baja de $85, mínimo desde agosto, tras el voto sobre Irán y la salida de Netanyahu",
+   "headline_en": "Oil drops over 5% and Brent falls below $85, lowest since August, after Iran vote and Netanyahu ouster",
+   "source": "Reuters"
   },
   {
-   "headline": "Goolsbee dice que la inflación se estancó y apoya subir tasas; Waller y Cook hablan esta tarde",
-   "headline_en": "Goolsbee says inflation has stalled and backs a rate hike; Waller and Cook speak this afternoon",
-   "source": "Investrade"
+   "headline": "El Senado avanza 85-14 el stopgap de financiamiento; el plazo vence hoy a las 11:59 p.m. ET",
+   "headline_en": "Senate advances funding stopgap 85-14; deadline expires tonight at 11:59 p.m. ET",
+   "source": "OrbitLens"
   },
   {
    "headline": "Trump dice que EE. UU. extenderá la tregua comercial con China más allá del 10 de enero",
@@ -42,9 +42,9 @@
    "source": "Finpresso"
   },
   {
-   "headline": "El S&P 500 sigue cerca de territorio de corrección tras caer 2.91% el jueves; vence hoy el financiamiento del gobierno",
-   "headline_en": "S&P 500 remains near correction territory after Thursday 2.91% drop; government funding deadline tonight",
-   "source": "TipRanks"
+   "headline": "GameStop se desploma cerca de 15% tras anunciar la venta de hasta 600 millones de acciones nuevas",
+   "headline_en": "GameStop plunges about 15% after filing to sell up to 600 million new shares",
+   "source": "Investopedia"
   }
  ],
  "ultima_hora": {
