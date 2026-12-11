@@ -1,50 +1,50 @@
 {
- "updated_at": "2026-12-11T16:30:32.045214+00:00",
+ "updated_at": "2026-12-11T16:32:26.641515+00:00",
  "nq": {
-  "price": 26370.75,
-  "change_points": 355.75,
-  "percent_change": 1.37
+  "price": 26394.5,
+  "change_points": 379.5,
+  "percent_change": 1.46
  },
  "gold": {
-  "price": 3731.8,
-  "change_points": -14.0,
-  "percent_change": -0.37
+  "price": 3735.4,
+  "change_points": -10.4,
+  "percent_change": -0.28
  },
  "oil": {
-  "price": 76.61,
-  "change_points": -5.3,
-  "percent_change": -6.47
+  "price": 76.63,
+  "change_points": -5.28,
+  "percent_change": -6.45
  },
  "headlines": [
   {
-   "headline": "Wall Street intenta rebotar tras el desplome del jueves: futuros del Nasdaq 100 en positivo y chips recuperando terreno",
-   "headline_en": "Wall Street tries to bounce after Thursday rout: Nasdaq 100 futures turn positive as chips recover ground",
-   "source": "Reuters"
-  },
-  {
-   "headline": "Micron lidera el rebote de semiconductores con +2.9% en premarket; Broadcom +1.4% y Nvidia recupera algo de terreno",
-   "headline_en": "Micron leads chip rebound up 2.9% premarket; Broadcom gains 1.4% and Nvidia recovers some ground",
-   "source": "Reuters"
-  },
-  {
-   "headline": "Petróleo se hunde más de 5% tras voto de la Cámara para frenar la acción militar contra Irán sin autorización del Congreso",
-   "headline_en": "Oil plunges more than 5% after House vote to halt military action against Iran without Congress approval",
-   "source": "Reuters"
-  },
-  {
-   "headline": "Nvidia detalla nuevas medidas anti-contrabando de chips hacia China: dejará de vender a proveedores cloud en el extranjero",
-   "headline_en": "Nvidia details new anti-smuggling measures for chips to China: will stop selling to overseas cloud providers",
+   "headline": "Wall Street rebota el viernes tras el desplome del jueves: Nasdaq +0.9%, S&P 500 +0.6% y Dow +0.3%",
+   "headline_en": "Wall Street rebounds Friday after Thursday rout: Nasdaq up 0.9%, S&P 500 up 0.6%, Dow up 0.3%",
    "source": "Investopedia"
   },
   {
-   "headline": "GameStop se desploma cerca de 14% tras anunciar venta de hasta 600 millones de acciones nuevas",
-   "headline_en": "GameStop plunges about 14% after filing to sell up to 600 million new shares",
+   "headline": "Chips lideran la recuperación: Broadcom y Micron suben cerca de 6% y el ETF de semiconductores avanza 2.5%",
+   "headline_en": "Chips lead the recovery: Broadcom and Micron climb about 6% as semiconductor ETF gains 2.5%",
    "source": "Investopedia"
   },
   {
-   "headline": "Varios funcionarios de la Fed hablan hoy mientras el mercado digiere la subida de tasas y el IPC de noviembre en 3.7%",
-   "headline_en": "Several Fed officials speak today as markets digest the rate hike and November CPI at 3.7%",
+   "headline": "Petróleo WTI se hunde 6.2% a $76.80, mínimo desde agosto, y las aerolíneas se disparan",
+   "headline_en": "WTI oil plunges 6.2% to $76.80, lowest since August, as airline stocks soar",
    "source": "Investopedia"
+  },
+  {
+   "headline": "Trump dice que EE. UU. extenderá la tregua comercial con China más allá del 10 de enero y que Pekín comprará más soja",
+   "headline_en": "Trump says US will extend China trade truce past January 10 and Beijing will buy more soybeans",
+   "source": "Associated Press"
+  },
+  {
+   "headline": "El mercado digiere la subida de la Fed a 4.00%-4.25% y un IPC de noviembre en 3.7% con núcleo en 2.9%",
+   "headline_en": "Markets digest Fed hike to 4.00%-4.25% and November CPI at 3.7% with core at 2.9%",
+   "source": "Associated Press"
+  },
+  {
+   "headline": "Rendimiento del bono a 10 años cerca de 4.92% tras tocar 4.99% y VIX en 26.23 tras la venta masiva",
+   "headline_en": "10-year Treasury yield near 4.92% after touching 4.99%, VIX at 26.23 after selloff",
+   "source": "Reuters"
   }
  ],
  "ultima_hora": {
