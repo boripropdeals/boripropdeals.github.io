@@ -1,50 +1,50 @@
 {
- "updated_at": "2026-12-11T18:30:34.096468+00:00",
+ "updated_at": "2026-12-11T18:32:23.342138+00:00",
  "nq": {
-  "price": 26432.25,
-  "change_points": 417.25,
-  "percent_change": 1.6
+  "price": 26436.5,
+  "change_points": 421.5,
+  "percent_change": 1.62
  },
  "gold": {
-  "price": 3744.4,
-  "change_points": -1.4,
-  "percent_change": -0.04
+  "price": 3743.6,
+  "change_points": -2.2,
+  "percent_change": -0.06
  },
  "oil": {
-  "price": 77.16,
-  "change_points": -4.75,
-  "percent_change": -5.8
+  "price": 77.17,
+  "change_points": -4.74,
+  "percent_change": -5.79
  },
  "headlines": [
   {
-   "headline": "Wall Street rebota al mediodía tras el desplome: Nasdaq +1.6%, S&P 500 +0.8% y Dow +0.6%",
-   "headline_en": "Wall Street rebounds at midday after rout: Nasdaq up 1.6%, S&P 500 up 0.8%, Dow up 0.6%",
-   "source": "Associated Press"
+   "headline": "Wall Street rebota al mediodía tras el desplome del jueves: Nasdaq +1.6%, S&P 500 +0.9% y Dow +0.6%",
+   "headline_en": "Wall Street rebounds at midday after Thursday rout: Nasdaq up 1.6%, S&P 500 up 0.9%, Dow up 0.6%",
+   "source": "Motley Fool"
   },
   {
-   "headline": "El petróleo se hunde más de 5% tras el voto de la Cámara para frenar la guerra con Irán y la salida de Netanyahu",
-   "headline_en": "Oil plunges over 5% after House votes to curb Iran war and Netanyahu is ousted",
-   "source": "Reuters"
+   "headline": "Micron sube más de 7% y Meta más de 5%: las tecnológicas lideran la recuperación",
+   "headline_en": "Micron climbs over 7% and Meta over 5% as tech shares lead the recovery",
+   "source": "Motley Fool"
   },
   {
-   "headline": "Las aerolíneas se disparan con el crudo barato: United +11% y American +10%",
-   "headline_en": "Airlines soar on cheaper crude: United up 11%, American up 10%",
-   "source": "Associated Press"
+   "headline": "El petróleo se hunde cerca de 6% tras la salida de Netanyahu y la desescalada con Irán",
+   "headline_en": "Oil sinks about 6% after Netanyahu ousted and Iran de-escalation",
+   "source": "BBN Times"
   },
   {
-   "headline": "Goolsbee advierte de un ajuste más agresivo de la Fed y enfría parte del rebote",
-   "headline_en": "Goolsbee warns of more aggressive Fed tightening, tempering the rebound",
-   "source": "Sell The News"
+   "headline": "Goolsbee dice que la inflación se estancó y apoya subir tasas; Waller y Cook hablan esta tarde",
+   "headline_en": "Goolsbee says inflation has stalled and backs a rate hike; Waller and Cook speak this afternoon",
+   "source": "Investrade"
   },
   {
-   "headline": "China confirma que Xi viajará a Florida, pero no confirma extender la tregua comercial que anunció Trump",
-   "headline_en": "China confirms Xi will travel to Florida, does not confirm extending trade truce Trump announced",
-   "source": "Associated Press"
+   "headline": "Trump dice que EE. UU. extenderá la tregua comercial con China más allá del 10 de enero",
+   "headline_en": "Trump says US will extend China trade truce past January 10 expiry",
+   "source": "Finpresso"
   },
   {
-   "headline": "Los chips de IA se estabilizan tras la venta masiva por temores de financiamiento; Micron y Meta lideran",
-   "headline_en": "AI chips steady after selloff on financing fears; Micron and Meta lead",
-   "source": "Reuters"
+   "headline": "El S&P 500 sigue cerca de territorio de corrección tras caer 2.91% el jueves; vence hoy el financiamiento del gobierno",
+   "headline_en": "S&P 500 remains near correction territory after Thursday 2.91% drop; government funding deadline tonight",
+   "source": "TipRanks"
   }
  ],
  "ultima_hora": {
