@@ -1,50 +1,50 @@
 {
- "updated_at": "2026-12-11T12:02:34.563057+00:00",
+ "updated_at": "2026-12-11T12:02:45.698685+00:00",
  "nq": {
-  "price": 26177.25,
-  "change_points": 162.25,
-  "percent_change": 0.62
+  "price": 26173.25,
+  "change_points": 158.25,
+  "percent_change": 0.61
  },
  "gold": {
-  "price": 3761.3,
-  "change_points": 15.5,
-  "percent_change": 0.41
+  "price": 3762.2,
+  "change_points": 16.4,
+  "percent_change": 0.44
  },
  "oil": {
-  "price": 77.23,
-  "change_points": -4.68,
-  "percent_change": -5.71
+  "price": 77.2,
+  "change_points": -4.71,
+  "percent_change": -5.75
  },
  "headlines": [
   {
-   "headline": "Cierre: el Dow se desploma 1,587 puntos (-3.13%) en la peor jornada desde el 20 de noviembre",
-   "headline_en": "Close: Dow plunges 1,587 points (-3.13%) in its worst day since November 20",
-   "source": "Meta Trading Club"
+   "headline": "Futuros de EE. UU. tambalean tras el desplome de ~3% del jueves por dudas en IA y tasas más altas",
+   "headline_en": "US futures wobble after Thursday ~3% selloff on AI doubts and higher rates",
+   "source": "Reuters"
   },
   {
-   "headline": "El IPC de noviembre cumple lo esperado en 3.7% anual, pero la Fed apunta a dos subidas más en 2027",
-   "headline_en": "November CPI meets forecasts at 3.7% annually, but the Fed signals two more hikes in 2027",
-   "source": "Morningstar"
+   "headline": "Warsh dice que la inflación sigue demasiado alta tras la subida de la Fed; el mercado teme más alzas en 2027",
+   "headline_en": "Warsh says inflation is still too high after Fed hike; markets fear more 2027 increases",
+   "source": "Reuters"
   },
   {
-   "headline": "Nscale pausa un centro de datos de IA de $45,000 millones para Anthropic; Nvidia cae 5.5%",
-   "headline_en": "Nscale halts a $45B AI data center for Anthropic; Nvidia falls 5.5%",
-   "source": "Barchart"
+   "headline": "Trump extenderá la tregua comercial con China más allá del 10 de enero, antes de reunirse con Xi en el G20",
+   "headline_en": "Trump will extend US-China trade truce beyond January 10, ahead of Xi meeting at G20",
+   "source": "Reuters"
   },
   {
-   "headline": "Broadcom sube tras disparar sus ventas de chips de IA un 245% y elevar su guía",
-   "headline_en": "Broadcom jumps as AI chip sales surge 245% and it raises guidance",
-   "source": "Motley Fool"
+   "headline": "La financiación del gobierno vence a medianoche; el Senado votará extenderla hasta el 19 de marzo",
+   "headline_en": "Government funding expires at midnight; Senate to vote on extension through March 19",
+   "source": "Narrowit"
   },
   {
-   "headline": "Caterpillar cae casi 6% por la pausa en la construcción del centro de datos de IA",
-   "headline_en": "Caterpillar falls nearly 6% on the AI data center construction pause",
-   "source": "Motley Fool"
+   "headline": "Chips mixtos en premarket: Nvidia sube 0.5%, Broadcom baja 0.3% y Dell se desploma 6.2%",
+   "headline_en": "Chips mixed premarket: Nvidia up 0.5%, Broadcom down 0.3%, Dell slides 6.2%",
+   "source": "Reuters"
   },
   {
-   "headline": "Tras el cierre: Costco sube y RH cae 11.5% tras sus resultados",
-   "headline_en": "After the bell: Costco edges up, RH drops 11.5% after earnings",
-   "source": "Meta Trading Club"
+   "headline": "RH cae 11.7% antes de la apertura tras decepcionar con sus resultados trimestrales",
+   "headline_en": "RH drops 11.7% premarket after disappointing quarterly results",
+   "source": "Reuters"
   }
  ],
  "ultima_hora": {
