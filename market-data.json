@@ -1,19 +1,19 @@
 {
- "updated_at": "2026-12-11T14:30:40.144625+00:00",
+ "updated_at": "2026-12-11T14:32:26.345461+00:00",
  "nq": {
-  "price": 26068.25,
-  "change_points": 53.25,
+  "price": 26066.25,
+  "change_points": 51.25,
   "percent_change": 0.2
  },
  "gold": {
-  "price": 3751.5,
-  "change_points": 5.7,
-  "percent_change": 0.15
+  "price": 3751.1,
+  "change_points": 5.3,
+  "percent_change": 0.14
  },
  "oil": {
-  "price": 77.19,
-  "change_points": -4.72,
-  "percent_change": -5.76
+  "price": 77.15,
+  "change_points": -4.76,
+  "percent_change": -5.81
  },
  "headlines": [
   {
@@ -22,19 +22,14 @@
    "source": "Reuters"
   },
   {
-   "headline": "Varios funcionarios de la Fed hablarán hoy tras la subida de tasas, con Warsh advirtiendo que la inflación sigue demasiado alta",
-   "headline_en": "Several Fed officials speak today after the rate hike, as Warsh warns inflation remains too high",
+   "headline": "Petróleo cae cerca de 5% a su nivel más bajo desde agosto tras desarrollos en Medio Oriente",
+   "headline_en": "Oil falls about 5% to its lowest since August amid Middle East developments",
    "source": "Investopedia"
   },
   {
-   "headline": "Petróleo cae cerca de 5% tras nuevos desarrollos en Medio Oriente y el voto de la Cámara sobre la guerra con Irán",
-   "headline_en": "Oil falls about 5% amid Middle East developments and House vote on Iran war",
+   "headline": "Varios funcionarios de la Fed hablarán hoy tras la subida de tasas a 4.00%-4.25%",
+   "headline_en": "Several Fed officials speak today after the rate hike to 4.00%-4.25%",
    "source": "Investopedia"
-  },
-  {
-   "headline": "Inflación de noviembre en 3.7% anual refuerza apuestas de más subidas de tasas en 2027",
-   "headline_en": "November inflation at 3.7% year over year fuels bets on more rate hikes in 2027",
-   "source": "TipRanks"
   },
   {
    "headline": "Trump extenderá la tregua comercial con China más allá del 10 de enero, antes de reunirse con Xi en el G20",
@@ -42,9 +37,14 @@
    "source": "Finpresso"
   },
   {
-   "headline": "Bitcoin cae por debajo de $47,000 mientras la subida de la Fed golpea los activos de riesgo",
-   "headline_en": "Bitcoin below $47,000 as Fed rate hike sends risk assets tumbling",
-   "source": "Dow Jones"
+   "headline": "CEO de Nvidia discute nuevas medidas contra el contrabando de chips",
+   "headline_en": "Nvidia CEO discusses new anti-smuggling measures for chips",
+   "source": "Investopedia"
+  },
+  {
+   "headline": "GameStop se desploma al planear vender hasta 600 millones de acciones nuevas",
+   "headline_en": "GameStop plunges as it plans to sell up to 600 million new shares",
+   "source": "Investopedia"
   }
  ],
  "ultima_hora": {
