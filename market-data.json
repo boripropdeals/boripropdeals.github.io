@@ -1,34 +1,34 @@
 {
- "updated_at": "2026-12-11T17:00:33.373055+00:00",
+ "updated_at": "2026-12-11T17:02:15.662195+00:00",
  "nq": {
-  "price": 26371.25,
-  "change_points": 356.25,
-  "percent_change": 1.37
+  "price": 26393.5,
+  "change_points": 378.5,
+  "percent_change": 1.45
  },
  "gold": {
-  "price": 3731.0,
-  "change_points": -14.8,
-  "percent_change": -0.4
+  "price": 3732.4,
+  "change_points": -13.4,
+  "percent_change": -0.36
  },
  "oil": {
-  "price": 77.28,
-  "change_points": -4.63,
-  "percent_change": -5.65
+  "price": 77.31,
+  "change_points": -4.6,
+  "percent_change": -5.62
  },
  "headlines": [
   {
-   "headline": "Wall Street rebota el viernes tras el desplome del jueves: Nasdaq +0.9%, S&P 500 +0.6% y Dow +0.3%",
-   "headline_en": "Wall Street rebounds Friday after Thursday rout: Nasdaq up 0.9%, S&P 500 up 0.6%, Dow up 0.3%",
-   "source": "Investopedia"
+   "headline": "Wall Street rebota el viernes tras el desplome del jueves: Nasdaq +1.0%, S&P 500 +0.6% y Dow +0.5%",
+   "headline_en": "Wall Street rebounds Friday after Thursday rout: Nasdaq up 1.0%, S&P 500 up 0.6%, Dow up 0.5%",
+   "source": "CNBC"
   },
   {
-   "headline": "Chips lideran la recuperación: Broadcom y Micron suben cerca de 6% y el ETF de semiconductores avanza 2.5%",
-   "headline_en": "Chips lead the recovery: Broadcom and Micron climb about 6% as semiconductor ETF gains 2.5%",
-   "source": "Investopedia"
+   "headline": "Los chips lideran la recuperación tras la venta masiva por temores de financiamiento de la IA",
+   "headline_en": "Chips lead the recovery after selloff on AI financing fears",
+   "source": "CNBC"
   },
   {
-   "headline": "Petróleo WTI se hunde 6.2% a $76.80, mínimo desde agosto, y las aerolíneas se disparan",
-   "headline_en": "WTI oil plunges 6.2% to $76.80, lowest since August, as airline stocks soar",
+   "headline": "El petróleo WTI se hunde más de 6% y las aerolíneas se disparan",
+   "headline_en": "WTI oil plunges more than 6% as airline stocks soar",
    "source": "Investopedia"
   },
   {
