@@ -1,50 +1,50 @@
 {
- "updated_at": "2026-12-14T17:00:32.005074+00:00",
+ "updated_at": "2026-12-14T17:02:14.545404+00:00",
  "nq": {
-  "price": 26527.0,
-  "change_points": -72.0,
-  "percent_change": -0.27
+  "price": 26546.0,
+  "change_points": -53.0,
+  "percent_change": -0.2
  },
  "gold": {
-  "price": 3684.9,
-  "change_points": -58.8,
-  "percent_change": -1.57
+  "price": 3688.0,
+  "change_points": -55.7,
+  "percent_change": -1.49
  },
  "oil": {
-  "price": 77.69,
-  "change_points": 0.49,
-  "percent_change": 0.63
+  "price": 77.63,
+  "change_points": 0.43,
+  "percent_change": 0.56
  },
  "headlines": [
   {
-   "headline": "Nasdaq sube 1.3% y S&P 500 0.8% en la apertura: las acciones de IA y chips lideran el rebote tras la caída semanal",
-   "headline_en": "Nasdaq jumps 1.3% and S&P 500 0.8% in early trading: AI and chip stocks lead rebound after weekly selloff",
-   "source": "Investopedia"
+   "headline": "Wall Street rebota a media mañana: Nasdaq +1.0% y S&P 500 +0.65% liderados por tecnología tras la caída de la semana pasada",
+   "headline_en": "Wall Street rebounds mid-morning: Nasdaq +1.0% and S&P 500 +0.65% led by tech after last week selloff",
+   "source": "Investrade"
   },
   {
-   "headline": "Oracle sube cerca de 6% antes de reportar hoy tras el cierre: prueba clave del gasto en IA",
-   "headline_en": "Oracle up about 6% ahead of earnings after the close today: key test of AI spending",
-   "source": "Investopedia"
+   "headline": "Musalem de la Fed: la economía aguanta más subidas de tasas hasta la primavera para bajar la inflación subyacente de 3.5% a 2%",
+   "headline_en": "Fed Musalem: economy strong enough for more rate hikes through spring to bring core inflation from 3.5% back to 2%",
+   "source": "CNBC"
   },
   {
-   "headline": "Trump firma hoy el acuerdo con Vietnam en el G20 en Doral: aranceles a bienes industriales de EE.UU. bajan a cero",
-   "headline_en": "Trump signs Vietnam deal at G20 in Doral today: tariffs on US industrial goods go to zero",
-   "source": "Reuters"
+   "headline": "Oracle reporta hoy tras el cierre: prueba clave del financiamiento de la IA tras la caída del sector",
+   "headline_en": "Oracle reports after the close today: key test of AI financing after sector rout",
+   "source": "Newsquawk"
   },
   {
-   "headline": "Musalem de la Fed dice que hacen falta unas subidas más de tasas para frenar la inflación",
-   "headline_en": "Fed’s Musalem says a few more rate hikes are needed to curb inflation",
-   "source": "Barchart"
+   "headline": "Rebalanceo del Nasdaq-100 el 21 de diciembre: entran Anthropic y General Motors, salen CoreWeave y Microchip",
+   "headline_en": "Nasdaq-100 reshuffle on December 21: Anthropic and General Motors added, CoreWeave and Microchip removed",
+   "source": "Newsquawk"
   },
   {
-   "headline": "Bristol Myers cae más de 8% por ensayo fallido contra derrames y Boeing baja cerca de 5% por el 777X",
-   "headline_en": "Bristol Myers falls over 8% on failed stroke trial and Boeing drops about 5% on 777X setback",
-   "source": "Investopedia"
+   "headline": "G20 arranca en Miami: Trump cena mañana con Xi Jinping y se espera acuerdo comercial con Vietnam",
+   "headline_en": "G20 kicks off in Miami: Trump hosts Xi Jinping for dinner Tuesday, Vietnam trade deal expected",
+   "source": "Stockhouse"
   },
   {
-   "headline": "Semana cargada: IPP el martes, ventas minoristas el miércoles y triple vencimiento el viernes",
-   "headline_en": "Busy week ahead: PPI Tuesday, retail sales Wednesday and triple witching Friday",
-   "source": "Barchart"
+   "headline": "Semana cargada de datos: IPP de noviembre el martes y ventas minoristas el miércoles",
+   "headline_en": "Busy data week: November PPI on Tuesday and retail sales on Wednesday",
+   "source": "BLS / Census Bureau"
   }
  ],
  "ultima_hora": {
