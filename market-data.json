@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-14T19:02:38.763578+00:00",
+ "updated_at": "2026-12-14T19:02:48.232620+00:00",
  "nq": {
-  "price": 26543.0,
-  "change_points": -56.0,
-  "percent_change": -0.21
+  "price": 26546.25,
+  "change_points": -52.75,
+  "percent_change": -0.2
  },
  "gold": {
   "price": 3690.4,
@@ -17,24 +17,19 @@
  },
  "headlines": [
   {
-   "headline": "Wall Street borra las ganancias tempranas: Dow, S&P 500 y Nasdaq caen al mediodía por el desplome de los chips",
-   "headline_en": "Wall Street erases early gains: Dow, S&P 500 and Nasdaq fall at midday as chip stocks slide",
-   "source": "Reuters"
+   "headline": "Wall Street pierde fuerza al mediodía: el Dow lidera las caídas por dudas sobre la demanda de IA y una Fed más dura",
+   "headline_en": "Wall Street fades at midday: Dow leads stocks lower on AI-demand doubts and a hawkish Fed",
+   "source": "Dow Jones"
   },
   {
-   "headline": "Nvidia cae cerca de 2% e Intel y Qualcomm ~4% ante dudas sobre controles de exportación a China",
-   "headline_en": "Nvidia drops about 2%, Intel and Qualcomm about 4% amid China export-control scrutiny",
-   "source": "Investopedia"
-  },
-  {
-   "headline": "Oracle reporta hoy tras el cierre: prueba clave del gasto en IA, con movimiento implícito de ±15%",
-   "headline_en": "Oracle reports after the close today: key test of AI spending, options imply a ±15% move",
+   "headline": "Oracle sube cerca de 3% y reporta hoy tras el cierre: prueba clave del gasto en infraestructura de IA",
+   "headline_en": "Oracle gains about 3% ahead of earnings after the close: a key test of AI infrastructure spending",
    "source": "Motley Fool"
   },
   {
-   "headline": "Bristol-Myers Squibb se hunde tras el fracaso de su fármaco milvexian para prevenir derrames",
-   "headline_en": "Bristol-Myers Squibb sinks after its milvexian stroke-prevention drug fails trial",
-   "source": "Reuters"
+   "headline": "Boeing se hunde más de 5% tras fallar la corrección del sello del motor GE9X del 777X",
+   "headline_en": "Boeing tumbles more than 5% after GE9X engine-seal fix for the 777X fails certification tests",
+   "source": "Investrade"
   },
   {
    "headline": "Musalem (Fed): la economía aguanta más subidas de tasas hasta la primavera para bajar la inflación",
@@ -42,8 +37,13 @@
    "source": "CNBC"
   },
   {
-   "headline": "G20 arranca en Miami: Trump cena mañana con Xi Jinping en plena tregua arancelaria con China",
-   "headline_en": "G20 kicks off in Miami: Trump hosts Xi Jinping for dinner Tuesday amid tariff truce with China",
+   "headline": "El petróleo rebota tras la caída del viernes entre riesgos en el Golfo y temor a exceso de oferta",
+   "headline_en": "Oil rebounds after Friday losses amid Gulf risks and oversupply prospects",
+   "source": "Dow Jones"
+  },
+  {
+   "headline": "G20 en Miami: Trump cena mañana con Xi Jinping con la tregua arancelaria con China por vencer",
+   "headline_en": "G20 in Miami: Trump hosts Xi Jinping for dinner Tuesday as China tariff truce nears expiry",
    "source": "Newsquawk"
   }
  ],
