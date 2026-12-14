@@ -1,50 +1,50 @@
 {
- "updated_at": "2026-12-14T16:30:31.539645+00:00",
+ "updated_at": "2026-12-14T16:32:13.443497+00:00",
  "nq": {
-  "price": 26551.0,
-  "change_points": 228.5,
-  "percent_change": 0.87
+  "price": 26546.25,
+  "change_points": 223.75,
+  "percent_change": 0.85
  },
  "gold": {
-  "price": 3697.3,
-  "change_points": -46.4,
-  "percent_change": -1.24
+  "price": 3694.6,
+  "change_points": -49.1,
+  "percent_change": -1.31
  },
  "oil": {
-  "price": 77.91,
-  "change_points": 0.71,
-  "percent_change": 0.92
+  "price": 77.81,
+  "change_points": 0.61,
+  "percent_change": 0.79
  },
  "headlines": [
   {
-   "headline": "Futuros mixtos tras la semana perdedora: el Nasdaq intenta estabilizarse con Oracle en la mira",
-   "headline_en": "Futures mixed after losing week: Nasdaq tries to stabilize with Oracle in focus",
-   "source": "TipRanks"
+   "headline": "Nasdaq sube 1.3% y S&P 500 0.8% en la apertura: las acciones de IA y chips lideran el rebote tras la caída semanal",
+   "headline_en": "Nasdaq jumps 1.3% and S&P 500 0.8% in early trading: AI and chip stocks lead rebound after weekly selloff",
+   "source": "Investopedia"
   },
   {
-   "headline": "Oracle reporta hoy tras el cierre: prueba clave del gasto en inteligencia artificial",
-   "headline_en": "Oracle reports after the close today: key test of AI spending",
+   "headline": "Oracle sube cerca de 6% antes de reportar hoy tras el cierre: prueba clave del gasto en IA",
+   "headline_en": "Oracle up about 6% ahead of earnings after the close today: key test of AI spending",
+   "source": "Investopedia"
+  },
+  {
+   "headline": "Trump firma hoy el acuerdo con Vietnam en el G20 en Doral: aranceles a bienes industriales de EE.UU. bajan a cero",
+   "headline_en": "Trump signs Vietnam deal at G20 in Doral today: tariffs on US industrial goods go to zero",
    "source": "Reuters"
   },
   {
-   "headline": "Trump firma hoy el acuerdo con Vietnam en el G20: aranceles a bienes industriales de EE.UU. bajan a cero",
-   "headline_en": "Trump signs Vietnam deal at G20 today: tariffs on US industrial goods go to zero",
-   "source": "Bloomberg"
+   "headline": "Musalem de la Fed dice que hacen falta unas subidas más de tasas para frenar la inflación",
+   "headline_en": "Fed’s Musalem says a few more rate hikes are needed to curb inflation",
+   "source": "Barchart"
   },
   {
-   "headline": "Petróleo rebota cerca de 1% tras la amenaza de Trump de pasar a la ofensiva contra Irán",
-   "headline_en": "Oil rebounds about 1% after Trump raises prospect of offensive against Iran",
-   "source": "Newsquawk"
+   "headline": "Bristol Myers cae más de 8% por ensayo fallido contra derrames y Boeing baja cerca de 5% por el 777X",
+   "headline_en": "Bristol Myers falls over 8% on failed stroke trial and Boeing drops about 5% on 777X setback",
+   "source": "Investopedia"
   },
   {
-   "headline": "La Fed sigue restrictiva: rendimiento del Tesoro a 10 años cerca de 4.90% presiona a la tecnología",
-   "headline_en": "Fed stays hawkish: 10-year Treasury yield near 4.90% pressures tech",
-   "source": "Reuters"
-  },
-  {
-   "headline": "Semana cargada de datos: IPP el martes y ventas minoristas el miércoles",
-   "headline_en": "Data-heavy week: PPI on Tuesday and retail sales on Wednesday",
-   "source": "Reuters"
+   "headline": "Semana cargada: IPP el martes, ventas minoristas el miércoles y triple vencimiento el viernes",
+   "headline_en": "Busy week ahead: PPI Tuesday, retail sales Wednesday and triple witching Friday",
+   "source": "Barchart"
   }
  ],
  "ultima_hora": {
