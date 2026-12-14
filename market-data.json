@@ -1,25 +1,30 @@
 {
- "updated_at": "2026-12-14T21:30:37.149861+00:00",
+ "updated_at": "2026-12-14T21:32:29.445067+00:00",
  "nq": {
-  "price": 26315.5,
-  "change_points": -283.5,
+  "price": 26314.5,
+  "change_points": -284.5,
   "percent_change": -1.07
  },
  "gold": {
-  "price": 3685.0,
-  "change_points": -58.7,
-  "percent_change": -1.57
+  "price": 3683.8,
+  "change_points": -59.9,
+  "percent_change": -1.6
  },
  "oil": {
-  "price": 77.56,
-  "change_points": 0.36,
-  "percent_change": 0.47
+  "price": 77.57,
+  "change_points": 0.37,
+  "percent_change": 0.48
  },
  "headlines": [
   {
-   "headline": "Wall Street cae por la tarde: el Dow lidera las bajas con sentimiento frágil por la IA y una Fed dura",
-   "headline_en": "Dow leads U.S. stocks lower as sentiment stays fragile on AI demand and hawkish Fed shift",
-   "source": "Dow Jones"
+   "headline": "Wall Street cierra en mínimos: Dow -494 puntos y Nasdaq -1.18% tras desvanecerse el rebote del viernes",
+   "headline_en": "Wall Street closes at lows: Dow down 494 points, Nasdaq falls 1.18% as Friday bounce fades",
+   "source": "eOption"
+  },
+  {
+   "headline": "Hackeos con IA golpean a la NASA, Energía y casi 80 agencias; Microsoft cae tras falla de software",
+   "headline_en": "AI-powered hacks hit NASA, Energy Department and nearly 80 agencies; Microsoft falls on software flaw",
+   "source": "Reuters"
   },
   {
    "headline": "Oracle sube antes de reportar hoy tras el cierre: prueba clave del gasto en infraestructura de IA",
@@ -27,24 +32,19 @@
    "source": "Motley Fool"
   },
   {
-   "headline": "Los chips intentan estabilizarse tras la venta masiva de IA de la semana pasada; Micron reporta el jueves",
-   "headline_en": "Chip stocks steady after last week AI sell-off; Micron reports Thursday",
-   "source": "Motley Fool"
+   "headline": "La Fed subió tasas a 4.00%-4.25% y proyecta más subidas en 2027 con inflación de 3.7%",
+   "headline_en": "Fed raised rates to 4.00%-4.25% and signals more 2027 hikes with inflation at 3.7%",
+   "source": "Zacks"
   },
   {
-   "headline": "El petróleo rebota tras la caída del viernes entre riesgo de sobreoferta y tensión en el Golfo",
-   "headline_en": "Oil rebounds after Friday losses amid surplus prospects and Gulf risks",
-   "source": "Dow Jones"
+   "headline": "Trump abre el G20 en Doral y firma acuerdo con Vietnam: aranceles a bienes industriales de EE.UU. a cero",
+   "headline_en": "Trump opens G20 at Doral, signs Vietnam deal taking tariffs on U.S. industrial goods to zero",
+   "source": "Federalist Foundation"
   },
   {
-   "headline": "La Fed subió tasas a 4.00%-4.25% y apunta a más subidas en 2027 con la inflación aún alta",
-   "headline_en": "Fed raised rates to 4.00%-4.25% and signals more hikes in 2027 as inflation stays high",
-   "source": "Interactive Brokers"
-  },
-  {
-   "headline": "Trump recibirá a Xi en cena privada tras la cumbre del G20 el martes, sin grandes anuncios esperados",
-   "headline_en": "Trump to host Xi for private dinner after G20 summit Tuesday, no major announcements expected",
-   "source": "Newsquawk"
+   "headline": "Semana cargada de datos: PPI el martes y ventas minoristas el miércoles tras semana roja en Wall Street",
+   "headline_en": "Busy data week ahead: PPI Tuesday and retail sales Wednesday after a red week on Wall Street",
+   "source": "TradingView"
   }
  ],
  "ultima_hora": {
