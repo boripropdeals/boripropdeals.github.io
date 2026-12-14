@@ -1,50 +1,50 @@
 {
- "updated_at": "2026-12-14T22:00:51.973577+00:00",
+ "updated_at": "2026-12-14T22:02:26.476733+00:00",
  "nq": {
-  "price": 26364.5,
-  "change_points": -234.5,
-  "percent_change": -0.88
+  "price": 26362.5,
+  "change_points": -236.5,
+  "percent_change": -0.89
  },
  "gold": {
-  "price": 3686.4,
-  "change_points": -57.3,
-  "percent_change": -1.53
+  "price": 3685.6,
+  "change_points": -58.1,
+  "percent_change": -1.55
  },
  "oil": {
-  "price": 77.41,
-  "change_points": 0.21,
-  "percent_change": 0.27
+  "price": 77.4,
+  "change_points": 0.2,
+  "percent_change": 0.26
  },
  "headlines": [
   {
-   "headline": "Wall Street cierra en mínimos: Dow -494 puntos y Nasdaq -1.18% tras desvanecerse el rebote del viernes",
-   "headline_en": "Wall Street closes at lows: Dow down 494 points, Nasdaq falls 1.18% as Friday bounce fades",
+   "headline": "Wall Street cierra en rojo: Nasdaq -1.18% y S&P 500 -1.15%, en corrección 11% bajo su máximo",
+   "headline_en": "Wall Street closes lower: Nasdaq -1.18%, S&P 500 -1.15%, in correction 11% below its high",
    "source": "eOption"
   },
   {
-   "headline": "Hackeos con IA golpean a la NASA, Energía y casi 80 agencias; Microsoft cae tras falla de software",
-   "headline_en": "AI-powered hacks hit NASA, Energy Department and nearly 80 agencies; Microsoft falls on software flaw",
+   "headline": "Oracle supera estimados tras el cierre y sube ~4% en after-hours: alivio para el trade de IA",
+   "headline_en": "Oracle beats estimates after the bell, jumps ~4% after hours in relief for the AI trade",
+   "source": "Mostly Markets"
+  },
+  {
+   "headline": "Irán dice que minas incendiaron cinco petroleros más en Ormuz; EE.UU. lo niega",
+   "headline_en": "Iran says mines set five more tankers ablaze in Hormuz; US denies claim",
    "source": "Reuters"
   },
   {
-   "headline": "Oracle sube antes de reportar hoy tras el cierre: prueba clave del gasto en infraestructura de IA",
-   "headline_en": "Oracle gains ahead of earnings after the close, a key test of AI infrastructure spending",
+   "headline": "Meta cae 4% tras caída de Instagram, WhatsApp y Facebook; Microsoft también bajo presión",
+   "headline_en": "Meta falls 4% after Instagram, WhatsApp and Facebook outage; Microsoft also under pressure",
+   "source": "Reuters"
+  },
+  {
+   "headline": "Boeing cae a mínimo de 52 semanas: falla la corrección del motor GE9X del 777X",
+   "headline_en": "Boeing hits 52-week low as GE9X engine fix for 777X fails validation",
    "source": "Motley Fool"
   },
   {
-   "headline": "La Fed subió tasas a 4.00%-4.25% y proyecta más subidas en 2027 con inflación de 3.7%",
-   "headline_en": "Fed raised rates to 4.00%-4.25% and signals more 2027 hikes with inflation at 3.7%",
-   "source": "Zacks"
-  },
-  {
-   "headline": "Trump abre el G20 en Doral y firma acuerdo con Vietnam: aranceles a bienes industriales de EE.UU. a cero",
-   "headline_en": "Trump opens G20 at Doral, signs Vietnam deal taking tariffs on U.S. industrial goods to zero",
-   "source": "Federalist Foundation"
-  },
-  {
-   "headline": "Semana cargada de datos: PPI el martes y ventas minoristas el miércoles tras semana roja en Wall Street",
-   "headline_en": "Busy data week ahead: PPI Tuesday and retail sales Wednesday after a red week on Wall Street",
-   "source": "TradingView"
+   "headline": "Hackeos con IA golpean a NASA, Energía y casi 80 agencias tras falla en software de Microsoft",
+   "headline_en": "AI-powered hacks hit NASA, Energy and nearly 80 agencies after Microsoft software flaw",
+   "source": "Reuters"
   }
  ],
  "ultima_hora": {
