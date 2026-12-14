@@ -1,49 +1,49 @@
 {
- "updated_at": "2026-12-14T13:30:32.520593+00:00",
+ "updated_at": "2026-12-14T13:32:15.767172+00:00",
  "nq": {
-  "price": 26299.5,
-  "change_points": -23.0,
-  "percent_change": -0.09
+  "price": 26303.25,
+  "change_points": -19.25,
+  "percent_change": -0.07
  },
  "gold": {
-  "price": 3725.7,
-  "change_points": -18.0,
-  "percent_change": -0.48
+  "price": 3726.4,
+  "change_points": -17.3,
+  "percent_change": -0.46
  },
  "oil": {
-  "price": 77.77,
-  "change_points": 0.57,
-  "percent_change": 0.74
+  "price": 77.71,
+  "change_points": 0.51,
+  "percent_change": 0.66
  },
  "headlines": [
   {
-   "headline": "Futuros al alza para abrir la última semana completa de 2026: S&P 500 +0.6%, Nasdaq +0.5% y Dow +0.6% tras la caída de la semana pasada",
-   "headline_en": "Stock futures rise to kick off last full week of 2026: S&P 500 +0.6%, Nasdaq +0.5%, Dow +0.6% after last week selloff",
-   "source": "Barrons"
+   "headline": "Futuros mixtos al abrir la última semana completa de 2026: Dow +0.29%, S&P 500 +0.19% y Nasdaq 100 -0.08% en el premercado",
+   "headline_en": "Futures mixed to start last full trading week of 2026: Dow +0.29%, S&P 500 +0.19%, Nasdaq 100 -0.08% premarket",
+   "source": "Reuters"
   },
   {
    "headline": "Oracle reporta hoy tras el cierre y Micron el jueves: prueba clave del gasto en inteligencia artificial",
    "headline_en": "Oracle reports after todays close and Micron on Thursday: key test for AI spending",
-   "source": "Barrons"
+   "source": "Barchart"
   },
   {
-   "headline": "Semana de bancos centrales: se esperan alzas de 25 puntos base del BCE, Banco de Inglaterra y Banco de Japón; inflación al productor de EE. UU. el martes",
-   "headline_en": "Central bank week: ECB, Bank of England and Bank of Japan expected to hike 25bp; US producer inflation due Tuesday",
-   "source": "WSJ"
-  },
-  {
-   "headline": "Acciones de IA se estabilizan tras la venta de la semana pasada; chips mixtos en el premercado",
-   "headline_en": "AI stocks steady after last week selloff; chip names mixed in premarket",
+   "headline": "Acciones de IA y chips se estabilizan tras la venta de la semana pasada; Intel, Micron y AMD bajan en el premercado",
+   "headline_en": "AI and chip stocks steady after last weeks selloff; Intel, Micron and AMD dip premarket",
    "source": "Reuters"
   },
   {
-   "headline": "Petróleo rebota cerca de 1% por la tensión en Medio Oriente; rendimiento del bono a 10 años cerca de 4.90%",
-   "headline_en": "Oil rebounds about 1% amid Middle East tension; 10-year Treasury yield near 4.90%",
+   "headline": "Mercado espera inflación al productor y ventas minoristas esta semana; hoy habla Musalem de la Fed de St. Louis",
+   "headline_en": "Markets await producer inflation and retail sales this week; St. Louis Fed President Musalem speaks today",
    "source": "Reuters"
   },
   {
-   "headline": "Abre la cumbre del G20 en Miami; Trump cenará con Xi el martes con la tregua comercial por vencer en enero",
-   "headline_en": "G20 summit opens in Miami; Trump to host Xi for dinner Tuesday as trade truce nears January expiry",
+   "headline": "Petróleo rebota cerca de 1% por la tensión con Irán; bono a 10 años cerca de 4.90% y 82.7% de probabilidad de alza de la Fed en enero",
+   "headline_en": "Oil rebounds about 1% on Iran tension; 10-year yield near 4.90% with 82.7% odds of a January Fed hike",
+   "source": "Barchart"
+  },
+  {
+   "headline": "Abre la cumbre del G20 en Miami; Trump cenará con Xi el martes con la tregua comercial por vencer el 10 de enero",
+   "headline_en": "G20 summit opens in Miami; Trump to host Xi for dinner Tuesday as trade truce expires January 10",
    "source": "Newsquawk"
   }
  ],
