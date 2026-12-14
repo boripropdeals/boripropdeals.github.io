@@ -1,61 +1,61 @@
 {
- "updated_at": "2026-12-14T12:02:34.965286+00:00",
+ "updated_at": "2026-12-14T12:03:14.247099+00:00",
  "nq": {
-  "price": 26388.5,
-  "change_points": 66.0,
-  "percent_change": 0.25
+  "price": 26392.25,
+  "change_points": 69.75,
+  "percent_change": 0.26
  },
  "gold": {
-  "price": 3710.6,
-  "change_points": -33.1,
-  "percent_change": -0.88
+  "price": 3711.6,
+  "change_points": -32.1,
+  "percent_change": -0.86
  },
  "oil": {
-  "price": 78.17,
-  "change_points": 0.97,
-  "percent_change": 1.26
+  "price": 78.16,
+  "change_points": 0.96,
+  "percent_change": 1.24
  },
  "headlines": [
   {
-   "headline": "Wall Street cierra mixto: Nasdaq +1.1% y S&P 500 +0.3% por rebote de chips, Dow -0.3%",
-   "headline_en": "Wall Street closes mixed: Nasdaq up 1.1% and S&P 500 up 0.3% on chip rebound, Dow down 0.3%",
-   "source": "Investopedia"
+   "headline": "Futuros mixtos en la última semana completa del año: Dow y S&P 500 al alza, Nasdaq plano mientras las acciones de IA se estabilizan",
+   "headline_en": "Futures mixed in the year's last full trading week: Dow and S&P 500 edge up, Nasdaq flat as AI stocks steady",
+   "source": "Reuters"
   },
   {
-   "headline": "Nvidia sube 1.5% y Broadcom lidera la recuperación de semiconductores tras el desplome del jueves",
-   "headline_en": "Nvidia rises 1.5% as Broadcom leads chip stock rebound after Thursday selloff",
-   "source": "Investopedia"
+   "headline": "Oracle reporta hoy tras el cierre: la próxima prueba del trade de IA; Micron sigue el jueves",
+   "headline_en": "Oracle reports after today's close: the next test for the AI trade, with Micron on Thursday",
+   "source": "Saxo"
   },
   {
-   "headline": "El petróleo se hunde cerca de 6% a unos $77, su nivel más bajo desde agosto, y las aerolíneas se disparan",
-   "headline_en": "Oil sinks about 6% to around $77, lowest since August, as airline shares soar",
-   "source": "Investopedia"
+   "headline": "Semana de bancos centrales: se esperan alzas del BCE y el Banco de Inglaterra el jueves y del Banco de Japón el viernes",
+   "headline_en": "Central bank week: ECB and Bank of England hikes expected Thursday, Bank of Japan on Friday",
+   "source": "Barron's"
   },
   {
-   "headline": "Micron salta más de 7% en el rebote tecnológico del mediodía",
-   "headline_en": "Micron climbs over 7% in midday tech rebound",
-   "source": "Motley Fool"
+   "headline": "Abre la cumbre del G20 en Miami; Trump cenará con Xi el martes con la tregua comercial por vencer en enero",
+   "headline_en": "G20 summit opens in Miami; Trump to host Xi for dinner Tuesday as trade truce nears January expiry",
+   "source": "Newsquawk"
   },
   {
-   "headline": "Pese al rebote del viernes, Dow y S&P 500 cierran la semana con pérdidas de más de 3%",
-   "headline_en": "Despite Friday bounce, Dow and S&P 500 finish week down more than 3%",
-   "source": "Investopedia"
+   "headline": "Asia rebota: Nikkei +2.1% y Kospi +2% tras la recuperación tecnológica del viernes en Wall Street",
+   "headline_en": "Asia rebounds: Nikkei up 2.1% and Kospi up 2% after Friday's tech recovery on Wall Street",
+   "source": "Saxo"
   },
   {
-   "headline": "Trump dice que EE. UU. extenderá la tregua comercial con China más allá del 10 de enero",
-   "headline_en": "Trump says US will extend China trade truce past January 10 expiry",
-   "source": "Finpresso"
+   "headline": "El petróleo rebota cerca de 1% tras el desplome del viernes; el oro retrocede 0.5%",
+   "headline_en": "Oil rebounds about 1% after Friday's plunge; gold slips 0.5%",
+   "source": "WSJ"
   }
  ],
  "ultima_hora": {
-  "headline": "Trump culpa a la Fed por la caída de la bolsa: '¡INSANE!' — dice que hundió el mercado 1,500 puntos",
-  "headline_en": "Trump blames the Fed for the market selloff: 'INSANE!' — says it drove stocks down 1,500 points",
-  "source": "New York Post",
+  "headline": "Trump amenaza con pasar a la ofensiva contra Irán para \"terminarlo todo\" y vetaría límites del Congreso a la guerra",
+  "headline_en": "Trump says US may go on the offensive against Iran to \"finish it all up\", threatens veto over war limits",
+  "source": "Reuters",
   "image": "",
   "images": [
-   "https://boripropdeals.github.io/breaking-visuals/2026-12-10-trump-fed-caida-bolsa-piso.webp",
-   "https://boripropdeals.github.io/breaking-visuals/2026-12-10-trump-fed-caida-casa-blanca.webp",
-   "https://boripropdeals.github.io/breaking-visuals/2026-12-10-trump-fed-caida-reserva-federal.webp"
+   "https://boripropdeals.github.io/breaking-visuals/2026-12-14-trump-iran-ofensiva-doral.webp",
+   "https://boripropdeals.github.io/breaking-visuals/2026-12-14-trump-iran-petroleros-ormuz.webp",
+   "https://boripropdeals.github.io/breaking-visuals/2026-12-14-trump-iran-portaaviones.webp"
   ]
  }
 }
