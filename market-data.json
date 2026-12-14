@@ -1,49 +1,49 @@
 {
- "updated_at": "2026-12-14T18:30:35.241695+00:00",
+ "updated_at": "2026-12-14T18:32:31.535157+00:00",
  "nq": {
-  "price": 26408.25,
-  "change_points": -190.75,
-  "percent_change": -0.72
+  "price": 26447.5,
+  "change_points": -151.5,
+  "percent_change": -0.57
  },
  "gold": {
-  "price": 3682.2,
-  "change_points": -61.5,
-  "percent_change": -1.64
+  "price": 3685.3,
+  "change_points": -58.4,
+  "percent_change": -1.56
  },
  "oil": {
-  "price": 77.9,
-  "change_points": 0.7,
-  "percent_change": 0.91
+  "price": 77.93,
+  "change_points": 0.73,
+  "percent_change": 0.95
  },
  "headlines": [
   {
-   "headline": "Wall Street gira a la baja al mediodía: Nasdaq, S&P 500 y Dow caen cerca de 0.9% por el desplome de los chips",
-   "headline_en": "Wall Street turns lower at midday: Nasdaq, S&P 500 and Dow each down about 0.9% as chip stocks slide",
+   "headline": "Wall Street borra las ganancias tempranas: Dow, S&P 500 y Nasdaq caen al mediodía por el desplome de los chips",
+   "headline_en": "Wall Street erases early gains: Dow, S&P 500 and Nasdaq fall at midday as chip stocks slide",
+   "source": "Reuters"
+  },
+  {
+   "headline": "Nvidia cae cerca de 2% e Intel y Qualcomm ~4% ante dudas sobre controles de exportación a China",
+   "headline_en": "Nvidia drops about 2%, Intel and Qualcomm about 4% amid China export-control scrutiny",
    "source": "Investopedia"
   },
   {
-   "headline": "Nvidia e Intel se hunden y arrastran al sector de semiconductores en la sesión del lunes",
-   "headline_en": "Nvidia and Intel tumble, dragging semiconductor stocks lower on Monday",
-   "source": "Investopedia"
+   "headline": "Oracle reporta hoy tras el cierre: prueba clave del gasto en IA, con movimiento implícito de ±15%",
+   "headline_en": "Oracle reports after the close today: key test of AI spending, options imply a ±15% move",
+   "source": "Motley Fool"
   },
   {
-   "headline": "Bristol-Myers Squibb cae casi 9% tras resultados decepcionantes de su fármaco para prevenir derrames cerebrales",
-   "headline_en": "Bristol-Myers Squibb drops nearly 9% after disappointing stroke-prevention drug trial results",
-   "source": "Investopedia"
+   "headline": "Bristol-Myers Squibb se hunde tras el fracaso de su fármaco milvexian para prevenir derrames",
+   "headline_en": "Bristol-Myers Squibb sinks after its milvexian stroke-prevention drug fails trial",
+   "source": "Reuters"
   },
   {
-   "headline": "Oracle reporta hoy tras el cierre: prueba clave del financiamiento de la IA, con movimiento implícito de ±15%",
-   "headline_en": "Oracle reports after the close today: key AI financing test, options imply a ±15% move",
-   "source": "TradingNEWS"
-  },
-  {
-   "headline": "Musalem (Fed): hacen falta unas subidas más de tasas; el mercado descuenta 85% de alza en enero",
-   "headline_en": "Fed’s Musalem: a few more rate hikes are needed; markets price 85% chance of a January hike",
-   "source": "Barchart"
+   "headline": "Musalem (Fed): la economía aguanta más subidas de tasas hasta la primavera para bajar la inflación",
+   "headline_en": "Fed’s Musalem: economy strong enough for more rate hikes through spring to bring inflation down",
+   "source": "CNBC"
   },
   {
    "headline": "G20 arranca en Miami: Trump cena mañana con Xi Jinping en plena tregua arancelaria con China",
-   "headline_en": "G20 kicks off in Miami: Trump hosts Xi Jinping for dinner Tuesday amid tariff truce",
+   "headline_en": "G20 kicks off in Miami: Trump hosts Xi Jinping for dinner Tuesday amid tariff truce with China",
    "source": "Newsquawk"
   }
  ],
