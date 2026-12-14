@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-14T15:30:33.614939+00:00",
+ "updated_at": "2026-12-14T15:32:11.636993+00:00",
  "nq": {
-  "price": 26628.25,
-  "change_points": 305.75,
-  "percent_change": 1.16
+  "price": 26653.25,
+  "change_points": 330.75,
+  "percent_change": 1.26
  },
  "gold": {
-  "price": 3696.5,
-  "change_points": -47.2,
-  "percent_change": -1.26
+  "price": 3698.9,
+  "change_points": -44.8,
+  "percent_change": -1.2
  },
  "oil": {
   "price": 78.04,
@@ -17,29 +17,29 @@
  },
  "headlines": [
   {
-   "headline": "Wall Street abre al alza en la última semana completa del año: S&P 500 +0.5% y Nasdaq +0.8% en los primeros minutos",
-   "headline_en": "Wall Street opens higher in the last full trading week of the year: S&P 500 +0.5% and Nasdaq +0.8% in early trade",
+   "headline": "Wall Street rebota en la última semana completa del año: Nasdaq +1.3% y S&P 500 +0.8% con las acciones de IA al alza",
+   "headline_en": "Wall Street rebounds in the last full trading week of the year: Nasdaq +1.3% and S&P 500 +0.8% as AI stocks soar",
+   "source": "Investopedia"
+  },
+  {
+   "headline": "Micron, Marvell y Oracle lideran el rally tecnológico; Tesla sube 5% en la apertura",
+   "headline_en": "Micron, Marvell and Oracle lead the tech rally; Tesla rises 5% in early trade",
+   "source": "Investopedia"
+  },
+  {
+   "headline": "Oracle reporta hoy tras el cierre: prueba clave del gasto en inteligencia artificial",
+   "headline_en": "Oracle reports after the close today: key test of AI spending",
    "source": "CNBC"
   },
   {
-   "headline": "Senadores piden a Comercio una ofensiva inmediata contra las exportaciones de chips de Nvidia a China y el Sudeste Asiático",
-   "headline_en": "Senators urge Commerce to launch an immediate crackdown on Nvidia chip exports to China and Southeast Asia",
-   "source": "Washington Post"
+   "headline": "Bristol Myers cae más de 8% por un ensayo fallido y Boeing baja cerca de 5% por el 777X",
+   "headline_en": "Bristol Myers falls more than 8% on a failed trial and Boeing drops about 5% on the 777X",
+   "source": "Investopedia"
   },
   {
-   "headline": "Oracle reporta hoy tras el cierre y Micron el jueves: prueba clave del gasto en inteligencia artificial",
-   "headline_en": "Oracle reports after todays close and Micron on Thursday: key test of AI spending",
-   "source": "CNBC"
-  },
-  {
-   "headline": "Trump firma hoy en el G20 el acuerdo con Vietnam: aranceles cero a bienes industriales de EE. UU.",
-   "headline_en": "Trump signs Vietnam deal at the G20 today: zero tariffs on US industrial goods",
+   "headline": "Petróleo rebota tras la amenaza de Trump de pasar a la ofensiva contra Irán",
+   "headline_en": "Oil rebounds after Trump raises prospect of offensive against Iran",
    "source": "Newsquawk"
-  },
-  {
-   "headline": "Petróleo rebota tras la amenaza de Trump de pasar a la ofensiva contra Irán y un tanquero alcanzado en Ormuz",
-   "headline_en": "Oil rebounds after Trump raises prospect of offensive against Iran and a tanker is hit near Hormuz",
-   "source": "CNBC"
   },
   {
    "headline": "Semana cargada de datos: IPP el martes y ventas minoristas el miércoles, con la Fed en modo restrictivo",
