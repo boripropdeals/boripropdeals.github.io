@@ -1,50 +1,50 @@
 {
- "updated_at": "2026-12-14T20:30:36.239717+00:00",
+ "updated_at": "2026-12-14T20:32:26.438230+00:00",
  "nq": {
-  "price": 26404.0,
-  "change_points": -195.0,
-  "percent_change": -0.73
+  "price": 26381.75,
+  "change_points": -217.25,
+  "percent_change": -0.82
  },
  "gold": {
-  "price": 3685.5,
-  "change_points": -58.2,
+  "price": 3685.6,
+  "change_points": -58.1,
   "percent_change": -1.55
  },
  "oil": {
-  "price": 77.72,
-  "change_points": 0.52,
-  "percent_change": 0.67
+  "price": 77.66,
+  "change_points": 0.46,
+  "percent_change": 0.6
  },
  "headlines": [
   {
-   "headline": "Wall Street cede por la tarde: S&P 500 y Dow bajan 0.4% y el Nasdaq 0.2% tras la semana roja",
-   "headline_en": "Major indexes slightly lower in afternoon trading after steep losses last week",
-   "source": "Investopedia"
+   "headline": "Wall Street cede por la tarde: el Dow lidera las bajas con el sentimiento frágil por la IA y una Fed dura",
+   "headline_en": "Dow leads U.S. stocks lower as sentiment stays fragile on AI demand and hawkish Fed shift",
+   "source": "Dow Jones"
   },
   {
-   "headline": "Nvidia cae 1% e Intel y los chips bajan cerca de 3% en plena investigación por exportaciones",
-   "headline_en": "Nvidia slips 1% and chip stocks fall about 3% amid export investigations",
-   "source": "Investopedia"
+   "headline": "El petróleo rebota tras la caída del viernes entre riesgo de sobreoferta y tensión en el Golfo",
+   "headline_en": "Oil rebounds after Friday losses amid surplus prospects and Gulf risks",
+   "source": "Dow Jones"
   },
   {
-   "headline": "Anthropic salta 5% a máximo histórico y Tesla también sube 5%; Meta y Microsoft caen por reportes de fallas",
-   "headline_en": "Anthropic jumps 5% to a record high and Tesla gains 5%, while Meta and Microsoft slip on outage reports",
-   "source": "Investopedia"
+   "headline": "Oracle reporta hoy tras el cierre: prueba clave del gasto en IA tras la venta masiva de la semana pasada",
+   "headline_en": "Oracle reports after the close, a key test of AI spending after last week rout",
+   "source": "Investrade"
   },
   {
-   "headline": "Oracle sube antes de reportar hoy tras el cierre: prueba clave del gasto en IA, con Micron el jueves",
-   "headline_en": "Oracle gains ahead of earnings after the close, a key test of AI spending, with Micron due Thursday",
-   "source": "Motley Fool"
+   "headline": "Musalem (Fed) dice que la economía aguanta más subidas de tasas hasta la primavera",
+   "headline_en": "Fed Musalem says economy is strong enough to support more rate hikes through the spring",
+   "source": "Investrade"
   },
   {
-   "headline": "Bristol Myers se hunde casi 10% por resultados decepcionantes de su fármaco contra derrames",
-   "headline_en": "Bristol Myers falls nearly 10% on disappointing stroke-drug trial results",
-   "source": "Investopedia"
+   "headline": "Líderes mundiales llegan a los resorts de Trump en Florida para el G20 con pocos acuerdos en agenda",
+   "headline_en": "World leaders descend on Trump Florida resorts for G20 with few deals lined up",
+   "source": "Dow Jones"
   },
   {
-   "headline": "G20 en Miami: Trump firma acuerdo con Vietnam sin aranceles a bienes industriales de EE. UU. y cena mañana con Xi",
-   "headline_en": "G20 in Miami: Trump signs Vietnam deal taking tariffs on US industrial goods to zero, hosts Xi for dinner Tuesday",
-   "source": "Newsquawk"
+   "headline": "El caso de Trump contra Lisa Cook pasa de los tribunales a la Casa Blanca; no asistió a la audiencia",
+   "headline_en": "Trump case against Lisa Cook moves from courts to White House; she skipped Monday hearing",
+   "source": "Dow Jones"
   }
  ],
  "ultima_hora": {
