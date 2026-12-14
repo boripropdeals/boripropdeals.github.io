@@ -1,35 +1,40 @@
 {
- "updated_at": "2026-12-14T12:30:34.348185+00:00",
+ "updated_at": "2026-12-14T12:32:24.979193+00:00",
  "nq": {
-  "price": 26355.25,
-  "change_points": 32.75,
-  "percent_change": 0.12
+  "price": 26345.75,
+  "change_points": 23.25,
+  "percent_change": 0.09
  },
  "gold": {
-  "price": 3721.4,
-  "change_points": -22.3,
+  "price": 3721.3,
+  "change_points": -22.4,
   "percent_change": -0.6
  },
  "oil": {
-  "price": 77.93,
-  "change_points": 0.73,
-  "percent_change": 0.95
+  "price": 77.89,
+  "change_points": 0.69,
+  "percent_change": 0.89
  },
  "headlines": [
   {
-   "headline": "Futuros mixtos en la última semana completa del año: Dow y S&P 500 al alza, Nasdaq plano mientras las acciones de IA se estabilizan",
-   "headline_en": "Futures mixed in the year's last full trading week: Dow and S&P 500 edge up, Nasdaq flat as AI stocks steady",
+   "headline": "Futuros mixtos en la última semana completa del año: Dow y S&P 500 suben, Nasdaq plano mientras las acciones de IA se estabilizan tras la venta",
+   "headline_en": "Futures mixed in the year's last full trading week: Dow and S&P 500 edge up, Nasdaq flat as AI stocks steady after selloff",
    "source": "Reuters"
   },
   {
-   "headline": "Oracle reporta hoy tras el cierre: la próxima prueba del trade de IA; Micron sigue el jueves",
-   "headline_en": "Oracle reports after today's close: the next test for the AI trade, with Micron on Thursday",
-   "source": "Saxo"
+   "headline": "Oracle reporta hoy tras el cierre y Micron el jueves: la próxima prueba del gasto en IA",
+   "headline_en": "Oracle reports after today's close and Micron on Thursday: the next test for AI spending",
+   "source": "Barchart"
   },
   {
-   "headline": "Semana de bancos centrales: se esperan alzas del BCE y el Banco de Inglaterra el jueves y del Banco de Japón el viernes",
-   "headline_en": "Central bank week: ECB and Bank of England hikes expected Thursday, Bank of Japan on Friday",
-   "source": "Barron's"
+   "headline": "Semana cargada de datos: inflación al productor el martes y ventas minoristas el miércoles marcarán el pulso de la economía",
+   "headline_en": "Data-packed week ahead: producer inflation Tuesday and retail sales Wednesday to gauge US economy",
+   "source": "Reuters"
+  },
+  {
+   "headline": "El petróleo rebota cerca de 1% tras el desplome del viernes por la tensión en Medio Oriente; rendimiento del bono a 10 años cerca de 4.90%",
+   "headline_en": "Oil rebounds about 1% after Friday's plunge amid Middle East tension; 10-year Treasury yield near 4.90%",
+   "source": "Reuters"
   },
   {
    "headline": "Abre la cumbre del G20 en Miami; Trump cenará con Xi el martes con la tregua comercial por vencer en enero",
@@ -37,14 +42,9 @@
    "source": "Newsquawk"
   },
   {
-   "headline": "Asia rebota: Nikkei +2.1% y Kospi +2% tras la recuperación tecnológica del viernes en Wall Street",
-   "headline_en": "Asia rebounds: Nikkei up 2.1% and Kospi up 2% after Friday's tech recovery on Wall Street",
-   "source": "Saxo"
-  },
-  {
-   "headline": "El petróleo rebota cerca de 1% tras el desplome del viernes; el oro retrocede 0.5%",
-   "headline_en": "Oil rebounds about 1% after Friday's plunge; gold slips 0.5%",
-   "source": "WSJ"
+   "headline": "Rhythm Pharmaceuticals sube 3.5%: AstraZeneca estaría cerca de un acuerdo de unos $10,000 millones, según FT",
+   "headline_en": "Rhythm Pharmaceuticals gains 3.5% as AstraZeneca reportedly nears roughly $10 billion deal, FT reports",
+   "source": "Reuters"
   }
  ],
  "ultima_hora": {
