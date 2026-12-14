@@ -1,50 +1,50 @@
 {
- "updated_at": "2026-12-14T17:30:31.661169+00:00",
+ "updated_at": "2026-12-14T17:32:17.312863+00:00",
  "nq": {
-  "price": 26449.25,
-  "change_points": -149.75,
-  "percent_change": -0.56
+  "price": 26431.25,
+  "change_points": -167.75,
+  "percent_change": -0.63
  },
  "gold": {
-  "price": 3680.9,
-  "change_points": -62.8,
-  "percent_change": -1.68
+  "price": 3681.2,
+  "change_points": -62.5,
+  "percent_change": -1.67
  },
  "oil": {
-  "price": 77.88,
-  "change_points": 0.68,
-  "percent_change": 0.88
+  "price": 77.94,
+  "change_points": 0.74,
+  "percent_change": 0.96
  },
  "headlines": [
   {
-   "headline": "Wall Street rebota a media mañana: Nasdaq +1.0% y S&P 500 +0.65% liderados por tecnología tras la caída de la semana pasada",
-   "headline_en": "Wall Street rebounds mid-morning: Nasdaq +1.0% and S&P 500 +0.65% led by tech after last week selloff",
-   "source": "Investrade"
+   "headline": "Wall Street rebota tras la caída de la semana pasada: Nasdaq +0.8% y S&P 500 +0.4% a media mañana",
+   "headline_en": "Wall Street rebounds after last week selloff: Nasdaq +0.8% and S&P 500 +0.4% mid-morning",
+   "source": "Investor's Business Daily"
   },
   {
-   "headline": "Musalem de la Fed: la economía aguanta más subidas de tasas hasta la primavera para bajar la inflación subyacente de 3.5% a 2%",
-   "headline_en": "Fed Musalem: economy strong enough for more rate hikes through spring to bring core inflation from 3.5% back to 2%",
-   "source": "CNBC"
+   "headline": "Boeing cae casi 6%: la corrección del sello del motor GE9X del 777X falló las pruebas de certificación",
+   "headline_en": "Boeing drops nearly 6% as 777X GE9X engine seal fix fails certification tests",
+   "source": "Bloomberg / IBD"
   },
   {
-   "headline": "Oracle reporta hoy tras el cierre: prueba clave del financiamiento de la IA tras la caída del sector",
-   "headline_en": "Oracle reports after the close today: key test of AI financing after sector rout",
+   "headline": "Anthropic revierte y sube casi 5% pese al vencimiento del lockup de su IPO mañana",
+   "headline_en": "Anthropic reverses higher, up nearly 5% despite IPO lockup expiry tomorrow",
+   "source": "Investor's Business Daily"
+  },
+  {
+   "headline": "Oracle reporta hoy tras el cierre: prueba clave del financiamiento de la IA",
+   "headline_en": "Oracle reports after the close today: key test of AI financing",
    "source": "Newsquawk"
   },
   {
-   "headline": "Rebalanceo del Nasdaq-100 el 21 de diciembre: entran Anthropic y General Motors, salen CoreWeave y Microchip",
-   "headline_en": "Nasdaq-100 reshuffle on December 21: Anthropic and General Motors added, CoreWeave and Microchip removed",
-   "source": "Newsquawk"
+   "headline": "Los futuros recortaron ganancias por un reporte sobre una posible restricción a las exportaciones de Nvidia",
+   "headline_en": "Futures pared gains on report of a possible crackdown on Nvidia exports",
+   "source": "Washington Post / Newsquawk"
   },
   {
    "headline": "G20 arranca en Miami: Trump cena mañana con Xi Jinping y se espera acuerdo comercial con Vietnam",
    "headline_en": "G20 kicks off in Miami: Trump hosts Xi Jinping for dinner Tuesday, Vietnam trade deal expected",
    "source": "Stockhouse"
-  },
-  {
-   "headline": "Semana cargada de datos: IPP de noviembre el martes y ventas minoristas el miércoles",
-   "headline_en": "Busy data week: November PPI on Tuesday and retail sales on Wednesday",
-   "source": "BLS / Census Bureau"
   }
  ],
  "ultima_hora": {
