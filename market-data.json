@@ -1,50 +1,50 @@
 {
- "updated_at": "2026-12-14T14:30:34.042714+00:00",
+ "updated_at": "2026-12-14T14:32:15.270339+00:00",
  "nq": {
-  "price": 26368.25,
-  "change_points": 45.75,
-  "percent_change": 0.17
+  "price": 26372.25,
+  "change_points": 49.75,
+  "percent_change": 0.19
  },
  "gold": {
-  "price": 3722.4,
-  "change_points": -21.3,
-  "percent_change": -0.57
+  "price": 3723.6,
+  "change_points": -20.1,
+  "percent_change": -0.54
  },
  "oil": {
-  "price": 77.83,
-  "change_points": 0.63,
-  "percent_change": 0.82
+  "price": 77.75,
+  "change_points": 0.55,
+  "percent_change": 0.71
  },
  "headlines": [
   {
-   "headline": "Futuros mixtos en la última semana completa de 2026: Dow y S&P 500 suben, Nasdaq 100 rezagado tras la venta de IA",
-   "headline_en": "Futures mixed in last full trading week of 2026: Dow and S&P 500 rise, Nasdaq 100 lags after AI selloff",
-   "source": "Reuters"
+   "headline": "Futuros pierden impulso y el Nasdaq gira a rojo tras reporte sobre restricción a exportaciones de Nvidia",
+   "headline_en": "US futures pare gains, Nasdaq turns red after report on Nvidia export crackdown",
+   "source": "Newsquawk"
   },
   {
    "headline": "Oracle reporta hoy tras el cierre y Micron el jueves: prueba clave del gasto en inteligencia artificial",
    "headline_en": "Oracle reports after todays close and Micron on Thursday: key test of AI spending",
-   "source": "Barchart"
+   "source": "CNBC"
   },
   {
-   "headline": "Chips e IA se estabilizan tras la caída de la semana pasada; Intel, Micron y AMD bajan en el premercado",
-   "headline_en": "Chip and AI stocks steady after last weeks rout; Intel, Micron and AMD dip premarket",
+   "headline": "Petróleo rebota cerca de 1.6% tras amenaza de Trump de ofensiva contra Irán; Brent sobre $85",
+   "headline_en": "Oil rebounds about 1.6% after Trump raises prospect of Iran offensive; Brent above $85",
+   "source": "Newsquawk"
+  },
+  {
+   "headline": "Sin datos económicos hoy: el mercado espera a Musalem de la Fed, el IPP del martes y ventas minoristas el miércoles",
+   "headline_en": "No US data today: markets await Fed President Musalem, Tuesday PPI and Wednesday retail sales",
    "source": "Reuters"
   },
   {
-   "headline": "Sin datos económicos hoy: el mercado espera el IPP del martes, ventas minoristas el miércoles y a Musalem de la Fed",
-   "headline_en": "No US data today: markets await Tuesday PPI, Wednesday retail sales and Fed President Musalem",
-   "source": "Reuters"
+   "headline": "Nasdaq-100 se reconfigura el 21 de diciembre: entran Anthropic y GM, salen CoreWeave y Microchip",
+   "headline_en": "Nasdaq-100 reconstitution set for December 21: Anthropic and GM in, CoreWeave and Microchip out",
+   "source": "Nasdaq"
   },
   {
-   "headline": "Petróleo rebota cerca de 1% por tensión con Irán; bono a 10 años en 4.90% y 82.7% de probabilidad de alza de la Fed en enero",
-   "headline_en": "Oil rebounds about 1% on Iran tension; 10-year yield at 4.90% with 82.7% odds of a January Fed hike",
-   "source": "Barchart"
-  },
-  {
-   "headline": "AstraZeneca cerca de comprar Rhythm por unos $10,000 millones; Anthropic cae antes de que venza el lockup",
-   "headline_en": "AstraZeneca nears roughly $10 billion Rhythm deal; Anthropic falls ahead of lockup expiry",
-   "source": "Wall Street Journal"
+   "headline": "Dólar en máximo del año y bono a 10 años en 4.90%; mercado ve 82.7% de probabilidad de alza de la Fed en enero",
+   "headline_en": "Dollar at year-to-date high, 10-year yield at 4.90%; markets price 82.7% odds of January Fed hike",
+   "source": "Newsquawk"
   }
  ],
  "ultima_hora": {
