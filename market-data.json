@@ -1,49 +1,49 @@
 {
- "updated_at": "2026-12-14T19:30:41.194274+00:00",
+ "updated_at": "2026-12-14T19:32:25.212638+00:00",
  "nq": {
-  "price": 26462.25,
-  "change_points": -136.75,
-  "percent_change": -0.51
+  "price": 26466.75,
+  "change_points": -132.25,
+  "percent_change": -0.5
  },
  "gold": {
-  "price": 3683.4,
-  "change_points": -60.3,
-  "percent_change": -1.61
+  "price": 3684.0,
+  "change_points": -59.7,
+  "percent_change": -1.59
  },
  "oil": {
-  "price": 77.77,
-  "change_points": 0.57,
-  "percent_change": 0.74
+  "price": 77.81,
+  "change_points": 0.61,
+  "percent_change": 0.79
  },
  "headlines": [
   {
-   "headline": "Wall Street pierde fuerza al mediodía: el Dow lidera las caídas por dudas sobre la demanda de IA y una Fed más dura",
-   "headline_en": "Wall Street fades at midday: Dow leads stocks lower on AI-demand doubts and a hawkish Fed",
-   "source": "Dow Jones"
+   "headline": "Wall Street cede por la tarde: Nvidia e Intel caen mientras el mercado busca piso tras la semana roja",
+   "headline_en": "Major indexes slightly lower in afternoon trading as Nvidia and Intel slide after last week losses",
+   "source": "Investopedia"
   },
   {
-   "headline": "Oracle sube cerca de 3% y reporta hoy tras el cierre: prueba clave del gasto en infraestructura de IA",
-   "headline_en": "Oracle gains about 3% ahead of earnings after the close: a key test of AI infrastructure spending",
+   "headline": "Anthropic salta 5% a máximo histórico y Tesla también sube 5%; Meta cae 3%",
+   "headline_en": "Anthropic jumps 5% to a record high and Tesla gains 5%, while Meta falls 3%",
+   "source": "Investopedia"
+  },
+  {
+   "headline": "Oracle sube cerca de 3% antes de reportar hoy tras el cierre: prueba clave del gasto en IA",
+   "headline_en": "Oracle gains about 3% ahead of earnings after the close, a key test of AI spending",
    "source": "Motley Fool"
   },
   {
-   "headline": "Boeing se hunde más de 5% tras fallar la corrección del sello del motor GE9X del 777X",
-   "headline_en": "Boeing tumbles more than 5% after GE9X engine-seal fix for the 777X fails certification tests",
-   "source": "Investrade"
+   "headline": "Bristol Myers se hunde casi 10% por resultados decepcionantes de su fármaco contra derrames",
+   "headline_en": "Bristol Myers falls nearly 10% on disappointing stroke-drug trial results",
+   "source": "Investopedia"
   },
   {
-   "headline": "Musalem (Fed): la economía aguanta más subidas de tasas hasta la primavera para bajar la inflación",
-   "headline_en": "Fed’s Musalem: economy strong enough for more rate hikes through spring to bring inflation down",
-   "source": "CNBC"
-  },
-  {
-   "headline": "El petróleo rebota tras la caída del viernes entre riesgos en el Golfo y temor a exceso de oferta",
-   "headline_en": "Oil rebounds after Friday losses amid Gulf risks and oversupply prospects",
-   "source": "Dow Jones"
+   "headline": "Bitcoin cae a $46,700 y el oro baja 1.4% a $3,690; el rendimiento del bono a 10 años cede a 4.86%",
+   "headline_en": "Bitcoin trades at $46,700 and gold falls 1.4% to $3,690 as the 10-year yield eases to 4.86%",
+   "source": "Investopedia"
   },
   {
    "headline": "G20 en Miami: Trump cena mañana con Xi Jinping con la tregua arancelaria con China por vencer",
-   "headline_en": "G20 in Miami: Trump hosts Xi Jinping for dinner Tuesday as China tariff truce nears expiry",
+   "headline_en": "G20 in Miami: Trump hosts Xi Jinping for dinner Tuesday as the China tariff truce nears expiry",
    "source": "Newsquawk"
   }
  ],
