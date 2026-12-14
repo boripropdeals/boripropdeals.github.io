@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T22:30:32.260790+00:00",
+ "updated_at": "2026-12-14T22:32:29.632371+00:00",
  "nq": {
   "price": 26367.25,
   "change_points": -231.75,
@@ -17,34 +17,34 @@
  },
  "headlines": [
   {
-   "headline": "Wall Street cierra en rojo: Nasdaq -1.18% y S&P 500 -1.15%, en corrección 11% bajo su máximo",
-   "headline_en": "Wall Street closes lower: Nasdaq -1.18%, S&P 500 -1.15%, in correction 11% below its high",
-   "source": "eOption"
+   "headline": "Wall Street cierra en rojo: Nasdaq -1.18% y S&P 500 -1.15% por ventas en chips y bancos",
+   "headline_en": "Wall Street closes lower: Nasdaq -1.18% and S&P 500 -1.15% as chip and bank stocks slide",
+   "source": "Investopedia"
   },
   {
-   "headline": "Oracle supera estimados tras el cierre y sube ~4% en after-hours: alivio para el trade de IA",
-   "headline_en": "Oracle beats estimates after the bell, jumps ~4% after hours in relief for the AI trade",
+   "headline": "Oracle supera estimados tras el cierre y sube en after-hours: prueba clave para el trade de IA",
+   "headline_en": "Oracle beats estimates after the bell and rises after hours in key AI-trade test",
    "source": "Mostly Markets"
   },
   {
-   "headline": "Irán dice que minas incendiaron cinco petroleros más en Ormuz; EE.UU. lo niega",
-   "headline_en": "Iran says mines set five more tankers ablaze in Hormuz; US denies claim",
+   "headline": "Nvidia cae 3% a mínimo desde mayo de 2025 en medio de dudas sobre el financiamiento de la IA",
+   "headline_en": "Nvidia falls 3% to lowest since May 2025 amid AI financing worries",
    "source": "Reuters"
-  },
-  {
-   "headline": "Meta cae 4% tras caída de Instagram, WhatsApp y Facebook; Microsoft también bajo presión",
-   "headline_en": "Meta falls 4% after Instagram, WhatsApp and Facebook outage; Microsoft also under pressure",
-   "source": "Reuters"
-  },
-  {
-   "headline": "Boeing cae a mínimo de 52 semanas: falla la corrección del motor GE9X del 777X",
-   "headline_en": "Boeing hits 52-week low as GE9X engine fix for 777X fails validation",
-   "source": "Motley Fool"
   },
   {
    "headline": "Hackeos con IA golpean a NASA, Energía y casi 80 agencias tras falla en software de Microsoft",
    "headline_en": "AI-powered hacks hit NASA, Energy and nearly 80 agencies after Microsoft software flaw",
    "source": "Reuters"
+  },
+  {
+   "headline": "Bristol Myers cae más de 8% tras fracaso de ensayo de fármaco contra derrames; Boeing baja más de 5%",
+   "headline_en": "Bristol Myers falls over 8% after failed stroke-drug trial; Boeing drops over 5%",
+   "source": "Investopedia"
+  },
+  {
+   "headline": "Rendimiento del bono a 10 años baja a 4.86% tras la subida de tasas de la Fed la semana pasada",
+   "headline_en": "10-year Treasury yield eases to 4.86% after last week Fed rate hike",
+   "source": "Investopedia"
   }
  ],
  "ultima_hora": {
