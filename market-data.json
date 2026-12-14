@@ -1,50 +1,50 @@
 {
- "updated_at": "2026-12-14T14:00:49.429057+00:00",
+ "updated_at": "2026-12-14T14:02:26.360809+00:00",
  "nq": {
-  "price": 26405.5,
-  "change_points": 83.0,
-  "percent_change": 0.32
+  "price": 26393.0,
+  "change_points": 70.5,
+  "percent_change": 0.27
  },
  "gold": {
-  "price": 3729.1,
-  "change_points": -14.6,
-  "percent_change": -0.39
+  "price": 3732.5,
+  "change_points": -11.2,
+  "percent_change": -0.3
  },
  "oil": {
-  "price": 77.87,
-  "change_points": 0.67,
-  "percent_change": 0.87
+  "price": 77.83,
+  "change_points": 0.63,
+  "percent_change": 0.82
  },
  "headlines": [
   {
-   "headline": "Futuros mixtos al abrir la última semana completa de 2026: Dow +0.29%, S&P 500 +0.19% y Nasdaq 100 -0.08% en el premercado",
-   "headline_en": "Futures mixed to start last full trading week of 2026: Dow +0.29%, S&P 500 +0.19%, Nasdaq 100 -0.08% premarket",
+   "headline": "Futuros mixtos en la última semana completa de 2026: Dow y S&P 500 suben, Nasdaq 100 rezagado tras la venta de IA",
+   "headline_en": "Futures mixed in last full trading week of 2026: Dow and S&P 500 rise, Nasdaq 100 lags after AI selloff",
    "source": "Reuters"
   },
   {
    "headline": "Oracle reporta hoy tras el cierre y Micron el jueves: prueba clave del gasto en inteligencia artificial",
-   "headline_en": "Oracle reports after todays close and Micron on Thursday: key test for AI spending",
+   "headline_en": "Oracle reports after todays close and Micron on Thursday: key test of AI spending",
    "source": "Barchart"
   },
   {
-   "headline": "Acciones de IA y chips se estabilizan tras la venta de la semana pasada; Intel, Micron y AMD bajan en el premercado",
-   "headline_en": "AI and chip stocks steady after last weeks selloff; Intel, Micron and AMD dip premarket",
+   "headline": "Chips e IA se estabilizan tras la caída de la semana pasada; Intel, Micron y AMD bajan en el premercado",
+   "headline_en": "Chip and AI stocks steady after last weeks rout; Intel, Micron and AMD dip premarket",
    "source": "Reuters"
   },
   {
-   "headline": "Mercado espera inflación al productor y ventas minoristas esta semana; hoy habla Musalem de la Fed de St. Louis",
-   "headline_en": "Markets await producer inflation and retail sales this week; St. Louis Fed President Musalem speaks today",
+   "headline": "Sin datos económicos hoy: el mercado espera el IPP del martes, ventas minoristas el miércoles y a Musalem de la Fed",
+   "headline_en": "No US data today: markets await Tuesday PPI, Wednesday retail sales and Fed President Musalem",
    "source": "Reuters"
   },
   {
-   "headline": "Petróleo rebota cerca de 1% por la tensión con Irán; bono a 10 años cerca de 4.90% y 82.7% de probabilidad de alza de la Fed en enero",
-   "headline_en": "Oil rebounds about 1% on Iran tension; 10-year yield near 4.90% with 82.7% odds of a January Fed hike",
+   "headline": "Petróleo rebota cerca de 1% por tensión con Irán; bono a 10 años en 4.90% y 82.7% de probabilidad de alza de la Fed en enero",
+   "headline_en": "Oil rebounds about 1% on Iran tension; 10-year yield at 4.90% with 82.7% odds of a January Fed hike",
    "source": "Barchart"
   },
   {
-   "headline": "Abre la cumbre del G20 en Miami; Trump cenará con Xi el martes con la tregua comercial por vencer el 10 de enero",
-   "headline_en": "G20 summit opens in Miami; Trump to host Xi for dinner Tuesday as trade truce expires January 10",
-   "source": "Newsquawk"
+   "headline": "AstraZeneca cerca de comprar Rhythm por unos $10,000 millones; Anthropic cae antes de que venza el lockup",
+   "headline_en": "AstraZeneca nears roughly $10 billion Rhythm deal; Anthropic falls ahead of lockup expiry",
+   "source": "Wall Street Journal"
   }
  ],
  "ultima_hora": {
