@@ -1,50 +1,50 @@
 {
- "updated_at": "2026-12-15T14:32:32.156038+00:00",
+ "updated_at": "2026-12-15T14:32:36.453419+00:00",
  "nq": {
-  "price": 26504.25,
-  "change_points": 517.0,
-  "percent_change": 1.99
+  "price": 26506.0,
+  "change_points": 518.75,
+  "percent_change": 2.0
  },
  "gold": {
-  "price": 3703.5,
-  "change_points": 13.9,
-  "percent_change": 0.38
+  "price": 3704.0,
+  "change_points": 14.4,
+  "percent_change": 0.39
  },
  "oil": {
-  "price": 76.57,
-  "change_points": -0.95,
-  "percent_change": -1.23
+  "price": 76.58,
+  "change_points": -0.94,
+  "percent_change": -1.21
  },
  "headlines": [
   {
-   "headline": "Futuros del Nasdaq suben ~1% tras la caída del lunes; el PPI de noviembre bajó 0.1%, en línea con lo esperado",
-   "headline_en": "Nasdaq futures rise ~1% after Monday slide; November PPI fell 0.1%, in line with expectations",
+   "headline": "Futuros del Nasdaq suben ~1% tras el PPI de noviembre: -0.1% mensual y +5.7% anual, más frío de lo esperado",
+   "headline_en": "Nasdaq futures rise ~1% after November PPI: -0.1% monthly and +5.7% yearly, cooler than expected",
+   "source": "Investopedia / BLS"
+  },
+  {
+   "headline": "Oracle sube más de 6% en premarket: ingresos cloud +80% y resultados sobre lo estimado",
+   "headline_en": "Oracle jumps over 6% premarket: cloud revenue +80% and results above estimates",
    "source": "Investopedia"
   },
   {
-   "headline": "Oracle sube más de 6% en premarket tras superar estimados con fuertes ventas en la nube",
-   "headline_en": "Oracle jumps over 6% premarket after beating estimates on strong cloud sales",
-   "source": "Investopedia"
-  },
-  {
-   "headline": "Nvidia suspende envíos de chips de IA a China; cerró el lunes -3.1% cerca de mínimos de un año",
-   "headline_en": "Nvidia suspends AI chip shipments to China; closed Monday -3.1% near one-year lows",
+   "headline": "Nvidia detiene envíos de varios chips de IA a China y cotiza cerca de mínimos de más de un año",
+   "headline_en": "Nvidia halts shipments of several AI chips to China, trades near lowest in over a year",
    "source": "Reuters"
   },
   {
-   "headline": "Cena Trump-Xi esta noche en el G20 de Florida; la tregua comercial vence el 10 de enero",
-   "headline_en": "Trump-Xi dinner tonight at Florida G20; trade truce expires January 10",
-   "source": "Pro Farmer"
+   "headline": "Termina el lockup post-IPO de Anthropic con millones de acciones disponibles para venta; analistas inician cobertura mayormente en compra",
+   "headline_en": "Anthropic post-IPO lockup ends with millions of shares available for sale; analysts start coverage mostly at buy",
+   "source": "WSJ"
   },
   {
-   "headline": "Bitcoin cayó bajo $44,000 en la noche y cotiza ~$45,800, cerca de -2% en 24 horas",
-   "headline_en": "Bitcoin dipped below $44,000 overnight, trades near $45,800, down about 2% in 24 hours",
-   "source": "Investopedia"
+   "headline": "Datos de China decepcionan: producción industrial +4.6% y ventas minoristas +0.5% en noviembre",
+   "headline_en": "China data miss forecasts: industrial output +4.6% and retail sales +0.5% in November",
+   "source": "Saxo"
   },
   {
-   "headline": "Dólar en máximo de 21 meses; el WTI baja 0.8% a $76.88 y el bono a 10 años rinde 4.87%",
-   "headline_en": "Dollar at 21-month high; WTI falls 0.8% to $76.88 and 10-year yield at 4.87%",
-   "source": "Pro Farmer"
+   "headline": "Mercado pone ~83% de probabilidad a otra subida de la Fed en enero; hoy hablan Bowman y Williams",
+   "headline_en": "Market prices ~83% chance of another Fed hike in January; Bowman and Williams speak today",
+   "source": "CME FedWatch / Investopedia"
   }
  ],
  "ultima_hora": {
