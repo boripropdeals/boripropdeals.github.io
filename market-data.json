@@ -1,40 +1,40 @@
 {
- "updated_at": "2026-12-15T13:00:42.311759+00:00",
+ "updated_at": "2026-12-15T13:02:31.412658+00:00",
  "nq": {
-  "price": 26531.5,
-  "change_points": 544.25,
-  "percent_change": 2.09
+  "price": 26527.0,
+  "change_points": 539.75,
+  "percent_change": 2.08
  },
  "gold": {
-  "price": 3730.1,
-  "change_points": 40.5,
-  "percent_change": 1.1
+  "price": 3730.9,
+  "change_points": 41.3,
+  "percent_change": 1.12
  },
  "oil": {
-  "price": 77.35,
-  "change_points": -0.17,
-  "percent_change": -0.22
+  "price": 77.25,
+  "change_points": -0.27,
+  "percent_change": -0.35
  },
  "headlines": [
   {
-   "headline": "Futuros de EE.UU. rebotan antes del PPI de noviembre: Nasdaq +0.7% tras la caída del lunes",
-   "headline_en": "U.S. futures rebound ahead of November PPI: Nasdaq +0.7% after Monday slide",
+   "headline": "Futuros de EE.UU. rebotan antes del PPI de noviembre: Nasdaq +0.7% tras caer 1.2% el lunes",
+   "headline_en": "U.S. futures rebound ahead of November PPI: Nasdaq +0.7% after Monday 1.2% slide",
    "source": "WSJ"
   },
   {
-   "headline": "Oracle supera estimados con ingresos cloud que se duplican y levanta el ánimo sobre la IA",
+   "headline": "Oracle supera estimados: ingresos cloud se duplican y levanta el ánimo sobre la IA",
    "headline_en": "Oracle beats estimates as cloud revenue more than doubles, lifting AI sentiment",
    "source": "TipRanks"
   },
   {
-   "headline": "S&P 500 cerró bajo 7,000 el lunes (-1.2%) con los chips liderando la baja; Nvidia cayó 3.1%",
-   "headline_en": "S&P 500 closed below 7,000 Monday (-1.2%) as chips led decline; Nvidia fell 3.1%",
-   "source": "Saxo Bank"
+   "headline": "Nvidia suspende algunos envíos de chips de IA a clientes en China, según Reuters",
+   "headline_en": "Nvidia suspends some AI chip shipments to Chinese customers, Reuters reports",
+   "source": "Reuters"
   },
   {
-   "headline": "Cena Trump-Xi esta noche en el G20 de Florida, con la tregua comercial venciendo el 10 de enero",
-   "headline_en": "Trump-Xi dinner tonight at Florida G20, with trade truce expiring Jan. 10",
-   "source": "Saxo Bank"
+   "headline": "Cena Trump-Xi esta noche en el G20 de Florida; la tregua comercial vence el 10 de enero",
+   "headline_en": "Trump-Xi dinner tonight at Florida G20; trade truce expires January 10",
+   "source": "WSJ"
   },
   {
    "headline": "Datos de China decepcionan y Asia cae: Kospi -2.7% y Nikkei -0.7%",
