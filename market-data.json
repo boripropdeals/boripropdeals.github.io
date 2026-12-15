@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-15T12:02:39.209770+00:00",
+ "updated_at": "2026-12-15T12:03:02.440299+00:00",
  "nq": {
-  "price": 26384.5,
-  "change_points": 397.25,
+  "price": 26384.25,
+  "change_points": 397.0,
   "percent_change": 1.53
  },
  "gold": {
@@ -11,40 +11,40 @@
   "percent_change": 0.76
  },
  "oil": {
-  "price": 76.99,
-  "change_points": -0.53,
-  "percent_change": -0.68
+  "price": 77.01,
+  "change_points": -0.51,
+  "percent_change": -0.66
  },
  "headlines": [
   {
-   "headline": "Wall Street cierra en rojo: Nasdaq -1.18% y S&P 500 -1.15% por ventas en chips y bancos",
-   "headline_en": "Wall Street closes lower: Nasdaq -1.18% and S&P 500 -1.15% as chip and bank stocks slide",
-   "source": "Investopedia"
+   "headline": "Futuros de EE.UU. rebotan antes del PPI de noviembre: Nasdaq +0.7% tras la caída del lunes",
+   "headline_en": "U.S. futures rebound ahead of November PPI: Nasdaq +0.7% after Monday slide",
+   "source": "WSJ"
   },
   {
-   "headline": "Oracle supera estimados tras el cierre y sube en after-hours: prueba clave para el trade de IA",
-   "headline_en": "Oracle beats estimates after the bell and rises after hours in key AI-trade test",
-   "source": "Mostly Markets"
+   "headline": "Oracle supera estimados con ingresos cloud que se duplican y levanta el ánimo sobre la IA",
+   "headline_en": "Oracle beats estimates as cloud revenue more than doubles, lifting AI sentiment",
+   "source": "TipRanks"
   },
   {
-   "headline": "Nvidia cae 3% a mínimo desde mayo de 2025 en medio de dudas sobre el financiamiento de la IA",
-   "headline_en": "Nvidia falls 3% to lowest since May 2025 amid AI financing worries",
-   "source": "Reuters"
+   "headline": "S&P 500 cerró bajo 7,000 por primera vez desde el 20 de noviembre; chips lideraron la baja",
+   "headline_en": "S&P 500 closed below 7,000 for first time since Nov. 20 as chips led decline",
+   "source": "CNBC"
   },
   {
-   "headline": "Hackeos con IA golpean a NASA, Energía y casi 80 agencias tras falla en software de Microsoft",
-   "headline_en": "AI-powered hacks hit NASA, Energy and nearly 80 agencies after Microsoft software flaw",
-   "source": "Reuters"
+   "headline": "Cena Trump-Xi esta noche en el G20 de Florida, con la tregua comercial venciendo el 10 de enero",
+   "headline_en": "Trump-Xi dinner tonight at Florida G20, with trade truce expiring Jan. 10",
+   "source": "WSJ"
   },
   {
-   "headline": "Bristol Myers cae más de 8% tras fracaso de ensayo de fármaco contra derrames; Boeing baja más de 5%",
-   "headline_en": "Bristol Myers falls over 8% after failed stroke-drug trial; Boeing drops over 5%",
-   "source": "Investopedia"
+   "headline": "Datos de China decepcionan y Asia cae: Kospi -2.7% y Nikkei -0.7%",
+   "headline_en": "China data miss and Asia falls: Kospi -2.7% and Nikkei -0.7%",
+   "source": "Saxo Bank"
   },
   {
-   "headline": "Rendimiento del bono a 10 años baja a 4.86% tras la subida de tasas de la Fed la semana pasada",
-   "headline_en": "10-year Treasury yield eases to 4.86% after last week Fed rate hike",
-   "source": "Investopedia"
+   "headline": "Mercados descuentan ~85% de probabilidad de otra subida de la Fed en enero",
+   "headline_en": "Markets price ~85% odds of another Fed hike in January",
+   "source": "Saxo Bank"
   }
  ],
  "ultima_hora": {
