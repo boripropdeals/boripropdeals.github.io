@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-15T12:32:33.624963+00:00",
+ "updated_at": "2026-12-15T12:32:37.698427+00:00",
  "nq": {
-  "price": 26442.5,
-  "change_points": 455.25,
-  "percent_change": 1.75
+  "price": 26440.5,
+  "change_points": 453.25,
+  "percent_change": 1.74
  },
  "gold": {
-  "price": 3721.6,
-  "change_points": 32.0,
-  "percent_change": 0.87
+  "price": 3721.9,
+  "change_points": 32.3,
+  "percent_change": 0.88
  },
  "oil": {
   "price": 77.01,
@@ -27,14 +27,14 @@
    "source": "TipRanks"
   },
   {
-   "headline": "S&P 500 cerró bajo 7,000 por primera vez desde el 20 de noviembre; chips lideraron la baja",
-   "headline_en": "S&P 500 closed below 7,000 for first time since Nov. 20 as chips led decline",
-   "source": "CNBC"
+   "headline": "S&P 500 cerró bajo 7,000 el lunes (-1.2%) con los chips liderando la baja; Nvidia cayó 3.1%",
+   "headline_en": "S&P 500 closed below 7,000 Monday (-1.2%) as chips led decline; Nvidia fell 3.1%",
+   "source": "Saxo Bank"
   },
   {
    "headline": "Cena Trump-Xi esta noche en el G20 de Florida, con la tregua comercial venciendo el 10 de enero",
    "headline_en": "Trump-Xi dinner tonight at Florida G20, with trade truce expiring Jan. 10",
-   "source": "WSJ"
+   "source": "Saxo Bank"
   },
   {
    "headline": "Datos de China decepcionan y Asia cae: Kospi -2.7% y Nikkei -0.7%",
@@ -42,8 +42,8 @@
    "source": "Saxo Bank"
   },
   {
-   "headline": "Mercados descuentan ~85% de probabilidad de otra subida de la Fed en enero",
-   "headline_en": "Markets price ~85% odds of another Fed hike in January",
+   "headline": "Mercados descuentan ~85% de probabilidad de otra subida de la Fed en enero; hablan Bowman y Williams hoy",
+   "headline_en": "Markets price ~85% odds of another Fed hike in January; Bowman and Williams speak today",
    "source": "Saxo Bank"
   }
  ],
