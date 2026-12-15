@@ -1,34 +1,34 @@
 {
- "updated_at": "2026-12-15T18:32:36.238856+00:00",
+ "updated_at": "2026-12-15T18:33:08.781531+00:00",
  "nq": {
-  "price": 26273.25,
-  "change_points": 286.0,
-  "percent_change": 1.1
+  "price": 26286.25,
+  "change_points": 299.0,
+  "percent_change": 1.15
  },
  "gold": {
-  "price": 3742.7,
-  "change_points": 53.1,
-  "percent_change": 1.44
+  "price": 3743.6,
+  "change_points": 54.0,
+  "percent_change": 1.46
  },
  "oil": {
-  "price": 76.07,
-  "change_points": -1.45,
-  "percent_change": -1.87
+  "price": 76.05,
+  "change_points": -1.47,
+  "percent_change": -1.9
  },
  "headlines": [
   {
-   "headline": "Wall Street mixto al mediodía: Oracle salta cerca de 9% tras resultados, pero no logra levantar al mercado en general",
-   "headline_en": "Wall Street mixed at midday: Oracle jumps nearly 9% after earnings but fails to lift stocks broadly",
-   "source": "WSJ"
+   "headline": "Wall Street pierde el rebote al mediodía: el Dow cae cerca de 1.3% y el S&P 500 0.7%, pese al salto de Oracle de cerca de 9% tras resultados",
+   "headline_en": "Wall Street loses its rebound by midday: Dow falls about 1.3% and S&P 500 0.7% despite Oracle jumping nearly 9% after earnings",
+   "source": "WSJ / NY Post"
   },
   {
-   "headline": "El PPI de noviembre cae 0.1% mensual y baja a 5.7% anual, pero el core sube 0.4%, el doble de lo esperado",
-   "headline_en": "November PPI falls 0.1% monthly and cools to 5.7% yearly, but core rises 0.4%, double expectations",
-   "source": "BLS / CNBC"
+   "headline": "El PPI de noviembre cae 0.1% mensual y baja a 5.7% anual, pero el core sube 0.4%, el doble de lo esperado, y mantiene viva el alza de la Fed en enero",
+   "headline_en": "November PPI falls 0.1% monthly and cools to 5.7% yearly, but core rises 0.4%, double expectations, keeping a January Fed hike alive",
+   "source": "BLS / Barrons"
   },
   {
-   "headline": "Nvidia cede tras reportes de que pausó envíos a China de varios chips de IA que cumplen las reglas de exportación",
-   "headline_en": "Nvidia slips after reports it paused China shipments of several AI chips that comply with export rules",
+   "headline": "Nvidia en foco tras reportes de que pausó envíos a China de varios chips de IA que cumplen las reglas de exportación",
+   "headline_en": "Nvidia in focus after reports it paused China shipments of several AI chips that comply with export rules",
    "source": "Reuters / WSJ"
   },
   {
@@ -42,8 +42,8 @@
    "source": "Reuters"
   },
   {
-   "headline": "Mercados atentos a la cena Trump-Xi de esta noche en el G20 de Florida; la tregua comercial vence el 10 de enero",
-   "headline_en": "Markets watch tonight Trump-Xi dinner at the Florida G20; trade truce expires January 10",
+   "headline": "Trump dice que hablará con Xi sobre posibles guardrails para la IA en la cena de esta noche en el G20 de Florida; la tregua comercial vence el 10 de enero",
+   "headline_en": "Trump says he will talk to Xi about potential AI guardrails at tonight G20 dinner in Florida; trade truce expires January 10",
    "source": "Reuters"
   }
  ],
