@@ -1,50 +1,50 @@
 {
- "updated_at": "2026-12-15T16:32:32.353479+00:00",
+ "updated_at": "2026-12-15T16:32:41.163006+00:00",
  "nq": {
-  "price": 26369.25,
-  "change_points": 382.0,
-  "percent_change": 1.47
+  "price": 26364.75,
+  "change_points": 377.5,
+  "percent_change": 1.45
  },
  "gold": {
-  "price": 3722.9,
-  "change_points": 33.3,
+  "price": 3722.8,
+  "change_points": 33.2,
   "percent_change": 0.9
  },
  "oil": {
-  "price": 75.82,
-  "change_points": -1.7,
-  "percent_change": -2.19
+  "price": 75.77,
+  "change_points": -1.75,
+  "percent_change": -2.26
  },
  "headlines": [
   {
-   "headline": "Oracle sube más de 9% y lidera el S&P 500 tras duplicar sus ventas de nube por la demanda de IA",
-   "headline_en": "Oracle jumps more than 9% to lead the S&P 500 after cloud sales more than double on AI demand",
-   "source": "Barchart"
+   "headline": "Wall Street mixto a media mañana: el Nasdaq se sostiene con Oracle mientras el S&P 500 y el Dow ceden tras el PPI",
+   "headline_en": "Wall Street mixed by mid-morning: Nasdaq holds up on Oracle as S&P 500 and Dow slip after PPI",
+   "source": "eOption / CNBC"
   },
   {
-   "headline": "El PPI core de noviembre sale más caliente de lo esperado y revive el temor a otra subida de la Fed; el S&P 500 sigue bajo 7,000",
-   "headline_en": "November core PPI comes in hotter than expected, reviving Fed rate-hike fears; S&P 500 remains below 7,000",
-   "source": "eOption"
+   "headline": "Oracle salta cerca de 9% tras superar estimados y anunciar $42,000 millones en contratos nuevos con hyperscalers",
+   "headline_en": "Oracle jumps nearly 9% after beating estimates and announcing $42 billion in new hyperscaler contracts",
+   "source": "Reuters"
   },
   {
-   "headline": "Nvidia suspende envíos a China de varios chips de IA que cumplen las reglas de exportación de EE. UU.",
-   "headline_en": "Nvidia suspends China shipments of several AI chips that comply with US export rules",
-   "source": "Reuters / Saxo"
+   "headline": "El PPI core de noviembre sube 0.4%, el doble de lo esperado, y mantiene alta la probabilidad de otra subida de la Fed en enero",
+   "headline_en": "November core PPI rises 0.4%, double expectations, keeping January Fed hike odds elevated",
+   "source": "BLS / CNBC"
   },
   {
-   "headline": "Bitcoin cae por debajo de $44,000, su nivel más bajo en 6 años, con el dólar en máximos desde marzo del año pasado",
-   "headline_en": "Bitcoin falls below $44,000, its lowest in 6 years, as the dollar hits its highest since March last year",
-   "source": "Saxo"
+   "headline": "Nvidia pausa envíos a China de varios chips de IA que cumplen las reglas de exportación de EE. UU.",
+   "headline_en": "Nvidia pauses China shipments of several AI chips that comply with US export rules",
+   "source": "Reuters"
   },
   {
-   "headline": "Hasta 303 millones de acciones de Anthropic quedan libres hoy en su primer gran desbloqueo",
-   "headline_en": "Up to 303 million Anthropic shares become eligible for sale today in its first big lock-up release",
-   "source": "Moby"
+   "headline": "Bitcoin cae por debajo de $44,000 con el dólar fuerte y salidas de los ETF por tercer día",
+   "headline_en": "Bitcoin falls below $44,000 amid a strong dollar and a third day of ETF outflows",
+   "source": "Saxo / TokenPost"
   },
   {
-   "headline": "Mercados atentos a la cena Trump–Xi de esta noche en el G20 de Florida tras los acuerdos comerciales con India y Vietnam",
-   "headline_en": "Markets watch tonight's Trump–Xi dinner at the Florida G20 after trade deals with India and Vietnam",
-   "source": "Barchart"
+   "headline": "Mercados atentos a la cena Trump–Xi de esta noche en el G20 de Florida; la tregua comercial vence el 10 de enero",
+   "headline_en": "Markets watch tonight Trump–Xi dinner at the Florida G20; trade truce expires January 10",
+   "source": "Reuters"
   }
  ],
  "ultima_hora": {
