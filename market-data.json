@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-15T20:02:35.681333+00:00",
+ "updated_at": "2026-12-15T20:02:48.971647+00:00",
  "nq": {
-  "price": 26262.0,
-  "change_points": 274.75,
-  "percent_change": 1.06
+  "price": 26252.0,
+  "change_points": 264.75,
+  "percent_change": 1.02
  },
  "gold": {
   "price": 3735.2,
@@ -11,40 +11,40 @@
   "percent_change": 1.24
  },
  "oil": {
-  "price": 76.05,
-  "change_points": -1.47,
-  "percent_change": -1.9
+  "price": 76.04,
+  "change_points": -1.48,
+  "percent_change": -1.91
  },
  "headlines": [
   {
-   "headline": "Wall Street pierde el rebote: a la 1:45pm ET el Dow cae 1.38%, el S&P 500 0.87% y el Nasdaq 0.37%, pese al salto de Oracle de cerca de 11%",
-   "headline_en": "Wall Street loses its rebound: by 1:45pm ET the Dow falls 1.38%, S&P 500 0.87% and Nasdaq 0.37% despite Oracle jumping nearly 11%",
-   "source": "Yahoo Finance / WiseView"
+   "headline": "Wall Street borra el rebote de la mañana: el Dow cae cerca de 1.4%, el S&P 500 0.9% y el Nasdaq 0.4% pese al salto de Oracle",
+   "headline_en": "Wall Street erases the morning rebound: Dow falls about 1.4%, S&P 500 0.9% and Nasdaq 0.4% despite Oracle surge",
+   "source": "Barron's / TradingView"
   },
   {
-   "headline": "El PPI de noviembre cae 0.1% mensual y baja a 5.7% anual, pero el core sube 0.4%, el doble de lo esperado, y reaviva el temor a alzas de la Fed en 2027",
-   "headline_en": "November PPI falls 0.1% monthly and cools to 5.7% yearly, but core rises 0.4%, double expectations, reviving fears of Fed hikes in 2027",
-   "source": "BLS / Wall Street Journal"
+   "headline": "El PPI de noviembre cae 0.1% mensual y baja a 5.7% anual, pero el core sube 0.4%, el doble de lo esperado",
+   "headline_en": "November PPI falls 0.1% monthly and cools to 5.7% yearly, but core rises 0.4%, double expectations",
+   "source": "BLS"
   },
   {
-   "headline": "Oracle sube cerca de 11% tras superar resultados: ingresos +38% y nube total +80%, aunque su expansión de centros de datos sigue consumiendo efectivo",
-   "headline_en": "Oracle jumps nearly 11% after earnings beat: revenue up 38% and total cloud up 80%, though its data center build-out keeps consuming cash",
-   "source": "Wall Street Journal / Yahoo Finance"
+   "headline": "John Williams, presidente de la Fed de Nueva York, advierte que vienen más alzas de tasas y refuerza el tono restrictivo de la Fed",
+   "headline_en": "New York Fed President John Williams says more rate increases are on the horizon, reinforcing the Fed hawkish tone",
+   "source": "Barron's"
   },
   {
-   "headline": "Nvidia cae cerca de 2.5% tras reportes de que pausó envíos a China de varios chips de IA que cumplen las reglas de exportación de EE. UU.",
-   "headline_en": "Nvidia falls about 2.5% after reports it paused China shipments of several AI chips that comply with US export rules",
-   "source": "Reuters / TechCrunch"
+   "headline": "Oracle sube cerca de 11% tras superar resultados: ingresos +38%, nube +80% y $42,000 millones en contratos nuevos",
+   "headline_en": "Oracle jumps nearly 11% after earnings beat: revenue up 38%, cloud up 80% and $42 billion in new contracts",
+   "source": "Reuters / Yahoo Finance"
   },
   {
-   "headline": "Trump dice que hablará con Xi y otros sobre posibles guardrails para la IA en el G20; la tregua comercial EE. UU.-China vence el 10 de enero",
-   "headline_en": "Trump says he will talk to Xi and others about potential AI guardrails at the G20; the US-China trade truce expires January 10",
+   "headline": "Nvidia toca mínimos tras reportes de que pausó envíos a China de varios chips de IA que cumplen las reglas de exportación de EE. UU.",
+   "headline_en": "Nvidia hits lows after reports it paused China shipments of several AI chips that comply with US export rules",
    "source": "Reuters"
   },
   {
-   "headline": "Bitcoin cae por debajo de $45,000 por la presión de una Fed más restrictiva y un dólar fuerte",
-   "headline_en": "Bitcoin falls below $45,000 amid pressure from a more hawkish Fed and a strong dollar",
-   "source": "Wall Street Journal / Stockhouse"
+   "headline": "Trump y Xi Jinping cenan esta noche tras el G20 en Miami; la tregua comercial EE. UU.-China vence el 10 de enero",
+   "headline_en": "Trump and Xi Jinping have dinner tonight after the G20 in Miami; the US-China trade truce expires January 10",
+   "source": "CNBC"
   }
  ],
  "ultima_hora": {
