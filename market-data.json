@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-15T13:32:33.191182+00:00",
+ "updated_at": "2026-12-15T13:33:02.275728+00:00",
  "nq": {
-  "price": 26536.5,
-  "change_points": 549.25,
-  "percent_change": 2.11
+  "price": 26528.0,
+  "change_points": 540.75,
+  "percent_change": 2.08
  },
  "gold": {
   "price": 3728.9,
@@ -11,39 +11,39 @@
   "percent_change": 1.07
  },
  "oil": {
-  "price": 77.01,
-  "change_points": -0.51,
-  "percent_change": -0.66
+  "price": 76.99,
+  "change_points": -0.53,
+  "percent_change": -0.68
  },
  "headlines": [
   {
-   "headline": "Futuros de EE.UU. rebotan antes del PPI de noviembre: Nasdaq +0.7% tras caer 1.2% el lunes",
-   "headline_en": "U.S. futures rebound ahead of November PPI: Nasdaq +0.7% after Monday 1.2% slide",
-   "source": "WSJ"
+   "headline": "S&P 500 cae 1.15% y pierde los 7,000; Nasdaq -1.18% en el peor inicio de diciembre desde 2018",
+   "headline_en": "S&P 500 falls 1.15% below 7,000; Nasdaq -1.18% in worst December start since 2018",
+   "source": "TradingView"
   },
   {
-   "headline": "Oracle supera estimados: ingresos cloud se duplican y levanta el ánimo sobre la IA",
-   "headline_en": "Oracle beats estimates as cloud revenue more than doubles, lifting AI sentiment",
-   "source": "TipRanks"
-  },
-  {
-   "headline": "Nvidia suspende algunos envíos de chips de IA a clientes en China, según Reuters",
-   "headline_en": "Nvidia suspends some AI chip shipments to Chinese customers, Reuters reports",
+   "headline": "Nvidia suspende envíos de chips de IA a China y cae 3.1%, mayor lastre del S&P 500",
+   "headline_en": "Nvidia suspends AI chip shipments to China, falls 3.1% as biggest S&P 500 drag",
    "source": "Reuters"
+  },
+  {
+   "headline": "Oracle supera estimados: ingresos $22.09B y cloud +146%, pero su backlog baja a $638B",
+   "headline_en": "Oracle beats estimates: $22.09B revenue, cloud +146%, but backlog falls to $638B",
+   "source": "Saxo Bank"
+  },
+  {
+   "headline": "Hoy se publica el PPI de noviembre en EE.UU.: se espera -0.2% mensual",
+   "headline_en": "U.S. November PPI due today: -0.2% monthly drop expected",
+   "source": "Saxo Bank"
   },
   {
    "headline": "Cena Trump-Xi esta noche en el G20 de Florida; la tregua comercial vence el 10 de enero",
    "headline_en": "Trump-Xi dinner tonight at Florida G20; trade truce expires January 10",
-   "source": "WSJ"
+   "source": "Pro Farmer"
   },
   {
-   "headline": "Datos de China decepcionan y Asia cae: Kospi -2.7% y Nikkei -0.7%",
-   "headline_en": "China data miss and Asia falls: Kospi -2.7% and Nikkei -0.7%",
-   "source": "Saxo Bank"
-  },
-  {
-   "headline": "Mercados descuentan ~85% de probabilidad de otra subida de la Fed en enero; hablan Bowman y Williams hoy",
-   "headline_en": "Markets price ~85% odds of another Fed hike in January; Bowman and Williams speak today",
+   "headline": "BCE, Banco de Inglaterra y Banco de Japón decidirían subidas de tasas esta semana",
+   "headline_en": "ECB, Bank of England and Bank of Japan expected to hike rates this week",
    "source": "Saxo Bank"
   }
  ],
