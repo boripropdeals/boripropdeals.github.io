@@ -1,25 +1,25 @@
 {
- "updated_at": "2026-12-15T17:32:35.683302+00:00",
+ "updated_at": "2026-12-15T17:32:46.771024+00:00",
  "nq": {
-  "price": 26259.0,
-  "change_points": 271.75,
-  "percent_change": 1.05
+  "price": 26257.25,
+  "change_points": 270.0,
+  "percent_change": 1.04
  },
  "gold": {
-  "price": 3725.6,
-  "change_points": 36.0,
-  "percent_change": 0.98
+  "price": 3725.3,
+  "change_points": 35.7,
+  "percent_change": 0.97
  },
  "oil": {
-  "price": 75.81,
-  "change_points": -1.71,
-  "percent_change": -2.21
+  "price": 75.8,
+  "change_points": -1.72,
+  "percent_change": -2.22
  },
  "headlines": [
   {
    "headline": "Wall Street mixto: Oracle salta cerca de 9% tras resultados, pero no logra levantar al mercado en general",
    "headline_en": "Wall Street mixed: Oracle jumps nearly 9% after earnings but fails to lift stocks broadly",
-   "source": "WSJ / CNBC"
+   "source": "WSJ"
   },
   {
    "headline": "El PPI de noviembre cae 0.1% mensual y baja a 5.7% anual, pero el core sube 0.4%, el doble de lo esperado",
@@ -37,9 +37,9 @@
    "source": "WSJ"
   },
   {
-   "headline": "Tesla sube cerca de 3.9% tras la aprobación en la UE de su conducción asistida en todo el continente",
-   "headline_en": "Tesla gains nearly 3.9% after EU countries vote to approve assisted driving across the continent",
-   "source": "CNBC"
+   "headline": "Trump dice que hablará con Xi sobre guardarraíles para la IA y rechaza sobrerregularla",
+   "headline_en": "Trump says he will talk to Xi about potential guardrails for AI and rejects over-regulation",
+   "source": "Reuters"
   },
   {
    "headline": "Mercados atentos a la cena Trump–Xi de esta noche en el G20 de Florida; la tregua comercial vence el 10 de enero",
