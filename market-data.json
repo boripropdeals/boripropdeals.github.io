@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-15T21:32:33.872109+00:00",
+ "updated_at": "2026-12-15T21:32:37.230004+00:00",
  "nq": {
   "price": 26069.25,
   "change_points": 82.0,
   "percent_change": 0.32
  },
  "gold": {
-  "price": 3729.5,
-  "change_points": 39.9,
-  "percent_change": 1.08
+  "price": 3729.8,
+  "change_points": 40.2,
+  "percent_change": 1.09
  },
  "oil": {
   "price": 76.0,
@@ -17,34 +17,34 @@
  },
  "headlines": [
   {
-   "headline": "Wall Street pierde el rebote: el Dow cae cerca de 1.4%, el S&P 500 0.9% y el Nasdaq 0.4% en la recta final",
-   "headline_en": "Wall Street loses the rebound: Dow falls about 1.4%, S&P 500 0.9% and Nasdaq 0.4% into the close",
-   "source": "Yahoo Finance"
+   "headline": "Wall Street cae pese al salto de Oracle: Dow -1.4%, S&P 500 -0.9% y Nasdaq -0.4% cerca del cierre",
+   "headline_en": "Wall Street falls despite Oracle rally: Dow -1.4%, S&P 500 -0.9% and Nasdaq -0.4% near the close",
+   "source": "Dow Jones"
   },
   {
-   "headline": "El PPI de noviembre cae 0.1% mensual y baja a 5.7% anual, pero el core sube 0.4%, el doble de lo esperado",
-   "headline_en": "November PPI falls 0.1% monthly and cools to 5.7% yearly, but core rises 0.4%, double expectations",
+   "headline": "PPI de noviembre: -0.1% mensual y 5.7% anual, pero el core sube 0.4%, el doble de lo esperado",
+   "headline_en": "November PPI: -0.1% monthly and 5.7% yearly, but core rises 0.4%, double expectations",
    "source": "BLS"
   },
   {
-   "headline": "Oracle sube cerca de 10% tras superar resultados y aliviar temores sobre el financiamiento de centros de datos de IA",
-   "headline_en": "Oracle jumps nearly 10% after earnings beat, easing fears over AI data center financing",
+   "headline": "Oracle sube cerca de 11% tras superar resultados; su nube crece 146%",
+   "headline_en": "Oracle jumps nearly 11% after earnings beat; cloud growth accelerates to 146%",
    "source": "Reuters"
   },
   {
-   "headline": "Nvidia cae más de 2% tras reportes de que pausó envíos a China de varios chips de IA",
-   "headline_en": "Nvidia falls over 2% after reports it paused shipments of several AI chips to China",
+   "headline": "Nvidia cae más de 2% tras reportes de pausa en envíos a China de chips de IA",
+   "headline_en": "Nvidia falls over 2% after reports it paused AI chip shipments to China",
    "source": "Reuters"
   },
   {
-   "headline": "Bitcoin cae por debajo de $45,000 en medio de la aversión al riesgo y temores sobre la IA",
-   "headline_en": "Bitcoin slips below $45,000 amid risk aversion and AI fears",
-   "source": "WSJ"
+   "headline": "EE. UU. e India firman acuerdo comercial; India compraría $500,000 millones en bienes en cinco años",
+   "headline_en": "US and India sign trade deal; India plans to buy $500 billion in US goods over five years",
+   "source": "Dow Jones"
   },
   {
-   "headline": "Trump y Xi Jinping cenan esta noche tras el G20 en Miami; la tregua comercial EE. UU.-China vence el 10 de enero",
-   "headline_en": "Trump and Xi Jinping have dinner tonight after the G20 in Miami; the US-China trade truce expires January 10",
-   "source": "Reuters"
+   "headline": "Bitcoin cae por debajo de $45,000 y las cripto se desploman ante apuestas de más subidas de tasas",
+   "headline_en": "Bitcoin slips below $45,000 as crypto crumbles on rate-rise bets",
+   "source": "Dow Jones"
   }
  ],
  "ultima_hora": {
