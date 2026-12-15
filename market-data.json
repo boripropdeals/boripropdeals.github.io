@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-15T19:02:33.586857+00:00",
+ "updated_at": "2026-12-15T19:02:45.502912+00:00",
  "nq": {
-  "price": 26186.25,
-  "change_points": 199.0,
+  "price": 26187.25,
+  "change_points": 200.0,
   "percent_change": 0.77
  },
  "gold": {
@@ -11,40 +11,40 @@
   "percent_change": 1.39
  },
  "oil": {
-  "price": 75.71,
-  "change_points": -1.81,
-  "percent_change": -2.33
+  "price": 75.72,
+  "change_points": -1.8,
+  "percent_change": -2.32
  },
  "headlines": [
   {
-   "headline": "Wall Street pierde el rebote al mediodía: el Dow cae cerca de 1.3% y el S&P 500 0.7%, pese al salto de Oracle de cerca de 9% tras resultados",
-   "headline_en": "Wall Street loses its rebound by midday: Dow falls about 1.3% and S&P 500 0.7% despite Oracle jumping nearly 9% after earnings",
-   "source": "WSJ / NY Post"
+   "headline": "Wall Street pierde el rebote: el Dow cae más de 1% al mediodía y el S&P 500 cerca de 0.8%, pese al salto de Oracle de cerca de 10%",
+   "headline_en": "Wall Street loses its rebound: Dow falls over 1% by midday and S&P 500 about 0.8% despite Oracle jumping nearly 10%",
+   "source": "Investor's Business Daily / Yahoo Finance"
   },
   {
-   "headline": "El PPI de noviembre cae 0.1% mensual y baja a 5.7% anual, pero el core sube 0.4%, el doble de lo esperado, y mantiene viva el alza de la Fed en enero",
-   "headline_en": "November PPI falls 0.1% monthly and cools to 5.7% yearly, but core rises 0.4%, double expectations, keeping a January Fed hike alive",
-   "source": "BLS / Barrons"
+   "headline": "El PPI de noviembre cae 0.1% mensual y baja a 5.7% anual, pero el core sube 0.4%, el doble de lo esperado, y mantiene en 83-85% la probabilidad de alza de la Fed en enero",
+   "headline_en": "November PPI falls 0.1% monthly and cools to 5.7% yearly, but core rises 0.4%, double expectations, keeping January Fed hike odds at 83-85%",
+   "source": "BLS / Investor's Business Daily"
   },
   {
-   "headline": "Nvidia en foco tras reportes de que pausó envíos a China de varios chips de IA que cumplen las reglas de exportación",
-   "headline_en": "Nvidia in focus after reports it paused China shipments of several AI chips that comply with export rules",
-   "source": "Reuters / WSJ"
+   "headline": "Oracle sube cerca de 10% tras superar resultados: ingresos +38% y nube +80%, con $42,000 millones en contratos nuevos",
+   "headline_en": "Oracle jumps nearly 10% after earnings beat: revenue up 38% and cloud up 80%, with $42 billion in new contracts",
+   "source": "Investor's Business Daily"
   },
   {
-   "headline": "Bitcoin cae por debajo de $45,000 y se acerca a sus mínimos del mes",
-   "headline_en": "Bitcoin slips below $45,000, edging back toward its lows for the month",
-   "source": "WSJ"
+   "headline": "Nvidia toca nuevos mínimos de 2026 tras reportes de que pausó envíos a China de varios chips de IA que cumplen las reglas de exportación",
+   "headline_en": "Nvidia hits new 2026 lows after reports it paused China shipments of several AI chips that comply with export rules",
+   "source": "Reuters / Investor's Business Daily"
   },
   {
-   "headline": "Cloudflare sube tras firmar un contrato de IA de más de $8,600 millones por siete años, el mayor de su historia",
-   "headline_en": "Cloudflare rises after signing a seven-year AI contract worth more than $8.6 billion, its largest ever",
+   "headline": "Trump dice que hablará con Xi sobre posibles guardrails para la IA en el G20 de Florida; la tregua comercial vence el 10 de enero",
+   "headline_en": "Trump says he will talk to Xi about potential AI guardrails at the G20 in Florida; trade truce expires January 10",
    "source": "Reuters"
   },
   {
-   "headline": "Trump dice que hablará con Xi sobre posibles guardrails para la IA en la cena de esta noche en el G20 de Florida; la tregua comercial vence el 10 de enero",
-   "headline_en": "Trump says he will talk to Xi about potential AI guardrails at tonight G20 dinner in Florida; trade truce expires January 10",
-   "source": "Reuters"
+   "headline": "Bitcoin cae por debajo de $45,000 por la presión de una Fed más restrictiva y un dólar fuerte",
+   "headline_en": "Bitcoin falls below $45,000 amid pressure from a more hawkish Fed and a strong dollar",
+   "source": "Yahoo Finance / Stockhouse"
   }
  ],
  "ultima_hora": {
