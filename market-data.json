@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-15T17:02:40.493903+00:00",
+ "updated_at": "2026-12-15T17:02:46.300608+00:00",
  "nq": {
-  "price": 26346.0,
-  "change_points": 358.75,
+  "price": 26345.0,
+  "change_points": 357.75,
   "percent_change": 1.38
  },
  "gold": {
@@ -11,35 +11,35 @@
   "percent_change": 0.85
  },
  "oil": {
-  "price": 75.87,
-  "change_points": -1.65,
-  "percent_change": -2.13
+  "price": 75.86,
+  "change_points": -1.66,
+  "percent_change": -2.14
  },
  "headlines": [
   {
-   "headline": "Wall Street mixto a media mañana: el Nasdaq se sostiene con Oracle mientras el S&P 500 y el Dow ceden tras el PPI",
-   "headline_en": "Wall Street mixed by mid-morning: Nasdaq holds up on Oracle as S&P 500 and Dow slip after PPI",
-   "source": "eOption / CNBC"
+   "headline": "Wall Street mixto: Oracle salta cerca de 9% tras resultados, pero no logra levantar al mercado en general",
+   "headline_en": "Wall Street mixed: Oracle jumps nearly 9% after earnings but fails to lift stocks broadly",
+   "source": "WSJ / CNBC"
   },
   {
-   "headline": "Oracle salta cerca de 9% tras superar estimados y anunciar $42,000 millones en contratos nuevos con hyperscalers",
-   "headline_en": "Oracle jumps nearly 9% after beating estimates and announcing $42 billion in new hyperscaler contracts",
-   "source": "Reuters"
-  },
-  {
-   "headline": "El PPI core de noviembre sube 0.4%, el doble de lo esperado, y mantiene alta la probabilidad de otra subida de la Fed en enero",
-   "headline_en": "November core PPI rises 0.4%, double expectations, keeping January Fed hike odds elevated",
+   "headline": "El PPI de noviembre cae 0.1% mensual y baja a 5.7% anual, pero el core sube 0.4%, el doble de lo esperado",
+   "headline_en": "November PPI falls 0.1% monthly and cools to 5.7% yearly, but core rises 0.4%, double expectations",
    "source": "BLS / CNBC"
   },
   {
-   "headline": "Nvidia pausa envíos a China de varios chips de IA que cumplen las reglas de exportación de EE. UU.",
-   "headline_en": "Nvidia pauses China shipments of several AI chips that comply with US export rules",
-   "source": "Reuters"
+   "headline": "Nvidia cede tras reportes de que pausó envíos a China de varios chips de IA que cumplen las reglas de exportación",
+   "headline_en": "Nvidia slips after reports it paused China shipments of several AI chips that comply with export rules",
+   "source": "Reuters / WSJ"
   },
   {
-   "headline": "Bitcoin cae por debajo de $44,000 con el dólar fuerte y salidas de los ETF por tercer día",
-   "headline_en": "Bitcoin falls below $44,000 amid a strong dollar and a third day of ETF outflows",
-   "source": "Saxo / TokenPost"
+   "headline": "Bitcoin cae por debajo de $45,000 y se acerca a sus mínimos del mes",
+   "headline_en": "Bitcoin slips below $45,000, edging back toward its lows for the month",
+   "source": "WSJ"
+  },
+  {
+   "headline": "Tesla sube cerca de 3.9% tras la aprobación en la UE de su conducción asistida en todo el continente",
+   "headline_en": "Tesla gains nearly 3.9% after EU countries vote to approve assisted driving across the continent",
+   "source": "CNBC"
   },
   {
    "headline": "Mercados atentos a la cena Trump–Xi de esta noche en el G20 de Florida; la tregua comercial vence el 10 de enero",
