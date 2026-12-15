@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T22:30:34.813342+00:00",
+ "updated_at": "2026-12-15T22:32:52.874646+00:00",
  "nq": {
   "price": 26055.25,
   "change_points": 68.0,
@@ -17,34 +17,34 @@
  },
  "headlines": [
   {
-   "headline": "Wall Street cae por segundo día: Dow -1.62%, S&P 500 -1.30% y Nasdaq -0.87% tras un PPI subyacente caliente",
-   "headline_en": "Wall Street falls for a second day: Dow -1.62%, S&P 500 -1.30% and Nasdaq -0.87% after hot core PPI",
-   "source": "CNBC"
+   "headline": "Wall Street cierra en rojo: Dow -1.62%, S&P 500 -1.30% y Nasdaq -0.87%, con los 11 sectores del S&P a la baja",
+   "headline_en": "Wall Street closes lower: Dow -1.62%, S&P 500 -1.30% and Nasdaq -0.87%, with all 11 S&P sectors down",
+   "source": "TipRanks / Reuters"
   },
   {
-   "headline": "El PPI subyacente subió 0.4% en noviembre, el doble de lo esperado, y revive temores de más alzas de la Fed en 2027",
-   "headline_en": "Core PPI rose 0.4% in November, double expectations, reviving fears of more Fed hikes in 2027",
-   "source": "MarketWatch"
-  },
-  {
-   "headline": "Oracle salta cerca de 10% por sus resultados y la nube, pero Nvidia cae tras pausar envíos de chips de IA a China",
-   "headline_en": "Oracle jumps nearly 10% on earnings and cloud growth, but Nvidia falls after pausing AI chip shipments to China",
-   "source": "WSJ / Reuters"
-  },
-  {
-   "headline": "Bitcoin cae por debajo de $45,000 ante el temor a tasas más altas y un dólar fuerte",
-   "headline_en": "Bitcoin falls below $45,000 amid fears of higher rates and a strong dollar",
-   "source": "Cointelegraph"
-  },
-  {
-   "headline": "El petróleo cae cerca de 2% a mínimos de cuatro meses, con el Brent en torno a $82.86",
-   "headline_en": "Oil falls nearly 2% to a four-month low, with Brent around $82.86",
+   "headline": "El PPI subyacente subió 0.4% en noviembre, el doble de lo esperado, y aviva temores de más alzas de la Fed en 2027",
+   "headline_en": "Core PPI rose 0.4% in November, double expectations, fueling fears of more Fed hikes in 2027",
    "source": "Reuters"
   },
   {
-   "headline": "Los mercados aguardan la cena Trump-Xi de esta noche en el G20 de Miami y el futuro de la tregua comercial EE.UU.-China",
-   "headline_en": "Markets await tonight's Trump-Xi dinner at the Miami G20 and the future of the U.S.-China trade truce",
-   "source": "StoneX / CNBC"
+   "headline": "Oracle salta cerca de 10% por sus resultados y $42,000 millones en contratos nuevos, pero Nvidia cae a mínimo del año",
+   "headline_en": "Oracle jumps nearly 10% on earnings and $42 billion in new contracts, but Nvidia falls to a yearly low",
+   "source": "Reuters / TipRanks"
+  },
+  {
+   "headline": "Williams, de la Fed de Nueva York, dice que probablemente harán falta tasas más altas el próximo año",
+   "headline_en": "New York Fed President Williams says higher borrowing costs will likely be needed next year",
+   "source": "Reuters / Dow Jones"
+  },
+  {
+   "headline": "El petróleo cae cerca de 2% a mínimos de cuatro meses por temores de demanda, con el Brent en torno a $82.86",
+   "headline_en": "Oil falls nearly 2% to a four-month low on demand worries, with Brent around $82.86",
+   "source": "Reuters"
+  },
+  {
+   "headline": "Los mercados aguardan las conversaciones Trump-Xi en el G20 y el futuro de la tregua comercial EE.UU.-China",
+   "headline_en": "Markets await Trump-Xi talks at the G20 and the future of the U.S.-China trade truce",
+   "source": "Pike News"
   }
  ],
  "ultima_hora": {
