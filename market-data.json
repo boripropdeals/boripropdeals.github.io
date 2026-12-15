@@ -1,50 +1,50 @@
 {
- "updated_at": "2026-12-15T22:00:40.525246+00:00",
+ "updated_at": "2026-12-15T22:02:22.978551+00:00",
  "nq": {
-  "price": 26069.0,
-  "change_points": 81.75,
-  "percent_change": 0.31
+  "price": 26070.0,
+  "change_points": 82.75,
+  "percent_change": 0.32
  },
  "gold": {
-  "price": 3728.5,
-  "change_points": 38.9,
-  "percent_change": 1.05
+  "price": 3727.8,
+  "change_points": 38.2,
+  "percent_change": 1.04
  },
  "oil": {
-  "price": 76.02,
-  "change_points": -1.5,
-  "percent_change": -1.93
+  "price": 76.1,
+  "change_points": -1.42,
+  "percent_change": -1.83
  },
  "headlines": [
   {
-   "headline": "Wall Street cae pese al salto de Oracle: Dow -1.4%, S&P 500 -0.9% y Nasdaq -0.4% cerca del cierre",
-   "headline_en": "Wall Street falls despite Oracle rally: Dow -1.4%, S&P 500 -0.9% and Nasdaq -0.4% near the close",
-   "source": "Dow Jones"
+   "headline": "Wall Street cae por segundo día: Dow -1.62%, S&P 500 -1.30% y Nasdaq -0.87% tras un PPI subyacente caliente",
+   "headline_en": "Wall Street falls for a second day: Dow -1.62%, S&P 500 -1.30% and Nasdaq -0.87% after hot core PPI",
+   "source": "CNBC"
   },
   {
-   "headline": "PPI de noviembre: -0.1% mensual y 5.7% anual, pero el core sube 0.4%, el doble de lo esperado",
-   "headline_en": "November PPI: -0.1% monthly and 5.7% yearly, but core rises 0.4%, double expectations",
-   "source": "BLS"
+   "headline": "El PPI subyacente subió 0.4% en noviembre, el doble de lo esperado, y revive temores de más alzas de la Fed en 2027",
+   "headline_en": "Core PPI rose 0.4% in November, double expectations, reviving fears of more Fed hikes in 2027",
+   "source": "MarketWatch"
   },
   {
-   "headline": "Oracle sube cerca de 11% tras superar resultados; su nube crece 146%",
-   "headline_en": "Oracle jumps nearly 11% after earnings beat; cloud growth accelerates to 146%",
+   "headline": "Oracle salta cerca de 10% por sus resultados y la nube, pero Nvidia cae tras pausar envíos de chips de IA a China",
+   "headline_en": "Oracle jumps nearly 10% on earnings and cloud growth, but Nvidia falls after pausing AI chip shipments to China",
+   "source": "WSJ / Reuters"
+  },
+  {
+   "headline": "Bitcoin cae por debajo de $45,000 ante el temor a tasas más altas y un dólar fuerte",
+   "headline_en": "Bitcoin falls below $45,000 amid fears of higher rates and a strong dollar",
+   "source": "Cointelegraph"
+  },
+  {
+   "headline": "El petróleo cae cerca de 2% a mínimos de cuatro meses, con el Brent en torno a $82.86",
+   "headline_en": "Oil falls nearly 2% to a four-month low, with Brent around $82.86",
    "source": "Reuters"
   },
   {
-   "headline": "Nvidia cae más de 2% tras reportes de pausa en envíos a China de chips de IA",
-   "headline_en": "Nvidia falls over 2% after reports it paused AI chip shipments to China",
-   "source": "Reuters"
-  },
-  {
-   "headline": "EE. UU. e India firman acuerdo comercial; India compraría $500,000 millones en bienes en cinco años",
-   "headline_en": "US and India sign trade deal; India plans to buy $500 billion in US goods over five years",
-   "source": "Dow Jones"
-  },
-  {
-   "headline": "Bitcoin cae por debajo de $45,000 y las cripto se desploman ante apuestas de más subidas de tasas",
-   "headline_en": "Bitcoin slips below $45,000 as crypto crumbles on rate-rise bets",
-   "source": "Dow Jones"
+   "headline": "Los mercados aguardan la cena Trump-Xi de esta noche en el G20 de Miami y el futuro de la tregua comercial EE.UU.-China",
+   "headline_en": "Markets await tonight's Trump-Xi dinner at the Miami G20 and the future of the U.S.-China trade truce",
+   "source": "StoneX / CNBC"
   }
  ],
  "ultima_hora": {
