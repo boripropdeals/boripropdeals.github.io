@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-15T20:32:32.394788+00:00",
+ "updated_at": "2026-12-15T20:32:35.028964+00:00",
  "nq": {
-  "price": 26211.0,
-  "change_points": 223.75,
-  "percent_change": 0.86
+  "price": 26212.25,
+  "change_points": 225.0,
+  "percent_change": 0.87
  },
  "gold": {
   "price": 3734.1,
@@ -17,9 +17,9 @@
  },
  "headlines": [
   {
-   "headline": "Wall Street borra el rebote de la mañana: el Dow cae cerca de 1.4%, el S&P 500 0.9% y el Nasdaq 0.4% pese al salto de Oracle",
-   "headline_en": "Wall Street erases the morning rebound: Dow falls about 1.4%, S&P 500 0.9% and Nasdaq 0.4% despite Oracle surge",
-   "source": "Barron's / TradingView"
+   "headline": "Wall Street pierde el rebote: el S&P 500 cae cerca de 0.9%, el Dow 1.4% y el Nasdaq 0.4% a media sesión",
+   "headline_en": "Wall Street loses the rebound: S&P 500 falls about 0.9%, Dow 1.4% and Nasdaq 0.4% by mid-session",
+   "source": "Yahoo Finance"
   },
   {
    "headline": "El PPI de noviembre cae 0.1% mensual y baja a 5.7% anual, pero el core sube 0.4%, el doble de lo esperado",
@@ -27,19 +27,19 @@
    "source": "BLS"
   },
   {
-   "headline": "John Williams, presidente de la Fed de Nueva York, advierte que vienen más alzas de tasas y refuerza el tono restrictivo de la Fed",
-   "headline_en": "New York Fed President John Williams says more rate increases are on the horizon, reinforcing the Fed hawkish tone",
-   "source": "Barron's"
-  },
-  {
-   "headline": "Oracle sube cerca de 11% tras superar resultados: ingresos +38%, nube +80% y $42,000 millones en contratos nuevos",
-   "headline_en": "Oracle jumps nearly 11% after earnings beat: revenue up 38%, cloud up 80% and $42 billion in new contracts",
-   "source": "Reuters / Yahoo Finance"
-  },
-  {
-   "headline": "Nvidia toca mínimos tras reportes de que pausó envíos a China de varios chips de IA que cumplen las reglas de exportación de EE. UU.",
-   "headline_en": "Nvidia hits lows after reports it paused China shipments of several AI chips that comply with US export rules",
+   "headline": "Oracle sube cerca de 11% tras superar resultados y aliviar temores sobre el financiamiento de centros de datos de IA",
+   "headline_en": "Oracle jumps nearly 11% after earnings beat, easing fears over AI data center financing",
    "source": "Reuters"
+  },
+  {
+   "headline": "Nvidia cae más de 2.5% tras reportes de que pausó envíos a China de varios chips de IA",
+   "headline_en": "Nvidia falls over 2.5% after reports it paused shipments of several AI chips to China",
+   "source": "TechCrunch"
+  },
+  {
+   "headline": "El software de conducción asistida de Tesla gana aprobación de países de la Unión Europea",
+   "headline_en": "Tesla assisted-driving software wins approval from European Union member states",
+   "source": "Benzinga"
   },
   {
    "headline": "Trump y Xi Jinping cenan esta noche tras el G20 en Miami; la tregua comercial EE. UU.-China vence el 10 de enero",
