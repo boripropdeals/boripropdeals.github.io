@@ -1,24 +1,24 @@
 {
- "updated_at": "2026-12-15T21:02:34.630606+00:00",
+ "updated_at": "2026-12-15T21:02:39.984571+00:00",
  "nq": {
-  "price": 26136.25,
-  "change_points": 149.0,
-  "percent_change": 0.57
+  "price": 26141.75,
+  "change_points": 154.5,
+  "percent_change": 0.59
  },
  "gold": {
-  "price": 3729.9,
-  "change_points": 40.3,
-  "percent_change": 1.09
+  "price": 3730.3,
+  "change_points": 40.7,
+  "percent_change": 1.1
  },
  "oil": {
-  "price": 75.84,
-  "change_points": -1.68,
-  "percent_change": -2.17
+  "price": 75.86,
+  "change_points": -1.66,
+  "percent_change": -2.14
  },
  "headlines": [
   {
-   "headline": "Wall Street pierde el rebote: el S&P 500 cae cerca de 0.9%, el Dow 1.4% y el Nasdaq 0.4% a media sesión",
-   "headline_en": "Wall Street loses the rebound: S&P 500 falls about 0.9%, Dow 1.4% and Nasdaq 0.4% by mid-session",
+   "headline": "Wall Street pierde el rebote: el Dow cae cerca de 1.4%, el S&P 500 0.9% y el Nasdaq 0.4% en la recta final",
+   "headline_en": "Wall Street loses the rebound: Dow falls about 1.4%, S&P 500 0.9% and Nasdaq 0.4% into the close",
    "source": "Yahoo Finance"
   },
   {
@@ -27,24 +27,24 @@
    "source": "BLS"
   },
   {
-   "headline": "Oracle sube cerca de 11% tras superar resultados y aliviar temores sobre el financiamiento de centros de datos de IA",
-   "headline_en": "Oracle jumps nearly 11% after earnings beat, easing fears over AI data center financing",
+   "headline": "Oracle sube cerca de 10% tras superar resultados y aliviar temores sobre el financiamiento de centros de datos de IA",
+   "headline_en": "Oracle jumps nearly 10% after earnings beat, easing fears over AI data center financing",
    "source": "Reuters"
   },
   {
-   "headline": "Nvidia cae más de 2.5% tras reportes de que pausó envíos a China de varios chips de IA",
-   "headline_en": "Nvidia falls over 2.5% after reports it paused shipments of several AI chips to China",
-   "source": "TechCrunch"
+   "headline": "Nvidia cae más de 2% tras reportes de que pausó envíos a China de varios chips de IA",
+   "headline_en": "Nvidia falls over 2% after reports it paused shipments of several AI chips to China",
+   "source": "Reuters"
   },
   {
-   "headline": "El software de conducción asistida de Tesla gana aprobación de países de la Unión Europea",
-   "headline_en": "Tesla assisted-driving software wins approval from European Union member states",
-   "source": "Benzinga"
+   "headline": "Bitcoin cae por debajo de $45,000 en medio de la aversión al riesgo y temores sobre la IA",
+   "headline_en": "Bitcoin slips below $45,000 amid risk aversion and AI fears",
+   "source": "WSJ"
   },
   {
    "headline": "Trump y Xi Jinping cenan esta noche tras el G20 en Miami; la tregua comercial EE. UU.-China vence el 10 de enero",
    "headline_en": "Trump and Xi Jinping have dinner tonight after the G20 in Miami; the US-China trade truce expires January 10",
-   "source": "CNBC"
+   "source": "Reuters"
   }
  ],
  "ultima_hora": {
