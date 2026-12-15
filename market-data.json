@@ -1,40 +1,35 @@
 {
- "updated_at": "2026-12-15T14:02:36.906102+00:00",
+ "updated_at": "2026-12-15T14:02:54.798407+00:00",
  "nq": {
-  "price": 26449.5,
-  "change_points": 462.25,
-  "percent_change": 1.78
+  "price": 26456.5,
+  "change_points": 469.25,
+  "percent_change": 1.81
  },
  "gold": {
-  "price": 3709.0,
-  "change_points": 19.4,
+  "price": 3709.2,
+  "change_points": 19.6,
   "percent_change": 0.53
  },
  "oil": {
-  "price": 76.82,
-  "change_points": -0.7,
-  "percent_change": -0.9
+  "price": 76.8,
+  "change_points": -0.72,
+  "percent_change": -0.93
  },
  "headlines": [
   {
-   "headline": "S&P 500 cae 1.15% y pierde los 7,000; Nasdaq -1.18% en el peor inicio de diciembre desde 2018",
-   "headline_en": "S&P 500 falls 1.15% below 7,000; Nasdaq -1.18% in worst December start since 2018",
-   "source": "TradingView"
+   "headline": "Futuros del Nasdaq suben ~1% tras la caída del lunes; el PPI de noviembre bajó 0.1%, en línea con lo esperado",
+   "headline_en": "Nasdaq futures rise ~1% after Monday slide; November PPI fell 0.1%, in line with expectations",
+   "source": "Investopedia"
   },
   {
-   "headline": "Nvidia suspende envíos de chips de IA a China y cae 3.1%, mayor lastre del S&P 500",
-   "headline_en": "Nvidia suspends AI chip shipments to China, falls 3.1% as biggest S&P 500 drag",
+   "headline": "Oracle sube más de 6% en premarket tras superar estimados con fuertes ventas en la nube",
+   "headline_en": "Oracle jumps over 6% premarket after beating estimates on strong cloud sales",
+   "source": "Investopedia"
+  },
+  {
+   "headline": "Nvidia suspende envíos de chips de IA a China; cerró el lunes -3.1% cerca de mínimos de un año",
+   "headline_en": "Nvidia suspends AI chip shipments to China; closed Monday -3.1% near one-year lows",
    "source": "Reuters"
-  },
-  {
-   "headline": "Oracle supera estimados: ingresos $22.09B y cloud +146%, pero su backlog baja a $638B",
-   "headline_en": "Oracle beats estimates: $22.09B revenue, cloud +146%, but backlog falls to $638B",
-   "source": "Saxo Bank"
-  },
-  {
-   "headline": "Hoy se publica el PPI de noviembre en EE.UU.: se espera -0.2% mensual",
-   "headline_en": "U.S. November PPI due today: -0.2% monthly drop expected",
-   "source": "Saxo Bank"
   },
   {
    "headline": "Cena Trump-Xi esta noche en el G20 de Florida; la tregua comercial vence el 10 de enero",
@@ -42,9 +37,14 @@
    "source": "Pro Farmer"
   },
   {
-   "headline": "BCE, Banco de Inglaterra y Banco de Japón decidirían subidas de tasas esta semana",
-   "headline_en": "ECB, Bank of England and Bank of Japan expected to hike rates this week",
-   "source": "Saxo Bank"
+   "headline": "Bitcoin cayó bajo $44,000 en la noche y cotiza ~$45,800, cerca de -2% en 24 horas",
+   "headline_en": "Bitcoin dipped below $44,000 overnight, trades near $45,800, down about 2% in 24 hours",
+   "source": "Investopedia"
+  },
+  {
+   "headline": "Dólar en máximo de 21 meses; el WTI baja 0.8% a $76.88 y el bono a 10 años rinde 4.87%",
+   "headline_en": "Dollar at 21-month high; WTI falls 0.8% to $76.88 and 10-year yield at 4.87%",
+   "source": "Pro Farmer"
   }
  ],
  "ultima_hora": {
