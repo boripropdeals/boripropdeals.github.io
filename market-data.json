@@ -1,40 +1,35 @@
 {
- "updated_at": "2026-12-15T15:02:39.784840+00:00",
+ "updated_at": "2026-12-15T15:02:51.498435+00:00",
  "nq": {
-  "price": 26433.75,
-  "change_points": 446.5,
-  "percent_change": 1.72
+  "price": 26443.75,
+  "change_points": 456.5,
+  "percent_change": 1.76
  },
  "gold": {
-  "price": 3720.9,
-  "change_points": 31.3,
-  "percent_change": 0.85
+  "price": 3719.9,
+  "change_points": 30.3,
+  "percent_change": 0.82
  },
  "oil": {
-  "price": 76.95,
-  "change_points": -0.57,
-  "percent_change": -0.74
+  "price": 76.93,
+  "change_points": -0.59,
+  "percent_change": -0.76
  },
  "headlines": [
   {
-   "headline": "Futuros del Nasdaq suben ~1% tras el PPI de noviembre: -0.1% mensual y +5.7% anual, más frío de lo esperado",
-   "headline_en": "Nasdaq futures rise ~1% after November PPI: -0.1% monthly and +5.7% yearly, cooler than expected",
-   "source": "Investopedia / BLS"
+   "headline": "PPI de noviembre cae 0.1% mensual y sube 5.7% anual, pero el core sube 0.4%, el doble de lo esperado",
+   "headline_en": "November PPI falls 0.1% monthly and rises 5.7% yearly, but core rises 0.4%, double expectations",
+   "source": "Barron's / BLS"
   },
   {
-   "headline": "Oracle sube más de 6% en premarket: ingresos cloud +80% y resultados sobre lo estimado",
-   "headline_en": "Oracle jumps over 6% premarket: cloud revenue +80% and results above estimates",
-   "source": "Investopedia"
+   "headline": "Futuros de EE.UU. rebotan tras el PPI: Nasdaq-100 sube cerca de 0.7% y el S&P 500 0.5%",
+   "headline_en": "U.S. futures rebound after PPI: Nasdaq-100 up about 0.7% and S&P 500 up 0.5%",
+   "source": "Barron's"
   },
   {
-   "headline": "Nvidia detiene envíos de varios chips de IA a China y cotiza cerca de mínimos de más de un año",
-   "headline_en": "Nvidia halts shipments of several AI chips to China, trades near lowest in over a year",
-   "source": "Reuters"
-  },
-  {
-   "headline": "Termina el lockup post-IPO de Anthropic con millones de acciones disponibles para venta; analistas inician cobertura mayormente en compra",
-   "headline_en": "Anthropic post-IPO lockup ends with millions of shares available for sale; analysts start coverage mostly at buy",
-   "source": "WSJ"
+   "headline": "Oracle supera estimados: ingresos de $22,090 millones, nube de infraestructura +146% y $42,000 millones en contratos nuevos",
+   "headline_en": "Oracle beats estimates: $22.09 billion revenue, cloud infrastructure +146% and $42 billion in new contracts",
+   "source": "Dependability Holdings"
   },
   {
    "headline": "Datos de China decepcionan: producción industrial +4.6% y ventas minoristas +0.5% en noviembre",
@@ -42,9 +37,14 @@
    "source": "Saxo"
   },
   {
-   "headline": "Mercado pone ~83% de probabilidad a otra subida de la Fed en enero; hoy hablan Bowman y Williams",
-   "headline_en": "Market prices ~83% chance of another Fed hike in January; Bowman and Williams speak today",
-   "source": "CME FedWatch / Investopedia"
+   "headline": "Mercado pone cerca de 86% de probabilidad a otra subida de la Fed en enero tras el core PPI firme",
+   "headline_en": "Market prices about an 86% chance of another Fed hike in January after firm core PPI",
+   "source": "RubeFinance / CME FedWatch"
+  },
+  {
+   "headline": "Hasta 303 millones de acciones de Anthropic salen del lockup post-IPO este martes",
+   "headline_en": "Up to 303 million Anthropic shares come out of post-IPO lockup this Tuesday",
+   "source": "Moby"
   }
  ],
  "ultima_hora": {
