@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-16T22:02:39.110434+00:00",
+ "updated_at": "2026-12-16T22:02:56.984797+00:00",
  "nq": {
-  "price": 26564.75,
-  "change_points": 816.25,
+  "price": 26565.75,
+  "change_points": 817.25,
   "percent_change": 3.17
  },
  "gold": {
@@ -11,40 +11,40 @@
   "percent_change": -1.62
  },
  "oil": {
-  "price": 78.75,
-  "change_points": 2.67,
-  "percent_change": 3.51
+  "price": 78.74,
+  "change_points": 2.66,
+  "percent_change": 3.5
  },
  "headlines": [
   {
-   "headline": "Cierre verde liderado por chips: Nasdaq +1.48% a 23,448.50, S&P 500 +1.17% a 6,974.08 y Dow +0.43%, fin de 5 sesiones en rojo",
-   "headline_en": "Chip-led green close: Nasdaq up 1.48% to 23,448.50, S&P 500 up 1.17% to 6,974.08 and Dow up 0.43%, ending a five-session losing streak",
-   "source": "WSJ"
+   "headline": "Cierre verde liderado por chips: Nasdaq Composite +1.48% a 23,448.50 y Nasdaq 100 +2.04%, S&P 500 +1.16% y Dow +0.42%",
+   "headline_en": "Chip-led green close: Nasdaq Composite up 1.48% to 23,448.50 and Nasdaq 100 up 2.04%, S&P 500 up 1.16% and Dow up 0.42%",
+   "source": "Morningstar / Dow Jones"
   },
   {
-   "headline": "Semiconductores explotan: índice de Filadelfia +6.0%, AMD +9.3%, Micron +7.9% y Nvidia +3.4% tras la señal Trump-Xi sobre chips",
-   "headline_en": "Semiconductors surge: Philadelphia chip index up 6.0%, AMD up 9.3%, Micron up 7.9% and Nvidia up 3.4% after Trump-Xi chip signal",
-   "source": "TradingKey / WSJ"
+   "headline": "Semiconductores se disparan: índice de chips de Filadelfia +6.0%, AMD +9.3%, Micron +7.9% y Nvidia +3.4% tras la señal Trump-Xi sobre exportar más chips a China",
+   "headline_en": "Semiconductors surge: Philadelphia chip index up 6.0%, AMD up 9.3%, Micron up 7.9% and Nvidia up 3.4% after Trump-Xi signal on exporting more chips to China",
+   "source": "Investopedia / Xinhua"
   },
   {
-   "headline": "Micron sube 7.9% tras acuerdo de memoria de $8,500 millones con Apple, un día antes de sus resultados del jueves",
-   "headline_en": "Micron rises 7.9% after $8.5 billion Apple memory deal, a day before Thursday earnings",
-   "source": "WSJ"
+   "headline": "Ventas minoristas de noviembre planas (0.0%) y PMI flash de diciembre más débil: servicios 51.7 frente a 54.4 esperado y manufactura 52.2 frente a 54.0",
+   "headline_en": "November retail sales flat at 0.0% and December flash PMIs weaker: services 51.7 versus 54.4 expected and manufacturing 52.2 versus 54.0",
+   "source": "investingLive / S&P Global"
   },
   {
-   "headline": "Jabil se dispara 21%, mayor subida del S&P 500, tras elevar su guía por demanda de IA: ingresos IA +92% esperado en fiscal 2027",
-   "headline_en": "Jabil soars 21%, biggest S&P 500 gain, after raising outlook on AI demand: AI revenue seen up 92% in fiscal 2027",
-   "source": "WSJ / Reuters"
+   "headline": "Petróleo salta cerca de 3%: WTI cierra en $78.34 tras caída sorpresiva de inventarios en EE.UU. y ataques a petroleros en el Golfo",
+   "headline_en": "Oil jumps nearly 3%: WTI settles at $78.34 after a surprise U.S. inventory draw and tanker attacks in the Gulf",
+   "source": "Investrade / EIA"
   },
   {
-   "headline": "Ventas minoristas de noviembre planas (0.0%) con grupo de control +0.7%; PMI flash compuesto de diciembre cae a 51.3, mínimo de 9 meses",
-   "headline_en": "November retail sales flat at 0.0% with control group up 0.7%; December flash composite PMI falls to 51.3, a nine-month low",
-   "source": "AP / S&P Global"
+   "headline": "Dólar en máximo de 21 meses y rendimiento del bono a 10 años sube a 4.889%, aun así el Nasdaq repuntó con fuerza",
+   "headline_en": "Dollar at a 21-month high and 10-year Treasury yield rises to 4.889%, yet the Nasdaq rebounded sharply",
+   "source": "investingLive"
   },
   {
-   "headline": "El mercado sigue descontando otra subida de la Fed en enero (81% según FedWatch) tras el PPI core caliente",
-   "headline_en": "Markets still price another Fed hike in January (81% on FedWatch) after hot core PPI",
-   "source": "Reuters / CME FedWatch"
+   "headline": "Nvidia cerca de un acuerdo de chips de $17,000 millones con Anthropic, según el Financial Times, mientras Micron sube antes de resultados",
+   "headline_en": "Nvidia nearing a $17 billion chip deal with Anthropic, Financial Times reports, as Micron rises ahead of earnings",
+   "source": "Financial Times / investingLive"
   }
  ],
  "ultima_hora": {
