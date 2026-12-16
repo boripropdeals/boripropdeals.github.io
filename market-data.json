@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T22:30:35.454489+00:00",
+ "updated_at": "2026-12-16T22:32:30.066182+00:00",
  "nq": {
   "price": 26564.0,
   "change_points": 815.5,
@@ -17,34 +17,29 @@
  },
  "headlines": [
   {
-   "headline": "Cierre verde liderado por chips: Nasdaq Composite +1.48% a 23,448.50 y Nasdaq 100 +2.04%, S&P 500 +1.16% y Dow +0.42%",
-   "headline_en": "Chip-led green close: Nasdaq Composite up 1.48% to 23,448.50 and Nasdaq 100 up 2.04%, S&P 500 up 1.16% and Dow up 0.42%",
-   "source": "Morningstar / Dow Jones"
+   "headline": "Wall Street rebota liderado por chips: Nasdaq +1.48% a 23,448.50, S&P 500 +1.17% y Dow +0.43%, rompiendo racha bajista",
+   "headline_en": "Wall Street rebounds led by chips: Nasdaq up 1.48% to 23,448.50, S&P 500 up 1.17% and Dow up 0.43%, snapping losing streak",
+   "source": "The Motley Fool"
   },
   {
-   "headline": "Semiconductores se disparan: índice de chips de Filadelfia +6.0%, AMD +9.3%, Micron +7.9% y Nvidia +3.4% tras la señal Trump-Xi sobre exportar más chips a China",
-   "headline_en": "Semiconductors surge: Philadelphia chip index up 6.0%, AMD up 9.3%, Micron up 7.9% and Nvidia up 3.4% after Trump-Xi signal on exporting more chips to China",
-   "source": "Investopedia / Xinhua"
+   "headline": "AMD salta cerca de 9% y Micron casi 8% tras acuerdo de memoria de $8,500 millones con Apple",
+   "headline_en": "AMD jumps nearly 9% and Micron almost 8% after $8.5 billion Apple memory deal",
+   "source": "The Motley Fool"
   },
   {
-   "headline": "Ventas minoristas de noviembre planas (0.0%) y PMI flash de diciembre más débil: servicios 51.7 frente a 54.4 esperado y manufactura 52.2 frente a 54.0",
-   "headline_en": "November retail sales flat at 0.0% and December flash PMIs weaker: services 51.7 versus 54.4 expected and manufacturing 52.2 versus 54.0",
+   "headline": "China dice que Trump respalda vender más chips de EE.UU. a China, impulsando el trade de IA y semiconductores",
+   "headline_en": "China says Trump backs increased U.S. chip sales to China, lifting the AI and semiconductor trade",
+   "source": "Investopedia"
+  },
+  {
+   "headline": "Ventas minoristas de noviembre planas y PMI flash de servicios de diciembre cae a 51.7 frente a 54.4 esperado",
+   "headline_en": "November retail sales flat and December flash services PMI falls to 51.7 versus 54.4 expected",
    "source": "investingLive / S&P Global"
   },
   {
-   "headline": "Petróleo salta cerca de 3%: WTI cierra en $78.34 tras caída sorpresiva de inventarios en EE.UU. y ataques a petroleros en el Golfo",
-   "headline_en": "Oil jumps nearly 3%: WTI settles at $78.34 after a surprise U.S. inventory draw and tanker attacks in the Gulf",
-   "source": "Investrade / EIA"
-  },
-  {
-   "headline": "Dólar en máximo de 21 meses y rendimiento del bono a 10 años sube a 4.889%, aun así el Nasdaq repuntó con fuerza",
-   "headline_en": "Dollar at a 21-month high and 10-year Treasury yield rises to 4.889%, yet the Nasdaq rebounded sharply",
-   "source": "investingLive"
-  },
-  {
-   "headline": "Nvidia cerca de un acuerdo de chips de $17,000 millones con Anthropic, según el Financial Times, mientras Micron sube antes de resultados",
-   "headline_en": "Nvidia nearing a $17 billion chip deal with Anthropic, Financial Times reports, as Micron rises ahead of earnings",
-   "source": "Financial Times / investingLive"
+   "headline": "OpenAI discute una posible salida a bolsa en primavera, según The Information, apoyando el repunte tecnológico",
+   "headline_en": "OpenAI discussing possible spring IPO, The Information reports, supporting tech rebound",
+   "source": "The Information"
   }
  ],
  "ultima_hora": {
