@@ -1,13 +1,13 @@
 {
- "updated_at": "2026-12-16T21:02:36.755306+00:00",
+ "updated_at": "2026-12-16T21:02:47.208999+00:00",
  "nq": {
-  "price": 26598.0,
-  "change_points": 849.5,
-  "percent_change": 3.3
+  "price": 26611.75,
+  "change_points": 863.25,
+  "percent_change": 3.35
  },
  "gold": {
-  "price": 3674.2,
-  "change_points": -63.9,
+  "price": 3674.0,
+  "change_points": -64.1,
   "percent_change": -1.71
  },
  "oil": {
@@ -24,7 +24,7 @@
   {
    "headline": "Micron salta casi 6% tras ampliar su alianza de memoria de $8,500 millones con Apple, antes de sus resultados de mañana",
    "headline_en": "Micron jumps nearly 6% after widening its $8.5 billion memory partnership with Apple, ahead of tomorrow earnings",
-   "source": "GlobeNewswire / Reuters"
+   "source": "CNBC / GlobeNewswire"
   },
   {
    "headline": "Ventas minoristas de noviembre planas (0.0%) y PMI flash de diciembre débil: servicios 51.7 y manufactura 52.2",
@@ -37,13 +37,13 @@
    "source": "Forbes / Xinhua"
   },
   {
-   "headline": "Bowman (Fed) apoya la subida de la semana pasada: la inflación sigue elevada y muy por encima de la meta",
-   "headline_en": "Fed Governor Bowman backed last week rate hike, saying inflation remains elevated and well above target",
-   "source": "Investrade"
+   "headline": "Reporte de una posible salida a bolsa de OpenAI en primavera empuja las acciones a máximos de la sesión al mediodía",
+   "headline_en": "Report of a possible OpenAI spring IPO pushes equities to session highs at midday",
+   "source": "The Information"
   },
   {
-   "headline": "El mercado descuenta otra subida de la Fed en enero (81% según FedWatch) tras el PPI core caliente y el tono duro de Williams",
-   "headline_en": "Markets price another Fed hike in January (81% on FedWatch) after hot core PPI and hawkish Williams remarks",
+   "headline": "El mercado descuenta otra subida de la Fed en enero (81% según FedWatch) tras el PPI core caliente",
+   "headline_en": "Markets price another Fed hike in January (81% on FedWatch) after hot core PPI",
    "source": "Reuters / CME FedWatch"
   }
  ],
