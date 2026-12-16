@@ -1,13 +1,13 @@
 {
- "updated_at": "2026-12-16T21:32:32.557222+00:00",
+ "updated_at": "2026-12-16T21:32:47.718924+00:00",
  "nq": {
-  "price": 26538.0,
-  "change_points": 789.5,
+  "price": 26540.25,
+  "change_points": 791.75,
   "percent_change": 3.07
  },
  "gold": {
-  "price": 3678.0,
-  "change_points": -60.1,
+  "price": 3678.1,
+  "change_points": -60.0,
   "percent_change": -1.61
  },
  "oil": {
@@ -17,33 +17,33 @@
  },
  "headlines": [
   {
-   "headline": "Los chips levantan al mercado: S&P 500 +0.6% y Nasdaq +0.8% a la 1:30pm ET tras la venta del martes",
-   "headline_en": "Chip stocks lift the market: S&P 500 up 0.6% and Nasdaq up 0.8% at 1:30 PM ET after Tuesday selloff",
-   "source": "WiseView"
+   "headline": "Cierre verde liderado por chips: Nasdaq +1.48% a 23,448.50, S&P 500 +1.17% a 6,974.08 y Dow +0.43%, fin de 5 sesiones en rojo",
+   "headline_en": "Chip-led green close: Nasdaq up 1.48% to 23,448.50, S&P 500 up 1.17% to 6,974.08 and Dow up 0.43%, ending a five-session losing streak",
+   "source": "WSJ"
   },
   {
-   "headline": "Micron salta casi 6% tras ampliar su alianza de memoria de $8,500 millones con Apple, antes de sus resultados de mañana",
-   "headline_en": "Micron jumps nearly 6% after widening its $8.5 billion memory partnership with Apple, ahead of tomorrow earnings",
-   "source": "CNBC / GlobeNewswire"
+   "headline": "Semiconductores explotan: índice de Filadelfia +6.0%, AMD +9.3%, Micron +7.9% y Nvidia +3.4% tras la señal Trump-Xi sobre chips",
+   "headline_en": "Semiconductors surge: Philadelphia chip index up 6.0%, AMD up 9.3%, Micron up 7.9% and Nvidia up 3.4% after Trump-Xi chip signal",
+   "source": "TradingKey / WSJ"
   },
   {
-   "headline": "Ventas minoristas de noviembre planas (0.0%) y PMI flash de diciembre débil: servicios 51.7 y manufactura 52.2",
-   "headline_en": "November retail sales flat at 0.0% and December flash PMIs soft: services 51.7 and manufacturing 52.2",
-   "source": "S&P Global / Census Bureau"
+   "headline": "Micron sube 7.9% tras acuerdo de memoria de $8,500 millones con Apple, un día antes de sus resultados del jueves",
+   "headline_en": "Micron rises 7.9% after $8.5 billion Apple memory deal, a day before Thursday earnings",
+   "source": "WSJ"
   },
   {
-   "headline": "Trump dice a Xi que EE. UU. está dispuesto a exportar más chips a China; sin extensión anunciada de la tregua que vence el 10 de enero",
-   "headline_en": "Trump tells Xi the U.S. is willing to export more chips to China; no extension announced for truce expiring January 10",
-   "source": "Forbes / Xinhua"
+   "headline": "Jabil se dispara 21%, mayor subida del S&P 500, tras elevar su guía por demanda de IA: ingresos IA +92% esperado en fiscal 2027",
+   "headline_en": "Jabil soars 21%, biggest S&P 500 gain, after raising outlook on AI demand: AI revenue seen up 92% in fiscal 2027",
+   "source": "WSJ / Reuters"
   },
   {
-   "headline": "Reporte de una posible salida a bolsa de OpenAI en primavera empuja las acciones a máximos de la sesión al mediodía",
-   "headline_en": "Report of a possible OpenAI spring IPO pushes equities to session highs at midday",
-   "source": "The Information"
+   "headline": "Ventas minoristas de noviembre planas (0.0%) con grupo de control +0.7%; PMI flash compuesto de diciembre cae a 51.3, mínimo de 9 meses",
+   "headline_en": "November retail sales flat at 0.0% with control group up 0.7%; December flash composite PMI falls to 51.3, a nine-month low",
+   "source": "AP / S&P Global"
   },
   {
-   "headline": "El mercado descuenta otra subida de la Fed en enero (81% según FedWatch) tras el PPI core caliente",
-   "headline_en": "Markets price another Fed hike in January (81% on FedWatch) after hot core PPI",
+   "headline": "El mercado sigue descontando otra subida de la Fed en enero (81% según FedWatch) tras el PPI core caliente",
+   "headline_en": "Markets still price another Fed hike in January (81% on FedWatch) after hot core PPI",
    "source": "Reuters / CME FedWatch"
   }
  ],
