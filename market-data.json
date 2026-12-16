@@ -1,25 +1,25 @@
 {
- "updated_at": "2026-12-16T13:00:47.312172+00:00",
+ "updated_at": "2026-12-16T13:02:33.291929+00:00",
  "nq": {
-  "price": 26365.0,
-  "change_points": 616.5,
-  "percent_change": 2.39
+  "price": 26373.75,
+  "change_points": 625.25,
+  "percent_change": 2.43
  },
  "gold": {
-  "price": 3680.4,
-  "change_points": -57.7,
-  "percent_change": -1.54
+  "price": 3681.0,
+  "change_points": -57.1,
+  "percent_change": -1.53
  },
  "oil": {
-  "price": 77.46,
-  "change_points": 1.38,
-  "percent_change": 1.81
+  "price": 77.52,
+  "change_points": 1.44,
+  "percent_change": 1.89
  },
  "headlines": [
   {
    "headline": "Los futuros de EE.UU. rebotan liderados por chips: Nasdaq-100 cerca de +1% tras la caída del martes",
    "headline_en": "U.S. futures rebound led by chips: Nasdaq-100 up about 1% after Tuesday selloff",
-   "source": "Reuters"
+   "source": "Reuters / TipRanks"
   },
   {
    "headline": "Trump le dijo a Xi que EE.UU. está dispuesto a exportar más chips a China, según Beijing",
