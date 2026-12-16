@@ -1,25 +1,30 @@
 {
- "updated_at": "2026-12-16T18:00:33.054055+00:00",
+ "updated_at": "2026-12-16T18:02:16.396107+00:00",
  "nq": {
-  "price": 26331.0,
-  "change_points": 582.5,
-  "percent_change": 2.26
+  "price": 26326.0,
+  "change_points": 577.5,
+  "percent_change": 2.24
  },
  "gold": {
-  "price": 3645.3,
-  "change_points": -92.8,
-  "percent_change": -2.48
+  "price": 3644.0,
+  "change_points": -94.1,
+  "percent_change": -2.52
  },
  "oil": {
-  "price": 78.66,
-  "change_points": 2.58,
-  "percent_change": 3.39
+  "price": 78.54,
+  "change_points": 2.46,
+  "percent_change": 3.23
  },
  "headlines": [
   {
-   "headline": "El Nasdaq rebota cerca de +0.9% con la tecnología mientras el Dow sigue en rojo en mínimo de 8 meses",
-   "headline_en": "Nasdaq rebounds nearly 0.9% on tech strength as the Dow stays red at an 8-month low",
-   "source": "Investrade"
+   "headline": "Mercados mixtos al mediodía: S&P 500 +0.15% y Nasdaq +0.02% mientras el Dow busca cortar 5 sesiones en rojo",
+   "headline_en": "Markets mixed at midday: S&P 500 up 0.15% and Nasdaq up 0.02% as Dow tries to snap five-session losing streak",
+   "source": "The Motley Fool"
+  },
+  {
+   "headline": "Micron salta más de 6% antes de sus resultados de mañana; Apple baja tras compromiso de memoria de $8,500 millones",
+   "headline_en": "Micron jumps over 6% ahead of tomorrow earnings; Apple slips after $8.5 billion memory commitment",
+   "source": "The Motley Fool"
   },
   {
    "headline": "Ventas minoristas de noviembre planas (0.0%) y PMI flash de diciembre decepciona: compuesto 51.3",
@@ -30,11 +35,6 @@
    "headline": "Trump dice a Xi que EE. UU. está dispuesto a exportar más chips a China; acuerdan cooperar en semiconductores",
    "headline_en": "Trump tells Xi the U.S. is willing to export more chips to China; both sides agree to cooperate on semiconductors",
    "source": "Xinhua / Forbes"
-  },
-  {
-   "headline": "Nvidia rebota tras caer a mínimo del año el martes; el sector tecnológico lidera el alivio",
-   "headline_en": "Nvidia rebounds after falling to a yearly low on Tuesday; tech leads the relief",
-   "source": "Investrade / CNBC"
   },
   {
    "headline": "El petróleo rebota más de 2% desde mínimos de 4 meses; el rendimiento del Tesoro a 10 años sube a 4.87%",
