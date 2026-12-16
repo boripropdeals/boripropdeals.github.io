@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-16T16:00:39.682451+00:00",
+ "updated_at": "2026-12-16T16:02:31.774891+00:00",
  "nq": {
-  "price": 26259.75,
-  "change_points": 511.25,
+  "price": 26261.75,
+  "change_points": 513.25,
   "percent_change": 1.99
  },
  "gold": {
-  "price": 3646.0,
-  "change_points": -92.1,
-  "percent_change": -2.46
+  "price": 3647.3,
+  "change_points": -90.8,
+  "percent_change": -2.43
  },
  "oil": {
   "price": 77.97,
@@ -17,34 +17,34 @@
  },
  "headlines": [
   {
-   "headline": "La actividad empresarial de EE.UU. se frena: el PMI compuesto flash cae a 51.3, mínimo desde marzo",
-   "headline_en": "U.S. business activity slows sharply: flash composite PMI falls to 51.3, lowest since March",
-   "source": "Reuters / S&P Global"
+   "headline": "El Nasdaq sube cerca de 1% con el rebote de chips e IA, mientras el Dow sigue en rojo",
+   "headline_en": "Nasdaq rises about 1% on chip and AI rebound while the Dow stays in the red",
+   "source": "Investrade"
   },
   {
-   "headline": "Las ventas minoristas de noviembre salieron planas, pero el grupo de control subió 0.7%",
-   "headline_en": "November retail sales were flat, but the control group rose 0.7%",
+   "headline": "Las ventas minoristas de noviembre salieron planas (0.0%), en línea con lo esperado",
+   "headline_en": "November retail sales were flat (0.0%), in line with expectations",
    "source": "U.S. Census Bureau"
   },
   {
-   "headline": "Wall Street mixto: el Nasdaq rebota con los chips mientras el Dow toca mínimo de ocho meses",
-   "headline_en": "Wall Street mixed: Nasdaq rebounds on chips while the Dow hits an eight-month low",
-   "source": "Reuters"
+   "headline": "El PMI flash de diciembre se enfría: compuesto 51.3 y servicios 51.7, muy por debajo del consenso",
+   "headline_en": "December flash PMI cools: composite 51.3 and services 51.7, well below consensus",
+   "source": "S&P Global"
+  },
+  {
+   "headline": "La producción industrial cayó 0.1% en noviembre, contra el +0.1% esperado",
+   "headline_en": "Industrial production fell 0.1% in November, versus +0.1% expected",
+   "source": "Investrade"
+  },
+  {
+   "headline": "AMD, Broadcom y Nvidia lideran el rebote tecnológico tras la venta del martes",
+   "headline_en": "AMD, Broadcom and Nvidia lead the tech rebound after Tuesday selloff",
+   "source": "Yahoo Finance"
   },
   {
    "headline": "Trump le dijo a Xi que EE.UU. está dispuesto a exportar más chips a China, según Beijing",
    "headline_en": "Trump told Xi the U.S. is willing to export more chips to China, Beijing says",
-   "source": "Xinhua / Forbes"
-  },
-  {
-   "headline": "Nvidia rebota tras el respaldo público de Trump a Jensen Huang, pese a suspender envíos a China",
-   "headline_en": "Nvidia rebounds after Trump publicly backs Jensen Huang, despite halting some China shipments",
-   "source": "TipRanks / Reuters"
-  },
-  {
-   "headline": "Los traders siguen esperando otra alza de la Fed en enero, con probabilidad cercana al 81%",
-   "headline_en": "Traders still expect another Fed hike in January, with odds near 81%",
-   "source": "Reuters / CME FedWatch"
+   "source": "Forbes / Xinhua"
   }
  ],
  "ultima_hora": {
