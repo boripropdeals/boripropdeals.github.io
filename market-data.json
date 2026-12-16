@@ -1,61 +1,61 @@
 {
- "updated_at": "2026-12-16T12:02:41.765129+00:00",
+ "updated_at": "2026-12-16T12:04:32.727904+00:00",
  "nq": {
-  "price": 26285.75,
-  "change_points": 537.25,
-  "percent_change": 2.09
+  "price": 26288.0,
+  "change_points": 539.5,
+  "percent_change": 2.1
  },
  "gold": {
-  "price": 3677.0,
-  "change_points": -61.1,
-  "percent_change": -1.63
+  "price": 3676.4,
+  "change_points": -61.7,
+  "percent_change": -1.65
  },
  "oil": {
-  "price": 77.04,
-  "change_points": 0.96,
-  "percent_change": 1.26
+  "price": 77.03,
+  "change_points": 0.95,
+  "percent_change": 1.25
  },
  "headlines": [
   {
-   "headline": "Wall Street cierra en rojo: Dow -1.62%, S&P 500 -1.30% y Nasdaq -0.87%, con los 11 sectores del S&P a la baja",
-   "headline_en": "Wall Street closes lower: Dow -1.62%, S&P 500 -1.30% and Nasdaq -0.87%, with all 11 S&P sectors down",
-   "source": "TipRanks / Reuters"
+   "headline": "Los futuros de EE.UU. rebotan liderados por tecnología: Nasdaq-100 cerca de +1% tras la caída del martes",
+   "headline_en": "U.S. futures rebound led by tech: Nasdaq-100 up about 1% after Tuesday selloff",
+   "source": "Morningstar / Dow Jones"
   },
   {
-   "headline": "El PPI subyacente subió 0.4% en noviembre, el doble de lo esperado, y aviva temores de más alzas de la Fed en 2027",
-   "headline_en": "Core PPI rose 0.4% in November, double expectations, fueling fears of more Fed hikes in 2027",
+   "headline": "Trump le dijo a Xi que EE.UU. está dispuesto a exportar más chips a China, según Beijing",
+   "headline_en": "Trump told Xi the U.S. is willing to export more chips to China, Beijing says",
+   "source": "Xinhua / CNBC"
+  },
+  {
+   "headline": "El mercado espera las ventas minoristas de noviembre a las 7:30am CT, con consenso plano en 0.0%",
+   "headline_en": "Markets await November retail sales at 8:30am ET, with consensus flat at 0.0%",
+   "source": "Bloomberg / Yahoo Finance"
+  },
+  {
+   "headline": "Los traders siguen esperando otra alza de la Fed en enero, con probabilidad cercana al 81%",
+   "headline_en": "Traders still expect another Fed hike in January, with odds near 81%",
+   "source": "Reuters / CME FedWatch"
+  },
+  {
+   "headline": "Williams, de la Fed de Nueva York, dice que probablemente harán falta tasas más altas en 2027",
+   "headline_en": "New York Fed President Williams says higher rates will likely be needed in 2027",
    "source": "Reuters"
   },
   {
-   "headline": "Oracle salta cerca de 10% por sus resultados y $42,000 millones en contratos nuevos, pero Nvidia cae a mínimo del año",
-   "headline_en": "Oracle jumps nearly 10% on earnings and $42 billion in new contracts, but Nvidia falls to a yearly low",
-   "source": "Reuters / TipRanks"
-  },
-  {
-   "headline": "Williams, de la Fed de Nueva York, dice que probablemente harán falta tasas más altas el próximo año",
-   "headline_en": "New York Fed President Williams says higher borrowing costs will likely be needed next year",
-   "source": "Reuters / Dow Jones"
-  },
-  {
-   "headline": "El petróleo cae cerca de 2% a mínimos de cuatro meses por temores de demanda, con el Brent en torno a $82.86",
-   "headline_en": "Oil falls nearly 2% to a four-month low on demand worries, with Brent around $82.86",
-   "source": "Reuters"
-  },
-  {
-   "headline": "Los mercados aguardan las conversaciones Trump-Xi en el G20 y el futuro de la tregua comercial EE.UU.-China",
-   "headline_en": "Markets await Trump-Xi talks at the G20 and the future of the U.S.-China trade truce",
-   "source": "Pike News"
+   "headline": "El petróleo intenta recuperarse desde mínimos de cuatro meses y el dólar se mantiene cerca de máximos",
+   "headline_en": "Oil tries to recover from four-month lows as the dollar holds near highs",
+   "source": "Reuters / Benzinga"
   }
  ],
  "ultima_hora": {
-  "headline": "Trump amenaza con pasar a la ofensiva contra Irán para terminarlo todo y vetaría límites del Congreso a la guerra",
-  "headline_en": "Trump says US may go on the offensive against Iran to finish it all up, threatens veto over war limits",
-  "source": "Reuters",
+  "headline": "Trump abre la puerta a más chips para China: según Beijing, le dijo a Xi que EE.UU. está dispuesto a exportar más semiconductores",
+  "headline_en": "Trump opens the door to more chips for China: Beijing says he told Xi the U.S. is willing to export more semiconductors",
+  "source": "Xinhua / CNBC",
   "image": "",
   "images": [
-   "https://boripropdeals.github.io/breaking-visuals/2026-12-14-trump-iran-ofensiva-doral.webp",
-   "https://boripropdeals.github.io/breaking-visuals/2026-12-14-trump-iran-petroleros-ormuz.webp",
-   "https://boripropdeals.github.io/breaking-visuals/2026-12-14-trump-iran-portaaviones.webp"
+   "https://boripropdeals.github.io/breaking-visuals/2026-12-16-trump-xi-chips-cena.webp",
+   "https://boripropdeals.github.io/breaking-visuals/2026-12-16-trump-xi-chips-semiconductores.webp",
+   "https://boripropdeals.github.io/breaking-visuals/2026-12-16-trump-xi-chips-nasdaq.webp"
   ]
  }
 }
