@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-16T12:30:40.521793+00:00",
+ "updated_at": "2026-12-16T12:32:35.689513+00:00",
  "nq": {
-  "price": 26311.5,
-  "change_points": 563.0,
-  "percent_change": 2.19
+  "price": 26310.5,
+  "change_points": 562.0,
+  "percent_change": 2.18
  },
  "gold": {
-  "price": 3676.2,
-  "change_points": -61.9,
-  "percent_change": -1.66
+  "price": 3675.7,
+  "change_points": -62.4,
+  "percent_change": -1.67
  },
  "oil": {
-  "price": 77.19,
-  "change_points": 1.11,
-  "percent_change": 1.46
+  "price": 77.3,
+  "change_points": 1.22,
+  "percent_change": 1.6
  },
  "headlines": [
   {
-   "headline": "Los futuros de EE.UU. rebotan liderados por tecnología: Nasdaq-100 cerca de +1% tras la caída del martes",
-   "headline_en": "U.S. futures rebound led by tech: Nasdaq-100 up about 1% after Tuesday selloff",
-   "source": "Morningstar / Dow Jones"
+   "headline": "Los futuros de EE.UU. rebotan liderados por chips: Nasdaq-100 cerca de +1% tras la caída del martes",
+   "headline_en": "U.S. futures rebound led by chips: Nasdaq-100 up about 1% after Tuesday selloff",
+   "source": "Reuters"
   },
   {
    "headline": "Trump le dijo a Xi que EE.UU. está dispuesto a exportar más chips a China, según Beijing",
    "headline_en": "Trump told Xi the U.S. is willing to export more chips to China, Beijing says",
-   "source": "Xinhua / CNBC"
+   "source": "Xinhua / Forbes"
   },
   {
    "headline": "El mercado espera las ventas minoristas de noviembre a las 7:30am CT, con consenso plano en 0.0%",
@@ -32,18 +32,18 @@
    "source": "Bloomberg / Yahoo Finance"
   },
   {
+   "headline": "Nvidia rebota en premarket tras el respaldo público de Trump a Jensen Huang",
+   "headline_en": "Nvidia rebounds premarket after Trump publicly backs Jensen Huang",
+   "source": "TipRanks / Benzinga"
+  },
+  {
    "headline": "Los traders siguen esperando otra alza de la Fed en enero, con probabilidad cercana al 81%",
    "headline_en": "Traders still expect another Fed hike in January, with odds near 81%",
    "source": "Reuters / CME FedWatch"
   },
   {
-   "headline": "Williams, de la Fed de Nueva York, dice que probablemente harán falta tasas más altas en 2027",
-   "headline_en": "New York Fed President Williams says higher rates will likely be needed in 2027",
-   "source": "Reuters"
-  },
-  {
-   "headline": "El petróleo intenta recuperarse desde mínimos de cuatro meses y el dólar se mantiene cerca de máximos",
-   "headline_en": "Oil tries to recover from four-month lows as the dollar holds near highs",
+   "headline": "El petróleo sube desde mínimos de cuatro meses mientras el dólar se mantiene cerca de máximos",
+   "headline_en": "Oil rises from four-month lows as the dollar holds near highs",
    "source": "Reuters / Benzinga"
   }
  ],
