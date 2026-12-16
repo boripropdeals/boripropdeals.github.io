@@ -1,25 +1,25 @@
 {
- "updated_at": "2026-12-16T15:32:37.101748+00:00",
+ "updated_at": "2026-12-16T15:32:46.284080+00:00",
  "nq": {
-  "price": 26382.0,
-  "change_points": 633.5,
-  "percent_change": 2.46
+  "price": 26379.0,
+  "change_points": 630.5,
+  "percent_change": 2.45
  },
  "gold": {
-  "price": 3651.0,
-  "change_points": -87.1,
-  "percent_change": -2.33
+  "price": 3651.3,
+  "change_points": -86.8,
+  "percent_change": -2.32
  },
  "oil": {
-  "price": 77.83,
-  "change_points": 1.75,
-  "percent_change": 2.3
+  "price": 77.85,
+  "change_points": 1.77,
+  "percent_change": 2.33
  },
  "headlines": [
   {
-   "headline": "Wall Street abre mixto: el Nasdaq sube cerca de 1% con los chips y el Dow sigue en rojo",
-   "headline_en": "Wall Street opens mixed: Nasdaq rises about 1% on chips while the Dow stays in the red",
-   "source": "Investor's Business Daily"
+   "headline": "La actividad empresarial de EE.UU. se frena: el PMI compuesto flash cae a 51.3, mínimo desde marzo",
+   "headline_en": "U.S. business activity slows sharply: flash composite PMI falls to 51.3, lowest since March",
+   "source": "Reuters / S&P Global"
   },
   {
    "headline": "Las ventas minoristas de noviembre salieron planas, pero el grupo de control subió 0.7%",
@@ -27,19 +27,19 @@
    "source": "U.S. Census Bureau"
   },
   {
+   "headline": "Wall Street mixto: el Nasdaq rebota con los chips mientras el Dow toca mínimo de ocho meses",
+   "headline_en": "Wall Street mixed: Nasdaq rebounds on chips while the Dow hits an eight-month low",
+   "source": "Reuters"
+  },
+  {
    "headline": "Trump le dijo a Xi que EE.UU. está dispuesto a exportar más chips a China, según Beijing",
    "headline_en": "Trump told Xi the U.S. is willing to export more chips to China, Beijing says",
    "source": "Xinhua / Forbes"
   },
   {
-   "headline": "Nvidia rebota tras el respaldo público de Trump a Jensen Huang",
-   "headline_en": "Nvidia rebounds after Trump publicly backs Jensen Huang",
-   "source": "TipRanks"
-  },
-  {
-   "headline": "Jabil se dispara tras elevar su guía por la demanda de inteligencia artificial",
-   "headline_en": "Jabil surges after raising its outlook on artificial-intelligence demand",
-   "source": "First Feed News"
+   "headline": "Nvidia rebota tras el respaldo público de Trump a Jensen Huang, pese a suspender envíos a China",
+   "headline_en": "Nvidia rebounds after Trump publicly backs Jensen Huang, despite halting some China shipments",
+   "source": "TipRanks / Reuters"
   },
   {
    "headline": "Los traders siguen esperando otra alza de la Fed en enero, con probabilidad cercana al 81%",
