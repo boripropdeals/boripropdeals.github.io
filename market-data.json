@@ -1,25 +1,25 @@
 {
- "updated_at": "2026-12-16T13:30:36.951659+00:00",
+ "updated_at": "2026-12-16T13:32:33.957979+00:00",
  "nq": {
-  "price": 26349.25,
-  "change_points": 600.75,
-  "percent_change": 2.33
+  "price": 26361.5,
+  "change_points": 613.0,
+  "percent_change": 2.38
  },
  "gold": {
-  "price": 3659.2,
-  "change_points": -78.9,
-  "percent_change": -2.11
+  "price": 3658.4,
+  "change_points": -79.7,
+  "percent_change": -2.13
  },
  "oil": {
-  "price": 78.2,
-  "change_points": 2.12,
-  "percent_change": 2.79
+  "price": 78.17,
+  "change_points": 2.09,
+  "percent_change": 2.75
  },
  "headlines": [
   {
-   "headline": "Los futuros de EE.UU. rebotan liderados por chips: Nasdaq-100 cerca de +1% tras la caída del martes",
-   "headline_en": "U.S. futures rebound led by chips: Nasdaq-100 up about 1% after Tuesday selloff",
-   "source": "Reuters / TipRanks"
+   "headline": "Los futuros de EE.UU. rebotan liderados por chips: Nasdaq-100 cerca de +1% tras dos días de caídas",
+   "headline_en": "U.S. futures rebound led by chips: Nasdaq-100 up about 1% after two days of losses",
+   "source": "Investopedia / TipRanks"
   },
   {
    "headline": "Trump le dijo a Xi que EE.UU. está dispuesto a exportar más chips a China, según Beijing",
@@ -27,8 +27,8 @@
    "source": "Xinhua / Forbes"
   },
   {
-   "headline": "El mercado espera las ventas minoristas de noviembre a las 7:30am CT, con consenso plano en 0.0%",
-   "headline_en": "Markets await November retail sales at 8:30am ET, with consensus flat at 0.0%",
+   "headline": "El mercado digiere las ventas minoristas de noviembre, con consenso plano en 0.0%",
+   "headline_en": "Markets digest November retail sales, with consensus flat at 0.0%",
    "source": "Bloomberg / Yahoo Finance"
   },
   {
@@ -42,9 +42,9 @@
    "source": "Reuters / CME FedWatch"
   },
   {
-   "headline": "El petróleo sube desde mínimos de cuatro meses mientras el dólar se mantiene cerca de máximos",
-   "headline_en": "Oil rises from four-month lows as the dollar holds near highs",
-   "source": "Reuters / Benzinga"
+   "headline": "El Dow y el Nasdaq borraron sus ganancias de 2026 tras la caída del martes",
+   "headline_en": "Dow and Nasdaq wiped out their 2026 gains after Tuesday selloff",
+   "source": "Investopedia"
   }
  ],
  "ultima_hora": {
