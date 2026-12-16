@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-16T19:00:38.181189+00:00",
+ "updated_at": "2026-12-16T19:02:27.546466+00:00",
  "nq": {
-  "price": 26560.25,
-  "change_points": 811.75,
-  "percent_change": 3.15
+  "price": 26545.5,
+  "change_points": 797.0,
+  "percent_change": 3.1
  },
  "gold": {
-  "price": 3654.4,
-  "change_points": -83.7,
-  "percent_change": -2.24
+  "price": 3655.4,
+  "change_points": -82.7,
+  "percent_change": -2.21
  },
  "oil": {
   "price": 78.48,
@@ -17,14 +17,14 @@
  },
  "headlines": [
   {
-   "headline": "El Dow gira al alza al mediodía y los chips levantan al S&P 500 (+0.7%) y al Nasdaq (+0.8%) tras la venta del martes",
-   "headline_en": "Dow turns higher at midday as chip stocks lift the S&P 500 (+0.7%) and Nasdaq (+0.8%) after Tuesday selloff",
-   "source": "First Feed News"
+   "headline": "Los chips levantan al mercado al mediodía: S&P 500 +0.6% y Nasdaq +0.8% tras la venta del martes",
+   "headline_en": "Chip stocks lift markets at midday: S&P 500 up 0.6% and Nasdaq up 0.8% after Tuesday selloff",
+   "source": "WiseView / The Motley Fool"
   },
   {
-   "headline": "Micron salta más de 6% tras acuerdo de memoria con Apple por unos $8,500 millones, antes de sus resultados de mañana",
-   "headline_en": "Micron jumps over 6% after roughly $8.5 billion memory deal with Apple, ahead of tomorrow earnings",
-   "source": "First Feed News / The Motley Fool"
+   "headline": "Micron salta casi 6% tras acuerdo de memoria con Apple por unos $8,500 millones, antes de sus resultados de mañana",
+   "headline_en": "Micron jumps nearly 6% after roughly $8.5 billion memory deal with Apple, ahead of tomorrow earnings",
+   "source": "Reuters / The Motley Fool"
   },
   {
    "headline": "Ventas minoristas de noviembre planas (0.0%), producción industrial -0.1% y PMI flash de diciembre decepciona en 51.3",
