@@ -1,25 +1,30 @@
 {
- "updated_at": "2026-12-16T14:02:41.404690+00:00",
+ "updated_at": "2026-12-16T14:03:20.325694+00:00",
  "nq": {
-  "price": 26348.75,
-  "change_points": 600.25,
-  "percent_change": 2.33
+  "price": 26355.0,
+  "change_points": 606.5,
+  "percent_change": 2.36
  },
  "gold": {
-  "price": 3665.6,
-  "change_points": -72.5,
-  "percent_change": -1.94
+  "price": 3664.4,
+  "change_points": -73.7,
+  "percent_change": -1.97
  },
  "oil": {
-  "price": 78.12,
-  "change_points": 2.04,
-  "percent_change": 2.68
+  "price": 78.09,
+  "change_points": 2.01,
+  "percent_change": 2.64
  },
  "headlines": [
   {
-   "headline": "Los futuros de EE.UU. rebotan liderados por chips: Nasdaq-100 cerca de +1% tras dos días de caídas",
-   "headline_en": "U.S. futures rebound led by chips: Nasdaq-100 up about 1% after two days of losses",
-   "source": "Investopedia / TipRanks"
+   "headline": "Los futuros rebotan tras dos días de caídas: Nasdaq-100 cerca de +1.5% liderado por chips",
+   "headline_en": "Futures rebound after two days of losses: Nasdaq-100 up about 1.5% led by chips",
+   "source": "Investopedia"
+  },
+  {
+   "headline": "Las ventas minoristas de noviembre salieron planas, en línea con el consenso de 0.0%",
+   "headline_en": "November retail sales came in flat, matching the 0.0% consensus",
+   "source": "First Feed News"
   },
   {
    "headline": "Trump le dijo a Xi que EE.UU. está dispuesto a exportar más chips a China, según Beijing",
@@ -27,24 +32,19 @@
    "source": "Xinhua / Forbes"
   },
   {
-   "headline": "El mercado digiere las ventas minoristas de noviembre, con consenso plano en 0.0%",
-   "headline_en": "Markets digest November retail sales, with consensus flat at 0.0%",
-   "source": "Bloomberg / Yahoo Finance"
+   "headline": "Nvidia y los semiconductores rebotan en premarket tras el respaldo de Trump a Jensen Huang",
+   "headline_en": "Nvidia and chip stocks rebound premarket after Trump backs Jensen Huang",
+   "source": "Reuters / TipRanks"
   },
   {
-   "headline": "Nvidia rebota en premarket tras el respaldo público de Trump a Jensen Huang",
-   "headline_en": "Nvidia rebounds premarket after Trump publicly backs Jensen Huang",
-   "source": "TipRanks / Benzinga"
+   "headline": "Jabil se dispara en premarket tras elevar su guía por la demanda de IA",
+   "headline_en": "Jabil surges premarket after raising its outlook on AI demand",
+   "source": "First Feed News"
   },
   {
    "headline": "Los traders siguen esperando otra alza de la Fed en enero, con probabilidad cercana al 81%",
    "headline_en": "Traders still expect another Fed hike in January, with odds near 81%",
    "source": "Reuters / CME FedWatch"
-  },
-  {
-   "headline": "El Dow y el Nasdaq borraron sus ganancias de 2026 tras la caída del martes",
-   "headline_en": "Dow and Nasdaq wiped out their 2026 gains after Tuesday selloff",
-   "source": "Investopedia"
   }
  ],
  "ultima_hora": {
