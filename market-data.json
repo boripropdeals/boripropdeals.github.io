@@ -1,35 +1,35 @@
 {
- "updated_at": "2026-12-16T19:30:35.752845+00:00",
+ "updated_at": "2026-12-16T19:32:35.774163+00:00",
  "nq": {
-  "price": 26550.75,
-  "change_points": 802.25,
-  "percent_change": 3.12
+  "price": 26541.0,
+  "change_points": 792.5,
+  "percent_change": 3.08
  },
  "gold": {
-  "price": 3659.5,
-  "change_points": -78.6,
-  "percent_change": -2.1
+  "price": 3659.1,
+  "change_points": -79.0,
+  "percent_change": -2.11
  },
  "oil": {
-  "price": 78.6,
-  "change_points": 2.52,
-  "percent_change": 3.31
+  "price": 78.61,
+  "change_points": 2.53,
+  "percent_change": 3.33
  },
  "headlines": [
   {
-   "headline": "Los chips levantan al mercado al mediodía: S&P 500 +0.6% y Nasdaq +0.8% tras la venta del martes",
-   "headline_en": "Chip stocks lift markets at midday: S&P 500 up 0.6% and Nasdaq up 0.8% after Tuesday selloff",
-   "source": "WiseView / The Motley Fool"
+   "headline": "Los chips levantan al mercado: S&P 500 +0.6% y Nasdaq +0.8% a la 1:30pm ET tras la venta del martes",
+   "headline_en": "Chip stocks lift the market: S&P 500 up 0.6% and Nasdaq up 0.8% at 1:30 PM ET after Tuesday selloff",
+   "source": "WiseView"
   },
   {
-   "headline": "Micron salta casi 6% tras acuerdo de memoria con Apple por unos $8,500 millones, antes de sus resultados de mañana",
-   "headline_en": "Micron jumps nearly 6% after roughly $8.5 billion memory deal with Apple, ahead of tomorrow earnings",
-   "source": "Reuters / The Motley Fool"
+   "headline": "Micron salta casi 6% tras ampliar su alianza de memoria con Apple, antes de sus resultados de mañana",
+   "headline_en": "Micron jumps nearly 6% after widening its memory partnership with Apple, ahead of tomorrow earnings",
+   "source": "GlobeNewswire / WiseView"
   },
   {
-   "headline": "Ventas minoristas de noviembre planas (0.0%), producción industrial -0.1% y PMI flash de diciembre decepciona en 51.3",
-   "headline_en": "November retail sales flat at 0.0%, industrial production down 0.1% and December flash PMI disappoints at 51.3",
-   "source": "Investrade"
+   "headline": "Ventas minoristas de noviembre planas (0.0%) y PMI flash de diciembre débil: servicios 51.7 y manufactura 52.2",
+   "headline_en": "November retail sales flat at 0.0% and December flash PMIs soft: services 51.7 and manufacturing 52.2",
+   "source": "S&P Global / uCapital"
   },
   {
    "headline": "Trump dice a Xi que EE. UU. está dispuesto a exportar más chips a China; sin extensión anunciada de la tregua que vence el 10 de enero",
@@ -42,8 +42,8 @@
    "source": "Reuters"
   },
   {
-   "headline": "El mercado descuenta otra subida de la Fed en enero tras el PPI core caliente (+0.4%) y el tono duro de Williams",
-   "headline_en": "Markets price another Fed hike in January after hot core PPI (+0.4%) and hawkish Williams remarks",
+   "headline": "El mercado descuenta otra subida de la Fed en enero (81% según FedWatch) tras el PPI core caliente y el tono duro de Williams",
+   "headline_en": "Markets price another Fed hike in January (81% on FedWatch) after hot core PPI and hawkish Williams remarks",
    "source": "Reuters / CME FedWatch"
   }
  ],
