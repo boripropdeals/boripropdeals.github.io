@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-16T15:02:39.057553+00:00",
+ "updated_at": "2026-12-16T15:02:44.563506+00:00",
  "nq": {
-  "price": 26208.5,
-  "change_points": 460.0,
-  "percent_change": 1.79
+  "price": 26206.25,
+  "change_points": 457.75,
+  "percent_change": 1.78
  },
  "gold": {
-  "price": 3664.3,
-  "change_points": -73.8,
+  "price": 3664.4,
+  "change_points": -73.7,
   "percent_change": -1.97
  },
  "oil": {
-  "price": 77.94,
-  "change_points": 1.86,
-  "percent_change": 2.44
+  "price": 77.95,
+  "change_points": 1.87,
+  "percent_change": 2.46
  },
  "headlines": [
   {
-   "headline": "Los futuros del Nasdaq-100 suben cerca de 1.2% liderados por el rebote de los chips",
-   "headline_en": "Nasdaq-100 futures rise about 1.2%, led by a rebound in chip stocks",
-   "source": "First Feed News"
+   "headline": "Wall Street abre mixto: el Nasdaq sube cerca de 1% con los chips y el Dow sigue en rojo",
+   "headline_en": "Wall Street opens mixed: Nasdaq rises about 1% on chips while the Dow stays in the red",
+   "source": "Investor's Business Daily"
   },
   {
-   "headline": "Las ventas minoristas de noviembre salieron planas, pero sin autos ni gasolina subieron 0.7%",
-   "headline_en": "November retail sales were flat, but excluding autos and gasoline they rose 0.7%",
-   "source": "U.S. Census Bureau / First Feed News"
+   "headline": "Las ventas minoristas de noviembre salieron planas, pero el grupo de control subió 0.7%",
+   "headline_en": "November retail sales were flat, but the control group rose 0.7%",
+   "source": "U.S. Census Bureau"
   },
   {
    "headline": "Trump le dijo a Xi que EE.UU. está dispuesto a exportar más chips a China, según Beijing",
@@ -32,8 +32,8 @@
    "source": "Xinhua / Forbes"
   },
   {
-   "headline": "Nvidia rebota en premarket tras el respaldo público de Trump a Jensen Huang",
-   "headline_en": "Nvidia rebounds premarket after Trump publicly backs Jensen Huang",
+   "headline": "Nvidia rebota tras el respaldo público de Trump a Jensen Huang",
+   "headline_en": "Nvidia rebounds after Trump publicly backs Jensen Huang",
    "source": "TipRanks"
   },
   {
