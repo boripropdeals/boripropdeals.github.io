@@ -1,50 +1,50 @@
 {
- "updated_at": "2026-12-17T19:02:33.704453+00:00",
+ "updated_at": "2026-12-17T19:02:49.472766+00:00",
  "nq": {
-  "price": 27598.0,
-  "change_points": 1349.0,
-  "percent_change": 5.14
+  "price": 27596.75,
+  "change_points": 1347.75,
+  "percent_change": 5.13
  },
  "gold": {
-  "price": 3726.7,
-  "change_points": 87.9,
-  "percent_change": 2.42
+  "price": 3726.4,
+  "change_points": 87.6,
+  "percent_change": 2.41
  },
  "oil": {
-  "price": 80.63,
-  "change_points": 2.29,
-  "percent_change": 2.92
+  "price": 80.64,
+  "change_points": 2.3,
+  "percent_change": 2.94
  },
  "headlines": [
   {
-   "headline": "Nvidia salta 10% tras los comentarios de Trump sobre chips para China y el S&P 500 firma su mejor día desde el 23 de noviembre",
-   "headline_en": "Nvidia jumps 10% on Trump China chip comments as the S&P 500 posts its best day since November 23",
-   "source": "Benzinga"
+   "headline": "Wall Street salta a media sesión liderado por semiconductores: Nasdaq +2.91%, S&P 500 +2.22% y Dow +1.30%",
+   "headline_en": "Wall Street jumps at midday led by semiconductors: Nasdaq +2.91%, S&P 500 +2.22% and Dow +1.30%",
+   "source": "Regal Discount Securities"
   },
   {
-   "headline": "El Nasdaq 100 sube cerca de 3.8% liderado por semiconductores; Micron reporta resultados tras el cierre",
-   "headline_en": "Nasdaq 100 climbs about 3.8% led by semiconductors; Micron reports earnings after the close",
-   "source": "Benzinga"
-  },
-  {
-   "headline": "El BCE sube tasas 25 puntos básicos a 2.75% y el Banco de Inglaterra sorprende manteniendo en 4% en votación 5-4",
-   "headline_en": "ECB raises rates 25 basis points to 2.75% while the Bank of England surprises by holding at 4% in a 5-4 vote",
-   "source": "StoneX"
-  },
-  {
-   "headline": "Solicitudes de desempleo caen a 181,000, el nivel más bajo en más de 57 años, frente a 195,000 esperadas",
-   "headline_en": "Jobless claims fall to 181,000, the lowest in more than 57 years, versus 195,000 expected",
+   "headline": "El BCE sube tasas a 2.75% y el Banco de Inglaterra sorprende manteniendo en 4% en votación 5-4; el mercado espera otra subida de la Fed en enero",
+   "headline_en": "ECB raises rates to 2.75% while the Bank of England surprises by holding at 4% in a 5-4 vote; markets expect another Fed hike in January",
    "source": "Reuters"
   },
   {
-   "headline": "Petróleo sube por ataques a tanqueros en el Golfo, con el Brent cerca de $88 y el WTI sobre $80",
-   "headline_en": "Oil climbs on tanker attacks in the Gulf, with Brent near $88 and WTI above $80",
+   "headline": "Micron invertirá $25,000 millones en una planta de empaquetado avanzado de chips en Nueva York y reporta resultados tras el cierre",
+   "headline_en": "Micron to invest $25 billion in an advanced chip packaging site in New York and reports earnings after the close",
    "source": "Reuters"
   },
   {
-   "headline": "Lutnick testifica ante el Senado por cómo chips de IA de Nvidia llegaron a China; el Philly Fed cae a 2.3 en diciembre",
-   "headline_en": "Lutnick testifies before the Senate on how Nvidia AI chips reached China; Philly Fed falls to 2.3 in December",
-   "source": "StoneX"
+   "headline": "Datos mixtos en EE.UU.: solicitudes de desempleo caen a 181,000, pero permisos de construcción bajan 8.2% y el Philly Fed cae a 2.3",
+   "headline_en": "Mixed U.S. data: jobless claims fall to 181,000, but building permits drop 8.2% and the Philly Fed falls to 2.3",
+   "source": "Regal Discount Securities"
+  },
+  {
+   "headline": "Precios de importación suben 0.8% frente a -0.4% esperado, añadiendo presión inflacionaria y a la Fed",
+   "headline_en": "Import prices jump 0.8% versus -0.4% expected, adding inflation pressure on the Fed",
+   "source": "Regal Discount Securities"
+  },
+  {
+   "headline": "Petróleo sobre $80 por ataques a tanqueros en el Estrecho de Ormuz, mientras China trabaja en extender la tregua comercial con EE.UU.",
+   "headline_en": "Oil above $80 on tanker attacks in the Strait of Hormuz, as China works to extend its trade truce with the U.S.",
+   "source": "Newsquawk"
   }
  ],
  "ultima_hora": {
