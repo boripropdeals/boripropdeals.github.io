@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-17T20:00:38.011146+00:00",
+ "updated_at": "2026-12-17T20:02:27.571610+00:00",
  "nq": {
-  "price": 27599.75,
-  "change_points": 1350.75,
-  "percent_change": 5.15
+  "price": 27604.75,
+  "change_points": 1355.75,
+  "percent_change": 5.16
  },
  "gold": {
-  "price": 3730.7,
-  "change_points": 91.9,
-  "percent_change": 2.53
+  "price": 3730.0,
+  "change_points": 91.2,
+  "percent_change": 2.51
  },
  "oil": {
   "price": 80.64,
@@ -17,14 +17,14 @@
  },
  "headlines": [
   {
-   "headline": "Wall Street firma su mejor día en más de tres semanas: Nasdaq +3.8%, S&P 500 +2.9% y Nvidia salta 10% por los comentarios de Trump sobre chips para China",
-   "headline_en": "Wall Street posts its best day in over three weeks: Nasdaq +3.8%, S&P 500 +2.9% and Nvidia jumps 10% on Trump China chip comments",
+   "headline": "Wall Street firma su mejor día en más de tres semanas: Nasdaq 100 +3.8%, S&P 500 +2.9% y Nvidia salta 10% por los comentarios de Trump sobre chips para China",
+   "headline_en": "Wall Street posts its best day in over three weeks: Nasdaq 100 +3.8%, S&P 500 +2.9% and Nvidia jumps 10% on Trump China chip comments",
    "source": "Benzinga"
   },
   {
-   "headline": "El BCE sube tasas a 2.75% y el Banco de Inglaterra sorprende manteniendo en 4% en votación 5-4",
-   "headline_en": "ECB raises rates to 2.75% while the Bank of England surprises by holding at 4% in a 5-4 vote",
-   "source": "Reuters"
+   "headline": "El BCE sube tasas 25 puntos base y el Banco de Inglaterra sorprende manteniendo en 4% en votación 5-4",
+   "headline_en": "ECB raises rates by 25 basis points while the Bank of England surprises by holding at 4% in a 5-4 vote",
+   "source": "StoneX / Reuters"
   },
   {
    "headline": "Datos mixtos en EE.UU.: solicitudes de desempleo caen a 181,000, pero permisos de construcción bajan 8.2% y el Philly Fed cae a 2.3",
@@ -33,13 +33,13 @@
   },
   {
    "headline": "Micron reporta resultados tras el cierre de hoy, con el rally de semiconductores en la mira",
-   "headline_en": "Micron reports earnings after today's close, with the semiconductor rally in focus",
-   "source": "The Motley Fool"
+   "headline_en": "Micron reports earnings after todays close, with the semiconductor rally in focus",
+   "source": "Regal Discount Securities"
   },
   {
    "headline": "Petróleo sube con WTI cerca de $80.50 y Brent cerca de $88.80 por escalada en Medio Oriente",
    "headline_en": "Oil rises with WTI near $80.50 and Brent near $88.80 on Middle East escalation",
-   "source": "StoneX / Reuters"
+   "source": "StoneX"
   },
   {
    "headline": "Rendimiento del bono a 10 años sube a 4.98%, a un paso del 5%, pese al rally bursátil",
