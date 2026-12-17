@@ -1,50 +1,50 @@
 {
- "updated_at": "2026-12-17T15:03:16.991215+00:00",
+ "updated_at": "2026-12-17T15:03:37.041781+00:00",
  "nq": {
-  "price": 27248.25,
-  "change_points": 999.25,
-  "percent_change": 3.81
+  "price": 27239.5,
+  "change_points": 990.5,
+  "percent_change": 3.77
  },
  "gold": {
-  "price": 3691.5,
-  "change_points": 52.7,
-  "percent_change": 1.45
+  "price": 3693.3,
+  "change_points": 54.5,
+  "percent_change": 1.5
  },
  "oil": {
-  "price": 80.48,
-  "change_points": 2.14,
-  "percent_change": 2.73
+  "price": 80.45,
+  "change_points": 2.11,
+  "percent_change": 2.69
  },
  "headlines": [
   {
-   "headline": "Futuros del Nasdaq suben cerca de 1.6%-1.9% y extienden el rebote de chips; Nvidia avanza más de 5% en premarket",
-   "headline_en": "Nasdaq futures rise about 1.6%-1.9%, extending the chip rebound; Nvidia gains more than 5% premarket",
-   "source": "Barchart / Reuters"
+   "headline": "Futuros del Nasdaq suben cerca de 1.6%-1.9% en premarket y extienden el rebote de chips; Nvidia avanza más de 4%",
+   "headline_en": "Nasdaq futures rise about 1.6%-1.9% premarket, extending the chip rebound; Nvidia gains more than 4%",
+   "source": "Investopedia / Reuters"
   },
   {
    "headline": "Solicitudes de desempleo caen a 181,000, el nivel más bajo en más de 57 años; inicios de vivienda caen 7.1% en noviembre",
    "headline_en": "Jobless claims fall to 181,000, the lowest in more than 57 years; November housing starts drop 7.1%",
-   "source": "Reuters / Census Bureau"
-  },
-  {
-   "headline": "Banco de Inglaterra sorprende y mantiene su tasa en 4% en votación 5-4, contra la subida esperada",
-   "headline_en": "Bank of England surprises by holding rates at 4% in a 5-4 vote, against an expected hike",
    "source": "Reuters"
   },
   {
-   "headline": "Micron reporta hoy tras el cierre tras su acuerdo de $8,500 millones con Apple; el mercado espera un movimiento cercano a 9%",
-   "headline_en": "Micron reports after the close today after its $8.5 billion Apple deal; options price a move near 9%",
-   "source": "WSJ / Barchart"
+   "headline": "Banco de Inglaterra sorprende y mantiene su tasa en 4% en votación 5-4; el BCE sube 25 puntos básicos como se esperaba",
+   "headline_en": "Bank of England surprises by holding rates at 4% in a 5-4 vote; ECB raises 25 basis points as expected",
+   "source": "StoneX / Reuters"
   },
   {
-   "headline": "Petróleo sube con Brent cerca de $87.60 por ataques a tanqueros en el Golfo y caída de inventarios en EE.UU.",
-   "headline_en": "Oil climbs with Brent near $87.60 on Gulf tanker attacks and a U.S. inventory drawdown",
+   "headline": "Micron reporta hoy tras el cierre tras su acuerdo de $8,500 millones con Apple para chips de memoria hechos en EE.UU.",
+   "headline_en": "Micron reports after the close today after its $8.5 billion deal to supply Apple with U.S.-made memory chips",
+   "source": "SBS News / TipRanks"
+  },
+  {
+   "headline": "Petróleo sube con Brent cerca de $87.60 por ataques a tanqueros en el Golfo y riesgo en Ormuz",
+   "headline_en": "Oil climbs with Brent near $87.60 on Gulf tanker attacks and Hormuz risk",
    "source": "Reuters"
   },
   {
-   "headline": "Índice manufacturero de la Fed de Filadelfia cae a 2.3 en diciembre y precios de importación suben 0.8% en noviembre",
-   "headline_en": "Philadelphia Fed manufacturing index falls to 2.3 in December; import prices rise 0.8% in November",
-   "source": "Philadelphia Fed / BLS"
+   "headline": "Moderna salta más de 20% en premarket tras resultados alentadores de su ensayo contra el cáncer con Merck",
+   "headline_en": "Moderna jumps more than 20% premarket after encouraging cancer trial results with Merck",
+   "source": "Investopedia"
   }
  ],
  "ultima_hora": {
