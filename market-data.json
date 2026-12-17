@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-17T18:32:39.540164+00:00",
+ "updated_at": "2026-12-17T18:32:45.482465+00:00",
  "nq": {
-  "price": 27591.25,
-  "change_points": 1342.25,
-  "percent_change": 5.11
+  "price": 27593.25,
+  "change_points": 1344.25,
+  "percent_change": 5.12
  },
  "gold": {
-  "price": 3733.0,
-  "change_points": 94.2,
-  "percent_change": 2.59
+  "price": 3733.3,
+  "change_points": 94.5,
+  "percent_change": 2.6
  },
  "oil": {
   "price": 80.75,
@@ -17,19 +17,14 @@
  },
  "headlines": [
   {
-   "headline": "Nasdaq extiende el rally de chips por segundo día con Nvidia subiendo cerca de 5% y Micron reportando tras el cierre",
-   "headline_en": "Nasdaq extends the chip rally for a second day with Nvidia up about 5% and Micron reporting after the close",
-   "source": "Reuters"
+   "headline": "Nvidia salta 10% tras los comentarios de Trump sobre chips para China y el S&P 500 firma su mejor día desde el 23 de noviembre",
+   "headline_en": "Nvidia jumps 10% on Trump China chip comments as the S&P 500 posts its best day since November 23",
+   "source": "Benzinga"
   },
   {
-   "headline": "Moderna salta más de 20% tras un resultado interino de su ensayo contra el cáncer junto a Merck",
-   "headline_en": "Moderna jumps more than 20% after an interim cancer trial result with Merck",
-   "source": "First Feed News"
-  },
-  {
-   "headline": "Solicitudes de desempleo caen a 181,000, el nivel más bajo en más de 57 años, frente a 195,000 esperadas",
-   "headline_en": "Jobless claims fall to 181,000, the lowest in more than 57 years, versus 195,000 expected",
-   "source": "Reuters"
+   "headline": "El Nasdaq 100 sube cerca de 3.8% liderado por semiconductores; Micron reporta resultados tras el cierre",
+   "headline_en": "Nasdaq 100 climbs about 3.8% led by semiconductors; Micron reports earnings after the close",
+   "source": "Benzinga"
   },
   {
    "headline": "El BCE sube tasas 25 puntos básicos a 2.75% y el Banco de Inglaterra sorprende manteniendo en 4% en votación 5-4",
@@ -37,12 +32,17 @@
    "source": "StoneX"
   },
   {
-   "headline": "Petróleo sube por ataques a tanqueros en el Golfo: Brent cerca de $87.55 y WTI cerca de $79.83",
-   "headline_en": "Oil climbs on tanker attacks in the Gulf: Brent near $87.55 and WTI near $79.83",
+   "headline": "Solicitudes de desempleo caen a 181,000, el nivel más bajo en más de 57 años, frente a 195,000 esperadas",
+   "headline_en": "Jobless claims fall to 181,000, the lowest in more than 57 years, versus 195,000 expected",
    "source": "Reuters"
   },
   {
-   "headline": "Lutnick testifica ante el Senado por cómo chips de IA de Nvidia llegaron a China; Philly Fed cae a 2.3 en diciembre",
+   "headline": "Petróleo sube por ataques a tanqueros en el Golfo, con el Brent cerca de $88 y el WTI sobre $80",
+   "headline_en": "Oil climbs on tanker attacks in the Gulf, with Brent near $88 and WTI above $80",
+   "source": "Reuters"
+  },
+  {
+   "headline": "Lutnick testifica ante el Senado por cómo chips de IA de Nvidia llegaron a China; el Philly Fed cae a 2.3 en diciembre",
    "headline_en": "Lutnick testifies before the Senate on how Nvidia AI chips reached China; Philly Fed falls to 2.3 in December",
    "source": "StoneX"
   }
