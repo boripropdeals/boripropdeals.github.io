@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T22:30:34.636171+00:00",
+ "updated_at": "2026-12-17T22:32:21.865355+00:00",
  "nq": {
   "price": 27545.25,
   "change_points": 1296.25,
@@ -17,34 +17,34 @@
  },
  "headlines": [
   {
-   "headline": "Wall Street firma uno de sus mejores días de 2026: Nasdaq +4.1%, S&P 500 +3.2% y Dow +1,057 puntos, con Nvidia saltando casi 12%",
-   "headline_en": "Wall Street posts one of its best days of 2026: Nasdaq +4.1%, S&P 500 +3.2% and Dow +1,057 points, with Nvidia jumping nearly 12%",
-   "source": "WSJ / CNBC"
-  },
-  {
-   "headline": "El optimismo por la IA renace: los semiconductores explotan por segundo día y los 11 sectores del S&P 500 cierran en verde",
-   "headline_en": "AI optimism rekindles: semiconductors explode for a second day and all 11 S&P 500 sectors close higher",
+   "headline": "Wall Street explota: Nasdaq +4.14% y S&P 500 +3.19% con el regreso del optimismo en IA",
+   "headline_en": "Wall Street surges: Nasdaq +4.14% and S&P 500 +3.19% as AI optimism returns",
    "source": "WSJ"
   },
   {
-   "headline": "Solicitudes de desempleo caen a 181,000, mínimo de varias décadas, y alejan temores de recesión",
-   "headline_en": "Jobless claims fall to 181,000, a multidecade low, easing recession fears",
-   "source": "WSJ / Yahoo Finance"
+   "headline": "Nvidia vuela cerca de 12% y lidera el rebote de los chips por segundo día",
+   "headline_en": "Nvidia soars nearly 12%, leading the chip rebound for a second day",
+   "source": "CNBC / Yahoo Finance"
   },
   {
-   "headline": "La audiencia de Lutnick en el Senado sale mejor de lo temido y libera el rally de chips",
-   "headline_en": "Lutnick Senate hearing lands softer than feared and unleashes the chip rally",
-   "source": "Benzinga"
+   "headline": "Solicitudes de desempleo caen a 181,000, mínimo de varias décadas",
+   "headline_en": "Jobless claims fall to 181,000, matching a multidecade low",
+   "source": "Departamento del Trabajo / WSJ"
   },
   {
-   "headline": "El BCE sube tasas 25 puntos base y el Banco de Inglaterra sorprende manteniendo en 4% en votación 5-4",
-   "headline_en": "ECB raises rates by 25 basis points while the Bank of England surprises by holding at 4% in a 5-4 vote",
-   "source": "StoneX"
+   "headline": "Banco de Inglaterra sorprende y mantiene la tasa en 4.00%; el BCE sube 25 puntos base",
+   "headline_en": "Bank of England surprises, holds rate at 4.00%; ECB hikes 25 basis points",
+   "source": "StoneX / Reuters"
   },
   {
-   "headline": "Micron reporta tras el cierre; el rendimiento del bono a 10 años sube a 4.98%, a un paso del 5%",
-   "headline_en": "Micron reports after the close; the 10-year Treasury yield rises to 4.98%, a whisker below 5%",
-   "source": "Motley Fool / Benzinga"
+   "headline": "Petróleo sigue subiendo: Brent cerca de $89 tras ataques a tanqueros en el Golfo",
+   "headline_en": "Oil keeps climbing: Brent near $89 after tanker attacks in the Gulf",
+   "source": "Reuters"
+  },
+  {
+   "headline": "Micron reporta resultados tras el cierre; el mercado espera la confirmación del rally de chips",
+   "headline_en": "Micron reports after the close; market awaits confirmation of the chip rally",
+   "source": "TheStreet / TipRanks"
   }
  ],
  "ultima_hora": {
