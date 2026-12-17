@@ -1,25 +1,35 @@
 {
- "updated_at": "2026-12-17T21:30:34.276833+00:00",
+ "updated_at": "2026-12-17T21:32:25.878603+00:00",
  "nq": {
-  "price": 27590.75,
-  "change_points": 1341.75,
-  "percent_change": 5.11
+  "price": 27582.25,
+  "change_points": 1333.25,
+  "percent_change": 5.08
  },
  "gold": {
-  "price": 3720.8,
-  "change_points": 82.0,
-  "percent_change": 2.25
+  "price": 3720.2,
+  "change_points": 81.4,
+  "percent_change": 2.24
  },
  "oil": {
-  "price": 80.62,
-  "change_points": 2.28,
-  "percent_change": 2.91
+  "price": 80.61,
+  "change_points": 2.27,
+  "percent_change": 2.9
  },
  "headlines": [
   {
-   "headline": "Wall Street firma su mejor día en más de tres semanas: Nasdaq 100 +3.8%, S&P 500 +2.9% y Nvidia salta 10% por los comentarios de Trump sobre chips para China",
-   "headline_en": "Wall Street posts its best day in over three weeks: Nasdaq 100 +3.8%, S&P 500 +2.9% and Nvidia jumps 10% on Trump China chip comments",
+   "headline": "Wall Street firma uno de sus mejores días de 2026: Nasdaq +4.1%, S&P 500 +3.2% y Dow +1,058 puntos, con Nvidia saltando casi 12%",
+   "headline_en": "Wall Street posts one of its best days of 2026: Nasdaq +4.1%, S&P 500 +3.2% and Dow +1,058 points, with Nvidia jumping nearly 12%",
+   "source": "CNBC / Yahoo Finance"
+  },
+  {
+   "headline": "La audiencia de Lutnick en el Senado sale mejor de lo temido y libera el rally de semiconductores por segundo día",
+   "headline_en": "Lutnick Senate hearing lands softer than feared and unleashes the semiconductor rally for a second day",
    "source": "Benzinga"
+  },
+  {
+   "headline": "Solicitudes de desempleo caen a 181,000, por debajo de lo esperado, y alejan temores de recesión",
+   "headline_en": "Jobless claims fall to 181,000, below expectations, easing recession fears",
+   "source": "Reuters / Yahoo Finance"
   },
   {
    "headline": "El BCE sube tasas 25 puntos base y el Banco de Inglaterra sorprende manteniendo en 4% en votación 5-4",
@@ -27,19 +37,9 @@
    "source": "StoneX / Reuters"
   },
   {
-   "headline": "Datos mixtos en EE.UU.: solicitudes de desempleo caen a 181,000, pero permisos de construcción bajan 8.2% y el Philly Fed cae a 2.3",
-   "headline_en": "Mixed U.S. data: jobless claims fall to 181,000, but building permits drop 8.2% and the Philly Fed falls to 2.3",
-   "source": "Regal Discount Securities"
-  },
-  {
-   "headline": "Micron reporta resultados tras el cierre de hoy, con el rally de semiconductores en la mira",
-   "headline_en": "Micron reports earnings after the close today, with the semiconductor rally in focus",
-   "source": "Regal Discount Securities"
-  },
-  {
-   "headline": "Petróleo sube con WTI cerca de $80.50 y Brent cerca de $88.80 por escalada en Medio Oriente",
-   "headline_en": "Oil rises with WTI near $80.50 and Brent near $88.80 on Middle East escalation",
-   "source": "StoneX"
+   "headline": "Micron reporta tras el cierre y anuncia planta de empaquetado avanzado de $25,000 millones en Nueva York",
+   "headline_en": "Micron reports after the close and announces a $25 billion advanced packaging plant in New York",
+   "source": "Yahoo Finance"
   },
   {
    "headline": "Rendimiento del bono a 10 años sube a 4.98%, a un paso del 5%, pese al rally bursátil",
