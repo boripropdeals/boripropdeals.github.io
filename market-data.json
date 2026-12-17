@@ -1,13 +1,13 @@
 {
- "updated_at": "2026-12-17T15:30:38.130845+00:00",
+ "updated_at": "2026-12-17T15:32:23.949099+00:00",
  "nq": {
-  "price": 27341.25,
-  "change_points": 1092.25,
-  "percent_change": 4.16
+  "price": 27355.0,
+  "change_points": 1106.0,
+  "percent_change": 4.21
  },
  "gold": {
-  "price": 3689.4,
-  "change_points": 50.6,
+  "price": 3689.3,
+  "change_points": 50.5,
   "percent_change": 1.39
  },
  "oil": {
@@ -17,34 +17,34 @@
  },
  "headlines": [
   {
-   "headline": "Futuros del Nasdaq suben cerca de 1.6%-1.9% en premarket y extienden el rebote de chips; Nvidia avanza más de 4%",
-   "headline_en": "Nasdaq futures rise about 1.6%-1.9% premarket, extending the chip rebound; Nvidia gains more than 4%",
-   "source": "Investopedia / Reuters"
+   "headline": "Nasdaq sube cerca de 2.4% en la sesión y extiende el rebote de chips por segundo día; Nvidia salta más de 6%",
+   "headline_en": "Nasdaq rises about 2.4% intraday, extending the chip rebound for a second day; Nvidia jumps more than 6%",
+   "source": "Yahoo Finance"
   },
   {
-   "headline": "Solicitudes de desempleo caen a 181,000, el nivel más bajo en más de 57 años; inicios de vivienda caen 7.1% en noviembre",
-   "headline_en": "Jobless claims fall to 181,000, the lowest in more than 57 years; November housing starts drop 7.1%",
-   "source": "Reuters"
-  },
-  {
-   "headline": "Banco de Inglaterra sorprende y mantiene su tasa en 4% en votación 5-4; el BCE sube 25 puntos básicos como se esperaba",
-   "headline_en": "Bank of England surprises by holding rates at 4% in a 5-4 vote; ECB raises 25 basis points as expected",
+   "headline": "Solicitudes de desempleo caen a 181,000, el nivel más bajo desde 1969 y muy por debajo de lo esperado",
+   "headline_en": "Jobless claims fall to 181,000, the lowest level since 1969 and well below expectations",
    "source": "StoneX / Reuters"
   },
   {
-   "headline": "Micron reporta hoy tras el cierre tras su acuerdo de $8,500 millones con Apple para chips de memoria hechos en EE.UU.",
-   "headline_en": "Micron reports after the close today after its $8.5 billion deal to supply Apple with U.S.-made memory chips",
-   "source": "SBS News / TipRanks"
+   "headline": "El BCE sube su tasa a 2.75% y el Banco de Inglaterra sorprende manteniéndola en 4% en votación 5-4",
+   "headline_en": "ECB raises its rate to 2.75% while the Bank of England surprises by holding at 4% in a 5-4 vote",
+   "source": "StoneX / Reuters"
   },
   {
-   "headline": "Petróleo sube con Brent cerca de $87.60 por ataques a tanqueros en el Golfo y riesgo en Ormuz",
-   "headline_en": "Oil climbs with Brent near $87.60 on Gulf tanker attacks and Hormuz risk",
+   "headline": "Petróleo sigue subiendo: Brent cerca de $87.55 y WTI cerca de $79.83 tras ataques a tanqueros en el Golfo",
+   "headline_en": "Oil keeps climbing: Brent near $87.55 and WTI near $79.83 after Gulf tanker attacks",
    "source": "Reuters"
   },
   {
-   "headline": "Moderna salta más de 20% en premarket tras resultados alentadores de su ensayo contra el cáncer con Merck",
-   "headline_en": "Moderna jumps more than 20% premarket after encouraging cancer trial results with Merck",
-   "source": "Investopedia"
+   "headline": "Micron reporta hoy tras el cierre, tras su acuerdo de $8,500 millones con Apple para chips de memoria hechos en EE.UU.",
+   "headline_en": "Micron reports after the close today, following its $8.5 billion deal to supply Apple with U.S.-made memory chips",
+   "source": "SBS News"
+  },
+  {
+   "headline": "Anthropic estaría en conversaciones para financiar unos $17,000 millones para comprar chips de Nvidia",
+   "headline_en": "Anthropic reportedly in talks to arrange about $17 billion in financing to buy Nvidia chips",
+   "source": "Yahoo Finance"
   }
  ],
  "ultima_hora": {
