@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-17T14:02:44.201795+00:00",
+ "updated_at": "2026-12-17T14:02:56.182184+00:00",
  "nq": {
-  "price": 26922.5,
-  "change_points": 673.5,
+  "price": 26923.75,
+  "change_points": 674.75,
   "percent_change": 2.57
  },
  "gold": {
-  "price": 3694.1,
-  "change_points": 55.3,
-  "percent_change": 1.52
+  "price": 3693.2,
+  "change_points": 54.4,
+  "percent_change": 1.49
  },
  "oil": {
   "price": 80.4,
@@ -17,14 +17,14 @@
  },
  "headlines": [
   {
-   "headline": "Futuros del Nasdaq suben cerca de 1.8% en premarket y extienden el rebote de chips; Nvidia avanza más de 4%",
-   "headline_en": "Nasdaq futures rise about 1.8% premarket, extending the chip rebound; Nvidia gains more than 4%",
-   "source": "TipRanks / Barchart"
+   "headline": "Futuros del Nasdaq suben cerca de 1.9% y extienden el rebote de chips; Nvidia avanza más de 4% en premarket",
+   "headline_en": "Nasdaq futures rise about 1.9%, extending the chip rebound; Nvidia gains more than 4% premarket",
+   "source": "Investopedia"
   },
   {
-   "headline": "El BCE sube tasas 25 puntos básicos y lleva la tasa de depósito a 2.75%; el Banco de Inglaterra sorprende y mantiene en 4%",
-   "headline_en": "ECB hikes rates 25 basis points, taking the deposit rate to 2.75%; Bank of England surprises by holding at 4%",
-   "source": "BCE / Barron's"
+   "headline": "Banco de Inglaterra sorprende y mantiene su tasa en 4% en votación 5-4; el BCE decide hoy con subida esperada a 2.75%",
+   "headline_en": "Bank of England surprises by holding rates at 4% in a 5-4 vote; ECB decides today with a hike to 2.75% expected",
+   "source": "Reuters / CNBC"
   },
   {
    "headline": "Micron reporta hoy tras el cierre, tras su acuerdo de $8,500 millones con Apple para chips de memoria hechos en EE.UU.",
@@ -34,17 +34,17 @@
   {
    "headline": "Petróleo sube: Brent cerca de $87.50 por ataques a tanqueros en el Golfo y temores de suministro",
    "headline_en": "Oil climbs: Brent near $87.50 on tanker attacks in the Gulf and supply fears",
-   "source": "TipRanks"
+   "source": "Reuters"
   },
   {
-   "headline": "Trump permite a Amazon y Microsoft firmar el acuerdo voluntario de seguridad IA de la Casa Blanca",
-   "headline_en": "Trump allows Amazon and Microsoft to sign the voluntary White House AI safety accord",
-   "source": "Reuters / CNBC"
+   "headline": "Secretario de Comercio Lutnick testifica ante el Senado sobre controles de exportación y chips de Nvidia hacia China",
+   "headline_en": "Commerce Secretary Lutnick testifies before the Senate on export controls and Nvidia chips reaching China",
+   "source": "Investopedia"
   },
   {
-   "headline": "Rendimiento del bono a 10 años cerca de 4.94% mientras el mercado descuenta otra subida de la Fed en enero",
-   "headline_en": "10-year Treasury yield near 4.94% as markets price in another Fed hike in January",
-   "source": "CME FedWatch"
+   "headline": "Moderna se dispara más de 20% en premarket tras resultados alentadores de su ensayo de Fase 2",
+   "headline_en": "Moderna soars more than 20% premarket after encouraging Phase 2 trial results",
+   "source": "Investopedia"
   }
  ],
  "ultima_hora": {
