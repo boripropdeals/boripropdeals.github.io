@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-17T16:30:30.808886+00:00",
+ "updated_at": "2026-12-17T16:32:15.276559+00:00",
  "nq": {
-  "price": 27439.5,
-  "change_points": 1190.5,
-  "percent_change": 4.54
+  "price": 27463.0,
+  "change_points": 1214.0,
+  "percent_change": 4.62
  },
  "gold": {
   "price": 3696.6,
@@ -11,25 +11,30 @@
   "percent_change": 1.59
  },
  "oil": {
-  "price": 80.87,
-  "change_points": 2.53,
-  "percent_change": 3.23
+  "price": 80.88,
+  "change_points": 2.54,
+  "percent_change": 3.24
  },
  "headlines": [
   {
-   "headline": "Nasdaq extiende el rebote de chips por segundo día; Nvidia salta más de 8% ante el reporte de que Anthropic financiaría unos $17,000 millones para comprar sus chips",
-   "headline_en": "Nasdaq extends the chip rebound for a second day; Nvidia jumps more than 8% on reports Anthropic would arrange about $17 billion to buy its chips",
-   "source": "Yahoo Finance"
+   "headline": "Nasdaq salta cerca de 2.9% y Nvidia más de 8% en el segundo día del rally de chips, mientras Lutnick testifica sobre chips de Nvidia que llegaron a China",
+   "headline_en": "Nasdaq jumps nearly 2.9% and Nvidia more than 8% on day two of the chip rally, as Lutnick testifies on Nvidia chips reaching China",
+   "source": "CNBC"
+  },
+  {
+   "headline": "Trump aclara que vendería a China chips no de última generación; la extensión de la tregua comercial que vence el 10 de enero sigue sin aclararse",
+   "headline_en": "Trump clarifies he would sell China non-top-tier chips; extension of the trade truce expiring January 10 remains unclear",
+   "source": "Reuters"
+  },
+  {
+   "headline": "El BCE sube tasas 25 puntos básicos como se esperaba y el Banco de Inglaterra sorprende manteniendo en 4% en votación 5-4",
+   "headline_en": "ECB raises rates 25 basis points as expected while the Bank of England surprises by holding at 4% in a 5-4 vote",
+   "source": "StoneX"
   },
   {
    "headline": "Solicitudes de desempleo caen a 181,000, muy por debajo de las 195,000 esperadas y en su nivel más bajo desde 1969",
    "headline_en": "Jobless claims fall to 181,000, well below the 195,000 expected and at their lowest level since 1969",
-   "source": "Departamento de Trabajo de EE.UU."
-  },
-  {
-   "headline": "El BCE sube su tasa de depósito a 2.75% y el Banco de Inglaterra sorprende manteniéndola en 4% en votación 5-4",
-   "headline_en": "ECB raises its deposit rate to 2.75% while the Bank of England surprises by holding at 4% in a 5-4 vote",
-   "source": "StoneX / Reuters"
+   "source": "Departamento de Trabajo de EE.UU. / StoneX"
   },
   {
    "headline": "Petróleo sube con la escalada en Medio Oriente: WTI cerca de $80.50 y Brent cerca de $88.80",
@@ -37,14 +42,9 @@
    "source": "StoneX"
   },
   {
-   "headline": "Micron reporta hoy tras el cierre, tras su acuerdo de $8,500 millones con Apple para chips de memoria hechos en EE.UU.",
-   "headline_en": "Micron reports after the close today, following its $8.5 billion deal to supply Apple with U.S.-made memory chips",
-   "source": "SBS News"
-  },
-  {
-   "headline": "Índice manufacturero de la Fed de Filadelfia cae a 2.3 en diciembre desde 6.3, su cuarta baja mensual seguida",
-   "headline_en": "Philadelphia Fed manufacturing index falls to 2.3 in December from 6.3, its fourth straight monthly decline",
-   "source": "StoneX"
+   "headline": "Micron reporta hoy tras el cierre y el índice manufacturero de la Fed de Filadelfia cae a 2.3 en diciembre, su cuarta baja seguida",
+   "headline_en": "Micron reports after the close today and the Philadelphia Fed manufacturing index falls to 2.3 in December, its fourth straight decline",
+   "source": "StoneX / Investrade"
   }
  ],
  "ultima_hora": {
