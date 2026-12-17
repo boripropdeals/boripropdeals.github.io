@@ -1,49 +1,49 @@
 {
- "updated_at": "2026-12-17T18:00:31.544838+00:00",
+ "updated_at": "2026-12-17T18:02:25.659702+00:00",
  "nq": {
-  "price": 27575.25,
-  "change_points": 1326.25,
-  "percent_change": 5.05
+  "price": 27571.25,
+  "change_points": 1322.25,
+  "percent_change": 5.04
  },
  "gold": {
-  "price": 3728.8,
-  "change_points": 90.0,
-  "percent_change": 2.47
+  "price": 3728.3,
+  "change_points": 89.5,
+  "percent_change": 2.46
  },
  "oil": {
-  "price": 80.55,
-  "change_points": 2.21,
-  "percent_change": 2.82
+  "price": 80.57,
+  "change_points": 2.23,
+  "percent_change": 2.85
  },
  "headlines": [
   {
-   "headline": "Nasdaq lidera el segundo día del rally de chips con Nvidia, AMD y Broadcom al alza, a la espera de los resultados de Micron tras el cierre",
-   "headline_en": "Nasdaq leads day two of the chip rally with Nvidia, AMD and Broadcom higher, ahead of Micron earnings after the close",
-   "source": "Regal Discount Securities"
-  },
-  {
-   "headline": "Anthropic negocia unos $17,000 millones para comprar chips de Nvidia, manteniendo el foco en la demanda de hardware de IA",
-   "headline_en": "Anthropic is arranging about $17 billion to buy Nvidia chips, keeping AI hardware demand in focus",
-   "source": "Yahoo Finance"
-  },
-  {
-   "headline": "Trump aclara que vendería a China chips no de última generación; la extensión de la tregua comercial que vence el 10 de enero sigue sin aclararse",
-   "headline_en": "Trump clarifies he would sell China non-top-tier chips; extension of the trade truce expiring January 10 remains unclear",
+   "headline": "Nasdaq extiende el rally de chips por segundo día con Nvidia subiendo cerca de 5% y Micron reportando tras el cierre",
+   "headline_en": "Nasdaq extends the chip rally for a second day with Nvidia up about 5% and Micron reporting after the close",
    "source": "Reuters"
   },
   {
-   "headline": "El BCE sube tasas 25 puntos básicos como se esperaba y el Banco de Inglaterra sorprende manteniendo en 4% en votación 5-4",
-   "headline_en": "ECB raises rates 25 basis points as expected while the Bank of England surprises by holding at 4% in a 5-4 vote",
+   "headline": "Moderna salta más de 20% tras un resultado interino de su ensayo contra el cáncer junto a Merck",
+   "headline_en": "Moderna jumps more than 20% after an interim cancer trial result with Merck",
+   "source": "First Feed News"
+  },
+  {
+   "headline": "Solicitudes de desempleo caen a 181,000, el nivel más bajo en más de 57 años, frente a 195,000 esperadas",
+   "headline_en": "Jobless claims fall to 181,000, the lowest in more than 57 years, versus 195,000 expected",
+   "source": "Reuters"
+  },
+  {
+   "headline": "El BCE sube tasas 25 puntos básicos a 2.75% y el Banco de Inglaterra sorprende manteniendo en 4% en votación 5-4",
+   "headline_en": "ECB raises rates 25 basis points to 2.75% while the Bank of England surprises by holding at 4% in a 5-4 vote",
    "source": "StoneX"
   },
   {
-   "headline": "Solicitudes de desempleo caen a 181,000, muy por debajo de las 195,000 esperadas y en su nivel más bajo desde 1969",
-   "headline_en": "Jobless claims fall to 181,000, well below the 195,000 expected and at their lowest level since 1969",
-   "source": "StoneX"
+   "headline": "Petróleo sube por ataques a tanqueros en el Golfo: Brent cerca de $87.55 y WTI cerca de $79.83",
+   "headline_en": "Oil climbs on tanker attacks in the Gulf: Brent near $87.55 and WTI near $79.83",
+   "source": "Reuters"
   },
   {
-   "headline": "Petróleo sube con la escalada en Medio Oriente: WTI cerca de $80.50 y Brent cerca de $88.80",
-   "headline_en": "Oil climbs amid Middle East escalation: WTI near $80.50 and Brent near $88.80",
+   "headline": "Lutnick testifica ante el Senado por cómo chips de IA de Nvidia llegaron a China; Philly Fed cae a 2.3 en diciembre",
+   "headline_en": "Lutnick testifies before the Senate on how Nvidia AI chips reached China; Philly Fed falls to 2.3 in December",
    "source": "StoneX"
   }
  ],
