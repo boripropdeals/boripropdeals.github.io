@@ -1,50 +1,50 @@
 {
- "updated_at": "2026-12-17T12:32:58.356407+00:00",
+ "updated_at": "2026-12-17T12:33:48.389598+00:00",
  "nq": {
-  "price": 27049.25,
-  "change_points": 800.25,
-  "percent_change": 3.05
+  "price": 27046.0,
+  "change_points": 797.0,
+  "percent_change": 3.04
  },
  "gold": {
-  "price": 3707.6,
-  "change_points": 68.8,
-  "percent_change": 1.89
+  "price": 3705.6,
+  "change_points": 66.8,
+  "percent_change": 1.84
  },
  "oil": {
-  "price": 79.91,
-  "change_points": 1.57,
-  "percent_change": 2.0
+  "price": 79.89,
+  "change_points": 1.55,
+  "percent_change": 1.98
  },
  "headlines": [
   {
-   "headline": "Futuros del Nasdaq suben cerca de 1.6% en premarket y extienden el rebote liderado por chips",
-   "headline_en": "Nasdaq futures rise about 1.6% premarket, extending the chip-led rebound",
-   "source": "TipRanks / Benzinga"
+   "headline": "Futuros del Nasdaq suben más de 1% en premarket y extienden el rebote liderado por chips; Nvidia avanza cerca de 4%",
+   "headline_en": "Nasdaq futures rise over 1% premarket, extending the chip-led rebound; Nvidia gains about 4%",
+   "source": "TipRanks / Dow Jones"
   },
   {
-   "headline": "Micron reporta hoy tras el cierre tras su acuerdo de memoria de $8,500 millones con Apple; el índice de semiconductores saltó cerca de 6%",
-   "headline_en": "Micron reports after the close today after its $8.5 billion Apple memory deal; the semiconductor index jumped nearly 6%",
+   "headline": "Micron reporta hoy tras el cierre tras su acuerdo de $8,500 millones con Apple para chips de memoria hechos en EE.UU.",
+   "headline_en": "Micron reports after the close today after its $8.5 billion deal with Apple for U.S.-made memory chips",
    "source": "TradingView"
   },
   {
-   "headline": "Trump suma a Amazon y Microsoft al pacto de IA de la Casa Blanca",
-   "headline_en": "Trump adds Amazon and Microsoft to the White House AI accord",
-   "source": "Benzinga"
+   "headline": "Banco de Inglaterra sorprende y mantiene tasas en 4% por voto 5-4; el BCE decidiría una subida más tarde hoy",
+   "headline_en": "Bank of England surprises by holding rates at 4% in a 5-4 vote; ECB expected to hike later today",
+   "source": "Reuters"
   },
   {
-   "headline": "Hoy deciden tasas el BCE y el Banco de Inglaterra, con subidas esperadas en Europa",
-   "headline_en": "The ECB and Bank of England decide rates today, with hikes expected in Europe",
-   "source": "Admiral Markets"
-  },
-  {
-   "headline": "El petróleo sube: Brent cerca de $87.50 por ataques a tanqueros en Medio Oriente y temores de suministro",
-   "headline_en": "Oil climbs: Brent near $87.50 on tanker attacks in the Middle East and supply fears",
+   "headline": "Petróleo sube: Brent cerca de $87.50 por ataques a tanqueros en el Golfo y temores de suministro",
+   "headline_en": "Oil climbs: Brent near $87.50 on tanker attacks in the Gulf and supply fears",
    "source": "TipRanks"
   },
   {
-   "headline": "Rendimiento del bono a 10 años cerca de 4.94% y el mercado pone 82.7% de probabilidad a otra subida de la Fed en enero",
-   "headline_en": "10-year Treasury yield near 4.94% as markets price an 82.7% chance of another Fed hike in January",
-   "source": "Benzinga / CME FedWatch"
+   "headline": "Trump suma a Amazon y Microsoft al pacto de IA de la Casa Blanca y dice estar dispuesto a vender chips no punteros a China",
+   "headline_en": "Trump adds Amazon and Microsoft to the White House AI pact and says he is willing to sell non-top-tier chips to China",
+   "source": "Reuters"
+  },
+  {
+   "headline": "Rendimiento del bono a 10 años cerca de 4.94% mientras el mercado descuenta otra subida de la Fed en enero",
+   "headline_en": "10-year Treasury yield near 4.94% as markets price in another Fed hike in January",
+   "source": "Dow Jones"
   }
  ],
  "ultima_hora": {
