@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-17T22:02:50.312330+00:00",
+ "updated_at": "2026-12-17T22:03:18.747787+00:00",
  "nq": {
-  "price": 27571.0,
-  "change_points": 1322.0,
-  "percent_change": 5.04
+  "price": 27561.5,
+  "change_points": 1312.5,
+  "percent_change": 5.0
  },
  "gold": {
   "price": 3715.6,
@@ -17,34 +17,34 @@
  },
  "headlines": [
   {
-   "headline": "Wall Street firma uno de sus mejores días de 2026: Nasdaq +4.1%, S&P 500 +3.2% y Dow +1,058 puntos, con Nvidia saltando casi 12%",
-   "headline_en": "Wall Street posts one of its best days of 2026: Nasdaq +4.1%, S&P 500 +3.2% and Dow +1,058 points, with Nvidia jumping nearly 12%",
-   "source": "CNBC / Yahoo Finance"
+   "headline": "Wall Street firma uno de sus mejores días de 2026: Nasdaq +4.1%, S&P 500 +3.2% y Dow +1,057 puntos, con Nvidia saltando casi 12%",
+   "headline_en": "Wall Street posts one of its best days of 2026: Nasdaq +4.1%, S&P 500 +3.2% and Dow +1,057 points, with Nvidia jumping nearly 12%",
+   "source": "WSJ / CNBC"
   },
   {
-   "headline": "La audiencia de Lutnick en el Senado sale mejor de lo temido y libera el rally de semiconductores por segundo día",
-   "headline_en": "Lutnick Senate hearing lands softer than feared and unleashes the semiconductor rally for a second day",
+   "headline": "El optimismo por la IA renace: los semiconductores explotan por segundo día y los 11 sectores del S&P 500 cierran en verde",
+   "headline_en": "AI optimism rekindles: semiconductors explode for a second day and all 11 S&P 500 sectors close higher",
+   "source": "WSJ"
+  },
+  {
+   "headline": "Solicitudes de desempleo caen a 181,000, mínimo de varias décadas, y alejan temores de recesión",
+   "headline_en": "Jobless claims fall to 181,000, a multidecade low, easing recession fears",
+   "source": "WSJ / Yahoo Finance"
+  },
+  {
+   "headline": "La audiencia de Lutnick en el Senado sale mejor de lo temido y libera el rally de chips",
+   "headline_en": "Lutnick Senate hearing lands softer than feared and unleashes the chip rally",
    "source": "Benzinga"
-  },
-  {
-   "headline": "Solicitudes de desempleo caen a 181,000, por debajo de lo esperado, y alejan temores de recesión",
-   "headline_en": "Jobless claims fall to 181,000, below expectations, easing recession fears",
-   "source": "Reuters / Yahoo Finance"
   },
   {
    "headline": "El BCE sube tasas 25 puntos base y el Banco de Inglaterra sorprende manteniendo en 4% en votación 5-4",
    "headline_en": "ECB raises rates by 25 basis points while the Bank of England surprises by holding at 4% in a 5-4 vote",
-   "source": "StoneX / Reuters"
+   "source": "StoneX"
   },
   {
-   "headline": "Micron reporta tras el cierre y anuncia planta de empaquetado avanzado de $25,000 millones en Nueva York",
-   "headline_en": "Micron reports after the close and announces a $25 billion advanced packaging plant in New York",
-   "source": "Yahoo Finance"
-  },
-  {
-   "headline": "Rendimiento del bono a 10 años sube a 4.98%, a un paso del 5%, pese al rally bursátil",
-   "headline_en": "10-year Treasury yield rises to 4.98%, a whisker below 5%, despite the stock rally",
-   "source": "Benzinga"
+   "headline": "Micron reporta tras el cierre; el rendimiento del bono a 10 años sube a 4.98%, a un paso del 5%",
+   "headline_en": "Micron reports after the close; the 10-year Treasury yield rises to 4.98%, a whisker below 5%",
+   "source": "Motley Fool / Benzinga"
   }
  ],
  "ultima_hora": {
