@@ -1,13 +1,13 @@
 {
- "updated_at": "2026-12-17T19:32:33.461837+00:00",
+ "updated_at": "2026-12-17T19:32:35.075952+00:00",
  "nq": {
   "price": 27565.0,
   "change_points": 1316.0,
   "percent_change": 5.01
  },
  "gold": {
-  "price": 3729.9,
-  "change_points": 91.1,
+  "price": 3729.8,
+  "change_points": 91.0,
   "percent_change": 2.5
  },
  "oil": {
@@ -17,18 +17,13 @@
  },
  "headlines": [
   {
-   "headline": "Wall Street salta a media sesión liderado por semiconductores: Nasdaq +2.91%, S&P 500 +2.22% y Dow +1.30%",
-   "headline_en": "Wall Street jumps at midday led by semiconductors: Nasdaq +2.91%, S&P 500 +2.22% and Dow +1.30%",
-   "source": "Regal Discount Securities"
+   "headline": "Wall Street firma su mejor día en más de tres semanas: Nasdaq +3.8%, S&P 500 +2.9% y Nvidia salta 10% por los comentarios de Trump sobre chips para China",
+   "headline_en": "Wall Street posts its best day in over three weeks: Nasdaq +3.8%, S&P 500 +2.9% and Nvidia jumps 10% on Trump China chip comments",
+   "source": "Benzinga"
   },
   {
-   "headline": "El BCE sube tasas a 2.75% y el Banco de Inglaterra sorprende manteniendo en 4% en votación 5-4; el mercado espera otra subida de la Fed en enero",
-   "headline_en": "ECB raises rates to 2.75% while the Bank of England surprises by holding at 4% in a 5-4 vote; markets expect another Fed hike in January",
-   "source": "Reuters"
-  },
-  {
-   "headline": "Micron invertirá $25,000 millones en una planta de empaquetado avanzado de chips en Nueva York y reporta resultados tras el cierre",
-   "headline_en": "Micron to invest $25 billion in an advanced chip packaging site in New York and reports earnings after the close",
+   "headline": "El BCE sube tasas a 2.75% y el Banco de Inglaterra sorprende manteniendo en 4% en votación 5-4",
+   "headline_en": "ECB raises rates to 2.75% while the Bank of England surprises by holding at 4% in a 5-4 vote",
    "source": "Reuters"
   },
   {
@@ -37,14 +32,19 @@
    "source": "Regal Discount Securities"
   },
   {
-   "headline": "Precios de importación suben 0.8% frente a -0.4% esperado, añadiendo presión inflacionaria y a la Fed",
-   "headline_en": "Import prices jump 0.8% versus -0.4% expected, adding inflation pressure on the Fed",
-   "source": "Regal Discount Securities"
+   "headline": "Micron reporta resultados tras el cierre de hoy, con el rally de semiconductores en la mira",
+   "headline_en": "Micron reports earnings after today's close, with the semiconductor rally in focus",
+   "source": "The Motley Fool"
   },
   {
-   "headline": "Petróleo sobre $80 por ataques a tanqueros en el Estrecho de Ormuz, mientras China trabaja en extender la tregua comercial con EE.UU.",
-   "headline_en": "Oil above $80 on tanker attacks in the Strait of Hormuz, as China works to extend its trade truce with the U.S.",
-   "source": "Newsquawk"
+   "headline": "Petróleo sube con WTI cerca de $80.50 y Brent cerca de $88.80 por escalada en Medio Oriente",
+   "headline_en": "Oil rises with WTI near $80.50 and Brent near $88.80 on Middle East escalation",
+   "source": "StoneX / Reuters"
+  },
+  {
+   "headline": "Rendimiento del bono a 10 años sube a 4.98%, a un paso del 5%, pese al rally bursátil",
+   "headline_en": "10-year Treasury yield rises to 4.98%, a whisker below 5%, despite the stock rally",
+   "source": "Benzinga"
   }
  ],
  "ultima_hora": {
