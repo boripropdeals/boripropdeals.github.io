@@ -1,50 +1,50 @@
 {
- "updated_at": "2026-12-18T18:02:34.506210+00:00",
+ "updated_at": "2026-12-18T18:02:49.230039+00:00",
  "nq": {
-  "price": 27970.25,
-  "change_points": 584.5,
-  "percent_change": 2.13
+  "price": 27973.25,
+  "change_points": 587.5,
+  "percent_change": 2.15
  },
  "gold": {
-  "price": 3673.4,
-  "change_points": -61.2,
-  "percent_change": -1.64
+  "price": 3672.1,
+  "change_points": -62.5,
+  "percent_change": -1.67
  },
  "oil": {
-  "price": 81.09,
-  "change_points": -0.42,
-  "percent_change": -0.52
+  "price": 81.1,
+  "change_points": -0.41,
+  "percent_change": -0.5
  },
  "headlines": [
   {
-   "headline": "Modo Santa rally: los tres índices suben más de 1% y el S&P 500 va por su tercera sesión seguida de alzas fuertes",
-   "headline_en": "Santa rally mode: all three indexes up over 1% as the S&P 500 heads for a third straight strong session",
-   "source": "WSJ / Barron's"
+   "headline": "Wall Street extiende el rally por tercer día en el vencimiento de opciones más grande de la historia: $7.6 billones en contratos",
+   "headline_en": "Wall Street extends rally for third day on record $7.6 trillion options expiry",
+   "source": "Citigroup / WiseWallet"
   },
   {
-   "headline": "Micron cae cerca de 9-10% pese a resultados récord y su guía enfría parte del rebote de chips",
-   "headline_en": "Micron falls about 9-10% despite record results as its guidance cools part of the chip rebound",
-   "source": "WSJ"
+   "headline": "El Dow lidera la sesión (+0.75%) mientras los chips se enfrían tras la explosión del jueves; S&P 500 y Nasdaq avanzan con cautela",
+   "headline_en": "Dow leads session (+0.75%) as chip stocks cool after Thursday surge; S&P 500 and Nasdaq edge up",
+   "source": "Yahoo Finance"
   },
   {
-   "headline": "Hoy vence el mayor triple witching de la historia: $7.6 billones en opciones",
-   "headline_en": "Largest triple witching in history expires today: $7.6 trillion in options",
-   "source": "Bloomberg / Citigroup"
+   "headline": "Micron cae cerca de 10% pese a ingresos récord de $63,600 millones: su guía decepciona al mercado",
+   "headline_en": "Micron falls about 10% despite record $63.6 billion revenue as guidance disappoints",
+   "source": "WSJ / Reuters"
   },
   {
-   "headline": "El Banco de Japón sube su tasa a 1.50%, máximo en 31 años",
-   "headline_en": "Bank of Japan raises its rate to 1.50%, a 31-year high",
-   "source": "Reuters"
+   "headline": "El Banco de Japón sube su tasa a 1.50%, el nivel más alto desde 1995, en su tercera alza del año",
+   "headline_en": "Bank of Japan hikes rate to 1.50%, highest since 1995, in third increase this year",
+   "source": "GMT Eight"
   },
   {
-   "headline": "La confianza del consumidor de Michigan sube a 56.4 en diciembre, máximo en 10 meses",
-   "headline_en": "Michigan consumer sentiment rises to 56.4 in December, a 10-month high",
-   "source": "CNBC"
+   "headline": "La confianza del consumidor de Michigan sube a 56.4 en diciembre, casi cinco puntos más",
+   "headline_en": "University of Michigan final consumer sentiment rises nearly five points to 56.4 in December",
+   "source": "CNBC TV18"
   },
   {
-   "headline": "El Brent se mantiene cerca de $90 tras ataques a petroleros cerca del estrecho de Ormuz",
-   "headline_en": "Brent holds near $90 after tanker attacks near the Strait of Hormuz",
-   "source": "CNBC"
+   "headline": "El petróleo Brent ronda los $90 por ataques iraníes a tanqueros en el Golfo Pérsico; ganancia semanal superior al 5%",
+   "headline_en": "Brent crude holds near $90 on Iranian tanker attacks in Persian Gulf, pacing weekly gain above 5%",
+   "source": "MoneyHeap"
   }
  ],
  "ultima_hora": {
