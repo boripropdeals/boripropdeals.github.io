@@ -1,45 +1,45 @@
 {
- "updated_at": "2026-12-18T20:30:35.224910+00:00",
+ "updated_at": "2026-12-18T20:32:33.312772+00:00",
  "nq": {
-  "price": 28060.5,
-  "change_points": 674.75,
-  "percent_change": 2.46
+  "price": 28047.25,
+  "change_points": 661.5,
+  "percent_change": 2.42
  },
  "gold": {
-  "price": 3672.4,
-  "change_points": -62.2,
-  "percent_change": -1.67
+  "price": 3673.2,
+  "change_points": -61.4,
+  "percent_change": -1.64
  },
  "oil": {
-  "price": 80.79,
-  "change_points": -0.72,
-  "percent_change": -0.88
+  "price": 80.81,
+  "change_points": -0.7,
+  "percent_change": -0.86
  },
  "headlines": [
   {
-   "headline": "Wall Street sube más de 1% por tercer día seguido en el triple witching récord de $7.6 billones; revive la esperanza del Santa rally",
-   "headline_en": "Wall Street rises over 1% for a third straight day in record $7.6 trillion triple witching; Santa rally hopes return",
-   "source": "Reuters / The Motley Fool"
+   "headline": "Wall Street sube más de 1% y revive el Santa rally tras despejarse la incertidumbre sobre chips e IA",
+   "headline_en": "Wall Street rises over 1% as Santa rally returns after chip and AI uncertainty clears",
+   "source": "WSJ"
   },
   {
-   "headline": "Micron cae cerca de 8% pese a resultados récord: su guía cautelosa enfría a los chips de memoria",
-   "headline_en": "Micron falls about 8% despite record results: cautious guidance cools memory chips",
-   "source": "CNBC / The Motley Fool"
+   "headline": "Micron cae cerca de 10% pese a resultados sólidos y enfría a los chips de memoria",
+   "headline_en": "Micron falls about 10% despite strong earnings, cooling memory chip stocks",
+   "source": "WSJ / Dow Jones"
   },
   {
    "headline": "El Banco de Japón sube su tasa a 1.50%, el nivel más alto desde 1995",
-   "headline_en": "Bank of Japan raises policy rate to 1.50%, highest since 1995",
-   "source": "Reuters"
+   "headline_en": "Bank of Japan raises rates to 1.50%, highest since 1995",
+   "source": "Reuters / Dow Jones"
   },
   {
-   "headline": "La confianza del consumidor de EE.UU. sube a máximo de 10 meses en diciembre, a 56.4 según Michigan",
-   "headline_en": "U.S. consumer sentiment rises to a 10-month high in December, to 56.4 in Michigan survey",
-   "source": "CNBC"
+   "headline": "Triple witching récord: vencen hoy opciones por unos $7.6 billones",
+   "headline_en": "Record triple witching: about $7.6 trillion in options expire today",
+   "source": "Citigroup / Bloomberg"
   },
   {
-   "headline": "BlackBerry se dispara 14% por ventas récord de QNX en medio de la rotación fuera de chips",
-   "headline_en": "BlackBerry soars 14% on record QNX sales amid rotation out of chips",
-   "source": "The Motley Fool"
+   "headline": "La confianza del consumidor de EE.UU. mejora en diciembre más de lo previsto",
+   "headline_en": "U.S. consumer sentiment improves in December more than expected",
+   "source": "Dow Jones"
   },
   {
    "headline": "Trump ataca a la Fed y dice que EE.UU. debería tener las tasas más bajas del mundo",
