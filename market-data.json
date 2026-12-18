@@ -1,50 +1,45 @@
 {
- "updated_at": "2026-12-18T21:00:37.660716+00:00",
+ "updated_at": "2026-12-18T21:02:22.088460+00:00",
  "nq": {
-  "price": 28040.75,
-  "change_points": 655.0,
-  "percent_change": 2.39
+  "price": 28057.75,
+  "change_points": 672.0,
+  "percent_change": 2.45
  },
  "gold": {
-  "price": 3668.4,
-  "change_points": -66.2,
+  "price": 3668.6,
+  "change_points": -66.0,
   "percent_change": -1.77
  },
  "oil": {
-  "price": 80.96,
-  "change_points": -0.55,
-  "percent_change": -0.67
+  "price": 80.95,
+  "change_points": -0.56,
+  "percent_change": -0.69
  },
  "headlines": [
   {
-   "headline": "Wall Street sube más de 1% y revive el Santa rally tras despejarse la incertidumbre sobre chips e IA",
-   "headline_en": "Wall Street rises over 1% as Santa rally returns after chip and AI uncertainty clears",
-   "source": "WSJ"
+   "headline": "Wall Street sube por tercer día seguido en pleno triple witching de $7.6 billones y revive la esperanza del Santa rally",
+   "headline_en": "Wall Street rises for a third straight day amid a $7.6 trillion triple witching, reviving Santa rally hopes",
+   "source": "The Motley Fool"
   },
   {
-   "headline": "Micron cae cerca de 10% pese a resultados sólidos y enfría a los chips de memoria",
-   "headline_en": "Micron falls about 10% despite strong earnings, cooling memory chip stocks",
-   "source": "WSJ / Dow Jones"
+   "headline": "Micron cae cerca de 8% pese a resultados récord, por una guía que decepcionó a los más optimistas",
+   "headline_en": "Micron falls about 8% despite record results as its guidance disappoints the most optimistic forecasts",
+   "source": "The Motley Fool"
   },
   {
-   "headline": "El Banco de Japón sube su tasa a 1.50%, el nivel más alto desde 1995",
-   "headline_en": "Bank of Japan raises rates to 1.50%, highest since 1995",
-   "source": "Reuters / Dow Jones"
-  },
-  {
-   "headline": "Triple witching récord: vencen hoy opciones por unos $7.6 billones",
-   "headline_en": "Record triple witching: about $7.6 trillion in options expire today",
-   "source": "Citigroup / Bloomberg"
-  },
-  {
-   "headline": "La confianza del consumidor de EE.UU. mejora en diciembre más de lo previsto",
-   "headline_en": "U.S. consumer sentiment improves in December more than expected",
+   "headline": "El Banco de Japón sube su tasa a 1.50%, el nivel más alto desde 1995, en su tercer aumento del año",
+   "headline_en": "Bank of Japan raises rates to 1.50%, the highest since 1995, in its third hike of the year",
    "source": "Dow Jones"
   },
   {
-   "headline": "Trump ataca a la Fed y dice que EE.UU. debería tener las tasas más bajas del mundo",
-   "headline_en": "Trump attacks the Fed, saying the U.S. should have the lowest interest rates in the world",
-   "source": "GMT Eight"
+   "headline": "La confianza del consumidor de Michigan sube a 56.4 en diciembre, máximo de 10 meses",
+   "headline_en": "University of Michigan consumer sentiment rises to 56.4 in December, a 10-month high",
+   "source": "CNBC"
+  },
+  {
+   "headline": "El Brent se mantiene cerca de $90 tras su mayor subida de dos días en más de tres meses",
+   "headline_en": "Brent holds near $90 after its biggest two-day gain in more than three months",
+   "source": "CNBC"
   }
  ],
  "ultima_hora": {
