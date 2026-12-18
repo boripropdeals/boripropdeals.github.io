@@ -1,50 +1,50 @@
 {
- "updated_at": "2026-12-18T15:00:37.996349+00:00",
+ "updated_at": "2026-12-18T15:02:11.310705+00:00",
  "nq": {
-  "price": 27735.5,
-  "change_points": 349.75,
-  "percent_change": 1.28
+  "price": 27747.25,
+  "change_points": 361.5,
+  "percent_change": 1.32
  },
  "gold": {
-  "price": 3649.9,
-  "change_points": -84.7,
-  "percent_change": -2.27
+  "price": 3649.0,
+  "change_points": -85.6,
+  "percent_change": -2.29
  },
  "oil": {
-  "price": 80.82,
-  "change_points": -0.69,
-  "percent_change": -0.85
+  "price": 80.79,
+  "change_points": -0.72,
+  "percent_change": -0.88
  },
  "headlines": [
   {
-   "headline": "El Nasdaq se enfría en premarket tras el rally histórico de chips: Nvidia subió 12% el jueves y Micron cae tras sus resultados",
-   "headline_en": "Nasdaq cools premarket after historic chip rally: Nvidia rose 12% Thursday and Micron falls after earnings",
-   "source": "WSJ / Reuters"
-  },
-  {
-   "headline": "Hoy vence un récord de $7.6 billones en opciones en el triple witching trimestral, riesgo de volatilidad al cierre",
-   "headline_en": "Record $7.6 trillion in options expire today in quarterly triple witching, volatility risk into the close",
-   "source": "Citigroup / Bloomberg"
-  },
-  {
-   "headline": "El Banco de Japón sube su tasa a 1.5%, la más alta en 31 años; el BCE también subió y el Banco de Inglaterra mantuvo en 4%",
-   "headline_en": "Bank of Japan raises rate to 1.5%, a 31-year high; ECB also hiked while Bank of England held at 4%",
-   "source": "CNBC"
-  },
-  {
-   "headline": "El Brent ronda $89 tras ataques de Irán a al menos ocho petroleros cerca del estrecho de Ormuz",
-   "headline_en": "Brent trades near $89 after Iran attacks at least eight oil tankers near the Strait of Hormuz",
-   "source": "Reuters / CNBC"
-  },
-  {
-   "headline": "Trump presiona a la Fed y dice que EE.UU. debería tener las tasas más bajas del mundo para pagar la deuda",
-   "headline_en": "Trump pressures the Fed, saying the U.S. should have the worlds lowest interest rates to pay down debt",
+   "headline": "Nasdaq sube 4.14% en su segundo mejor día de 2026; Nvidia salta 11.7% y lidera el rebote de chips",
+   "headline_en": "Nasdaq jumps 4.14% in its second-best day of 2026; Nvidia surges 11.7% to lead chip rebound",
    "source": "Reuters"
   },
   {
-   "headline": "El S&P 500 cerró el jueves en 7,196.60 (+3.19%) y el Nasdaq en 24,420.18 (+4.14%), su segundo mejor día de 2026",
-   "headline_en": "S&P 500 closed Thursday at 7,196.60 (+3.19%) and Nasdaq at 24,420.18 (+4.14%), its second-best day of 2026",
-   "source": "WSJ"
+   "headline": "Banco de Japón sube tasas a 1.50%, máximo en 31 años; el BCE también sube y el Banco de Inglaterra mantiene en 4.00%",
+   "headline_en": "Bank of Japan hikes rates to 1.50%, a 31-year high; ECB also hikes as Bank of England holds at 4.00%",
+   "source": "Reuters"
+  },
+  {
+   "headline": "Hoy vence el triple witching más grande de la historia: $7.6 billones en opciones expiran",
+   "headline_en": "Largest triple witching in history expires today: $7.6 trillion in options set to expire",
+   "source": "Bloomberg"
+  },
+  {
+   "headline": "Micron cae cerca de 5% tras resultados y arrastra al hardware de IA; futuros del Nasdaq bajan",
+   "headline_en": "Micron falls about 5% after earnings and drags AI hardware; Nasdaq futures ease",
+   "source": "Reuters"
+  },
+  {
+   "headline": "Petróleo Brent sube 4% a $89.66 por ataques a tanqueros cerca del Estrecho de Ormuz; bono a 10 años en 4.97%",
+   "headline_en": "Brent crude rises 4% to $89.66 on tanker strikes near Strait of Hormuz; 10-year yield at 4.97%",
+   "source": "Reuters"
+  },
+  {
+   "headline": "Solicitudes de desempleo en EE.UU. caen a mínimo de 57 años; hoy encuesta de Michigan e indicadores líderes",
+   "headline_en": "U.S. jobless claims fall to a 57-year low; Michigan survey and leading indicators due today",
+   "source": "Reuters"
   }
  ],
  "ultima_hora": {
