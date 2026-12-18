@@ -1,50 +1,50 @@
 {
- "updated_at": "2026-12-18T12:00:38.480402+00:00",
+ "updated_at": "2026-12-18T12:02:20.279996+00:00",
  "nq": {
-  "price": 27547.0,
-  "change_points": 161.25,
-  "percent_change": 0.59
+  "price": 27550.0,
+  "change_points": 164.25,
+  "percent_change": 0.6
  },
  "gold": {
-  "price": 3665.7,
-  "change_points": -68.9,
-  "percent_change": -1.84
+  "price": 3665.4,
+  "change_points": -69.2,
+  "percent_change": -1.85
  },
  "oil": {
-  "price": 80.2,
-  "change_points": -1.31,
-  "percent_change": -1.61
+  "price": 80.18,
+  "change_points": -1.33,
+  "percent_change": -1.63
  },
  "headlines": [
   {
-   "headline": "Wall Street explota: Nasdaq +4.14% y S&P 500 +3.19% con el regreso del optimismo en IA",
-   "headline_en": "Wall Street surges: Nasdaq +4.14% and S&P 500 +3.19% as AI optimism returns",
-   "source": "WSJ"
+   "headline": "Futuros del Nasdaq caen 0.5% tras el rally del jueves; la guía de Micron enfría a los chips",
+   "headline_en": "Nasdaq futures fall 0.5% after Thursday rally as Micron guidance cools chip stocks",
+   "source": "Morningstar / Dow Jones"
   },
   {
-   "headline": "Nvidia vuela cerca de 12% y lidera el rebote de los chips por segundo día",
-   "headline_en": "Nvidia soars nearly 12%, leading the chip rebound for a second day",
-   "source": "CNBC / Yahoo Finance"
+   "headline": "El S&P 500 subió 3.19% el jueves, su mejor día desde el 23 de noviembre; Nasdaq +4.14%",
+   "headline_en": "S&P 500 rose 3.19% Thursday, its best day since Nov. 23; Nasdaq +4.14%",
+   "source": "FXStreet / Deutsche Bank"
   },
   {
-   "headline": "Solicitudes de desempleo caen a 181,000, mínimo de varias décadas",
-   "headline_en": "Jobless claims fall to 181,000, matching a multidecade low",
-   "source": "Departamento del Trabajo / WSJ"
+   "headline": "El Banco de Japón sube su tasa a 1.50%, máximo en 31 años; el BCE a 2.75% y el Banco de Inglaterra mantiene 4%",
+   "headline_en": "Bank of Japan raises rate to 1.50%, a 31-year high; ECB to 2.75%, Bank of England holds at 4%",
+   "source": "The Perspective Daily"
   },
   {
-   "headline": "Banco de Inglaterra sorprende y mantiene la tasa en 4.00%; el BCE sube 25 puntos base",
-   "headline_en": "Bank of England surprises, holds rate at 4.00%; ECB hikes 25 basis points",
-   "source": "StoneX / Reuters"
+   "headline": "El Brent rebota 7.6% en dos días hasta $89.47 por ataques de Irán a petroleros en el estrecho de Ormuz",
+   "headline_en": "Brent crude rebounds 7.6% in two days to $89.47 after Iran strikes tankers in Strait of Hormuz",
+   "source": "Upstox"
   },
   {
-   "headline": "Petróleo sigue subiendo: Brent cerca de $89 tras ataques a tanqueros en el Golfo",
-   "headline_en": "Oil keeps climbing: Brent near $89 after tanker attacks in the Gulf",
-   "source": "Reuters"
+   "headline": "Hoy: vencimiento trimestral récord de opciones y futuros y rebalanceo del S&P 500 y Nasdaq-100 al cierre",
+   "headline_en": "Today: record quarterly options and futures expiry and S&P 500 / Nasdaq-100 rebalance at the close",
+   "source": "The Perspective Daily"
   },
   {
-   "headline": "Micron reporta resultados tras el cierre; el mercado espera la confirmación del rally de chips",
-   "headline_en": "Micron reports after the close; market awaits confirmation of the chip rally",
-   "source": "TheStreet / TipRanks"
+   "headline": "Carnival y Darden reportan antes de la apertura; sentimiento final de Michigan a las 9:00am CT",
+   "headline_en": "Carnival and Darden report before the open; final Michigan sentiment at 10:00am ET",
+   "source": "The Perspective Daily"
   }
  ],
  "ultima_hora": {
