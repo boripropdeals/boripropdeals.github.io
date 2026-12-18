@@ -1,13 +1,13 @@
 {
- "updated_at": "2026-12-18T19:02:32.804129+00:00",
+ "updated_at": "2026-12-18T19:02:38.514706+00:00",
  "nq": {
-  "price": 28053.0,
-  "change_points": 667.25,
-  "percent_change": 2.44
+  "price": 28056.25,
+  "change_points": 670.5,
+  "percent_change": 2.45
  },
  "gold": {
-  "price": 3674.0,
-  "change_points": -60.6,
+  "price": 3674.1,
+  "change_points": -60.5,
   "percent_change": -1.62
  },
  "oil": {
@@ -17,33 +17,33 @@
  },
  "headlines": [
   {
-   "headline": "Wall Street sube más de 1% por tercer día en el triple witching récord de $7.6 billones; vuelve la esperanza del Santa rally",
-   "headline_en": "Wall Street rises over 1% for a third straight day in record $7.6 trillion triple witching; Santa rally hopes return",
-   "source": "The Motley Fool / WSJ"
+   "headline": "Wall Street sube cerca de 1.4% por tercer día en el triple witching récord de $7.6 billones; revive la esperanza del Santa rally",
+   "headline_en": "Wall Street rises about 1.4% for a third straight day in record $7.6 trillion triple witching; Santa rally hopes return",
+   "source": "The Motley Fool / Bloomberg"
   },
   {
-   "headline": "Micron cae cerca de 8% pese a resultados récord: su guía cautelosa de memoria enfría a los chips",
-   "headline_en": "Micron falls about 8% despite record results: cautious memory guidance cools chip stocks",
-   "source": "CNBC"
+   "headline": "Micron recorta su caída a cerca de 6% pese a resultados récord: su guía cautelosa enfría a los chips y el dinero rota a software",
+   "headline_en": "Micron trims its drop to about 6% despite record results: cautious guidance cools chips as money rotates into software",
+   "source": "Investor's Business Daily"
   },
   {
-   "headline": "El Banco de Japón sube su tasa a 1.50%, el nivel más alto en 31 años, con voto 7-2",
-   "headline_en": "Bank of Japan raises policy rate to 1.50%, highest in 31 years, in 7-2 vote",
-   "source": "Investrade"
+   "headline": "El Banco de Japón sube su tasa a 1.50%, el nivel más alto desde 1995, con voto 7-2",
+   "headline_en": "Bank of Japan raises policy rate to 1.50%, highest since 1995, in 7-2 vote",
+   "source": "Reuters / CNBC"
   },
   {
-   "headline": "La confianza del consumidor de Michigan sube a 56.4 en diciembre, máximo de 10 meses",
-   "headline_en": "University of Michigan consumer sentiment rises to 56.4 in December, a 10-month high",
-   "source": "CNBC TV18"
+   "headline": "Trump ataca a la Fed y exige las tasas más bajas del mundo tras dos subidas de Warsh",
+   "headline_en": "Trump attacks the Fed, demanding the world's lowest rates after two Warsh hikes",
+   "source": "Investing.com"
   },
   {
-   "headline": "El Brent se mantiene cerca de $90 tras su mayor subida en dos días en más de tres meses",
-   "headline_en": "Brent holds near $90 after its biggest two-day gain in more than three months",
-   "source": "CNBC TV18"
+   "headline": "El Brent se mantiene cerca de $89 tras los ataques a petroleros en Ormuz",
+   "headline_en": "Brent holds near $89 after tanker attacks near the Strait of Hormuz",
+   "source": "CNBC / Reuters"
   },
   {
-   "headline": "BlackBerry se dispara 14% por ventas récord de QNX; Nike cae tras resultados decepcionantes",
-   "headline_en": "BlackBerry soars 14% on record QNX sales; Nike slides on disappointing earnings",
+   "headline": "BlackBerry se dispara 14% por ventas récord de QNX; Nike cae cerca de 5% tras resultados decepcionantes",
+   "headline_en": "BlackBerry soars 14% on record QNX sales; Nike slides about 5% on disappointing earnings",
    "source": "The Motley Fool"
   }
  ],
