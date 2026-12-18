@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-18T13:30:33.233400+00:00",
+ "updated_at": "2026-12-18T13:32:14.761012+00:00",
  "nq": {
-  "price": 27506.25,
-  "change_points": 120.5,
+  "price": 27506.0,
+  "change_points": 120.25,
   "percent_change": 0.44
  },
  "gold": {
-  "price": 3670.5,
-  "change_points": -64.1,
-  "percent_change": -1.72
+  "price": 3669.4,
+  "change_points": -65.2,
+  "percent_change": -1.75
  },
  "oil": {
-  "price": 80.42,
-  "change_points": -1.09,
-  "percent_change": -1.34
+  "price": 80.37,
+  "change_points": -1.14,
+  "percent_change": -1.4
  },
  "headlines": [
   {
    "headline": "Futuros del Nasdaq caen cerca de 0.5% en premarket: la guía de Micron enfría el rally de chips e IA tras el salto del jueves",
-   "headline_en": "Nasdaq futures fall about 0.5% premarket as Micron guidance cools the chip and AI rally after Thursday's jump",
-   "source": "Barchart / Dow Jones"
+   "headline_en": "Nasdaq futures fall about 0.5% premarket as Micron guidance cools the chip and AI rally after Thursday jump",
+   "source": "Morningstar / Dow Jones"
   },
   {
    "headline": "Hoy vence un récord de $7.6 billones en opciones en el triple witching trimestral, con rebalanceo del Nasdaq-100 al cierre",
    "headline_en": "Record $7.6 trillion in options expire today in quarterly triple witching, with Nasdaq-100 reconstitution at the close",
-   "source": "Barchart / Citigroup"
+   "source": "Citigroup / Bloomberg"
   },
   {
    "headline": "El Banco de Japón sube su tasa a 1.5%, la más alta desde 1995, en su tercera alza del año",
@@ -32,8 +32,8 @@
    "source": "GMT Eight"
   },
   {
-   "headline": "El jueves el S&P 500 subió 3.19% y el Nasdaq 4.14%; Nvidia saltó 11.8% por esperanzas de más exportaciones de chips a China",
-   "headline_en": "Thursday the S&P 500 rose 3.19% and Nasdaq 4.14%; Nvidia jumped 11.8% on hopes for more chip exports to China",
+   "headline": "El jueves el Nasdaq saltó 4.14% y Nvidia 11.8% por esperanzas de más exportaciones de chips a China",
+   "headline_en": "Thursday the Nasdaq jumped 4.14% and Nvidia 11.8% on hopes for more chip exports to China",
    "source": "Seoul Economic Daily / Reuters"
   },
   {
@@ -44,7 +44,7 @@
   {
    "headline": "A las 9:00am CT sale el sentimiento del consumidor de Michigan final de diciembre; el bono a 10 años ronda 4.98%",
    "headline_en": "Final December University of Michigan consumer sentiment is due at 9:00am CT; the 10-year Treasury yield trades near 4.98%",
-   "source": "Barchart / Dow Jones"
+   "source": "Dow Jones"
   }
  ],
  "ultima_hora": {
