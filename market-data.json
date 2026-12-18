@@ -1,19 +1,19 @@
 {
- "updated_at": "2026-12-18T20:00:34.038212+00:00",
+ "updated_at": "2026-12-18T20:02:18.195050+00:00",
  "nq": {
-  "price": 28071.25,
-  "change_points": 685.5,
-  "percent_change": 2.5
+  "price": 28078.5,
+  "change_points": 692.75,
+  "percent_change": 2.53
  },
  "gold": {
-  "price": 3671.1,
-  "change_points": -63.5,
-  "percent_change": -1.7
+  "price": 3671.4,
+  "change_points": -63.2,
+  "percent_change": -1.69
  },
  "oil": {
-  "price": 80.78,
-  "change_points": -0.73,
-  "percent_change": -0.9
+  "price": 80.76,
+  "change_points": -0.75,
+  "percent_change": -0.92
  },
  "headlines": [
   {
@@ -43,7 +43,7 @@
   },
   {
    "headline": "Trump ataca a la Fed y dice que EE.UU. debería tener las tasas más bajas del mundo",
-   "headline_en": "Trump attacks the Fed, saying the U.S. should have the world's lowest interest rates",
+   "headline_en": "Trump attacks the Fed, saying the U.S. should have the lowest interest rates in the world",
    "source": "GMT Eight"
   }
  ],
