@@ -1,50 +1,50 @@
 {
- "updated_at": "2026-12-18T17:00:32.130627+00:00",
+ "updated_at": "2026-12-18T17:02:10.327591+00:00",
  "nq": {
-  "price": 28039.25,
-  "change_points": 653.5,
-  "percent_change": 2.39
+  "price": 28051.75,
+  "change_points": 666.0,
+  "percent_change": 2.43
  },
  "gold": {
-  "price": 3666.3,
-  "change_points": -68.3,
-  "percent_change": -1.83
+  "price": 3668.4,
+  "change_points": -66.2,
+  "percent_change": -1.77
  },
  "oil": {
-  "price": 80.84,
-  "change_points": -0.67,
-  "percent_change": -0.82
+  "price": 80.71,
+  "change_points": -0.8,
+  "percent_change": -0.98
  },
  "headlines": [
   {
-   "headline": "Wall Street sube por tercer día seguido y apunta a cerrar la semana en verde tras el rebote de chips",
-   "headline_en": "Wall Street rises for a third straight session, on track for a weekly gain after the chip rebound",
-   "source": "CNBC TV18"
+   "headline": "Wall Street sube por tercer día seguido tras el rebote de los chips; el Nasdaq suma más de 3% en la semana",
+   "headline_en": "Wall Street rises for a third straight session after the chip rebound; Nasdaq up over 3% on the week",
+   "source": "CNBC"
   },
   {
-   "headline": "Micron cae más de 8% pese a superar estimados: su guía enfría a los semiconductores",
-   "headline_en": "Micron falls more than 8% despite beating estimates as guidance cools chip stocks",
-   "source": "CNBC TV18"
+   "headline": "Micron cae más de 8% tras su guía trimestral y frena el avance del Nasdaq",
+   "headline_en": "Micron falls over 8% after its quarterly guidance, weighing on the Nasdaq",
+   "source": "CNBC"
   },
   {
-   "headline": "Triple witching récord hoy: vencen $7.6 billones en opciones y rebalancean S&P y Nasdaq 100",
-   "headline_en": "Record triple witching today: $7.6 trillion in options expire with S&P and Nasdaq 100 rebalances",
+   "headline": "El Banco de Japón sube su tasa a 1.50%, máximo en 31 años, con voto 7-2",
+   "headline_en": "Bank of Japan hikes its rate to 1.50%, a 31-year high, in a 7-2 vote",
    "source": "Investrade"
   },
   {
-   "headline": "Banco de Japón sube tasas a 1.50%, su nivel más alto desde 1995, en votación 7-2",
-   "headline_en": "Bank of Japan raises rates to 1.50%, its highest since 1995, in a 7-2 vote",
-   "source": "Investrade"
+   "headline": "Hoy vence el mayor triple witching de la historia: $7.6 billones en opciones y rebalanceo del Nasdaq-100",
+   "headline_en": "Largest triple witching in history expires today: $7.6 trillion in options and Nasdaq-100 rebalance",
+   "source": "Bloomberg"
   },
   {
-   "headline": "Confianza del consumidor de EE.UU. sube a máximo de 10 meses en diciembre: 56.4",
-   "headline_en": "U.S. consumer sentiment rises to a 10-month high in December at 56.4",
-   "source": "CNBC TV18"
+   "headline": "La confianza del consumidor de Michigan sube a 56.4 en diciembre, máximo en 10 meses",
+   "headline_en": "Michigan consumer sentiment rises to 56.4 in December, a 10-month high",
+   "source": "CNBC"
   },
   {
-   "headline": "Petróleo se mantiene cerca de $90 el Brent tras ataques a petroleros en el Golfo",
-   "headline_en": "Oil holds near $90 Brent after tanker attacks in the Gulf",
-   "source": "CNBC TV18"
+   "headline": "El Brent se mantiene cerca de $90 tras ataques a petroleros cerca del estrecho de Ormuz",
+   "headline_en": "Brent holds near $90 after tanker attacks near the Strait of Hormuz",
+   "source": "Reuters"
   }
  ],
  "ultima_hora": {
