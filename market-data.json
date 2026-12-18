@@ -1,25 +1,25 @@
 {
- "updated_at": "2026-12-18T13:00:32.362402+00:00",
+ "updated_at": "2026-12-18T13:02:12.386561+00:00",
  "nq": {
-  "price": 27549.75,
-  "change_points": 164.0,
-  "percent_change": 0.6
+  "price": 27542.5,
+  "change_points": 156.75,
+  "percent_change": 0.57
  },
  "gold": {
-  "price": 3675.7,
-  "change_points": -58.9,
-  "percent_change": -1.58
+  "price": 3675.4,
+  "change_points": -59.2,
+  "percent_change": -1.59
  },
  "oil": {
-  "price": 80.28,
-  "change_points": -1.23,
-  "percent_change": -1.51
+  "price": 80.26,
+  "change_points": -1.25,
+  "percent_change": -1.53
  },
  "headlines": [
   {
-   "headline": "Futuros del Nasdaq caen cerca de 0.5% en premarket: la guía de Micron enfría el rally de chips e IA",
-   "headline_en": "Nasdaq futures fall about 0.5% premarket as Micron guidance cools the chip and AI rally",
-   "source": "Barchart"
+   "headline": "Futuros del Nasdaq caen cerca de 0.5% en premarket: la guía de Micron enfría el rally de chips e IA tras el salto del jueves",
+   "headline_en": "Nasdaq futures fall about 0.5% premarket as Micron guidance cools the chip and AI rally after Thursday's jump",
+   "source": "Barchart / Dow Jones"
   },
   {
    "headline": "Hoy vence un récord de $7.6 billones en opciones en el triple witching trimestral, con rebalanceo del Nasdaq-100 al cierre",
@@ -34,17 +34,17 @@
   {
    "headline": "El jueves el S&P 500 subió 3.19% y el Nasdaq 4.14%; Nvidia saltó 11.8% por esperanzas de más exportaciones de chips a China",
    "headline_en": "Thursday the S&P 500 rose 3.19% and Nasdaq 4.14%; Nvidia jumped 11.8% on hopes for more chip exports to China",
-   "source": "Seoul Economic Daily"
+   "source": "Seoul Economic Daily / Reuters"
   },
   {
-   "headline": "Trump dice estar decepcionado con Warsh y presiona a la Fed: EE.UU. debería tener las tasas más bajas del mundo",
-   "headline_en": "Trump says he is disappointed in Warsh and pressures the Fed: the U.S. should have the world's lowest interest rates",
+   "headline": "El Brent ronda $89 tras subir 4% el jueves por ataques de Irán a petroleros en el estrecho de Ormuz",
+   "headline_en": "Brent trades near $89 after rising 4% Thursday on Iran tanker attacks in the Strait of Hormuz",
    "source": "Reuters"
   },
   {
-   "headline": "El Brent ronda $89 tras subir 4% el jueves por ataques de Irán a petroleros en Medio Oriente",
-   "headline_en": "Brent trades near $89 after rising 4% Thursday on Iran tanker attacks in the Middle East",
-   "source": "Reuters"
+   "headline": "A las 9:00am CT sale el sentimiento del consumidor de Michigan final de diciembre; el bono a 10 años ronda 4.98%",
+   "headline_en": "Final December University of Michigan consumer sentiment is due at 9:00am CT; the 10-year Treasury yield trades near 4.98%",
+   "source": "Barchart / Dow Jones"
   }
  ],
  "ultima_hora": {
