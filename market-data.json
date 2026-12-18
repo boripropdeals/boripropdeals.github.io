@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T22:30:51.317211+00:00",
+ "updated_at": "2026-12-18T22:32:42.331316+00:00",
  "nq": {
   "price": 28126.0,
   "change_points": 740.25,
@@ -17,34 +17,34 @@
  },
  "headlines": [
   {
-   "headline": "Wall Street cierra al alza por tercer día seguido: Nasdaq +1.92%, S&P 500 +1.46% y Dow +601 puntos, su mejor racha de tres días desde abril de 2025",
-   "headline_en": "Wall Street closes higher for a third straight day: Nasdaq +1.92%, S&P 500 +1.46% and Dow +601 points, its best three-day run since April 2025",
-   "source": "WSJ / AP"
-  },
-  {
-   "headline": "Triple witching récord: vencen cerca de $7.6 billones en opciones en la mayor expiración concentrada de la historia",
-   "headline_en": "Record triple witching: about $7.6 trillion in options expire in the largest concentrated expiration in history",
-   "source": "Citigroup / The Motley Fool"
-  },
-  {
-   "headline": "Micron cae 6.22% pese a resultados récord, arrastrando a los chips de memoria tras el rally del jueves",
-   "headline_en": "Micron falls 6.22% despite record results, dragging memory chips after Thursday rally",
-   "source": "CNBC"
-  },
-  {
-   "headline": "El Banco de Japón sube su tasa a 1.50%, el nivel más alto desde 1995, en su tercer aumento del año",
-   "headline_en": "Bank of Japan raises rates to 1.50%, the highest since 1995, in its third hike of the year",
-   "source": "Dow Jones / Morningstar"
-  },
-  {
-   "headline": "La confianza del consumidor de Michigan sube a 56.4 en diciembre, máximo de 10 meses",
-   "headline_en": "University of Michigan consumer sentiment rises to 56.4 in December, a 10-month high",
-   "source": "CNBC"
-  },
-  {
-   "headline": "Optimismo en IA y conversaciones Trump-Xi sobre semiconductores impulsan el rally de fin de semana",
-   "headline_en": "AI optimism and Trump-Xi talks on semiconductors fuel the end-of-week rally",
+   "headline": "Wall Street cierra la semana en verde: S&P 500 +1.46% a 7,301 y Nasdaq +1.92% a 24,888",
+   "headline_en": "Wall Street ends the week higher: S&P 500 +1.46% to 7,301, Nasdaq +1.92% to 24,888",
    "source": "WSJ"
+  },
+  {
+   "headline": "El Nasdaq sale de corrección, +10% desde su mínimo del 20 de noviembre, y revive el rally de Santa",
+   "headline_en": "Nasdaq exits correction, up 10% from its Nov. 20 low, as Santa rally hopes revive",
+   "source": "WSJ"
+  },
+  {
+   "headline": "Micron cae 6.22% pese a resultados récord; su guía enfría a los chips de memoria",
+   "headline_en": "Micron falls 6.22% despite record results as guidance cools memory-chip stocks",
+   "source": "The Motley Fool"
+  },
+  {
+   "headline": "El Banco de Japón sube tasas a 1.50%, su nivel más alto desde 1995, en su tercera alza del año",
+   "headline_en": "Bank of Japan raises rates to 1.50%, highest since 1995, in third hike of the year",
+   "source": "WSJ"
+  },
+  {
+   "headline": "La confianza del consumidor de Michigan sube por segundo mes y toca su máximo desde antes del conflicto con Irán",
+   "headline_en": "Michigan consumer sentiment rises for a second month to its highest since before the Iran conflict",
+   "source": "WSJ"
+  },
+  {
+   "headline": "Triple witching récord: vencen unos $7.6 billones en opciones y el VIX se desploma a 17.4",
+   "headline_en": "Record triple witching: about $7.6 trillion in options expire as VIX plunges to 17.4",
+   "source": "The Motley Fool"
   }
  ],
  "ultima_hora": {
