@@ -1,19 +1,19 @@
 {
- "updated_at": "2026-12-18T14:00:36.566626+00:00",
+ "updated_at": "2026-12-18T14:02:16.538192+00:00",
  "nq": {
-  "price": 27480.25,
-  "change_points": 94.5,
-  "percent_change": 0.35
+  "price": 27496.25,
+  "change_points": 110.5,
+  "percent_change": 0.4
  },
  "gold": {
-  "price": 3656.8,
-  "change_points": -77.8,
-  "percent_change": -2.08
+  "price": 3657.6,
+  "change_points": -77.0,
+  "percent_change": -2.06
  },
  "oil": {
-  "price": 80.86,
-  "change_points": -0.65,
-  "percent_change": -0.8
+  "price": 80.84,
+  "change_points": -0.67,
+  "percent_change": -0.82
  },
  "headlines": [
   {
@@ -27,18 +27,18 @@
    "source": "Citigroup / Bloomberg"
   },
   {
-   "headline": "El Banco de Japón sube su tasa a 1.5%, la más alta desde 1995, en su tercera alza del año",
-   "headline_en": "Bank of Japan raises its policy rate to 1.5%, the highest since 1995, in its third hike this year",
-   "source": "GMT Eight"
+   "headline": "El Banco de Japón sube su tasa a 1.5%, la más alta en 31 años, en su tercera alza del año",
+   "headline_en": "Bank of Japan raises its policy rate to 1.5%, the highest in 31 years, in its third hike this year",
+   "source": "CNBC"
   },
   {
-   "headline": "El jueves el Nasdaq saltó 4.14% y Nvidia 11.8% por esperanzas de más exportaciones de chips a China",
-   "headline_en": "Thursday the Nasdaq jumped 4.14% and Nvidia 11.8% on hopes for more chip exports to China",
-   "source": "Seoul Economic Daily / Reuters"
+   "headline": "El Brent ronda $89 tras los ataques de Irán a al menos ocho petroleros cerca del estrecho de Ormuz",
+   "headline_en": "Brent trades near $89 after Iran attacks at least eight oil tankers near the Strait of Hormuz",
+   "source": "Reuters / CNBC"
   },
   {
-   "headline": "El Brent ronda $89 tras subir 4% el jueves por ataques de Irán a petroleros en el estrecho de Ormuz",
-   "headline_en": "Brent trades near $89 after rising 4% Thursday on Iran tanker attacks in the Strait of Hormuz",
+   "headline": "Trump dice estar decepcionado con Warsh y pide las tasas más bajas del mundo para pagar la deuda",
+   "headline_en": "Trump says he is disappointed so far with Fed Chair Warsh and wants the worlds lowest rates to pay down debt",
    "source": "Reuters"
   },
   {
