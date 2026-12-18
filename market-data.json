@@ -1,35 +1,40 @@
 {
- "updated_at": "2026-12-18T21:32:42.421403+00:00",
+ "updated_at": "2026-12-18T21:33:00.784816+00:00",
  "nq": {
-  "price": 28105.0,
-  "change_points": 719.25,
-  "percent_change": 2.63
+  "price": 28110.25,
+  "change_points": 724.5,
+  "percent_change": 2.65
  },
  "gold": {
-  "price": 3668.6,
-  "change_points": -66.0,
+  "price": 3668.5,
+  "change_points": -66.1,
   "percent_change": -1.77
  },
  "oil": {
-  "price": 80.96,
-  "change_points": -0.55,
-  "percent_change": -0.67
+  "price": 80.97,
+  "change_points": -0.54,
+  "percent_change": -0.66
  },
  "headlines": [
   {
-   "headline": "Wall Street sube por tercer día seguido en pleno triple witching de $7.6 billones y revive la esperanza del Santa rally",
-   "headline_en": "Wall Street rises for a third straight day amid a $7.6 trillion triple witching, reviving Santa rally hopes",
-   "source": "The Motley Fool"
+   "headline": "Wall Street cierra al alza por tercer día seguido: Nasdaq +1.92%, S&P 500 +1.46% y Dow +601 puntos, su mejor racha de tres días desde abril de 2025",
+   "headline_en": "Wall Street closes higher for a third straight day: Nasdaq +1.92%, S&P 500 +1.46% and Dow +601 points, its best three-day run since April 2025",
+   "source": "AP / CNBC"
   },
   {
-   "headline": "Micron cae cerca de 8% pese a resultados récord, por una guía que decepcionó a los más optimistas",
-   "headline_en": "Micron falls about 8% despite record results as its guidance disappoints the most optimistic forecasts",
-   "source": "The Motley Fool"
+   "headline": "Triple witching récord: vencen cerca de $7.6 billones en opciones y Anthropic entra al Nasdaq-100 el lunes",
+   "headline_en": "Record triple witching: about $7.6 trillion in options expire as Anthropic joins the Nasdaq-100 on Monday",
+   "source": "Citigroup / Bloomberg"
+  },
+  {
+   "headline": "Micron cae con fuerza pese a resultados récord, arrastrando a los chips de memoria tras el rally del jueves",
+   "headline_en": "Micron falls sharply despite record results, dragging memory chips after Thursday rally",
+   "source": "CNBC"
   },
   {
    "headline": "El Banco de Japón sube su tasa a 1.50%, el nivel más alto desde 1995, en su tercer aumento del año",
    "headline_en": "Bank of Japan raises rates to 1.50%, the highest since 1995, in its third hike of the year",
-   "source": "Dow Jones"
+   "source": "Reuters"
   },
   {
    "headline": "La confianza del consumidor de Michigan sube a 56.4 en diciembre, máximo de 10 meses",
@@ -37,9 +42,9 @@
    "source": "CNBC"
   },
   {
-   "headline": "El Brent se mantiene cerca de $90 tras su mayor subida de dos días en más de tres meses",
-   "headline_en": "Brent holds near $90 after its biggest two-day gain in more than three months",
-   "source": "CNBC"
+   "headline": "El rendimiento del Tesoro a 10 años se mantiene cerca de 4.98% y el Brent cerca de $90 tras los ataques a petroleros en Ormuz",
+   "headline_en": "The 10-year Treasury yield holds near 4.98% and Brent near $90 after tanker attacks in the Strait of Hormuz",
+   "source": "AP / CNBC"
   }
  ],
  "ultima_hora": {
