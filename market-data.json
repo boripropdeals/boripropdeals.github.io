@@ -1,50 +1,50 @@
 {
- "updated_at": "2026-12-18T19:30:33.185552+00:00",
+ "updated_at": "2026-12-18T19:32:28.048582+00:00",
  "nq": {
-  "price": 28041.75,
-  "change_points": 656.0,
-  "percent_change": 2.4
+  "price": 28040.5,
+  "change_points": 654.75,
+  "percent_change": 2.39
  },
  "gold": {
-  "price": 3668.7,
-  "change_points": -65.9,
+  "price": 3669.0,
+  "change_points": -65.6,
   "percent_change": -1.76
  },
  "oil": {
-  "price": 80.81,
-  "change_points": -0.7,
-  "percent_change": -0.86
+  "price": 80.83,
+  "change_points": -0.68,
+  "percent_change": -0.83
  },
  "headlines": [
   {
-   "headline": "Wall Street sube cerca de 1.4% por tercer día en el triple witching récord de $7.6 billones; revive la esperanza del Santa rally",
-   "headline_en": "Wall Street rises about 1.4% for a third straight day in record $7.6 trillion triple witching; Santa rally hopes return",
-   "source": "The Motley Fool / Bloomberg"
+   "headline": "Wall Street sube más de 1% por tercer día seguido en el triple witching récord de $7.6 billones; revive la esperanza del Santa rally",
+   "headline_en": "Wall Street rises over 1% for a third straight day in record $7.6 trillion triple witching; Santa rally hopes return",
+   "source": "Reuters / The Motley Fool"
   },
   {
-   "headline": "Micron recorta su caída a cerca de 6% pese a resultados récord: su guía cautelosa enfría a los chips y el dinero rota a software",
-   "headline_en": "Micron trims its drop to about 6% despite record results: cautious guidance cools chips as money rotates into software",
-   "source": "Investor's Business Daily"
+   "headline": "Micron cae cerca de 8% pese a resultados récord: su guía cautelosa enfría a los chips de memoria",
+   "headline_en": "Micron falls about 8% despite record results: cautious guidance cools memory chips",
+   "source": "CNBC / The Motley Fool"
   },
   {
-   "headline": "El Banco de Japón sube su tasa a 1.50%, el nivel más alto desde 1995, con voto 7-2",
-   "headline_en": "Bank of Japan raises policy rate to 1.50%, highest since 1995, in 7-2 vote",
-   "source": "Reuters / CNBC"
+   "headline": "El Banco de Japón sube su tasa a 1.50%, el nivel más alto desde 1995",
+   "headline_en": "Bank of Japan raises policy rate to 1.50%, highest since 1995",
+   "source": "Reuters"
   },
   {
-   "headline": "Trump ataca a la Fed y exige las tasas más bajas del mundo tras dos subidas de Warsh",
-   "headline_en": "Trump attacks the Fed, demanding the world's lowest rates after two Warsh hikes",
-   "source": "Investing.com"
+   "headline": "La confianza del consumidor de EE.UU. sube a máximo de 10 meses en diciembre, a 56.4 según Michigan",
+   "headline_en": "U.S. consumer sentiment rises to a 10-month high in December, to 56.4 in Michigan survey",
+   "source": "CNBC"
   },
   {
-   "headline": "El Brent se mantiene cerca de $89 tras los ataques a petroleros en Ormuz",
-   "headline_en": "Brent holds near $89 after tanker attacks near the Strait of Hormuz",
-   "source": "CNBC / Reuters"
-  },
-  {
-   "headline": "BlackBerry se dispara 14% por ventas récord de QNX; Nike cae cerca de 5% tras resultados decepcionantes",
-   "headline_en": "BlackBerry soars 14% on record QNX sales; Nike slides about 5% on disappointing earnings",
+   "headline": "BlackBerry se dispara 14% por ventas récord de QNX en medio de la rotación fuera de chips",
+   "headline_en": "BlackBerry soars 14% on record QNX sales amid rotation out of chips",
    "source": "The Motley Fool"
+  },
+  {
+   "headline": "Trump ataca a la Fed y dice que EE.UU. debería tener las tasas más bajas del mundo",
+   "headline_en": "Trump attacks the Fed, saying the U.S. should have the world's lowest interest rates",
+   "source": "GMT Eight"
   }
  ],
  "ultima_hora": {
