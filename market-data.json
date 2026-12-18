@@ -1,50 +1,50 @@
 {
- "updated_at": "2026-12-18T14:30:33.034911+00:00",
+ "updated_at": "2026-12-18T14:32:11.149123+00:00",
  "nq": {
-  "price": 27580.0,
-  "change_points": 194.25,
-  "percent_change": 0.71
+  "price": 27576.25,
+  "change_points": 190.5,
+  "percent_change": 0.7
  },
  "gold": {
-  "price": 3657.8,
-  "change_points": -76.8,
-  "percent_change": -2.06
+  "price": 3658.4,
+  "change_points": -76.2,
+  "percent_change": -2.04
  },
  "oil": {
-  "price": 80.84,
-  "change_points": -0.67,
-  "percent_change": -0.82
+  "price": 80.9,
+  "change_points": -0.61,
+  "percent_change": -0.75
  },
  "headlines": [
   {
-   "headline": "Futuros del Nasdaq caen cerca de 0.5% en premarket: la guía de Micron enfría el rally de chips e IA tras el salto del jueves",
-   "headline_en": "Nasdaq futures fall about 0.5% premarket as Micron guidance cools the chip and AI rally after Thursday jump",
-   "source": "Morningstar / Dow Jones"
+   "headline": "El Nasdaq se enfría en premarket tras el rally histórico de chips: Nvidia subió 12% el jueves y Micron cae tras sus resultados",
+   "headline_en": "Nasdaq cools premarket after historic chip rally: Nvidia rose 12% Thursday and Micron falls after earnings",
+   "source": "WSJ / Reuters"
   },
   {
-   "headline": "Hoy vence un récord de $7.6 billones en opciones en el triple witching trimestral, con rebalanceo del Nasdaq-100 al cierre",
-   "headline_en": "Record $7.6 trillion in options expire today in quarterly triple witching, with Nasdaq-100 reconstitution at the close",
+   "headline": "Hoy vence un récord de $7.6 billones en opciones en el triple witching trimestral, riesgo de volatilidad al cierre",
+   "headline_en": "Record $7.6 trillion in options expire today in quarterly triple witching, volatility risk into the close",
    "source": "Citigroup / Bloomberg"
   },
   {
-   "headline": "El Banco de Japón sube su tasa a 1.5%, la más alta en 31 años, en su tercera alza del año",
-   "headline_en": "Bank of Japan raises its policy rate to 1.5%, the highest in 31 years, in its third hike this year",
+   "headline": "El Banco de Japón sube su tasa a 1.5%, la más alta en 31 años; el BCE también subió y el Banco de Inglaterra mantuvo en 4%",
+   "headline_en": "Bank of Japan raises rate to 1.5%, a 31-year high; ECB also hiked while Bank of England held at 4%",
    "source": "CNBC"
   },
   {
-   "headline": "El Brent ronda $89 tras los ataques de Irán a al menos ocho petroleros cerca del estrecho de Ormuz",
+   "headline": "El Brent ronda $89 tras ataques de Irán a al menos ocho petroleros cerca del estrecho de Ormuz",
    "headline_en": "Brent trades near $89 after Iran attacks at least eight oil tankers near the Strait of Hormuz",
    "source": "Reuters / CNBC"
   },
   {
-   "headline": "Trump dice estar decepcionado con Warsh y pide las tasas más bajas del mundo para pagar la deuda",
-   "headline_en": "Trump says he is disappointed so far with Fed Chair Warsh and wants the worlds lowest rates to pay down debt",
+   "headline": "Trump presiona a la Fed y dice que EE.UU. debería tener las tasas más bajas del mundo para pagar la deuda",
+   "headline_en": "Trump pressures the Fed, saying the U.S. should have the worlds lowest interest rates to pay down debt",
    "source": "Reuters"
   },
   {
-   "headline": "A las 9:00am CT sale el sentimiento del consumidor de Michigan final de diciembre; el bono a 10 años ronda 4.98%",
-   "headline_en": "Final December University of Michigan consumer sentiment is due at 9:00am CT; the 10-year Treasury yield trades near 4.98%",
-   "source": "Dow Jones"
+   "headline": "El S&P 500 cerró el jueves en 7,196.60 (+3.19%) y el Nasdaq en 24,420.18 (+4.14%), su segundo mejor día de 2026",
+   "headline_en": "S&P 500 closed Thursday at 7,196.60 (+3.19%) and Nasdaq at 24,420.18 (+4.14%), its second-best day of 2026",
+   "source": "WSJ"
   }
  ],
  "ultima_hora": {
