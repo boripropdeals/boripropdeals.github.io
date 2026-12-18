@@ -1,50 +1,45 @@
 {
- "updated_at": "2026-12-18T16:00:33.825617+00:00",
+ "updated_at": "2026-12-18T16:02:14.603586+00:00",
  "nq": {
-  "price": 27881.25,
-  "change_points": 495.5,
-  "percent_change": 1.81
+  "price": 27886.5,
+  "change_points": 500.75,
+  "percent_change": 1.83
  },
  "gold": {
-  "price": 3651.6,
-  "change_points": -83.0,
-  "percent_change": -2.22
+  "price": 3652.9,
+  "change_points": -81.7,
+  "percent_change": -2.19
  },
  "oil": {
-  "price": 81.39,
-  "change_points": -0.12,
-  "percent_change": -0.15
+  "price": 81.28,
+  "change_points": -0.23,
+  "percent_change": -0.28
  },
  "headlines": [
   {
-   "headline": "Nasdaq sube 4.14% en su segundo mejor día de 2026; Nvidia salta cerca de 12% y lidera el rebote de chips",
-   "headline_en": "Nasdaq jumps 4.14% in its second-best day of 2026; Nvidia surges about 12% to lead chip rebound",
-   "source": "WSJ / Reuters"
+   "headline": "Micron enfría el rally de chips: su guía decepciona y los futuros del Nasdaq bajan",
+   "headline_en": "Micron cools the chip rally: guidance disappoints and Nasdaq futures slip",
+   "source": "Morningstar"
   },
   {
-   "headline": "Banco de Japón sube tasas a 1.50%, máximo en 31 años; el BCE también sube y el Banco de Inglaterra mantiene en 4.00%",
-   "headline_en": "Bank of Japan hikes rates to 1.50%, a 31-year high; ECB also hikes as Bank of England holds at 4.00%",
-   "source": "Reuters / CNBC"
-  },
-  {
-   "headline": "Hoy vence el triple witching más grande de la historia: $7.6 billones en opciones expiran",
-   "headline_en": "Largest triple witching in history expires today: $7.6 trillion in options set to expire",
+   "headline": "Triple witching récord: vencen $7.6T en opciones y sube el riesgo de volatilidad",
+   "headline_en": "Record triple witching: $7.6 trillion in options expire, volatility risk rises",
    "source": "Bloomberg"
   },
   {
-   "headline": "Micron cae cerca de 5% tras resultados y arrastra al hardware de IA; futuros del Nasdaq bajan en la preapertura",
-   "headline_en": "Micron falls about 5% after earnings and drags AI hardware; Nasdaq futures ease premarket",
-   "source": "Reuters"
+   "headline": "Banco de Japón sube tasas a 1.50%, su nivel más alto desde 1995",
+   "headline_en": "Bank of Japan raises rates to 1.50%, highest since 1995",
+   "source": "Newsquawk"
   },
   {
-   "headline": "Petróleo Brent cerca de $89 por ataques a tanqueros en el Golfo; bono a 10 años cerca de 4.97%",
-   "headline_en": "Brent crude near $89 on tanker attacks in the Gulf; 10-year Treasury yield near 4.97%",
-   "source": "Reuters / CNBC"
+   "headline": "Ataques a petroleros en Ormuz mantienen el Brent cerca de $89",
+   "headline_en": "Tanker attacks in Hormuz keep Brent near $89",
+   "source": "UKMTO"
   },
   {
-   "headline": "Solicitudes de desempleo en EE.UU. caen a 181,000, mínimo de varias décadas",
-   "headline_en": "U.S. jobless claims fall to 181,000, matching a multidecade low",
-   "source": "WSJ"
+   "headline": "Mercado eleva a 80% la probabilidad de otra subida de la Fed en enero",
+   "headline_en": "Markets raise odds of another Fed hike in January to 80%",
+   "source": "CME FedWatch"
   }
  ],
  "ultima_hora": {
