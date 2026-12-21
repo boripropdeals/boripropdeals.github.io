@@ -1,25 +1,25 @@
 {
- "updated_at": "2026-12-21T21:00:41.309422+00:00",
+ "updated_at": "2026-12-21T21:02:33.645239+00:00",
  "nq": {
-  "price": 28096.0,
-  "change_points": -22.25,
-  "percent_change": -0.08
+  "price": 28105.0,
+  "change_points": -13.25,
+  "percent_change": -0.05
  },
  "gold": {
-  "price": 3634.2,
-  "change_points": -43.7,
-  "percent_change": -1.19
+  "price": 3632.9,
+  "change_points": -45.0,
+  "percent_change": -1.22
  },
  "oil": {
-  "price": 81.68,
-  "change_points": 0.99,
-  "percent_change": 1.23
+  "price": 81.7,
+  "change_points": 1.01,
+  "percent_change": 1.25
  },
  "headlines": [
   {
-   "headline": "Wall Street extiende el rally a una cuarta sesión en la semana corta de Navidad: S&P 500 +0.5%, Nasdaq +0.3%",
-   "headline_en": "Wall Street extends rally to a fourth session in Christmas-shortened week: S&P 500 +0.5%, Nasdaq +0.3%",
-   "source": "Reuters"
+   "headline": "Wall Street extiende el rally a una cuarta sesión en la semana corta de Navidad: S&P 500 +0.6%, Nasdaq +0.3%, Dow +0.5%",
+   "headline_en": "Wall Street extends rally to a fourth session in Christmas-shortened week: S&P 500 +0.6%, Nasdaq +0.3%, Dow +0.5%",
+   "source": "Investopedia / Reuters"
   },
   {
    "headline": "Alphabet sube cerca de 3% tras el debut de Gemini Helium y lidera las megacaps junto a Meta",
@@ -27,24 +27,24 @@
    "source": "The Motley Fool / Reuters"
   },
   {
-   "headline": "Anthropic cae cerca de 9% en su primera sesión como componente del Nasdaq-100",
-   "headline_en": "Anthropic sinks about 9% in its first session as a Nasdaq-100 component",
+   "headline": "Anthropic cae más de 6% tras entrar hoy al Nasdaq-100, luego de dispararse 13% el viernes",
+   "headline_en": "Anthropic drops over 6% after joining the Nasdaq-100 today, following Fridays 13% surge",
+   "source": "Investopedia"
+  },
+  {
+   "headline": "Vistra sube más de 6% por acuerdo de energía nuclear con Amazon; GM avanza 7% y Boeing 3%",
+   "headline_en": "Vistra climbs over 6% on nuclear power deal with Amazon; GM gains 7% and Boeing 3%",
+   "source": "Investopedia"
+  },
+  {
+   "headline": "Nvidia en foco: el Senado aprobó controles más duros a exportaciones de chips y la Cámara decide hoy",
+   "headline_en": "Nvidia in focus as Senate passes tighter chip export controls, House decides today",
    "source": "Reuters"
   },
   {
-   "headline": "Semiconductores caen ~2%: el Senado aprobó controles más duros a exportaciones de chips a China y la Cámara vota hoy",
-   "headline_en": "Semiconductors fall about 2% as Senate passes tighter chip export controls to China, House votes today",
-   "source": "Reuters / Barchart"
-  },
-  {
-   "headline": "Vistra sube más de 6% por acuerdo nuclear con Amazon; Cars.com se dispara 32% por compra de Capital One",
-   "headline_en": "Vistra climbs over 6% on Amazon nuclear deal; Cars.com surges 32% on Capital One acquisition",
-   "source": "The Motley Fool"
-  },
-  {
-   "headline": "El bono a 10 años ronda 5.01% y el mercado descuenta ~83% de probabilidad de otra alza de la Fed en enero; el PCE del miércoles será la prueba",
-   "headline_en": "10-year yield near 5.01% as markets price about 83% chance of another Fed hike in January; Wednesday PCE is the test",
-   "source": "Reuters / CME FedWatch"
+   "headline": "El bono a 10 años ronda 5.02% y el mercado descuenta ~83% de probabilidad de otra alza de la Fed en enero; el PCE del miércoles será la prueba",
+   "headline_en": "10-year yield near 5.02% as markets price about 83% chance of another Fed hike in January; Wednesday PCE is the test",
+   "source": "Investopedia / CME FedWatch"
   }
  ],
  "ultima_hora": {
