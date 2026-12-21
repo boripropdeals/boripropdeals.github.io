@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-21T16:30:32.871904+00:00",
+ "updated_at": "2026-12-21T16:32:09.947165+00:00",
  "nq": {
-  "price": 28047.25,
-  "change_points": -71.0,
-  "percent_change": -0.25
+  "price": 28035.0,
+  "change_points": -83.25,
+  "percent_change": -0.3
  },
  "gold": {
   "price": 3645.0,
@@ -11,40 +11,40 @@
   "percent_change": -0.89
  },
  "oil": {
-  "price": 80.94,
-  "change_points": 0.25,
-  "percent_change": 0.31
+  "price": 81.0,
+  "change_points": 0.31,
+  "percent_change": 0.38
  },
  "headlines": [
   {
-   "headline": "Futuros al alza: chips y megacaps impulsan esperanzas de rally de fin de año",
-   "headline_en": "Futures edge up as chips and megacaps fuel year-end rally hopes",
+   "headline": "Wall Street sube a máximos de varias semanas: Alphabet y Meta lideran y compensan la debilidad en chips",
+   "headline_en": "Wall Street rises to multi-week highs as Alphabet and Meta gains offset chip weakness",
    "source": "Reuters"
   },
   {
-   "headline": "Anthropic entra hoy al Nasdaq-100 y cae en premercado",
-   "headline_en": "Anthropic joins the Nasdaq-100 today, slips in premarket",
+   "headline": "Anthropic cae 9% en su primera sesión como componente del Nasdaq-100",
+   "headline_en": "Anthropic sinks 9% in its first session as a Nasdaq-100 component",
    "source": "Reuters"
   },
   {
-   "headline": "Senado aprueba controles de exportación de chips a China; la Cámara vota hoy",
-   "headline_en": "Senate passes chip export controls on China; House votes today",
+   "headline": "Nvidia en foco: el Senado aprobó controles de exportación de chips y la Cámara decide",
+   "headline_en": "Nvidia in focus after Senate passes chip export-control legislation, House next",
    "source": "Reuters"
   },
   {
-   "headline": "PCE de noviembre el miércoles será la prueba de la semana; mercado ve 83% de alza de la Fed en enero",
-   "headline_en": "November PCE on Wednesday is the week test; markets price 83% chance of January Fed hike",
+   "headline": "El PCE de noviembre, el miércoles, será la próxima prueba del rally",
+   "headline_en": "November PCE report later this week is the next test for the rally",
    "source": "Reuters"
   },
   {
-   "headline": "Petróleo Brent cerca de $90 tras minas contra tanqueros en el estrecho de Ormuz",
-   "headline_en": "Brent crude near $90 after tankers hit mines in the Strait of Hormuz",
-   "source": "Newsquawk"
+   "headline": "El mercado descuenta 83% de probabilidad de otra alza de la Fed en enero",
+   "headline_en": "Markets price in nearly 83% chance of a January Fed rate hike",
+   "source": "Reuters / CME FedWatch"
   },
   {
-   "headline": "Nasdaq suma su mayor ganancia de tres días en puntos en su historia",
-   "headline_en": "Nasdaq posts its largest three-day point gain on record",
-   "source": "Dow Jones"
+   "headline": "Vistra sube 5% tras acuerdo nuclear con X-energy, respaldada por Amazon",
+   "headline_en": "Vistra rises 5% after nuclear development deal with Amazon-backed X-energy",
+   "source": "Reuters"
   }
  ],
  "ultima_hora": {
