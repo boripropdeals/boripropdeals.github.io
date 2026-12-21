@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-21T16:00:33.354742+00:00",
+ "updated_at": "2026-12-21T16:02:11.114621+00:00",
  "nq": {
-  "price": 28125.75,
-  "change_points": 7.5,
-  "percent_change": 0.03
+  "price": 28109.75,
+  "change_points": -8.5,
+  "percent_change": -0.03
  },
  "gold": {
-  "price": 3640.9,
-  "change_points": -37.0,
-  "percent_change": -1.01
+  "price": 3641.4,
+  "change_points": -36.5,
+  "percent_change": -0.99
  },
  "oil": {
   "price": 81.27,
@@ -17,34 +17,34 @@
  },
  "headlines": [
   {
-   "headline": "S&P 500 y Dow suben cerca de 0.5% el lunes, pero el Nasdaq 100 gira a negativo lastrado por Anthropic en la semana corta de Navidad",
-   "headline_en": "S&P 500 and Dow rise about 0.5% Monday, but the Nasdaq 100 turns negative, dragged by Anthropic, in the holiday-shortened Christmas week",
-   "source": "Barchart / Investopedia"
-  },
-  {
-   "headline": "Anthropic se desploma más de 8% en su primer día en el Nasdaq 100 tras reporte de colapso estructural en un centro de datos de Nscale",
-   "headline_en": "Anthropic plunges more than 8% on its first day in the Nasdaq 100 after a report of a structural collapse at an Nscale data center",
-   "source": "Barchart / Financial Times"
-  },
-  {
-   "headline": "Alphabet salta más de 4% y lidera a las megacaps tras las buenas reseñas de Gemini Helium; Amazon, Meta, Microsoft y Tesla suben cerca de 2%",
-   "headline_en": "Alphabet jumps more than 4% to lead the megacaps after strong reviews for Gemini Helium; Amazon, Meta, Microsoft and Tesla rise about 2%",
-   "source": "Barchart / Investopedia"
-  },
-  {
-   "headline": "La Cámara considera hoy el paquete de controles de exportación de chips avanzados a China aprobado por unanimidad en el Senado",
-   "headline_en": "House takes up the advanced AI chip export-control package aimed at China that the Senate passed unanimously",
+   "headline": "Futuros al alza: chips y megacaps impulsan esperanzas de rally de fin de año",
+   "headline_en": "Futures edge up as chips and megacaps fuel year-end rally hopes",
    "source": "Reuters"
   },
   {
-   "headline": "Semana de datos clave: confianza del consumidor el martes y PCE más PIB final el miércoles, con el mercado apostando a otra subida de la Fed en enero",
-   "headline_en": "Key data week ahead: consumer confidence Tuesday, then PCE and final GDP Wednesday, with markets pricing another Fed hike in January",
-   "source": "Reuters / Investopedia"
+   "headline": "Anthropic entra hoy al Nasdaq-100 y cae en premercado",
+   "headline_en": "Anthropic joins the Nasdaq-100 today, slips in premarket",
+   "source": "Reuters"
   },
   {
-   "headline": "Rendimiento del Tesoro a 10 años cerca de 5.0% y Brent firme cerca de $90 en una semana de poca liquidez navideña",
-   "headline_en": "10-year Treasury yield near 5.0% and Brent firm near $90 in a thin-liquidity holiday week",
-   "source": "Reuters / Morningstar"
+   "headline": "Senado aprueba controles de exportación de chips a China; la Cámara vota hoy",
+   "headline_en": "Senate passes chip export controls on China; House votes today",
+   "source": "Reuters"
+  },
+  {
+   "headline": "PCE de noviembre el miércoles será la prueba de la semana; mercado ve 83% de alza de la Fed en enero",
+   "headline_en": "November PCE on Wednesday is the week test; markets price 83% chance of January Fed hike",
+   "source": "Reuters"
+  },
+  {
+   "headline": "Petróleo Brent cerca de $90 tras minas contra tanqueros en el estrecho de Ormuz",
+   "headline_en": "Brent crude near $90 after tankers hit mines in the Strait of Hormuz",
+   "source": "Newsquawk"
+  },
+  {
+   "headline": "Nasdaq suma su mayor ganancia de tres días en puntos en su historia",
+   "headline_en": "Nasdaq posts its largest three-day point gain on record",
+   "source": "Dow Jones"
   }
  ],
  "ultima_hora": {
