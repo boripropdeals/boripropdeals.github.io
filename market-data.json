@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T22:32:37.111576+00:00",
+ "updated_at": "2026-12-21T22:32:42.472420+00:00",
  "nq": {
   "price": 28171.0,
   "change_points": 52.75,
@@ -17,34 +17,34 @@
  },
  "headlines": [
   {
-   "headline": "Wall Street cierra al alza por cuarta sesión seguida: S&P 500 +0.66% y Nasdaq +0.52% al arrancar la semana corta de Navidad",
-   "headline_en": "Wall Street closes higher for a fourth straight session: S&P 500 +0.66% and Nasdaq +0.52% to start the shortened Christmas week",
-   "source": "WSJ"
+   "headline": "Wall Street cierra al alza por cuarta sesión seguida: S&P 500 +0.66% a 7,349.16 y Nasdaq +0.52% a 25,017.28 en la semana corta de Navidad",
+   "headline_en": "Wall Street closes higher for a fourth straight session: S&P 500 +0.66% to 7,349.16 and Nasdaq +0.52% to 25,017.28 in the shortened Christmas week",
+   "source": "CNBC / AP"
   },
   {
-   "headline": "Alphabet sube cerca de 3% y lidera a las megacaps; Meta, Microsoft, Apple y Amazon ganan más de 1%",
-   "headline_en": "Alphabet climbs nearly 3% to lead megacaps; Meta, Microsoft, Apple and Amazon each rise more than 1%",
-   "source": "Investopedia"
+   "headline": "Alphabet sube 2.72% con su modelo Gemini Helium y lidera a las megacaps; Amazon, Microsoft, Meta y Apple ganan más de 1%",
+   "headline_en": "Alphabet rises 2.72% on its Gemini Helium model and leads megacaps; Amazon, Microsoft, Meta and Apple each gain more than 1%",
+   "source": "CNBC"
   },
   {
-   "headline": "Anthropic cae más de 4% en su primera sesión como componente del Nasdaq-100",
-   "headline_en": "Anthropic falls more than 4% in its first session as a Nasdaq-100 component",
-   "source": "Investopedia"
+   "headline": "Vistra salta 6.46% tras acordar suministrar energía nuclear a Amazon por 20 años",
+   "headline_en": "Vistra jumps 6.46% after agreeing to supply Amazon with nuclear power for 20 years",
+   "source": "Motley Fool"
   },
   {
-   "headline": "El Senado endurece los controles de exportación de chips avanzados a China; las empresas de equipos de semiconductores caen",
-   "headline_en": "Senate tightens advanced chip export controls on China; chip equipment makers slide",
+   "headline": "Las empresas de equipos de chips caen más de 3% mientras Washington endurece los controles de exportación de semiconductores a China",
+   "headline_en": "Chip equipment makers fall more than 3% as Washington tightens semiconductor export controls on China",
    "source": "Yahoo Finance"
   },
   {
-   "headline": "El rendimiento del bono a 10 años cierra cerca de 5.01%, su nivel más alto desde el 4 de diciembre, antes del PCE del miércoles",
-   "headline_en": "The 10-year Treasury yield closes near 5.01%, its highest since Dec. 4, ahead of Wednesday PCE data",
-   "source": "WSJ"
+   "headline": "El rendimiento del bono a 10 años cierra en 5.01%, por encima del 5%, antes del PCE de noviembre del miércoles",
+   "headline_en": "The 10-year Treasury yield closes at 5.01%, above 5%, ahead of Wednesday November PCE data",
+   "source": "CNBC"
   },
   {
-   "headline": "Vistra sube 6.5% tras cerrar un acuerdo de energía nuclear con Amazon",
-   "headline_en": "Vistra climbs 6.5% after reaching a nuclear power supply deal with Amazon",
-   "source": "Investopedia"
+   "headline": "Trump presiona por un recorte de 3 puntos de la Fed mientras el mercado descuenta otra subida en enero",
+   "headline_en": "Trump pushes for a 3-point Fed rate cut while markets price in another hike in January",
+   "source": "CNBC"
   }
  ],
  "ultima_hora": {
