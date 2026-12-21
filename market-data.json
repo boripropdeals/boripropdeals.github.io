@@ -1,25 +1,25 @@
 {
- "updated_at": "2026-12-21T17:30:35.369184+00:00",
+ "updated_at": "2026-12-21T17:32:31.010854+00:00",
  "nq": {
-  "price": 28019.0,
-  "change_points": -99.25,
-  "percent_change": -0.35
+  "price": 28030.25,
+  "change_points": -88.0,
+  "percent_change": -0.31
  },
  "gold": {
-  "price": 3640.0,
-  "change_points": -37.9,
+  "price": 3639.9,
+  "change_points": -38.0,
   "percent_change": -1.03
  },
  "oil": {
-  "price": 81.06,
-  "change_points": 0.37,
-  "percent_change": 0.46
+  "price": 81.03,
+  "change_points": 0.34,
+  "percent_change": 0.42
  },
  "headlines": [
   {
-   "headline": "Wall Street apunta a su cuarta subida seguida: Alphabet y Meta lideran y compensan la debilidad en chips",
-   "headline_en": "Wall Street on track for fourth straight gain as Alphabet and Meta offset chip weakness",
-   "source": "Reuters"
+   "headline": "Wall Street busca su cuarta subida seguida al mediodía: Alphabet, Microsoft y Meta lideran el avance",
+   "headline_en": "Wall Street on track for fourth straight gain at midday as Alphabet, Microsoft and Meta lead",
+   "source": "Investopedia / Reuters"
   },
   {
    "headline": "Anthropic cae 9% en su primera sesión como componente del Nasdaq-100",
@@ -27,9 +27,14 @@
    "source": "Reuters"
   },
   {
-   "headline": "Nvidia en foco: el Senado aprobó controles de exportación de chips de IA y la Cámara decide hoy",
-   "headline_en": "Nvidia in focus after Senate passes AI chip export controls, House to decide",
+   "headline": "Los chips caen cerca de 2% ante la votación en la Cámara sobre controles de exportación de IA a China",
+   "headline_en": "Chip stocks slide nearly 2% ahead of House vote on AI chip export controls to China",
    "source": "Reuters"
+  },
+  {
+   "headline": "El rendimiento del bono a 10 años ronda el 5% y el mercado descuenta 83% de probabilidad de otra alza de la Fed en enero",
+   "headline_en": "10-year Treasury yield hovers near 5% as markets price in 83% chance of another Fed hike in January",
+   "source": "Reuters / CME FedWatch"
   },
   {
    "headline": "Sin datos mayores hoy: el PCE de noviembre del miércoles será la prueba del rally navideño",
@@ -37,14 +42,9 @@
    "source": "Reuters"
   },
   {
-   "headline": "El mercado descuenta cerca de 83% de probabilidad de otra alza de la Fed en enero",
-   "headline_en": "Markets price in nearly 83% chance of another Fed rate hike in January",
-   "source": "Reuters / CME FedWatch"
-  },
-  {
-   "headline": "Vistra sube 5% tras acuerdo de desarrollo nuclear con X-energy, respaldada por Amazon",
-   "headline_en": "Vistra rises 5% after nuclear development deal with Amazon-backed X-energy",
-   "source": "Reuters"
+   "headline": "El petróleo sube con el Brent cerca de $90 antes de la reunión del martes entre Eisenkot y Trump en Florida",
+   "headline_en": "Oil rises with Brent near $90 ahead of Tuesday meeting between Eisenkot and Trump in Florida",
+   "source": "Associated Press"
   }
  ],
  "ultima_hora": {
