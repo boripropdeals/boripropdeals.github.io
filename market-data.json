@@ -1,50 +1,50 @@
 {
- "updated_at": "2026-12-21T15:30:33.634382+00:00",
+ "updated_at": "2026-12-21T15:32:15.313170+00:00",
  "nq": {
-  "price": 28050.0,
-  "change_points": -68.25,
-  "percent_change": -0.24
+  "price": 28068.25,
+  "change_points": -50.0,
+  "percent_change": -0.18
  },
  "gold": {
-  "price": 3638.9,
-  "change_points": -39.0,
-  "percent_change": -1.06
+  "price": 3636.4,
+  "change_points": -41.5,
+  "percent_change": -1.13
  },
  "oil": {
-  "price": 81.81,
-  "change_points": 1.12,
-  "percent_change": 1.39
+  "price": 81.85,
+  "change_points": 1.16,
+  "percent_change": 1.44
  },
  "headlines": [
   {
-   "headline": "Wall Street sube en la apertura del lunes y busca extender su racha de tres días: S&P 500 y Nasdaq cerca de +0.5% en la semana corta de Navidad",
-   "headline_en": "Wall Street rises in early Monday trading, looking to extend its three-day winning streak: S&P 500 and Nasdaq near +0.5% in the holiday-shortened Christmas week",
-   "source": "Investopedia"
+   "headline": "S&P 500 y Dow suben cerca de 0.5% el lunes, pero el Nasdaq 100 gira a negativo lastrado por Anthropic en la semana corta de Navidad",
+   "headline_en": "S&P 500 and Dow rise about 0.5% Monday, but the Nasdaq 100 turns negative, dragged by Anthropic, in the holiday-shortened Christmas week",
+   "source": "Barchart / Investopedia"
   },
   {
-   "headline": "Alphabet salta cerca de 5% y lidera a las megacaps; Amazon, Meta, Microsoft y Tesla suben alrededor de 2%",
-   "headline_en": "Alphabet jumps nearly 5% to lead the megacaps; Amazon, Meta, Microsoft and Tesla each rise about 2%",
-   "source": "Investopedia"
+   "headline": "Anthropic se desploma más de 8% en su primer día en el Nasdaq 100 tras reporte de colapso estructural en un centro de datos de Nscale",
+   "headline_en": "Anthropic plunges more than 8% on its first day in the Nasdaq 100 after a report of a structural collapse at an Nscale data center",
+   "source": "Barchart / Financial Times"
   },
   {
-   "headline": "Anthropic debuta hoy en el Nasdaq 100 con caída mayor a 2% tras superar los $2 billones de capitalización el viernes",
-   "headline_en": "Anthropic joins the Nasdaq 100 today, sliding more than 2% after topping $2 trillion in market cap on Friday",
-   "source": "AP / Market Index"
+   "headline": "Alphabet salta más de 4% y lidera a las megacaps tras las buenas reseñas de Gemini Helium; Amazon, Meta, Microsoft y Tesla suben cerca de 2%",
+   "headline_en": "Alphabet jumps more than 4% to lead the megacaps after strong reviews for Gemini Helium; Amazon, Meta, Microsoft and Tesla rise about 2%",
+   "source": "Barchart / Investopedia"
   },
   {
-   "headline": "La Cámara considera hoy el paquete de controles de exportación de chips a China aprobado por unanimidad en el Senado",
-   "headline_en": "House takes up the AI chip export-control package aimed at China that the Senate passed unanimously",
-   "source": "Newsquawk / Reuters"
+   "headline": "La Cámara considera hoy el paquete de controles de exportación de chips avanzados a China aprobado por unanimidad en el Senado",
+   "headline_en": "House takes up the advanced AI chip export-control package aimed at China that the Senate passed unanimously",
+   "source": "Reuters"
   },
   {
-   "headline": "Semana de datos clave: confianza del consumidor el martes y PCE más PIB final el miércoles; la Fed viene de subir tasas el 9 de diciembre",
-   "headline_en": "Key data week ahead: consumer confidence Tuesday, then PCE and final GDP Wednesday; the Fed just hiked rates on Dec. 9",
-   "source": "Investopedia / AP"
+   "headline": "Semana de datos clave: confianza del consumidor el martes y PCE más PIB final el miércoles, con el mercado apostando a otra subida de la Fed en enero",
+   "headline_en": "Key data week ahead: consumer confidence Tuesday, then PCE and final GDP Wednesday, with markets pricing another Fed hike in January",
+   "source": "Reuters / Investopedia"
   },
   {
-   "headline": "Rendimiento del Tesoro a 10 años sobre 5.0% y petróleo firme con Brent cerca de $90 en una semana de poca liquidez",
-   "headline_en": "10-year Treasury yield above 5.0% and oil firm with Brent near $90 in a thin-liquidity week",
-   "source": "Investopedia / AP"
+   "headline": "Rendimiento del Tesoro a 10 años cerca de 5.0% y Brent firme cerca de $90 en una semana de poca liquidez navideña",
+   "headline_en": "10-year Treasury yield near 5.0% and Brent firm near $90 in a thin-liquidity holiday week",
+   "source": "Reuters / Morningstar"
   }
  ],
  "ultima_hora": {
