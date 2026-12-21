@@ -1,50 +1,50 @@
 {
- "updated_at": "2026-12-21T15:00:42.918700+00:00",
+ "updated_at": "2026-12-21T15:02:16.367146+00:00",
  "nq": {
-  "price": 28072.25,
-  "change_points": -46.0,
-  "percent_change": -0.16
+  "price": 28085.25,
+  "change_points": -33.0,
+  "percent_change": -0.12
  },
  "gold": {
-  "price": 3649.4,
-  "change_points": -28.5,
-  "percent_change": -0.77
+  "price": 3651.0,
+  "change_points": -26.9,
+  "percent_change": -0.73
  },
  "oil": {
-  "price": 81.59,
-  "change_points": 0.9,
-  "percent_change": 1.12
+  "price": 81.63,
+  "change_points": 0.94,
+  "percent_change": 1.16
  },
  "headlines": [
   {
-   "headline": "Futuros en verde para abrir la semana corta de Navidad: Nasdaq cerca de +0.5% tras tres días de fuertes ganancias",
-   "headline_en": "Futures rise to start the holiday-shortened Christmas week: Nasdaq near +0.5% after three days of big gains",
-   "source": "Investopedia / Reuters"
-  },
-  {
-   "headline": "Nvidia sube cerca de 3% en premarket y Alphabet más de 3%; chips y megacaps alimentan la esperanza de rally de fin de año",
-   "headline_en": "Nvidia up about 3% premarket and Alphabet over 3% as chips and megacaps fuel year-end rally hopes",
-   "source": "Reuters"
-  },
-  {
-   "headline": "Anthropic debuta hoy en el Nasdaq 100 con caída cercana a 2% en premarket tras dispararse 13% el viernes",
-   "headline_en": "Anthropic joins the Nasdaq 100 today, down nearly 2% premarket after soaring 13% on Friday",
+   "headline": "Wall Street sube en la apertura del lunes y busca extender su racha de tres días: S&P 500 y Nasdaq cerca de +0.5% en la semana corta de Navidad",
+   "headline_en": "Wall Street rises in early Monday trading, looking to extend its three-day winning streak: S&P 500 and Nasdaq near +0.5% in the holiday-shortened Christmas week",
    "source": "Investopedia"
   },
   {
-   "headline": "El Senado aprobó por unanimidad controles de exportación de chips más duros contra China; la Cámara los considera hoy",
-   "headline_en": "Senate unanimously passed tougher chip export controls aimed at China; the House takes up the package today",
+   "headline": "Alphabet salta cerca de 5% y lidera a las megacaps; Amazon, Meta, Microsoft y Tesla suben alrededor de 2%",
+   "headline_en": "Alphabet jumps nearly 5% to lead the megacaps; Amazon, Meta, Microsoft and Tesla each rise about 2%",
+   "source": "Investopedia"
+  },
+  {
+   "headline": "Anthropic debuta hoy en el Nasdaq 100 con caída mayor a 2% tras superar los $2 billones de capitalización el viernes",
+   "headline_en": "Anthropic joins the Nasdaq 100 today, sliding more than 2% after topping $2 trillion in market cap on Friday",
+   "source": "AP / Market Index"
+  },
+  {
+   "headline": "La Cámara considera hoy el paquete de controles de exportación de chips a China aprobado por unanimidad en el Senado",
+   "headline_en": "House takes up the AI chip export-control package aimed at China that the Senate passed unanimously",
    "source": "Newsquawk / Reuters"
   },
   {
-   "headline": "El PCE de noviembre del miércoles es la prueba de la semana; el mercado ve cerca de 83% de probabilidad de subida de la Fed en enero",
-   "headline_en": "November PCE on Wednesday is the test of the week; markets price nearly 83% odds of a Fed hike in January",
-   "source": "Reuters / CME FedWatch"
+   "headline": "Semana de datos clave: confianza del consumidor el martes y PCE más PIB final el miércoles; la Fed viene de subir tasas el 9 de diciembre",
+   "headline_en": "Key data week ahead: consumer confidence Tuesday, then PCE and final GDP Wednesday; the Fed just hiked rates on Dec. 9",
+   "source": "Investopedia / AP"
   },
   {
-   "headline": "Petróleo firme con Brent sobre $90 y rendimiento del Tesoro a 10 años cerca de 5.0%",
-   "headline_en": "Oil firm with Brent above $90 and the 10-year Treasury yield near 5.0%",
-   "source": "Investopedia"
+   "headline": "Rendimiento del Tesoro a 10 años sobre 5.0% y petróleo firme con Brent cerca de $90 en una semana de poca liquidez",
+   "headline_en": "10-year Treasury yield above 5.0% and oil firm with Brent near $90 in a thin-liquidity week",
+   "source": "Investopedia / AP"
   }
  ],
  "ultima_hora": {
