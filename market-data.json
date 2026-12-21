@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-21T14:30:34.193400+00:00",
+ "updated_at": "2026-12-21T14:32:16.074575+00:00",
  "nq": {
-  "price": 28264.0,
-  "change_points": 145.75,
-  "percent_change": 0.52
+  "price": 28266.0,
+  "change_points": 147.75,
+  "percent_change": 0.53
  },
  "gold": {
-  "price": 3643.7,
-  "change_points": -34.2,
-  "percent_change": -0.93
+  "price": 3642.2,
+  "change_points": -35.7,
+  "percent_change": -0.97
  },
  "oil": {
-  "price": 81.85,
-  "change_points": 1.16,
-  "percent_change": 1.44
+  "price": 81.92,
+  "change_points": 1.23,
+  "percent_change": 1.52
  },
  "headlines": [
   {
-   "headline": "Futuros en verde para abrir la semana corta de Navidad: S&P 500 +0.5% y Nasdaq +0.4% tras tres días de fuertes ganancias",
-   "headline_en": "Futures rise to start the holiday-shortened Christmas week: S&P 500 +0.5%, Nasdaq +0.4% after three days of big gains",
-   "source": "Investopedia"
+   "headline": "Futuros en verde para abrir la semana corta de Navidad: Nasdaq cerca de +0.5% tras tres días de fuertes ganancias",
+   "headline_en": "Futures rise to start the holiday-shortened Christmas week: Nasdaq near +0.5% after three days of big gains",
+   "source": "Investopedia / Reuters"
   },
   {
-   "headline": "Nvidia sube cerca de 2-3% en premarket y Alphabet más de 3%; las megacaps lideran el rebote de IA",
-   "headline_en": "Nvidia up about 2-3% premarket and Alphabet over 3% as megacaps lead the AI rebound",
-   "source": "Reuters / Investopedia"
+   "headline": "Nvidia sube cerca de 3% en premarket y Alphabet más de 3%; chips y megacaps alimentan la esperanza de rally de fin de año",
+   "headline_en": "Nvidia up about 3% premarket and Alphabet over 3% as chips and megacaps fuel year-end rally hopes",
+   "source": "Reuters"
   },
   {
    "headline": "Anthropic debuta hoy en el Nasdaq 100 con caída cercana a 2% en premarket tras dispararse 13% el viernes",
@@ -33,8 +33,8 @@
   },
   {
    "headline": "El Senado aprobó por unanimidad controles de exportación de chips más duros contra China; la Cámara los considera hoy",
-   "headline_en": "Senate unanimously passed its toughest chip export controls aimed at China; the House takes up the package today",
-   "source": "Newsquawk"
+   "headline_en": "Senate unanimously passed tougher chip export controls aimed at China; the House takes up the package today",
+   "source": "Newsquawk / Reuters"
   },
   {
    "headline": "El PCE de noviembre del miércoles es la prueba de la semana; el mercado ve cerca de 83% de probabilidad de subida de la Fed en enero",
@@ -42,9 +42,9 @@
    "source": "Reuters / CME FedWatch"
   },
   {
-   "headline": "Petróleo firme con Brent sobre $90 tras minas navales en Ormuz; rendimiento del Tesoro a 10 años cerca de 5.0%",
-   "headline_en": "Oil firm with Brent above $90 after naval mines in Hormuz; 10-year Treasury yield near 5.0%",
-   "source": "Newsquawk / Investopedia"
+   "headline": "Petróleo firme con Brent sobre $90 y rendimiento del Tesoro a 10 años cerca de 5.0%",
+   "headline_en": "Oil firm with Brent above $90 and the 10-year Treasury yield near 5.0%",
+   "source": "Investopedia"
   }
  ],
  "ultima_hora": {
