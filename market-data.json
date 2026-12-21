@@ -1,50 +1,50 @@
 {
- "updated_at": "2026-12-21T20:30:34.490994+00:00",
+ "updated_at": "2026-12-21T20:32:29.745214+00:00",
  "nq": {
-  "price": 28151.75,
-  "change_points": 33.5,
+  "price": 28153.0,
+  "change_points": 34.75,
   "percent_change": 0.12
  },
  "gold": {
-  "price": 3631.0,
-  "change_points": -46.9,
-  "percent_change": -1.28
+  "price": 3630.1,
+  "change_points": -47.8,
+  "percent_change": -1.3
  },
  "oil": {
-  "price": 81.61,
-  "change_points": 0.92,
-  "percent_change": 1.14
+  "price": 81.62,
+  "change_points": 0.93,
+  "percent_change": 1.15
  },
  "headlines": [
   {
-   "headline": "Wall Street extiende el rally a cuatro días en la semana corta de Navidad: S&P 500 +0.5%, Nasdaq +0.3%",
-   "headline_en": "Wall Street extends rally to four days in Christmas-shortened week: S&P 500 +0.5%, Nasdaq +0.3%",
-   "source": "Investopedia / Reuters"
+   "headline": "Wall Street extiende el rally a una cuarta sesión en la semana corta de Navidad: S&P 500 +0.5%, Nasdaq +0.3%",
+   "headline_en": "Wall Street extends rally to a fourth session in Christmas-shortened week: S&P 500 +0.5%, Nasdaq +0.3%",
+   "source": "Reuters"
   },
   {
-   "headline": "Alphabet sube cerca de 3% tras el debut de Gemini Helium; Meta y Microsoft también lideran las megacaps",
-   "headline_en": "Alphabet gains about 3% after Gemini Helium debut; Meta and Microsoft also lead megacaps",
+   "headline": "Alphabet sube cerca de 3% tras el debut de Gemini Helium y lidera las megacaps junto a Meta",
+   "headline_en": "Alphabet gains about 3% after Gemini Helium debut, leading megacaps alongside Meta",
    "source": "The Motley Fool / Reuters"
   },
   {
-   "headline": "Anthropic cae entre 7% y 9% en su primera sesión como componente del Nasdaq-100",
-   "headline_en": "Anthropic falls 7% to 9% in its first session as a Nasdaq-100 component",
-   "source": "Reuters / Investopedia"
+   "headline": "Anthropic cae cerca de 9% en su primera sesión como componente del Nasdaq-100",
+   "headline_en": "Anthropic sinks about 9% in its first session as a Nasdaq-100 component",
+   "source": "Reuters"
+  },
+  {
+   "headline": "Semiconductores caen ~2%: el Senado aprobó controles más duros a exportaciones de chips a China y la Cámara vota hoy",
+   "headline_en": "Semiconductors fall about 2% as Senate passes tighter chip export controls to China, House votes today",
+   "source": "Reuters / Barchart"
   },
   {
    "headline": "Vistra sube más de 6% por acuerdo nuclear con Amazon; Cars.com se dispara 32% por compra de Capital One",
    "headline_en": "Vistra climbs over 6% on Amazon nuclear deal; Cars.com surges 32% on Capital One acquisition",
-   "source": "The Motley Fool / Investopedia"
+   "source": "The Motley Fool"
   },
   {
-   "headline": "El bono a 10 años ronda 5.01%-5.02% y el mercado descuenta ~83% de probabilidad de otra alza de la Fed en enero",
-   "headline_en": "10-year Treasury yield near 5.01%-5.02% as markets price ~83% chance of another Fed hike in January",
+   "headline": "El bono a 10 años ronda 5.01% y el mercado descuenta ~83% de probabilidad de otra alza de la Fed en enero; el PCE del miércoles será la prueba",
+   "headline_en": "10-year yield near 5.01% as markets price about 83% chance of another Fed hike in January; Wednesday PCE is the test",
    "source": "Reuters / CME FedWatch"
-  },
-  {
-   "headline": "La Cámara vota hoy controles más duros a exportaciones de chips a China; semiconductores caen ~2% y el PCE del miércoles será la prueba del rally",
-   "headline_en": "House votes today on tighter chip export controls to China; semiconductors fall ~2% and Wednesday PCE is next test for rally",
-   "source": "Reuters / Investopedia"
   }
  ],
  "ultima_hora": {
