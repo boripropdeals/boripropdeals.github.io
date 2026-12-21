@@ -1,24 +1,24 @@
 {
- "updated_at": "2026-12-21T17:02:33.272342+00:00",
+ "updated_at": "2026-12-21T17:02:39.712714+00:00",
  "nq": {
   "price": 28030.75,
   "change_points": -87.5,
   "percent_change": -0.31
  },
  "gold": {
-  "price": 3644.9,
-  "change_points": -33.0,
-  "percent_change": -0.9
+  "price": 3645.0,
+  "change_points": -32.9,
+  "percent_change": -0.89
  },
  "oil": {
-  "price": 81.47,
-  "change_points": 0.78,
-  "percent_change": 0.97
+  "price": 81.49,
+  "change_points": 0.8,
+  "percent_change": 0.99
  },
  "headlines": [
   {
-   "headline": "Wall Street sube a máximos de varias semanas: Alphabet y Meta lideran y compensan la debilidad en chips",
-   "headline_en": "Wall Street rises to multi-week highs as Alphabet and Meta gains offset chip weakness",
+   "headline": "Wall Street apunta a su cuarta subida seguida: Alphabet y Meta lideran y compensan la debilidad en chips",
+   "headline_en": "Wall Street on track for fourth straight gain as Alphabet and Meta offset chip weakness",
    "source": "Reuters"
   },
   {
@@ -27,22 +27,22 @@
    "source": "Reuters"
   },
   {
-   "headline": "Nvidia en foco: el Senado aprobó controles de exportación de chips y la Cámara decide",
-   "headline_en": "Nvidia in focus after Senate passes chip export-control legislation, House next",
+   "headline": "Nvidia en foco: el Senado aprobó controles de exportación de chips de IA y la Cámara decide hoy",
+   "headline_en": "Nvidia in focus after Senate passes AI chip export controls, House to decide",
    "source": "Reuters"
   },
   {
-   "headline": "El PCE de noviembre, el miércoles, será la próxima prueba del rally",
-   "headline_en": "November PCE report later this week is the next test for the rally",
+   "headline": "Sin datos mayores hoy: el PCE de noviembre del miércoles será la prueba del rally navideño",
+   "headline_en": "No major data today: November PCE on Wednesday is the next test for the holiday rally",
    "source": "Reuters"
   },
   {
-   "headline": "El mercado descuenta 83% de probabilidad de otra alza de la Fed en enero",
-   "headline_en": "Markets price in nearly 83% chance of a January Fed rate hike",
+   "headline": "El mercado descuenta cerca de 83% de probabilidad de otra alza de la Fed en enero",
+   "headline_en": "Markets price in nearly 83% chance of another Fed rate hike in January",
    "source": "Reuters / CME FedWatch"
   },
   {
-   "headline": "Vistra sube 5% tras acuerdo nuclear con X-energy, respaldada por Amazon",
+   "headline": "Vistra sube 5% tras acuerdo de desarrollo nuclear con X-energy, respaldada por Amazon",
    "headline_en": "Vistra rises 5% after nuclear development deal with Amazon-backed X-energy",
    "source": "Reuters"
   }
