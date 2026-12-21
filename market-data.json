@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-21T19:02:33.489902+00:00",
+ "updated_at": "2026-12-21T19:03:00.865439+00:00",
  "nq": {
-  "price": 28111.0,
-  "change_points": -7.25,
-  "percent_change": -0.03
+  "price": 28115.0,
+  "change_points": -3.25,
+  "percent_change": -0.01
  },
  "gold": {
-  "price": 3639.1,
-  "change_points": -38.8,
+  "price": 3639.3,
+  "change_points": -38.6,
   "percent_change": -1.05
  },
  "oil": {
-  "price": 81.39,
-  "change_points": 0.7,
-  "percent_change": 0.87
+  "price": 81.38,
+  "change_points": 0.69,
+  "percent_change": 0.86
  },
  "headlines": [
   {
-   "headline": "Wall Street sube al mediodía en la semana corta de Navidad: Alphabet, Microsoft y Meta lideran las megacaps",
-   "headline_en": "Wall Street edges higher at midday in Christmas-shortened week as Alphabet, Microsoft and Meta lead megacaps",
-   "source": "Investopedia / Reuters"
+   "headline": "Wall Street mantiene ganancias moderadas en la tarde de la semana corta de Navidad: S&P 500 +0.5%, Nasdaq +0.3%",
+   "headline_en": "Wall Street holds modest afternoon gains in Christmas-shortened week: S&P 500 +0.5%, Nasdaq +0.3%",
+   "source": "Reuters / Investopedia"
   },
   {
-   "headline": "Alphabet avanza cerca de 3% tras el debut de su modelo de IA Gemini Helium",
-   "headline_en": "Alphabet gains about 3% after debut of its Gemini Helium AI model",
-   "source": "The Motley Fool"
+   "headline": "Alphabet avanza cerca de 3% tras el debut de su modelo de IA Gemini Helium; Microsoft y Meta también lideran",
+   "headline_en": "Alphabet gains about 3% after Gemini Helium AI debut; Microsoft and Meta also lead megacaps",
+   "source": "The Motley Fool / Reuters"
   },
   {
    "headline": "Anthropic cae 9% en su primera sesión como componente del Nasdaq-100",
@@ -32,13 +32,13 @@
    "source": "Reuters"
   },
   {
-   "headline": "Vistra sube casi 7% tras acuerdo de energía nuclear con Amazon; Cars.com se dispara por compra de Capital One",
-   "headline_en": "Vistra climbs nearly 7% on Amazon nuclear power deal; Cars.com surges on Capital One acquisition",
-   "source": "Investopedia / The Motley Fool"
+   "headline": "Vistra sube casi 7% por acuerdo nuclear con Amazon; Cars.com se dispara 32% por compra de Capital One",
+   "headline_en": "Vistra climbs nearly 7% on Amazon nuclear deal; Cars.com surges 32% on Capital One acquisition",
+   "source": "The Motley Fool"
   },
   {
-   "headline": "El bono a 10 años ronda 5.02% y el mercado descuenta 83% de probabilidad de otra alza de la Fed en enero",
-   "headline_en": "10-year Treasury yield near 5.02% as markets price 83% chance of another Fed hike in January",
+   "headline": "El bono a 10 años ronda 5.01%-5.02% y el mercado descuenta 83% de probabilidad de otra alza de la Fed en enero",
+   "headline_en": "10-year Treasury yield near 5.01%-5.02% as markets price 83% chance of another Fed hike in January",
    "source": "Reuters / CME FedWatch"
   },
   {
