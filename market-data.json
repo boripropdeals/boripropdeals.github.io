@@ -1,50 +1,50 @@
 {
- "updated_at": "2026-12-21T14:00:50.860275+00:00",
+ "updated_at": "2026-12-21T14:02:21.410536+00:00",
  "nq": {
-  "price": 28206.25,
-  "change_points": 88.0,
-  "percent_change": 0.31
+  "price": 28200.0,
+  "change_points": 81.75,
+  "percent_change": 0.29
  },
  "gold": {
-  "price": 3645.4,
-  "change_points": -32.5,
-  "percent_change": -0.88
+  "price": 3641.6,
+  "change_points": -36.3,
+  "percent_change": -0.99
  },
  "oil": {
-  "price": 81.74,
-  "change_points": 1.05,
-  "percent_change": 1.3
+  "price": 81.7,
+  "change_points": 1.01,
+  "percent_change": 1.25
  },
  "headlines": [
   {
-   "headline": "Futuros al alza: chips y megacaps empujan el rally de fin de año; Nasdaq 100 +0.65% en premarket, Nvidia +3.1% y Alphabet +3.6%",
-   "headline_en": "Futures edge up as chips and megacaps fuel year-end rally hopes; Nasdaq 100 +0.65% premarket, Nvidia +3.1%, Alphabet +3.6%",
-   "source": "Reuters"
+   "headline": "Futuros en verde para abrir la semana corta de Navidad: S&P 500 +0.5% y Nasdaq +0.4% tras tres días de fuertes ganancias",
+   "headline_en": "Futures rise to start the holiday-shortened Christmas week: S&P 500 +0.5%, Nasdaq +0.4% after three days of big gains",
+   "source": "Investopedia"
   },
   {
-   "headline": "El Senado aprueba por unanimidad controles de exportación de chips más duros contra China; la Cámara los considera hoy",
-   "headline_en": "Senate unanimously passes toughest chip export controls yet aimed at China; House takes up the package today",
+   "headline": "Nvidia sube cerca de 2-3% en premarket y Alphabet más de 3%; las megacaps lideran el rebote de IA",
+   "headline_en": "Nvidia up about 2-3% premarket and Alphabet over 3% as megacaps lead the AI rebound",
+   "source": "Reuters / Investopedia"
+  },
+  {
+   "headline": "Anthropic debuta hoy en el Nasdaq 100 con caída cercana a 2% en premarket tras dispararse 13% el viernes",
+   "headline_en": "Anthropic joins the Nasdaq 100 today, down nearly 2% premarket after soaring 13% on Friday",
+   "source": "Investopedia"
+  },
+  {
+   "headline": "El Senado aprobó por unanimidad controles de exportación de chips más duros contra China; la Cámara los considera hoy",
+   "headline_en": "Senate unanimously passed its toughest chip export controls aimed at China; the House takes up the package today",
    "source": "Newsquawk"
   },
   {
-   "headline": "Anthropic entra hoy al Nasdaq 100 en una semana corta por Navidad; los mercados cierran el viernes",
-   "headline_en": "Anthropic joins the Nasdaq 100 today in a holiday-shortened week; markets are closed Friday for Christmas",
-   "source": "Reuters"
-  },
-  {
-   "headline": "El PCE de noviembre del miércoles será la próxima prueba del rally; el mercado ve cerca de 83% de probabilidad de subida de la Fed en enero",
-   "headline_en": "November PCE on Wednesday is the next test for the rally; markets price nearly 83% odds of a Fed hike in January",
+   "headline": "El PCE de noviembre del miércoles es la prueba de la semana; el mercado ve cerca de 83% de probabilidad de subida de la Fed en enero",
+   "headline_en": "November PCE on Wednesday is the test of the week; markets price nearly 83% odds of a Fed hike in January",
    "source": "Reuters / CME FedWatch"
   },
   {
-   "headline": "Dos petroleros más chocan con minas navales en el estrecho de Ormuz; el Brent se mantiene sobre $90",
-   "headline_en": "Two more oil tankers hit naval mines in the Strait of Hormuz; Brent holds above $90",
-   "source": "Newsquawk"
-  },
-  {
-   "headline": "Asia arranca en verde con el rebote de IA: Nikkei +1.6% y KOSPI +2.7% antes de la apertura de EE. UU.",
-   "headline_en": "Asia starts higher on the AI rebound: Nikkei +1.6% and KOSPI +2.7% ahead of the US open",
-   "source": "Upstox"
+   "headline": "Petróleo firme con Brent sobre $90 tras minas navales en Ormuz; rendimiento del Tesoro a 10 años cerca de 5.0%",
+   "headline_en": "Oil firm with Brent above $90 after naval mines in Hormuz; 10-year Treasury yield near 5.0%",
+   "source": "Newsquawk / Investopedia"
   }
  ],
  "ultima_hora": {
