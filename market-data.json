@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T22:02:38.629759+00:00",
+ "updated_at": "2026-12-21T22:02:47.252818+00:00",
  "nq": {
   "price": 28173.5,
   "change_points": 55.25,
@@ -11,40 +11,40 @@
   "percent_change": -1.15
  },
  "oil": {
-  "price": 81.8,
-  "change_points": 1.11,
-  "percent_change": 1.38
+  "price": 81.81,
+  "change_points": 1.12,
+  "percent_change": 1.39
  },
  "headlines": [
   {
-   "headline": "Wall Street sube por cuarta sesión seguida: S&P 500 +0.66% y Nasdaq +0.52% en la semana corta de Navidad",
-   "headline_en": "Wall Street rises for a fourth straight session: S&P 500 +0.66% and Nasdaq +0.52% in the shortened Christmas week",
-   "source": "Reuters"
+   "headline": "Wall Street cierra al alza por cuarta sesión seguida: S&P 500 +0.66% y Nasdaq +0.52% al arrancar la semana corta de Navidad",
+   "headline_en": "Wall Street closes higher for a fourth straight session: S&P 500 +0.66% and Nasdaq +0.52% to start the shortened Christmas week",
+   "source": "WSJ"
   },
   {
-   "headline": "Alphabet y las megacaps impulsan el mercado y compensan la debilidad de los semiconductores",
-   "headline_en": "Alphabet and megacaps lift the market, offsetting semiconductor weakness",
-   "source": "Reuters"
-  },
-  {
-   "headline": "Anthropic cae cerca de 9% en su primera sesión como componente del Nasdaq-100",
-   "headline_en": "Anthropic sinks about 9% in its first session as a Nasdaq-100 component",
-   "source": "Reuters"
-  },
-  {
-   "headline": "El Senado endurece los controles de exportación de chips avanzados a China y la Cámara vota el paquete",
-   "headline_en": "Senate tightens advanced chip export controls on China as the House takes up the package",
-   "source": "Reuters"
-  },
-  {
-   "headline": "El rendimiento del bono a 10 años ronda el 5.02% antes del dato PCE del miércoles",
-   "headline_en": "The 10-year Treasury yield sits near 5.02% ahead of Wednesday PCE inflation data",
+   "headline": "Alphabet sube cerca de 3% y lidera a las megacaps; Meta, Microsoft, Apple y Amazon ganan más de 1%",
+   "headline_en": "Alphabet climbs nearly 3% to lead megacaps; Meta, Microsoft, Apple and Amazon each rise more than 1%",
    "source": "Investopedia"
   },
   {
-   "headline": "Vistra sube tras su acuerdo de energía nuclear con Amazon y X-energy",
-   "headline_en": "Vistra climbs after its nuclear power agreement with Amazon and X-energy",
-   "source": "Reuters"
+   "headline": "Anthropic cae más de 4% en su primera sesión como componente del Nasdaq-100",
+   "headline_en": "Anthropic falls more than 4% in its first session as a Nasdaq-100 component",
+   "source": "Investopedia"
+  },
+  {
+   "headline": "El Senado endurece los controles de exportación de chips avanzados a China; las empresas de equipos de semiconductores caen",
+   "headline_en": "Senate tightens advanced chip export controls on China; chip equipment makers slide",
+   "source": "Yahoo Finance"
+  },
+  {
+   "headline": "El rendimiento del bono a 10 años cierra cerca de 5.01%, su nivel más alto desde el 4 de diciembre, antes del PCE del miércoles",
+   "headline_en": "The 10-year Treasury yield closes near 5.01%, its highest since Dec. 4, ahead of Wednesday PCE data",
+   "source": "WSJ"
+  },
+  {
+   "headline": "Vistra sube 6.5% tras cerrar un acuerdo de energía nuclear con Amazon",
+   "headline_en": "Vistra climbs 6.5% after reaching a nuclear power supply deal with Amazon",
+   "source": "Investopedia"
   }
  ],
  "ultima_hora": {
