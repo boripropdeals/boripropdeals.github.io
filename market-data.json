@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-22T20:02:41.470111+00:00",
+ "updated_at": "2026-12-22T20:02:54.534063+00:00",
  "nq": {
-  "price": 27752.25,
-  "change_points": -425.25,
+  "price": 27753.25,
+  "change_points": -424.25,
   "percent_change": -1.51
  },
  "gold": {
@@ -17,19 +17,19 @@
  },
  "headlines": [
   {
-   "headline": "Wall Street cae al mediodía: el Nasdaq baja cerca de 1.5% y el S&P 500 alrededor de 0.7%, arrastrados por los semiconductores",
-   "headline_en": "Wall Street falls at midday: Nasdaq down about 1.5% and S&P 500 about 0.7%, dragged by semiconductors",
+   "headline": "Wall Street cae: el Nasdaq baja cerca de 1.5% y los semiconductores se desploman más de 5% por los controles a chips",
+   "headline_en": "Wall Street falls: Nasdaq down about 1.5% and semiconductors plunge over 5% on chip export controls",
    "source": "Reuters"
   },
   {
    "headline": "La Cámara aprobó 331-0 controles más estrictos a la exportación de chips avanzados de IA a China; el proyecto espera la firma de Trump",
-   "headline_en": "House passes stricter AI chip export controls on China 331-0; bill awaits Trump signature",
+   "headline_en": "House passes stricter AI chip export controls on China 331-0; bill awaits Trump's signature",
    "source": "Reuters / Zacks"
   },
   {
-   "headline": "S&P Global recorta la calificación crediticia de Nvidia a AA- con perspectiva negativa; la acción cae cerca de 4.9%",
-   "headline_en": "S&P Global cuts Nvidia credit rating to AA- with negative outlook; shares fall about 4.9%",
-   "source": "CNBC / Reuters"
+   "headline": "Trump impone un arancel del 100% a las importaciones de carbón antracita desde el 11 de enero por seguridad nacional",
+   "headline_en": "Trump imposes 100% tariff on anthracite coal imports effective January 11 on national security grounds",
+   "source": "Benzinga / Investing.com"
   },
   {
    "headline": "La confianza del consumidor cae a 92.2 en diciembre, muy por debajo de lo esperado y desde 102.4 en noviembre",
