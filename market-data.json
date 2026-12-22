@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-22T20:30:34.487127+00:00",
+ "updated_at": "2026-12-22T20:32:25.210926+00:00",
  "nq": {
-  "price": 27703.75,
-  "change_points": -473.75,
-  "percent_change": -1.68
+  "price": 27726.25,
+  "change_points": -451.25,
+  "percent_change": -1.6
  },
  "gold": {
-  "price": 3606.5,
-  "change_points": -29.4,
-  "percent_change": -0.81
+  "price": 3606.7,
+  "change_points": -29.2,
+  "percent_change": -0.8
  },
  "oil": {
-  "price": 84.33,
-  "change_points": 2.39,
-  "percent_change": 2.92
+  "price": 84.36,
+  "change_points": 2.42,
+  "percent_change": 2.95
  },
  "headlines": [
   {
-   "headline": "Wall Street cae: el Nasdaq baja cerca de 1.5% y los semiconductores se desploman más de 5% por los controles a chips",
-   "headline_en": "Wall Street falls: Nasdaq down about 1.5% and semiconductors plunge over 5% on chip export controls",
-   "source": "Reuters"
+   "headline": "Wall Street cae tras cuatro subidas: el Nasdaq baja cerca de 1.4% arrastrado por los semiconductores",
+   "headline_en": "Wall Street falls after four gains: Nasdaq down about 1.4%, dragged by semiconductors",
+   "source": "Investor's Business Daily"
   },
   {
-   "headline": "La Cámara aprobó 331-0 controles más estrictos a la exportación de chips avanzados de IA a China; el proyecto espera la firma de Trump",
+   "headline": "La Cámara aprobó 331-0 controles más estrictos a la exportación de chips de IA a China; el proyecto espera la firma de Trump",
    "headline_en": "House passes stricter AI chip export controls on China 331-0; bill awaits Trump's signature",
-   "source": "Reuters / Zacks"
+   "source": "Investor's Business Daily"
   },
   {
    "headline": "Trump impone un arancel del 100% a las importaciones de carbón antracita desde el 11 de enero por seguridad nacional",
@@ -32,19 +32,19 @@
    "source": "Benzinga / Investing.com"
   },
   {
-   "headline": "La confianza del consumidor cae a 92.2 en diciembre, muy por debajo de lo esperado y desde 102.4 en noviembre",
-   "headline_en": "Consumer confidence falls to 92.2 in December, well below expectations and down from 102.4 in November",
+   "headline": "La confianza del consumidor cae a 92.2 en diciembre, muy por debajo de lo esperado (101.5)",
+   "headline_en": "Consumer confidence falls to 92.2 in December, well below the 101.5 expected",
    "source": "The Conference Board"
   },
   {
-   "headline": "El petróleo sube cerca de 3% (WTI alrededor de $84) por ataques cerca del estrecho de Ormuz y contra infraestructura saudí",
-   "headline_en": "Oil rises about 3% (WTI around $84) on attacks near the Strait of Hormuz and Saudi infrastructure",
-   "source": "Reuters / Zacks"
+   "headline": "El petróleo sube cerca de 3% (WTI alrededor de $84) por la tensión en el estrecho de Ormuz",
+   "headline_en": "Oil rises about 3% (WTI around $84) on Strait of Hormuz tensions",
+   "source": "Investor's Business Daily"
   },
   {
-   "headline": "El rendimiento del bono a 10 años se mantiene sobre 5% y el mercado espera el PCE de noviembre este miércoles",
-   "headline_en": "10-year Treasury yield holds above 5% as markets await November PCE inflation on Wednesday",
-   "source": "Reuters"
+   "headline": "El rendimiento del bono a 10 años se mantiene en 5.01% y el mercado espera el PCE de noviembre este miércoles",
+   "headline_en": "10-year Treasury yield holds at 5.01% as markets await November PCE inflation on Wednesday",
+   "source": "Investor's Business Daily"
   }
  ],
  "ultima_hora": {
