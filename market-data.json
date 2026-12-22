@@ -1,28 +1,28 @@
 {
- "updated_at": "2026-12-22T13:32:41.478782+00:00",
+ "updated_at": "2026-12-22T13:32:59.350556+00:00",
  "nq": {
-  "price": 27732.25,
-  "change_points": -445.25,
-  "percent_change": -1.58
+  "price": 27723.5,
+  "change_points": -454.0,
+  "percent_change": -1.61
  },
  "gold": {
-  "price": 3594.2,
-  "change_points": -41.7,
+  "price": 3594.0,
+  "change_points": -41.9,
   "percent_change": -1.15
  },
  "oil": {
-  "price": 84.38,
-  "change_points": 2.44,
-  "percent_change": 2.98
+  "price": 84.37,
+  "change_points": 2.43,
+  "percent_change": 2.97
  },
  "headlines": [
   {
-   "headline": "Los futuros del Nasdaq 100 caen más de 1% y Nvidia pierde más de 4% en premarket tras el proyecto del Congreso para restringir exportaciones de chips de IA a China",
-   "headline_en": "Nasdaq 100 futures fall more than 1% and Nvidia drops more than 4% premarket after Congress moves to restrict AI chip exports to China",
+   "headline": "Los futuros del Nasdaq 100 caen cerca de 1% y Nvidia pierde más de 4% en premarket tras el proyecto del Congreso para restringir exportaciones de chips de IA a China",
+   "headline_en": "Nasdaq 100 futures fall about 1% and Nvidia drops more than 4% premarket after Congress moves to restrict AI chip exports to China",
    "source": "Reuters"
   },
   {
-   "headline": "La Cámara aprueba 331-0 el paquete de controles de exportación de chips y equipos; pasa al escritorio de Trump sin confirmación de firma",
+   "headline": "La Cámara aprobó 331-0 el paquete de controles de exportación de chips y equipos; pasa al escritorio de Trump sin confirmación de firma",
    "headline_en": "House passes chip and equipment export-control package 331-0; it goes to Trump desk with no confirmation he will sign it",
    "source": "AP / BBC News"
   },
@@ -32,18 +32,18 @@
    "source": "CNBC"
   },
   {
-   "headline": "Hoy a las 10:00am ET: confianza del consumidor de diciembre y manufactura de Richmond; el miércoles llegan PCE de noviembre y PIB del tercer trimestre",
+   "headline": "Hoy a las 10:00am ET: confianza del consumidor de diciembre y manufactura de Richmond; el miércoles llegan el PCE de noviembre y el PIB del tercer trimestre",
    "headline_en": "Today at 10:00am ET: December consumer confidence and Richmond manufacturing; Wednesday brings November PCE and Q3 GDP",
    "source": "Reuters"
   },
   {
-   "headline": "Trump firmó el lunes un arancel de 100% al carbón antracita importado desde el 11 de enero, con topes de 10-15% para aliados",
-   "headline_en": "Trump signed a 100% tariff on imported anthracite coal on Monday, effective January 11, with 10-15% caps for allies",
-   "source": "Reuters"
+   "headline": "Trump impuso un arancel de 100% al carbón antracita importado desde el 11 de enero bajo la Sección 232",
+   "headline_en": "Trump imposed a 100% tariff on imported anthracite coal effective January 11 under Section 232",
+   "source": "Benzinga"
   },
   {
-   "headline": "El petróleo Brent ronda $91 y el WTI $82 por ataques a barcos en Medio Oriente, mientras las acciones asiáticas de chips caen",
-   "headline_en": "Brent crude trades near $91 and WTI near $82 amid Middle East ship attacks, as Asian chip stocks fall",
+   "headline": "El petróleo Brent ronda $91 y el WTI $82 por riesgos de ataques a barcos en Medio Oriente, mientras las acciones asiáticas de chips caen",
+   "headline_en": "Brent crude trades near $91 and WTI near $82 amid Middle East ship-attack risks, as Asian chip stocks fall",
    "source": "Dow Jones"
   }
  ],
