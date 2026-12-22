@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-22T22:02:36.830431+00:00",
+ "updated_at": "2026-12-22T22:03:40.427176+00:00",
  "nq": {
-  "price": 27886.25,
-  "change_points": -291.25,
-  "percent_change": -1.03
+  "price": 27885.25,
+  "change_points": -292.25,
+  "percent_change": -1.04
  },
  "gold": {
   "price": 3615.2,
@@ -11,40 +11,40 @@
   "percent_change": -0.57
  },
  "oil": {
-  "price": 84.54,
-  "change_points": 2.6,
-  "percent_change": 3.17
+  "price": 84.52,
+  "change_points": 2.58,
+  "percent_change": 3.15
  },
  "headlines": [
   {
-   "headline": "Wall Street cierra a la baja: el Nasdaq cae 1.56% y el S&P 500 0.76%, arrastrados por los semiconductores (-5.68%)",
-   "headline_en": "Wall Street closes lower: Nasdaq falls 1.56% and S&P 500 0.76%, dragged by semiconductors (-5.68%)",
-   "source": "Reuters"
+   "headline": "Wall Street cierra a la baja y corta su racha de 4 días: Nasdaq -1.08%, S&P 500 -0.42% y Dow -0.04%, arrastrados por los chips",
+   "headline_en": "Wall Street closes lower, ending its four-day winning streak: Nasdaq -1.08%, S&P 500 -0.42% and Dow -0.04%, dragged by chip stocks",
+   "source": "Investor's Business Daily"
   },
   {
    "headline": "La Cámara aprobó 331-0 controles más estrictos a la exportación de chips de IA a China; el proyecto espera la firma de Trump y China amenaza con contramedidas",
    "headline_en": "House passes stricter AI chip export controls on China 331-0; bill awaits Trump signature as China threatens countermeasures",
+   "source": "Reuters / Newsquawk"
+  },
+  {
+   "headline": "S&P Global baja la calificación crediticia de Nvidia a AA- desde AA con perspectiva negativa; la acción cae cerca de 4.6%",
+   "headline_en": "S&P Global downgrades Nvidia credit rating to AA- from AA with negative outlook; shares fall about 4.6%",
    "source": "Reuters"
   },
   {
-   "headline": "S&P Global baja la calificación crediticia de Nvidia a AA- desde AA con perspectiva negativa; la acción cae cerca de 4.8%",
-   "headline_en": "S&P Global downgrades Nvidia credit rating to AA- from AA with negative outlook; shares fall about 4.8%",
-   "source": "Reuters / CNBC"
+   "headline": "La confianza del consumidor cae a 92.2 en diciembre y el mercado espera el PCE de noviembre este miércoles, con el bono a 10 años en 5.01%",
+   "headline_en": "Consumer confidence falls to 92.2 in December as markets await November PCE inflation Wednesday, with the 10-year yield at 5.01%",
+   "source": "The Conference Board / Investor's Business Daily"
   },
   {
-   "headline": "Trump impone un arancel del 100% a las importaciones de carbón antracita desde el 11 de enero por seguridad nacional",
-   "headline_en": "Trump imposes 100% tariff on anthracite coal imports effective January 11 on national security grounds",
-   "source": "White House"
+   "headline": "El petróleo WTI sube 3.3% a $84.34 por ataques a rutas de envío en Medio Oriente y la tensión en Ormuz",
+   "headline_en": "WTI crude rises 3.3% to $84.34 on attacks on Middle East shipping routes and Hormuz tensions",
+   "source": "Investor's Business Daily"
   },
   {
-   "headline": "La confianza del consumidor cae a 92.2 en diciembre y el mercado espera el PCE de noviembre este miércoles, con el bono a 10 años sobre 5%",
-   "headline_en": "Consumer confidence falls to 92.2 in December as markets await November PCE inflation Wednesday, with the 10-year yield above 5%",
-   "source": "The Conference Board / CNBC"
-  },
-  {
-   "headline": "El petróleo sube cerca de 3% (WTI alrededor de $84) por la tensión en Medio Oriente",
-   "headline_en": "Oil rises about 3% (WTI around $84) on Middle East tensions",
-   "source": "First Feed News"
+   "headline": "Trump recibe en Mar-a-Lago al primer ministro israelí Gadi Eisenkot, con Irán y el plan de Gaza al tope de la agenda; aún sin resultado anunciado",
+   "headline_en": "Trump hosts Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago, with Iran and the Gaza plan topping the agenda; no outcome announced yet",
+   "source": "Fox News"
   }
  ],
  "ultima_hora": {
