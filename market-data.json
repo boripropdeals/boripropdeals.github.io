@@ -1,50 +1,50 @@
 {
- "updated_at": "2026-12-22T16:32:35.532323+00:00",
+ "updated_at": "2026-12-22T16:32:49.931675+00:00",
  "nq": {
-  "price": 27657.75,
-  "change_points": -519.75,
-  "percent_change": -1.84
+  "price": 27652.25,
+  "change_points": -525.25,
+  "percent_change": -1.86
  },
  "gold": {
-  "price": 3610.3,
-  "change_points": -25.6,
-  "percent_change": -0.7
+  "price": 3609.6,
+  "change_points": -26.3,
+  "percent_change": -0.72
  },
  "oil": {
-  "price": 84.49,
-  "change_points": 2.55,
-  "percent_change": 3.11
+  "price": 84.45,
+  "change_points": 2.51,
+  "percent_change": 3.06
  },
  "headlines": [
   {
-   "headline": "El Nasdaq cae más de 1% y el S&P 500 cerca de 0.6% en la mañana; Nvidia y los chips lideran la venta",
-   "headline_en": "Nasdaq falls more than 1% and S&P 500 about 0.6% in morning trade; Nvidia and chips lead the selloff",
-   "source": "Reuters"
+   "headline": "El Nasdaq cae cerca de 1.4% y el S&P 500 alrededor de 0.7% en la mañana; Nvidia baja más de 4% y los chips lideran la venta",
+   "headline_en": "Nasdaq falls about 1.4% and S&P 500 about 0.7% in morning trade; Nvidia drops more than 4% as chips lead the selloff",
+   "source": "Investopedia"
   },
   {
-   "headline": "El Congreso aprobó controles de exportación de chips de IA (331-0) y el proyecto pasa al escritorio de Trump; China advierte contramedidas",
-   "headline_en": "Congress passes AI chip export controls (331-0) and sends bill to Trump's desk; China warns of countermeasures",
-   "source": "AP News"
+   "headline": "El Congreso aprobó controles de exportación de chips de IA a China (331-0 en la Cámara) y el proyecto pasa al escritorio de Trump; China advierte contramedidas",
+   "headline_en": "Congress passes AI chip export controls on China (331-0 in the House) and sends the bill to Trump desk; China warns of countermeasures",
+   "source": "Newsquawk"
   },
   {
-   "headline": "La confianza del consumidor se desploma a 92.2 en diciembre, muy por debajo de lo esperado (~101.5)",
-   "headline_en": "Consumer confidence plunges to 92.2 in December, well below expectations (~101.5)",
+   "headline": "La confianza del consumidor cae a 92.2 en diciembre, desde 102.4 en noviembre y muy por debajo de lo esperado (~101.5)",
+   "headline_en": "Consumer confidence falls to 92.2 in December, down from 102.4 in November and well below expectations (~101.5)",
    "source": "The Conference Board"
   },
   {
-   "headline": "Trump impuso un arancel de 100% a las importaciones de carbón de antracita desde el 11 de enero por seguridad nacional",
-   "headline_en": "Trump imposes 100% tariff on anthracite coal imports effective January 11 on national security grounds",
+   "headline": "Trump firmó el lunes un arancel de 100% a las importaciones de carbón de antracita desde el 11 de enero de 2027 por seguridad nacional",
+   "headline_en": "Trump signed on Monday a 100% tariff on anthracite coal imports effective January 11, 2027, on national security grounds",
    "source": "Reuters"
   },
   {
-   "headline": "El petróleo Brent sube a unos $91 por ataques a rutas marítimas en Medio Oriente y el estrecho de Ormuz",
-   "headline_en": "Brent crude rises to about $91 amid attacks on Middle East shipping routes and the Strait of Hormuz",
+   "headline": "El petróleo Brent sube más de 1% a unos $91.80 por ataques a barcos en el estrecho de Ormuz y rutas marítimas de Medio Oriente",
+   "headline_en": "Brent crude rises more than 1% to about $91.80 amid attacks on ships in the Strait of Hormuz and Middle East shipping routes",
    "source": "Reuters"
   },
   {
    "headline": "El bono del Tesoro a 10 años se mantiene sobre 5% y el mercado pone 85% de probabilidad a una subida de la Fed en enero; mañana PCE y PIB",
    "headline_en": "10-year Treasury yield holds above 5% as markets price 85% odds of a January Fed hike; PCE and GDP due tomorrow",
-   "source": "CNBC"
+   "source": "Benzinga"
   }
  ],
  "ultima_hora": {
