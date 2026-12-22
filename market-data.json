@@ -1,29 +1,29 @@
 {
- "updated_at": "2026-12-22T15:30:33.042233+00:00",
+ "updated_at": "2026-12-22T15:32:27.324629+00:00",
  "nq": {
-  "price": 27784.75,
-  "change_points": -392.75,
-  "percent_change": -1.39
+  "price": 27807.0,
+  "change_points": -370.5,
+  "percent_change": -1.31
  },
  "gold": {
-  "price": 3626.0,
-  "change_points": -9.9,
-  "percent_change": -0.27
+  "price": 3627.5,
+  "change_points": -8.4,
+  "percent_change": -0.23
  },
  "oil": {
-  "price": 84.17,
-  "change_points": 2.23,
-  "percent_change": 2.72
+  "price": 84.24,
+  "change_points": 2.3,
+  "percent_change": 2.81
  },
  "headlines": [
   {
-   "headline": "El Nasdaq cae cerca de 1.1% y el S&P 500 0.5% en la apertura; Nvidia pierde más de 5% por los controles a chips",
-   "headline_en": "Nasdaq sinks about 1.1% and S&P 500 0.5% at the open; Nvidia drops over 5% on chip export controls",
-   "source": "AP News"
+   "headline": "El Nasdaq cae cerca de 1.2% en la mañana y el S&P 500 0.6%; Nvidia, AMD y Anthropic lideran la venta por los controles a chips",
+   "headline_en": "Nasdaq slides about 1.2% in morning trade and S&P 500 0.6%; Nvidia, AMD and Anthropic lead chip selloff",
+   "source": "Investor's Business Daily"
   },
   {
-   "headline": "El Congreso aprobó por unanimidad los controles de exportación de chips de IA; el proyecto pasa a Trump y China advierte contramedidas",
-   "headline_en": "Congress unanimously passes AI chip export controls; bill heads to Trump as China warns of countermeasures",
+   "headline": "El Congreso aprobó controles de exportación de chips de IA y el proyecto pasa al escritorio de Trump; China advierte contramedidas",
+   "headline_en": "Congress passes AI chip export controls and sends bill to Trump's desk; China warns of countermeasures",
    "source": "Newsquawk"
   },
   {
@@ -32,14 +32,14 @@
    "source": "Benzinga"
   },
   {
-   "headline": "El bono del Tesoro a 10 años se mantiene sobre 5% y el mercado pone 85% de probabilidad a una subida de la Fed en enero",
-   "headline_en": "10-year Treasury yield holds above 5% as markets price 85% odds of a January Fed rate hike",
-   "source": "Zacks"
+   "headline": "El petróleo WTI sube cerca de 3% a unos $84 por ataques a rutas marítimas en Medio Oriente",
+   "headline_en": "WTI crude jumps nearly 3% to about $84 amid attacks on Middle East shipping routes",
+   "source": "Investor's Business Daily"
   },
   {
-   "headline": "Anthropic cae más de 3% temprano tras perder más de 4% el lunes en su primer día en el Nasdaq-100",
-   "headline_en": "Anthropic drops over 3% early after falling more than 4% Monday in its Nasdaq-100 debut",
-   "source": "Investopedia"
+   "headline": "El bono del Tesoro a 10 años se mantiene en 5.01% y el mercado pone 85% de probabilidad a una subida de la Fed en enero",
+   "headline_en": "10-year Treasury yield holds at 5.01% as markets price 85% odds of a January Fed rate hike",
+   "source": "Zacks"
   },
   {
    "headline": "Confianza del consumidor de diciembre hoy (esperada ~101.5 vs 103.3); mañana PCE de noviembre y PIB del tercer trimestre",
