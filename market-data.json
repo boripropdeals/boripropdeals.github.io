@@ -1,50 +1,50 @@
 {
- "updated_at": "2026-12-22T14:30:40.634054+00:00",
+ "updated_at": "2026-12-22T14:32:35.783841+00:00",
  "nq": {
   "price": 27855.25,
   "change_points": -322.25,
   "percent_change": -1.14
  },
  "gold": {
-  "price": 3608.0,
-  "change_points": -27.9,
-  "percent_change": -0.77
+  "price": 3608.8,
+  "change_points": -27.1,
+  "percent_change": -0.75
  },
  "oil": {
-  "price": 84.45,
-  "change_points": 2.51,
-  "percent_change": 3.06
+  "price": 84.48,
+  "change_points": 2.54,
+  "percent_change": 3.1
  },
  "headlines": [
   {
-   "headline": "Los futuros del Nasdaq caen más de 1% y Nvidia pierde más de 4% en premarket tras el proyecto del Congreso para restringir exportaciones de chips de IA a China",
-   "headline_en": "Nasdaq futures fall more than 1% and Nvidia drops over 4% premarket after Congress moves to restrict AI chip exports to China",
+   "headline": "Futuros del Nasdaq caen cerca de 1% y Nvidia pierde 4% en premarket por el proyecto de controles a chips de IA",
+   "headline_en": "Nasdaq futures fall nearly 1% and Nvidia drops 4% premarket on AI chip export-control bill",
+   "source": "Yahoo Finance"
+  },
+  {
+   "headline": "La Cámara aprobó 331-0 el paquete de controles de exportación de chips; pasa a Trump para su firma",
+   "headline_en": "House passes chip export-control package 331-0; bill heads to Trump for signature",
+   "source": "AP News"
+  },
+  {
+   "headline": "El S&P 500 sumó su cuarta alza seguida el lunes (+0.66%) y el Nasdaq recuperó los 25,000 puntos",
+   "headline_en": "S&P 500 posts fourth straight gain Monday (+0.66%) as Nasdaq reclaims 25,000",
+   "source": "Zacks"
+  },
+  {
+   "headline": "El bono a 10 años se mantiene sobre 5% y el mercado pone 85% de probabilidad a una subida de la Fed en enero",
+   "headline_en": "10-year Treasury yield holds above 5% as markets price 85% odds of a January Fed hike",
+   "source": "CNBC"
+  },
+  {
+   "headline": "Hoy 10:00am ET: confianza del consumidor de diciembre; mañana PCE de noviembre y PIB del tercer trimestre",
+   "headline_en": "Today 10:00am ET: December consumer confidence; tomorrow November PCE and Q3 GDP",
+   "source": "The Conference Board"
+  },
+  {
+   "headline": "El Brent cede a cerca de $90.49 tras el salto de exportaciones sauditas en octubre",
+   "headline_en": "Brent crude eases near $90.49 after Saudi October exports jump",
    "source": "Reuters"
-  },
-  {
-   "headline": "La Cámara aprobó 331-0 la Export Controls Modernization Act sobre chips y equipos; el paquete pasa al escritorio de Trump",
-   "headline_en": "House passes Export Controls Modernization Act on chips and equipment 331-0; package heads to Trump desk",
-   "source": "Reuters"
-  },
-  {
-   "headline": "El rendimiento del bono a 10 años se mantiene cerca de 5.02% antes del PCE de noviembre que llega el miércoles",
-   "headline_en": "10-year Treasury yield holds near 5.02% ahead of November PCE due Wednesday",
-   "source": "Investopedia"
-  },
-  {
-   "headline": "Hoy a las 10:00am ET: confianza del consumidor de diciembre e índice manufacturero de Richmond",
-   "headline_en": "Today at 10:00am ET: December consumer confidence and Richmond manufacturing index",
-   "source": "Dow Jones"
-  },
-  {
-   "headline": "Trump firmó el lunes un arancel de 100% al carbón antracita importado, vigente desde el 11 de enero de 2027",
-   "headline_en": "Trump on Monday signed a 100% tariff on imported anthracite coal, effective January 11, 2027",
-   "source": "Reuters"
-  },
-  {
-   "headline": "El petróleo Brent ronda $91 y el WTI $82 por riesgos de ataques a barcos en Medio Oriente",
-   "headline_en": "Brent crude trades near $91 and WTI near $82 amid Middle East ship-attack risks",
-   "source": "Wall Street Journal"
   }
  ],
  "ultima_hora": {
