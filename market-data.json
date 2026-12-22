@@ -1,50 +1,50 @@
 {
- "updated_at": "2026-12-22T15:02:35.627592+00:00",
+ "updated_at": "2026-12-22T15:02:51.986887+00:00",
  "nq": {
-  "price": 27764.0,
-  "change_points": -413.5,
-  "percent_change": -1.47
+  "price": 27761.0,
+  "change_points": -416.5,
+  "percent_change": -1.48
  },
  "gold": {
-  "price": 3628.4,
-  "change_points": -7.5,
-  "percent_change": -0.21
+  "price": 3627.9,
+  "change_points": -8.0,
+  "percent_change": -0.22
  },
  "oil": {
-  "price": 84.14,
-  "change_points": 2.2,
-  "percent_change": 2.68
+  "price": 84.13,
+  "change_points": 2.19,
+  "percent_change": 2.67
  },
  "headlines": [
   {
-   "headline": "Futuros del Nasdaq caen cerca de 1% y Nvidia pierde 4% en premarket por el proyecto de controles a chips de IA",
-   "headline_en": "Nasdaq futures fall nearly 1% and Nvidia drops 4% premarket on AI chip export-control bill",
-   "source": "Yahoo Finance"
-  },
-  {
-   "headline": "La Cámara aprobó 331-0 el paquete de controles de exportación de chips; pasa a Trump para su firma",
-   "headline_en": "House passes chip export-control package 331-0; bill heads to Trump for signature",
+   "headline": "El Nasdaq cae cerca de 1.1% y el S&P 500 0.5% en la apertura; Nvidia pierde más de 5% por los controles a chips",
+   "headline_en": "Nasdaq sinks about 1.1% and S&P 500 0.5% at the open; Nvidia drops over 5% on chip export controls",
    "source": "AP News"
   },
   {
-   "headline": "El S&P 500 sumó su cuarta alza seguida el lunes (+0.66%) y el Nasdaq recuperó los 25,000 puntos",
-   "headline_en": "S&P 500 posts fourth straight gain Monday (+0.66%) as Nasdaq reclaims 25,000",
+   "headline": "El Congreso aprobó por unanimidad los controles de exportación de chips de IA; el proyecto pasa a Trump y China advierte contramedidas",
+   "headline_en": "Congress unanimously passes AI chip export controls; bill heads to Trump as China warns of countermeasures",
+   "source": "Newsquawk"
+  },
+  {
+   "headline": "Trump impone un arancel de 100% a las importaciones de carbón de antracita desde el 11 de enero por seguridad nacional",
+   "headline_en": "Trump imposes 100% tariff on anthracite coal imports effective January 11 on national security grounds",
+   "source": "Benzinga"
+  },
+  {
+   "headline": "El bono del Tesoro a 10 años se mantiene sobre 5% y el mercado pone 85% de probabilidad a una subida de la Fed en enero",
+   "headline_en": "10-year Treasury yield holds above 5% as markets price 85% odds of a January Fed rate hike",
    "source": "Zacks"
   },
   {
-   "headline": "El bono a 10 años se mantiene sobre 5% y el mercado pone 85% de probabilidad a una subida de la Fed en enero",
-   "headline_en": "10-year Treasury yield holds above 5% as markets price 85% odds of a January Fed hike",
-   "source": "CNBC"
+   "headline": "Anthropic cae más de 3% temprano tras perder más de 4% el lunes en su primer día en el Nasdaq-100",
+   "headline_en": "Anthropic drops over 3% early after falling more than 4% Monday in its Nasdaq-100 debut",
+   "source": "Investopedia"
   },
   {
-   "headline": "Hoy 10:00am ET: confianza del consumidor de diciembre; mañana PCE de noviembre y PIB del tercer trimestre",
-   "headline_en": "Today 10:00am ET: December consumer confidence; tomorrow November PCE and Q3 GDP",
+   "headline": "Confianza del consumidor de diciembre hoy (esperada ~101.5 vs 103.3); mañana PCE de noviembre y PIB del tercer trimestre",
+   "headline_en": "December consumer confidence due today (expected ~101.5 vs 103.3); November PCE and Q3 GDP tomorrow",
    "source": "The Conference Board"
-  },
-  {
-   "headline": "El Brent cede a cerca de $90.49 tras el salto de exportaciones sauditas en octubre",
-   "headline_en": "Brent crude eases near $90.49 after Saudi October exports jump",
-   "source": "Reuters"
   }
  ],
  "ultima_hora": {
