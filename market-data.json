@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-22T18:32:34.298387+00:00",
+ "updated_at": "2026-12-22T18:32:39.020662+00:00",
  "nq": {
-  "price": 27683.75,
-  "change_points": -493.75,
-  "percent_change": -1.75
+  "price": 27682.0,
+  "change_points": -495.5,
+  "percent_change": -1.76
  },
  "gold": {
   "price": 3606.1,
@@ -17,34 +17,34 @@
  },
  "headlines": [
   {
-   "headline": "Wall Street cae al mediodía: el Nasdaq baja cerca de 1.4% y el S&P 500 alrededor de 0.7% por la venta de chips tras cuatro días de ganancias",
-   "headline_en": "Wall Street falls at midday: Nasdaq down about 1.4% and S&P 500 about 0.7% on chip selloff after four-day winning streak",
-   "source": "Barchart"
+   "headline": "Wall Street cae al mediodía: el Nasdaq baja cerca de 1.4% y el S&P 500 alrededor de 0.7%, arrastrados por los semiconductores",
+   "headline_en": "Wall Street falls at midday: Nasdaq down about 1.4% and S&P 500 about 0.7%, dragged by semiconductors",
+   "source": "WaveRider"
   },
   {
-   "headline": "La Cámara aprobó por unanimidad controles más estrictos a la exportación de chips avanzados de IA a China; el proyecto espera la firma de Trump",
-   "headline_en": "House unanimously approves stricter export controls on advanced AI chips to China; bill awaits Trump signature",
-   "source": "Zacks"
+   "headline": "La Cámara aprobó 331-0 controles más estrictos a la exportación de chips avanzados de IA a China; el proyecto espera la firma de Trump y China amenaza contramedidas",
+   "headline_en": "House passes stricter AI chip export controls on China 331-0; bill awaits Trump signature as China threatens countermeasures",
+   "source": "Investrade / Zacks"
   },
   {
-   "headline": "La confianza del consumidor cae a 92.2 en diciembre, muy por debajo de lo esperado (101.8) y desde 102.4 en noviembre",
-   "headline_en": "Consumer confidence falls to 92.2 in December, well below expectations (101.8) and down from 102.4 in November",
-   "source": "The Conference Board / Reuters"
+   "headline": "La confianza del consumidor cae a 92.2 en diciembre, muy por debajo de lo esperado y desde 102.4 en noviembre",
+   "headline_en": "Consumer confidence falls to 92.2 in December, well below expectations and down from 102.4 in November",
+   "source": "The Conference Board"
   },
   {
-   "headline": "Trump impuso un arancel de 100% a las importaciones de carbón de antracita desde el 11 de enero de 2027 por seguridad nacional",
-   "headline_en": "Trump imposes 100% tariff on anthracite coal imports effective January 11, 2027, on national security grounds",
-   "source": "Benzinga"
+   "headline": "El petróleo sube más de 3% (WTI cerca de $84, Brent hacia $93) por ataques y explosiones cerca del estrecho de Ormuz",
+   "headline_en": "Oil rises over 3% (WTI near $84, Brent toward $93) on attacks and explosions near the Strait of Hormuz",
+   "source": "Investrade / Zacks"
   },
   {
-   "headline": "El petróleo sube más de 3% a un máximo de 2.5 semanas por riesgos de envío en Medio Oriente; el Brent se mantiene sobre $90",
-   "headline_en": "Oil rises over 3% to a 2.5-week high on Middle East shipping risks; Brent holds above $90",
-   "source": "Barchart / Dow Jones"
+   "headline": "Trump firmó un arancel de 100% a las importaciones de carbón de antracita desde el 11 de enero de 2027 por seguridad nacional",
+   "headline_en": "Trump signs 100% tariff on anthracite coal imports effective January 11, 2027, on national security grounds",
+   "source": "Reuters"
   },
   {
-   "headline": "El bono del Tesoro a 10 años se mantiene sobre 5% y el mercado pone 85% de probabilidad a una subida de la Fed en enero antes del PCE de mañana",
-   "headline_en": "10-year Treasury yield holds above 5% as markets price 85% chance of a January Fed hike ahead of Wednesday PCE",
-   "source": "Benzinga"
+   "headline": "El bono del Tesoro a 10 años se mantiene sobre 5% antes del PCE de noviembre que se publica mañana miércoles",
+   "headline_en": "10-year Treasury yield holds above 5% ahead of November PCE inflation due Wednesday",
+   "source": "Investor's Business Daily"
   }
  ],
  "ultima_hora": {
