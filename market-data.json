@@ -1,13 +1,13 @@
 {
- "updated_at": "2026-12-22T21:02:36.732042+00:00",
+ "updated_at": "2026-12-22T21:03:12.094349+00:00",
  "nq": {
-  "price": 27779.25,
-  "change_points": -398.25,
-  "percent_change": -1.41
+  "price": 27787.5,
+  "change_points": -390.0,
+  "percent_change": -1.38
  },
  "gold": {
-  "price": 3614.3,
-  "change_points": -21.6,
+  "price": 3614.5,
+  "change_points": -21.4,
   "percent_change": -0.59
  },
  "oil": {
@@ -19,12 +19,12 @@
   {
    "headline": "Wall Street cae tras cuatro subidas: el Nasdaq baja cerca de 1.4% arrastrado por los semiconductores",
    "headline_en": "Wall Street falls after four gains: Nasdaq down about 1.4%, dragged by semiconductors",
-   "source": "Investor's Business Daily"
+   "source": "Zacks / Investor's Business Daily"
   },
   {
    "headline": "La Cámara aprobó 331-0 controles más estrictos a la exportación de chips de IA a China; el proyecto espera la firma de Trump",
    "headline_en": "House passes stricter AI chip export controls on China 331-0; bill awaits Trump's signature",
-   "source": "Investor's Business Daily"
+   "source": "Zacks"
   },
   {
    "headline": "Trump impone un arancel del 100% a las importaciones de carbón antracita desde el 11 de enero por seguridad nacional",
@@ -32,19 +32,19 @@
    "source": "Benzinga / Investing.com"
   },
   {
-   "headline": "La confianza del consumidor cae a 92.2 en diciembre, muy por debajo de lo esperado (101.5)",
-   "headline_en": "Consumer confidence falls to 92.2 in December, well below the 101.5 expected",
+   "headline": "La confianza del consumidor cae a 92.2 en diciembre, muy por debajo de lo esperado",
+   "headline_en": "Consumer confidence falls to 92.2 in December, well below expectations",
    "source": "The Conference Board"
   },
   {
-   "headline": "El petróleo sube cerca de 3% (WTI alrededor de $84) por la tensión en el estrecho de Ormuz",
-   "headline_en": "Oil rises about 3% (WTI around $84) on Strait of Hormuz tensions",
-   "source": "Investor's Business Daily"
+   "headline": "El petróleo sube cerca de 3% (WTI alrededor de $84) por la tensión en Medio Oriente",
+   "headline_en": "Oil rises about 3% (WTI around $84) on Middle East tensions",
+   "source": "Zacks"
   },
   {
-   "headline": "El rendimiento del bono a 10 años se mantiene en 5.01% y el mercado espera el PCE de noviembre este miércoles",
-   "headline_en": "10-year Treasury yield holds at 5.01% as markets await November PCE inflation on Wednesday",
-   "source": "Investor's Business Daily"
+   "headline": "El rendimiento del bono a 10 años se mantiene sobre 5% y el mercado espera el PCE de noviembre este miércoles",
+   "headline_en": "10-year Treasury yield holds above 5% as markets await November PCE inflation on Wednesday",
+   "source": "CNBC"
   }
  ],
  "ultima_hora": {
