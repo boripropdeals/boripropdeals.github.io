@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-22T19:32:34.890458+00:00",
+ "updated_at": "2026-12-22T19:32:37.396463+00:00",
  "nq": {
-  "price": 27766.5,
-  "change_points": -411.0,
+  "price": 27765.5,
+  "change_points": -412.0,
   "percent_change": -1.46
  },
  "gold": {
@@ -17,19 +17,19 @@
  },
  "headlines": [
   {
-   "headline": "Wall Street cae al mediodía: el Nasdaq baja cerca de 1.6% y el S&P 500 alrededor de 0.8%, arrastrados por los semiconductores",
-   "headline_en": "Wall Street falls at midday: Nasdaq down about 1.6% and S&P 500 about 0.8%, dragged by semiconductors",
-   "source": "First Feed News"
+   "headline": "Wall Street cae al mediodía: el Nasdaq baja cerca de 1.5% y el S&P 500 alrededor de 0.7%, arrastrados por los semiconductores",
+   "headline_en": "Wall Street falls at midday: Nasdaq down about 1.5% and S&P 500 about 0.7%, dragged by semiconductors",
+   "source": "Reuters"
   },
   {
-   "headline": "La Cámara aprobó 331-0 controles más estrictos a la exportación de chips avanzados de IA a China; el proyecto espera la firma de Trump y China amenaza contramedidas",
-   "headline_en": "House passes stricter AI chip export controls on China 331-0; bill awaits Trump signature as China threatens countermeasures",
-   "source": "Investrade / Zacks"
+   "headline": "La Cámara aprobó 331-0 controles más estrictos a la exportación de chips avanzados de IA a China; el proyecto espera la firma de Trump",
+   "headline_en": "House passes stricter AI chip export controls on China 331-0; bill awaits Trump signature",
+   "source": "Reuters / Zacks"
   },
   {
-   "headline": "S&P Global recorta la calificación crediticia de Nvidia a AA- con perspectiva negativa; la acción cae cerca de 4.8%",
-   "headline_en": "S&P Global cuts Nvidia credit rating to AA- with negative outlook; shares fall about 4.8%",
-   "source": "CNBC"
+   "headline": "S&P Global recorta la calificación crediticia de Nvidia a AA- con perspectiva negativa; la acción cae cerca de 4.9%",
+   "headline_en": "S&P Global cuts Nvidia credit rating to AA- with negative outlook; shares fall about 4.9%",
+   "source": "CNBC / Reuters"
   },
   {
    "headline": "La confianza del consumidor cae a 92.2 en diciembre, muy por debajo de lo esperado y desde 102.4 en noviembre",
@@ -37,14 +37,14 @@
    "source": "The Conference Board"
   },
   {
-   "headline": "El petróleo sube más de 3% (WTI cerca de $84) por ataques y explosiones cerca del estrecho de Ormuz",
-   "headline_en": "Oil rises over 3% (WTI near $84) on attacks and explosions near the Strait of Hormuz",
-   "source": "Investrade / Zacks"
+   "headline": "El petróleo sube cerca de 3% (WTI alrededor de $84) por ataques cerca del estrecho de Ormuz y contra infraestructura saudí",
+   "headline_en": "Oil rises about 3% (WTI around $84) on attacks near the Strait of Hormuz and Saudi infrastructure",
+   "source": "Reuters / Zacks"
   },
   {
-   "headline": "Trump firmó un arancel de 100% a las importaciones de carbón de antracita desde el 11 de enero de 2027 por seguridad nacional",
-   "headline_en": "Trump signs 100% tariff on anthracite coal imports effective January 11, 2027, on national security grounds",
-   "source": "Benzinga"
+   "headline": "El rendimiento del bono a 10 años se mantiene sobre 5% y el mercado espera el PCE de noviembre este miércoles",
+   "headline_en": "10-year Treasury yield holds above 5% as markets await November PCE inflation on Wednesday",
+   "source": "Reuters"
   }
  ],
  "ultima_hora": {
