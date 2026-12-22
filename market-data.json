@@ -1,35 +1,35 @@
 {
- "updated_at": "2026-12-22T13:00:34.813466+00:00",
+ "updated_at": "2026-12-22T13:02:31.602126+00:00",
  "nq": {
-  "price": 27795.0,
-  "change_points": -382.5,
-  "percent_change": -1.36
+  "price": 27777.0,
+  "change_points": -400.5,
+  "percent_change": -1.42
  },
  "gold": {
-  "price": 3595.4,
-  "change_points": -40.5,
+  "price": 3595.6,
+  "change_points": -40.3,
   "percent_change": -1.11
  },
  "oil": {
-  "price": 83.3,
-  "change_points": 1.36,
-  "percent_change": 1.66
+  "price": 83.29,
+  "change_points": 1.35,
+  "percent_change": 1.65
  },
  "headlines": [
   {
-   "headline": "Los futuros del Nasdaq caen cerca de 1% y Nvidia pierde más de 4% en premarket tras el proyecto del Congreso para restringir exportaciones de chips de IA a China",
-   "headline_en": "Nasdaq futures fall about 1% and Nvidia drops more than 4% premarket after Congress moves to restrict AI chip exports to China",
+   "headline": "Los futuros del Nasdaq 100 caen más de 1% y Nvidia pierde más de 4% en premarket tras el proyecto del Congreso para restringir exportaciones de chips de IA a China",
+   "headline_en": "Nasdaq 100 futures fall more than 1% and Nvidia drops more than 4% premarket after Congress moves to restrict AI chip exports to China",
    "source": "Reuters"
   },
   {
    "headline": "La Cámara aprueba 331-0 el paquete de controles de exportación de chips y equipos; pasa al escritorio de Trump sin confirmación de firma",
    "headline_en": "House passes chip and equipment export-control package 331-0; it goes to Trump desk with no confirmation he will sign it",
-   "source": "Dow Jones / WSJ"
+   "source": "AP / BBC News"
   },
   {
    "headline": "El rendimiento del bono a 10 años se mantiene sobre 5% y el mercado descuenta 85% de probabilidad de otra subida de la Fed en enero",
    "headline_en": "10-year Treasury yield holds above 5% as markets price an 85% chance of another Fed hike in January",
-   "source": "Barron's"
+   "source": "CNBC"
   },
   {
    "headline": "Hoy a las 10:00am ET: confianza del consumidor de diciembre y manufactura de Richmond; el miércoles llegan PCE de noviembre y PIB del tercer trimestre",
