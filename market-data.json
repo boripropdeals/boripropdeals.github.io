@@ -1,50 +1,50 @@
 {
- "updated_at": "2026-12-22T14:02:40.048808+00:00",
+ "updated_at": "2026-12-22T14:03:06.556267+00:00",
  "nq": {
-  "price": 27764.25,
-  "change_points": -413.25,
-  "percent_change": -1.47
+  "price": 27766.0,
+  "change_points": -411.5,
+  "percent_change": -1.46
  },
  "gold": {
-  "price": 3595.6,
-  "change_points": -40.3,
-  "percent_change": -1.11
+  "price": 3596.6,
+  "change_points": -39.3,
+  "percent_change": -1.08
  },
  "oil": {
-  "price": 84.94,
-  "change_points": 3.0,
-  "percent_change": 3.66
+  "price": 84.98,
+  "change_points": 3.04,
+  "percent_change": 3.71
  },
  "headlines": [
   {
-   "headline": "Los futuros del Nasdaq 100 caen cerca de 1% y Nvidia pierde más de 4% en premarket tras el proyecto del Congreso para restringir exportaciones de chips de IA a China",
-   "headline_en": "Nasdaq 100 futures fall about 1% and Nvidia drops more than 4% premarket after Congress moves to restrict AI chip exports to China",
+   "headline": "Los futuros del Nasdaq caen más de 1% y Nvidia pierde más de 4% en premarket tras el proyecto del Congreso para restringir exportaciones de chips de IA a China",
+   "headline_en": "Nasdaq futures fall more than 1% and Nvidia drops over 4% premarket after Congress moves to restrict AI chip exports to China",
    "source": "Reuters"
   },
   {
-   "headline": "La Cámara aprobó 331-0 el paquete de controles de exportación de chips y equipos; pasa al escritorio de Trump sin confirmación de firma",
-   "headline_en": "House passes chip and equipment export-control package 331-0; it goes to Trump desk with no confirmation he will sign it",
-   "source": "AP / BBC News"
-  },
-  {
-   "headline": "El rendimiento del bono a 10 años se mantiene sobre 5% y el mercado descuenta 85% de probabilidad de otra subida de la Fed en enero",
-   "headline_en": "10-year Treasury yield holds above 5% as markets price an 85% chance of another Fed hike in January",
-   "source": "CNBC"
-  },
-  {
-   "headline": "Hoy a las 10:00am ET: confianza del consumidor de diciembre y manufactura de Richmond; el miércoles llegan el PCE de noviembre y el PIB del tercer trimestre",
-   "headline_en": "Today at 10:00am ET: December consumer confidence and Richmond manufacturing; Wednesday brings November PCE and Q3 GDP",
+   "headline": "La Cámara aprobó 331-0 la Export Controls Modernization Act sobre chips y equipos; el paquete pasa al escritorio de Trump",
+   "headline_en": "House passes Export Controls Modernization Act on chips and equipment 331-0; package heads to Trump desk",
    "source": "Reuters"
   },
   {
-   "headline": "Trump impuso un arancel de 100% al carbón antracita importado desde el 11 de enero bajo la Sección 232",
-   "headline_en": "Trump imposed a 100% tariff on imported anthracite coal effective January 11 under Section 232",
-   "source": "Benzinga"
+   "headline": "El rendimiento del bono a 10 años se mantiene cerca de 5.02% antes del PCE de noviembre que llega el miércoles",
+   "headline_en": "10-year Treasury yield holds near 5.02% ahead of November PCE due Wednesday",
+   "source": "Investopedia"
   },
   {
-   "headline": "El petróleo Brent ronda $91 y el WTI $82 por riesgos de ataques a barcos en Medio Oriente, mientras las acciones asiáticas de chips caen",
-   "headline_en": "Brent crude trades near $91 and WTI near $82 amid Middle East ship-attack risks, as Asian chip stocks fall",
+   "headline": "Hoy a las 10:00am ET: confianza del consumidor de diciembre e índice manufacturero de Richmond",
+   "headline_en": "Today at 10:00am ET: December consumer confidence and Richmond manufacturing index",
    "source": "Dow Jones"
+  },
+  {
+   "headline": "Trump firmó el lunes un arancel de 100% al carbón antracita importado, vigente desde el 11 de enero de 2027",
+   "headline_en": "Trump on Monday signed a 100% tariff on imported anthracite coal, effective January 11, 2027",
+   "source": "Reuters"
+  },
+  {
+   "headline": "El petróleo Brent ronda $91 y el WTI $82 por riesgos de ataques a barcos en Medio Oriente",
+   "headline_en": "Brent crude trades near $91 and WTI near $82 amid Middle East ship-attack risks",
+   "source": "Wall Street Journal"
   }
  ],
  "ultima_hora": {
