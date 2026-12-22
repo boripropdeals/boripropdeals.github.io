@@ -1,50 +1,50 @@
 {
- "updated_at": "2026-12-22T21:32:42.032830+00:00",
+ "updated_at": "2026-12-22T21:33:47.598322+00:00",
  "nq": {
-  "price": 27844.0,
-  "change_points": -333.5,
-  "percent_change": -1.18
+  "price": 27846.75,
+  "change_points": -330.75,
+  "percent_change": -1.17
  },
  "gold": {
-  "price": 3615.9,
-  "change_points": -20.0,
-  "percent_change": -0.55
+  "price": 3616.5,
+  "change_points": -19.4,
+  "percent_change": -0.53
  },
  "oil": {
-  "price": 84.53,
-  "change_points": 2.59,
-  "percent_change": 3.16
+  "price": 84.5,
+  "change_points": 2.56,
+  "percent_change": 3.12
  },
  "headlines": [
   {
-   "headline": "Wall Street cae tras cuatro subidas: el Nasdaq baja cerca de 1.4% arrastrado por los semiconductores",
-   "headline_en": "Wall Street falls after four gains: Nasdaq down about 1.4%, dragged by semiconductors",
-   "source": "Zacks / Investor's Business Daily"
+   "headline": "Wall Street cierra a la baja: el Nasdaq cae 1.56% y el S&P 500 0.76%, arrastrados por los semiconductores (-5.68%)",
+   "headline_en": "Wall Street closes lower: Nasdaq falls 1.56% and S&P 500 0.76%, dragged by semiconductors (-5.68%)",
+   "source": "Reuters"
   },
   {
-   "headline": "La Cámara aprobó 331-0 controles más estrictos a la exportación de chips de IA a China; el proyecto espera la firma de Trump",
-   "headline_en": "House passes stricter AI chip export controls on China 331-0; bill awaits Trump's signature",
-   "source": "Zacks"
+   "headline": "La Cámara aprobó 331-0 controles más estrictos a la exportación de chips de IA a China; el proyecto espera la firma de Trump y China amenaza con contramedidas",
+   "headline_en": "House passes stricter AI chip export controls on China 331-0; bill awaits Trump signature as China threatens countermeasures",
+   "source": "Reuters"
+  },
+  {
+   "headline": "S&P Global baja la calificación crediticia de Nvidia a AA- desde AA con perspectiva negativa; la acción cae cerca de 4.8%",
+   "headline_en": "S&P Global downgrades Nvidia credit rating to AA- from AA with negative outlook; shares fall about 4.8%",
+   "source": "Reuters / CNBC"
   },
   {
    "headline": "Trump impone un arancel del 100% a las importaciones de carbón antracita desde el 11 de enero por seguridad nacional",
    "headline_en": "Trump imposes 100% tariff on anthracite coal imports effective January 11 on national security grounds",
-   "source": "Benzinga / Investing.com"
+   "source": "White House"
   },
   {
-   "headline": "La confianza del consumidor cae a 92.2 en diciembre, muy por debajo de lo esperado",
-   "headline_en": "Consumer confidence falls to 92.2 in December, well below expectations",
-   "source": "The Conference Board"
+   "headline": "La confianza del consumidor cae a 92.2 en diciembre y el mercado espera el PCE de noviembre este miércoles, con el bono a 10 años sobre 5%",
+   "headline_en": "Consumer confidence falls to 92.2 in December as markets await November PCE inflation Wednesday, with the 10-year yield above 5%",
+   "source": "The Conference Board / CNBC"
   },
   {
    "headline": "El petróleo sube cerca de 3% (WTI alrededor de $84) por la tensión en Medio Oriente",
    "headline_en": "Oil rises about 3% (WTI around $84) on Middle East tensions",
-   "source": "Zacks"
-  },
-  {
-   "headline": "El rendimiento del bono a 10 años se mantiene sobre 5% y el mercado espera el PCE de noviembre este miércoles",
-   "headline_en": "10-year Treasury yield holds above 5% as markets await November PCE inflation on Wednesday",
-   "source": "CNBC"
+   "source": "First Feed News"
   }
  ],
  "ultima_hora": {
