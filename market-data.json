@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-22T12:30:37.111282+00:00",
+ "updated_at": "2026-12-22T12:32:31.272124+00:00",
  "nq": {
-  "price": 27826.5,
-  "change_points": -351.0,
+  "price": 27824.5,
+  "change_points": -353.0,
   "percent_change": -1.25
  },
  "gold": {
-  "price": 3606.9,
-  "change_points": -29.0,
-  "percent_change": -0.8
+  "price": 3606.4,
+  "change_points": -29.5,
+  "percent_change": -0.81
  },
  "oil": {
   "price": 82.98,
@@ -22,14 +22,14 @@
    "source": "Reuters"
   },
   {
-   "headline": "La Cámara aprueba 331-0 el paquete de controles de exportación de chips y equipos; pasa a la Casa Blanca sin que Trump confirme si lo firmará",
-   "headline_en": "House passes chip and equipment export-control package 331-0; it goes to the White House with no word yet on whether Trump will sign it",
-   "source": "AP / BBC"
+   "headline": "La Cámara aprueba 331-0 el paquete de controles de exportación de chips y equipos; pasa al escritorio de Trump sin confirmación de firma",
+   "headline_en": "House passes chip and equipment export-control package 331-0; it goes to Trump desk with no confirmation he will sign it",
+   "source": "Dow Jones / WSJ"
   },
   {
    "headline": "El rendimiento del bono a 10 años se mantiene sobre 5% y el mercado descuenta 85% de probabilidad de otra subida de la Fed en enero",
    "headline_en": "10-year Treasury yield holds above 5% as markets price an 85% chance of another Fed hike in January",
-   "source": "CNBC"
+   "source": "Barron's"
   },
   {
    "headline": "Hoy a las 10:00am ET: confianza del consumidor de diciembre y manufactura de Richmond; el miércoles llegan PCE de noviembre y PIB del tercer trimestre",
@@ -37,14 +37,14 @@
    "source": "Reuters"
   },
   {
-   "headline": "Trump impone arancel de 100% al carbón antracita importado desde el 11 de enero por seguridad nacional, con topes de 10-15% para aliados",
-   "headline_en": "Trump imposes 100% tariff on imported anthracite coal from January 11 on national security grounds, with 10-15% caps for allies",
+   "headline": "Trump firmó el lunes un arancel de 100% al carbón antracita importado desde el 11 de enero, con topes de 10-15% para aliados",
+   "headline_en": "Trump signed a 100% tariff on imported anthracite coal on Monday, effective January 11, with 10-15% caps for allies",
    "source": "Reuters"
   },
   {
-   "headline": "El petróleo Brent ronda $91 y el WTI $82 mientras Asia cae: Kospi -1.7% y Taiex -1.1% por el golpe a los chips",
-   "headline_en": "Brent crude trades near $91 and WTI near $82 as Asia falls: Kospi -1.7% and Taiex -1.1% on the chip hit",
-   "source": "Dow Jones / AP"
+   "headline": "El petróleo Brent ronda $91 y el WTI $82 por ataques a barcos en Medio Oriente, mientras las acciones asiáticas de chips caen",
+   "headline_en": "Brent crude trades near $91 and WTI near $82 amid Middle East ship attacks, as Asian chip stocks fall",
+   "source": "Dow Jones"
   }
  ],
  "ultima_hora": {
