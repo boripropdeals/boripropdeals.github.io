@@ -1,40 +1,40 @@
 {
- "updated_at": "2026-12-23T18:00:33.627285+00:00",
+ "updated_at": "2026-12-23T18:02:21.604454+00:00",
  "nq": {
-  "price": 28012.5,
-  "change_points": 198.0,
-  "percent_change": 0.71
+  "price": 28014.0,
+  "change_points": 199.5,
+  "percent_change": 0.72
  },
  "gold": {
-  "price": 3622.8,
-  "change_points": 15.5,
-  "percent_change": 0.43
+  "price": 3624.0,
+  "change_points": 16.7,
+  "percent_change": 0.46
  },
  "oil": {
-  "price": 81.36,
-  "change_points": -2.98,
-  "percent_change": -3.53
+  "price": 81.35,
+  "change_points": -2.99,
+  "percent_change": -3.55
  },
  "headlines": [
   {
-   "headline": "PCE core de noviembre sube 3.4% anual, lo más caliente desde finales de 2023; el PCE general llega a 3.8% y suben las apuestas a otra alza de la Fed en enero",
-   "headline_en": "November core PCE rises 3.4% year over year, hottest since late 2023; headline PCE at 3.8% lifts bets on another Fed hike in January",
-   "source": "Regal Discount Securities / Investopedia"
+   "headline": "Wall Street sube al mediodía pese a la inflación caliente: Nasdaq +0.43%, S&P 500 +0.26% y Dow +0.20% en la última sesión completa antes de Navidad",
+   "headline_en": "Wall Street edges higher at midday despite hot inflation: Nasdaq +0.43%, S&P 500 +0.26% and Dow +0.20% in the last full session before Christmas",
+   "source": "Asymmetry News / Yahoo Finance"
   },
   {
-   "headline": "PIB final del tercer trimestre confirmado en 4.3%: la economía sigue corriendo caliente",
-   "headline_en": "Final third-quarter GDP confirmed at 4.3%: the economy is still running hot",
+   "headline": "PCE core de noviembre sube 3.4% anual, lo más caliente desde 2023; el PCE general llega a 3.8% y el mercado pone 85% de probabilidad a otra alza de la Fed en enero",
+   "headline_en": "November core PCE rises 3.4% year over year, hottest since 2023; headline PCE at 3.8% as traders price an 85% chance of another Fed hike in January",
+   "source": "Investopedia / CME FedWatch"
+  },
+  {
+   "headline": "PIB final del tercer trimestre confirmado en 4.3% y gasto del consumidor +0.4%: la economía sigue corriendo caliente",
+   "headline_en": "Final third-quarter GDP confirmed at 4.3% with consumer spending up 0.4%: the economy is still running hot",
    "source": "Regal Discount Securities"
   },
   {
-   "headline": "El Nasdaq cae por segundo día con los chips bajo presión: Nvidia baja 3.73% y AMD 5.24% por la ley que limita exportaciones a China",
-   "headline_en": "Nasdaq falls for a second day as chip stocks slide: Nvidia down 3.73% and AMD 5.24% on the bill limiting exports to China",
-   "source": "Reuters"
-  },
-  {
-   "headline": "S&P baja la calificación crediticia de Nvidia a AA- con perspectiva negativa",
-   "headline_en": "S&P lowers Nvidia credit rating to AA- with a negative outlook",
-   "source": "S&P Global / Investopedia"
+   "headline": "Los chips siguen bajo presión por la ley que limita exportaciones a China, aprobada unánime en el Congreso y en espera de la firma de Trump; S&P baja a Nvidia a AA-",
+   "headline_en": "Chip stocks stay under pressure from the bill limiting exports to China, passed unanimously by Congress and awaiting Trump signature; S&P cuts Nvidia to AA-",
+   "source": "The Wall Street Journal / S&P Global"
   },
   {
    "headline": "El petróleo cae cerca de 3%, con el WTI bajo $82, tras descartar Trump planes inmediatos de acción militar contra Irán",
@@ -42,9 +42,9 @@
    "source": "Investopedia"
   },
   {
-   "headline": "La confianza del consumidor se desploma a 92.2 en diciembre, desde 102.4 en noviembre",
-   "headline_en": "Consumer confidence plunges to 92.2 in December, from 102.4 in November",
-   "source": "The Conference Board"
+   "headline": "Ventas de casas nuevas caen a ritmo anual de 562,000 en noviembre, lo más bajo desde septiembre de 2022; reclamos de desempleo en 181,000",
+   "headline_en": "New home sales fall to a 562,000 annual pace in November, lowest since September 2022; jobless claims at 181,000",
+   "source": "Asymmetry News"
   }
  ],
  "ultima_hora": {
