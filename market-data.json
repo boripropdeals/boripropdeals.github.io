@@ -1,50 +1,50 @@
 {
- "updated_at": "2026-12-23T19:00:32.498212+00:00",
+ "updated_at": "2026-12-23T19:02:29.690022+00:00",
  "nq": {
   "price": 28044.5,
   "change_points": 230.0,
   "percent_change": 0.83
  },
  "gold": {
-  "price": 3621.5,
-  "change_points": 14.2,
-  "percent_change": 0.39
+  "price": 3621.6,
+  "change_points": 14.3,
+  "percent_change": 0.4
  },
  "oil": {
-  "price": 80.97,
-  "change_points": -3.37,
-  "percent_change": -4.0
+  "price": 80.92,
+  "change_points": -3.42,
+  "percent_change": -4.06
  },
  "headlines": [
   {
-   "headline": "Wall Street sube moderado al mediodía pese a la inflación caliente: Nasdaq +0.43%, S&P 500 +0.26% y Dow +0.20% en la última sesión completa antes de Navidad",
-   "headline_en": "Wall Street edges higher at midday despite hot inflation: Nasdaq +0.43%, S&P 500 +0.26% and Dow +0.20% in the last full session before Christmas",
-   "source": "Asymmetry News / Yahoo Finance"
+   "headline": "Wall Street sube moderado al mediodía pese a la inflación caliente: Nasdaq y S&P 500 en verde en la última sesión completa antes de Navidad",
+   "headline_en": "Wall Street edges higher at midday despite hot inflation: Nasdaq and S&P 500 green in the last full session before Christmas",
+   "source": "Reuters"
   },
   {
-   "headline": "PCE core de noviembre sube 3.4% anual, lo más caliente desde 2023; el PCE general llega a 3.8% y el mercado pone 82.7% de probabilidad a otra alza de la Fed en enero",
-   "headline_en": "November core PCE rises 3.4% year over year, hottest since 2023; headline PCE at 3.8% as traders price an 82.7% chance of another Fed hike in January",
-   "source": "Asymmetry News / CME FedWatch"
+   "headline": "PCE core de noviembre sube 3.4% anual, lo más caliente desde 2023; el PCE general llega a 3.8% y el mercado ve probable otra alza de la Fed en enero",
+   "headline_en": "November core PCE rises 3.4% year over year, hottest since 2023; headline PCE at 3.8% as traders see another Fed hike likely in January",
+   "source": "Reuters / CME FedWatch"
   },
   {
-   "headline": "PIB final del tercer trimestre confirmado en 4.3%, con gasto del consumidor +0.4% e ingreso personal +0.3%: la economía sigue corriendo caliente",
-   "headline_en": "Final third-quarter GDP confirmed at 4.3%, with consumer spending up 0.4% and personal income up 0.3%: the economy is still running hot",
-   "source": "Regal Discount Securities / BEA"
+   "headline": "PIB del tercer trimestre confirmado en 4.3%: la economía de EE. UU. sigue corriendo caliente",
+   "headline_en": "Third-quarter GDP confirmed at 4.3%: the US economy is still running hot",
+   "source": "Reuters"
   },
   {
-   "headline": "China evalúa nuevas restricciones a la exportación de tierras raras en represalia por los controles de chips de EE. UU.; suben las mineras de tierras raras",
+   "headline": "China evalúa nuevas restricciones a la exportación de tierras raras en represalia por los controles de chips de EE. UU.; suben las mineras del sector",
    "headline_en": "China weighs new rare earth export restrictions in retaliation for US chip curbs; rare earth miners climb",
    "source": "Reuters"
   },
   {
-   "headline": "El petróleo cae con fuerza: WTI -3.4% a $81.44 y Brent -3.1% a $90.96, tras descartar Trump acción militar inmediata contra Irán y subir los inventarios de crudo",
-   "headline_en": "Oil falls sharply: WTI down 3.4% to $81.44 and Brent down 3.1% to $90.96 after Trump rules out immediate military action against Iran and crude inventories rise",
-   "source": "The Wall Street Journal / EIA"
+   "headline": "El petróleo cae tras descartar Trump acción militar inmediata contra Irán; el WTI baja cerca de 3%",
+   "headline_en": "Oil falls after Trump rules out immediate military action against Iran; WTI down about 3%",
+   "source": "Investopedia"
   },
   {
-   "headline": "Ventas de casas nuevas caen a ritmo anual de 562,000 en noviembre, lo más bajo desde septiembre de 2022; reclamos de desempleo se mantienen en 181,000",
-   "headline_en": "New home sales fall to a 562,000 annual pace in November, lowest since September 2022; jobless claims hold at 181,000",
-   "source": "Asymmetry News"
+   "headline": "Nvidia se recupera cerca de 0.5% tras la rebaja de crédito de S&P a AA- por los controles de exportación de chips",
+   "headline_en": "Nvidia recovers about 0.5% after S&P downgrades its credit rating to AA- over chip export controls",
+   "source": "Reuters"
   }
  ],
  "ultima_hora": {
