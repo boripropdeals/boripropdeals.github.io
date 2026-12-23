@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T22:02:33.593767+00:00",
+ "updated_at": "2026-12-23T22:02:36.756981+00:00",
  "nq": {
   "price": 28186.75,
   "change_points": 372.25,
@@ -19,32 +19,32 @@
   {
    "headline": "Wall Street cierra al alza: Nasdaq +1.14%, S&P 500 +0.82% y Dow sobre 50,000, liderado por el rebote de los chips",
    "headline_en": "Wall Street closes higher: Nasdaq +1.14%, S&P 500 +0.82% and Dow above 50,000, led by chip rebound",
-   "source": "Reuters"
+   "source": "AP"
   },
   {
-   "headline": "EE.UU. y China acuerdan extender 6 meses el pacto comercial de Busan hasta el 10 de julio de 2027, anuncia Bessent",
-   "headline_en": "US and China agree to extend Busan trade pact by 6 months to July 10, 2027, Bessent says",
-   "source": "Reuters"
-  },
-  {
-   "headline": "PCE core de noviembre 3.4% anual, el más caliente desde 2023; PCE general 3.8% y se mantienen apuestas de alza de la Fed en enero",
-   "headline_en": "November core PCE 3.4% year-on-year, hottest since 2023; headline PCE 3.8% and January Fed hike bets intact",
-   "source": "BEA / Reuters"
-  },
-  {
-   "headline": "PIB final del tercer trimestre confirmado en 4.3%: la economía sigue corriendo caliente",
-   "headline_en": "Final Q3 GDP confirmed at 4.3%: economy still running hot",
+   "headline": "PCE core de noviembre 3.4% anual, el más caliente desde 2023; PCE general 3.8%",
+   "headline_en": "November core PCE 3.4% year-on-year, hottest since 2023; headline PCE 3.8%",
    "source": "BEA"
   },
   {
-   "headline": "Nvidia rebota 4.4% tras las dudas de Trump sobre la ley de chips contra China y la rebaja de su crédito a AA- por S&P Global",
-   "headline_en": "Nvidia rebounds 4.4% after Trump doubts on China chip bill and S&P Global cut to AA-",
-   "source": "Reuters"
+   "headline": "PIB final del tercer trimestre confirmado en 4.3% anualizado",
+   "headline_en": "Final Q3 GDP confirmed at 4.3% annualized",
+   "source": "BEA / Dow Jones"
   },
   {
-   "headline": "El petróleo cae cerca de 3.6% tras decir Trump que no hay planes inmediatos de acción militar contra Irán",
-   "headline_en": "Oil falls about 3.6% after Trump says no immediate plans for military action against Iran",
+   "headline": "Nvidia rebota tras las dudas de Trump sobre firmar la ley de chips contra China; S&P Global bajó su crédito a AA-",
+   "headline_en": "Nvidia rebounds after Trump doubts on signing China chip bill; S&P Global cut its rating to AA-",
    "source": "Investopedia"
+  },
+  {
+   "headline": "El petróleo cae cerca de 3% tras decir Trump que no hay planes inmediatos de acción militar contra Irán",
+   "headline_en": "Oil falls about 3% after Trump says no immediate plans for military action against Iran",
+   "source": "Investopedia"
+  },
+  {
+   "headline": "China evalúa ampliar restricciones de tierras raras en respuesta a la ley de chips de EE.UU., según fuentes citadas por Reuters",
+   "headline_en": "China weighing broader rare earth curbs in response to US chip bill, sources tell Reuters",
+   "source": "Reuters"
   }
  ],
  "ultima_hora": {
