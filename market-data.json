@@ -1,49 +1,49 @@
 {
- "updated_at": "2026-12-23T20:00:32.847350+00:00",
+ "updated_at": "2026-12-23T20:02:28.124768+00:00",
  "nq": {
-  "price": 28040.0,
-  "change_points": 225.5,
-  "percent_change": 0.81
+  "price": 28042.75,
+  "change_points": 228.25,
+  "percent_change": 0.82
  },
  "gold": {
-  "price": 3624.8,
-  "change_points": 17.5,
-  "percent_change": 0.49
+  "price": 3625.8,
+  "change_points": 18.5,
+  "percent_change": 0.51
  },
  "oil": {
-  "price": 81.32,
-  "change_points": -3.02,
-  "percent_change": -3.58
+  "price": 81.34,
+  "change_points": -3.0,
+  "percent_change": -3.56
  },
  "headlines": [
   {
-   "headline": "Wall Street sube moderado al mediodía en la última sesión completa antes de Navidad: Nasdaq +0.33%, S&P 500 +0.20% y Dow +0.19% pese a la inflación caliente",
-   "headline_en": "Wall Street edges higher at midday in the last full session before Christmas: Nasdaq +0.33%, S&P 500 +0.20% and Dow +0.19% despite hot inflation",
+   "headline": "Wall Street sube moderado en la última sesión completa antes de Navidad: Nasdaq +0.33%, S&P 500 +0.20% y Dow +0.19% al mediodía pese a la inflación caliente",
+   "headline_en": "Wall Street edges higher in the last full session before Christmas: Nasdaq +0.33%, S&P 500 +0.20% and Dow +0.19% at midday despite hot inflation",
    "source": "Reuters"
   },
   {
-   "headline": "PCE core de noviembre sube 3.4% anual, lo más caliente desde noviembre de 2023; el PCE general llega a 3.8% y se mantienen las apuestas de más ajuste de la Fed en 2027",
-   "headline_en": "November core PCE rises 3.4% year over year, hottest since November 2023; headline PCE at 3.8% as bets on further Fed tightening in 2027 stay intact",
+   "headline": "PCE core de noviembre sube 3.4% anual, lo más caliente desde 2023; el PCE general llega a 3.8% y se mantienen las apuestas de más ajuste de la Fed en 2027",
+   "headline_en": "November core PCE rises 3.4% year over year, hottest since 2023; headline PCE at 3.8% as bets on further Fed tightening in 2027 stay intact",
    "source": "Reuters"
   },
   {
-   "headline": "PIB del tercer trimestre confirmado en 4.3% anualizado, el ritmo más rápido en tres años, con solicitudes de desempleo en 181,000",
-   "headline_en": "Third-quarter GDP confirmed at 4.3% annualized, the fastest pace in three years, with jobless claims at 181,000",
-   "source": "Zacks / TradingView"
+   "headline": "PIB del tercer trimestre confirmado en 4.3% anualizado, en línea con lo esperado, mientras el gasto del consumidor se mantiene fuerte",
+   "headline_en": "Third-quarter GDP confirmed at 4.3% annualized, matching expectations, as consumer spending remains strong",
+   "source": "Reuters / The Motley Fool"
   },
   {
-   "headline": "China evalúa nuevas restricciones a la exportación de tierras raras en represalia por los controles de chips de EE. UU.; Critical Metals salta 36% y USA Rare Earth cerca de 20%",
-   "headline_en": "China weighs new rare earth export restrictions in retaliation for US chip curbs; Critical Metals jumps 36% and USA Rare Earth gains about 20%",
+   "headline": "China evalúa nuevas restricciones a la exportación de tierras raras en represalia por los controles de chips de EE. UU.",
+   "headline_en": "China weighs new rare earth export restrictions in retaliation for US chip curbs",
    "source": "Reuters"
   },
   {
-   "headline": "El petróleo cae cerca de 3% tras descartar Trump acción militar inmediata contra Irán; el WTI baja de $82",
-   "headline_en": "Oil falls about 3% after Trump rules out immediate military action against Iran; WTI drops below $82",
+   "headline": "El petróleo cae cerca de 3% y el WTI baja de $82 tras descartar Trump acción militar inmediata contra Irán",
+   "headline_en": "Oil falls about 3% with WTI below $82 after Trump rules out immediate military action against Iran",
    "source": "Investopedia"
   },
   {
-   "headline": "Disney sube más de 2% y marca un nuevo máximo de 52 semanas, liderando al Dow en la sesión previa a Navidad",
-   "headline_en": "Disney climbs more than 2% to a new 52-week high, leading the Dow in the pre-Christmas session",
+   "headline": "Disney sube más de 2% a un nuevo máximo de 52 semanas y SpaceX salta tras recuperar su Starship y el propulsor Super Heavy",
+   "headline_en": "Disney climbs more than 2% to a new 52-week high and SpaceX jumps after recovering its Starship and Super Heavy booster",
    "source": "The Motley Fool"
   }
  ],
