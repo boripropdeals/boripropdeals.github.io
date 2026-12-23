@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-23T18:32:32.397232+00:00",
+ "updated_at": "2026-12-23T18:32:41.608408+00:00",
  "nq": {
-  "price": 28030.5,
-  "change_points": 216.0,
+  "price": 28032.0,
+  "change_points": 217.5,
   "percent_change": 0.78
  },
  "gold": {
-  "price": 3619.7,
-  "change_points": 12.4,
-  "percent_change": 0.34
+  "price": 3619.3,
+  "change_points": 12.0,
+  "percent_change": 0.33
  },
  "oil": {
   "price": 81.24,
@@ -17,33 +17,33 @@
  },
  "headlines": [
   {
-   "headline": "Wall Street sube al mediodía pese a la inflación caliente: Nasdaq +0.43%, S&P 500 +0.26% y Dow +0.20% en la última sesión completa antes de Navidad",
+   "headline": "Wall Street sube moderado al mediodía pese a la inflación caliente: Nasdaq +0.43%, S&P 500 +0.26% y Dow +0.20% en la última sesión completa antes de Navidad",
    "headline_en": "Wall Street edges higher at midday despite hot inflation: Nasdaq +0.43%, S&P 500 +0.26% and Dow +0.20% in the last full session before Christmas",
    "source": "Asymmetry News / Yahoo Finance"
   },
   {
-   "headline": "PCE core de noviembre sube 3.4% anual, lo más caliente desde 2023; el PCE general llega a 3.8% y el mercado pone 85% de probabilidad a otra alza de la Fed en enero",
-   "headline_en": "November core PCE rises 3.4% year over year, hottest since 2023; headline PCE at 3.8% as traders price an 85% chance of another Fed hike in January",
-   "source": "Investopedia / CME FedWatch"
+   "headline": "PCE core de noviembre sube 3.4% anual, lo más caliente desde 2023; el PCE general llega a 3.8% y el mercado pone 82.7% de probabilidad a otra alza de la Fed en enero",
+   "headline_en": "November core PCE rises 3.4% year over year, hottest since 2023; headline PCE at 3.8% as traders price an 82.7% chance of another Fed hike in January",
+   "source": "Asymmetry News / CME FedWatch"
   },
   {
-   "headline": "PIB final del tercer trimestre confirmado en 4.3% y gasto del consumidor +0.4%: la economía sigue corriendo caliente",
-   "headline_en": "Final third-quarter GDP confirmed at 4.3% with consumer spending up 0.4%: the economy is still running hot",
-   "source": "Regal Discount Securities"
+   "headline": "PIB final del tercer trimestre confirmado en 4.3%, con gasto del consumidor +0.4% e ingreso personal +0.3%: la economía sigue corriendo caliente",
+   "headline_en": "Final third-quarter GDP confirmed at 4.3%, with consumer spending up 0.4% and personal income up 0.3%: the economy is still running hot",
+   "source": "Regal Discount Securities / BEA"
   },
   {
-   "headline": "Los chips siguen bajo presión por la ley que limita exportaciones a China, aprobada unánime en el Congreso y en espera de la firma de Trump; S&P baja a Nvidia a AA-",
-   "headline_en": "Chip stocks stay under pressure from the bill limiting exports to China, passed unanimously by Congress and awaiting Trump signature; S&P cuts Nvidia to AA-",
-   "source": "The Wall Street Journal / S&P Global"
+   "headline": "China evalúa nuevas restricciones a la exportación de tierras raras en represalia por los controles de chips de EE. UU.; suben las mineras de tierras raras",
+   "headline_en": "China weighs new rare earth export restrictions in retaliation for US chip curbs; rare earth miners climb",
+   "source": "Reuters"
   },
   {
-   "headline": "El petróleo cae cerca de 3%, con el WTI bajo $82, tras descartar Trump planes inmediatos de acción militar contra Irán",
-   "headline_en": "Oil falls nearly 3%, with WTI under $82, after Trump rules out immediate plans for military action against Iran",
-   "source": "Investopedia"
+   "headline": "El petróleo cae con fuerza: WTI -3.4% a $81.44 y Brent -3.1% a $90.96, tras descartar Trump acción militar inmediata contra Irán y subir los inventarios de crudo",
+   "headline_en": "Oil falls sharply: WTI down 3.4% to $81.44 and Brent down 3.1% to $90.96 after Trump rules out immediate military action against Iran and crude inventories rise",
+   "source": "The Wall Street Journal / EIA"
   },
   {
-   "headline": "Ventas de casas nuevas caen a ritmo anual de 562,000 en noviembre, lo más bajo desde septiembre de 2022; reclamos de desempleo en 181,000",
-   "headline_en": "New home sales fall to a 562,000 annual pace in November, lowest since September 2022; jobless claims at 181,000",
+   "headline": "Ventas de casas nuevas caen a ritmo anual de 562,000 en noviembre, lo más bajo desde septiembre de 2022; reclamos de desempleo se mantienen en 181,000",
+   "headline_en": "New home sales fall to a 562,000 annual pace in November, lowest since September 2022; jobless claims hold at 181,000",
    "source": "Asymmetry News"
   }
  ],
