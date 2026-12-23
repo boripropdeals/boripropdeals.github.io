@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-23T21:02:33.773111+00:00",
+ "updated_at": "2026-12-23T21:02:49.099953+00:00",
  "nq": {
-  "price": 28106.25,
-  "change_points": 291.75,
-  "percent_change": 1.05
+  "price": 28112.25,
+  "change_points": 297.75,
+  "percent_change": 1.07
  },
  "gold": {
-  "price": 3634.1,
-  "change_points": 26.8,
-  "percent_change": 0.74
+  "price": 3634.4,
+  "change_points": 27.1,
+  "percent_change": 0.75
  },
  "oil": {
   "price": 81.38,
@@ -17,12 +17,12 @@
  },
  "headlines": [
   {
-   "headline": "Wall Street sube levemente: Nasdaq +0.8% con rebote de chips liderado por Nvidia",
-   "headline_en": "Wall Street edges higher: Nasdaq +0.8% as chipmakers led by Nvidia rebound",
+   "headline": "Wall Street sube levemente en la última sesión completa antes de Navidad pese a la inflación caliente",
+   "headline_en": "Wall Street edges higher in last full session before Christmas despite hot inflation",
    "source": "Reuters"
   },
   {
-   "headline": "PCE core de noviembre 3.4% anual, el más caliente desde 2023; apuestas de alza de la Fed en enero se mantienen",
+   "headline": "PCE core de noviembre 3.4% anual, el más caliente desde 2023; se mantienen las apuestas de alza de la Fed en enero",
    "headline_en": "November core PCE 3.4% year-on-year, hottest since 2023; January Fed hike bets intact",
    "source": "Reuters"
   },
@@ -32,14 +32,19 @@
    "source": "Reuters"
   },
   {
-   "headline": "China evalúa nuevas restricciones a tierras raras en represalia por controles de chips de EE.UU.",
+   "headline": "China evalúa nuevas restricciones a tierras raras en represalia por los controles de chips de EE.UU.",
    "headline_en": "China weighs new rare earth export restrictions in retaliation for U.S. chip curbs",
    "source": "Reuters"
   },
   {
-   "headline": "Petróleo cae cerca de 3% tras decir Trump que no hay planes inmediatos de acción militar contra Irán",
+   "headline": "El petróleo cae cerca de 3% tras decir Trump que no hay planes inmediatos de acción militar contra Irán",
    "headline_en": "Oil falls about 3% after Trump says no immediate plans for military action against Iran",
-   "source": "WSJ"
+   "source": "Investopedia"
+  },
+  {
+   "headline": "Nvidia rebota cerca de 0.5% tras la rebaja de su crédito a AA- por S&P Global",
+   "headline_en": "Nvidia rebounds about 0.5% after S&P Global cuts its credit rating to AA-",
+   "source": "Reuters"
   }
  ],
  "ultima_hora": {
