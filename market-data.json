@@ -1,39 +1,39 @@
 {
- "updated_at": "2026-12-23T17:00:33.474527+00:00",
+ "updated_at": "2026-12-23T17:02:31.136042+00:00",
  "nq": {
-  "price": 27925.25,
-  "change_points": 110.75,
-  "percent_change": 0.4
+  "price": 27921.0,
+  "change_points": 106.5,
+  "percent_change": 0.38
  },
  "gold": {
-  "price": 3602.7,
-  "change_points": -4.6,
-  "percent_change": -0.13
+  "price": 3603.3,
+  "change_points": -4.0,
+  "percent_change": -0.11
  },
  "oil": {
-  "price": 81.39,
-  "change_points": -2.95,
-  "percent_change": -3.5
+  "price": 81.41,
+  "change_points": -2.93,
+  "percent_change": -3.47
  },
  "headlines": [
   {
-   "headline": "PCE core de noviembre sube a 3.4% anual, máximo desde finales de 2023; el PCE general llega a 3.8%, sobre lo esperado",
-   "headline_en": "November core PCE rises to 3.4% year over year, hottest since late 2023; headline PCE at 3.8%, above expectations",
+   "headline": "PCE core de noviembre sube a 3.4% anual, lo más caliente desde finales de 2023; el PCE general llega a 3.8% y suben las apuestas a otra alza de la Fed en enero",
+   "headline_en": "November core PCE rises to 3.4% year over year, hottest since late 2023; headline PCE at 3.8% lifts bets on another Fed hike in January",
    "source": "Morningstar / Dow Jones"
   },
   {
-   "headline": "PIB final del tercer trimestre confirmado en 4.3% anualizado: la economía sigue corriendo caliente",
-   "headline_en": "Final third-quarter GDP confirmed at 4.3% annualized: the economy is still running hot",
-   "source": "BEA / Regal Discount Securities"
+   "headline": "PIB final del tercer trimestre confirmado en 4.3% anualizado y reclamos de desempleo en 181,000: la economía sigue corriendo caliente",
+   "headline_en": "Final third-quarter GDP confirmed at 4.3% annualized and jobless claims at 181,000: the economy is still running hot",
+   "source": "BEA / Barron's"
   },
   {
-   "headline": "Nasdaq cae por segundo día con los chips bajo presión por la ley de restricciones de exportación a China",
-   "headline_en": "Nasdaq falls for a second day as chip stocks stay under pressure from China export restriction bill",
+   "headline": "Los chips siguen bajo presión por la ley que limita exportaciones a China, a la espera de la firma de Trump",
+   "headline_en": "Chip stocks remain under pressure from the bill limiting exports to China, awaiting Trump's signature",
    "source": "Reuters"
   },
   {
-   "headline": "S&P baja la calificación de Nvidia a AA- con perspectiva negativa",
-   "headline_en": "S&P lowers Nvidia credit rating to AA- with negative outlook",
+   "headline": "S&P baja la calificación crediticia de Nvidia a AA- con perspectiva negativa",
+   "headline_en": "S&P lowers Nvidia's credit rating to AA- with a negative outlook",
    "source": "S&P Global / Investopedia"
   },
   {
@@ -42,7 +42,7 @@
    "source": "Investopedia"
   },
   {
-   "headline": "Acciones de tierras raras suben ante posible represalia de China con nuevos controles de exportación",
+   "headline": "Acciones de tierras raras suben ante una posible represalia de China con nuevos controles de exportación",
    "headline_en": "Rare earth stocks rise on possible Chinese retaliation with new export controls",
    "source": "Reuters"
   }
