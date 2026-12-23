@@ -1,50 +1,50 @@
 {
- "updated_at": "2026-12-23T15:30:43.284478+00:00",
+ "updated_at": "2026-12-23T15:32:31.502386+00:00",
  "nq": {
-  "price": 27846.25,
-  "change_points": 31.75,
-  "percent_change": 0.11
+  "price": 27860.5,
+  "change_points": 46.0,
+  "percent_change": 0.17
  },
  "gold": {
-  "price": 3583.7,
-  "change_points": -23.6,
-  "percent_change": -0.65
+  "price": 3586.9,
+  "change_points": -20.4,
+  "percent_change": -0.57
  },
  "oil": {
-  "price": 80.9,
-  "change_points": -3.44,
-  "percent_change": -4.08
+  "price": 80.92,
+  "change_points": -3.42,
+  "percent_change": -4.06
  },
  "headlines": [
   {
-   "headline": "PCE de noviembre salió más caliente de lo esperado: +0.1% mensual y 3.8% anual, lejos de la meta de 2% de la Fed",
-   "headline_en": "November PCE came in warmer than expected: +0.1% monthly and 3.8% year over year, well above the Fed 2% target",
+   "headline": "PCE core de noviembre sube a 3.4% anual, máximo en tres años; el PCE general se mantiene en 3.8%",
+   "headline_en": "November core PCE rises to 3.4% year over year, a three-year high; headline PCE holds at 3.8%",
+   "source": "BEA"
+  },
+  {
+   "headline": "PIB final del tercer trimestre confirmado en 4.3% anualizado, sin revisión",
+   "headline_en": "Final third-quarter GDP confirmed at 4.3% annualized, unrevised",
+   "source": "BEA"
+  },
+  {
+   "headline": "Solicitudes de desempleo se mantienen en 181,000, cerca de mínimos históricos, y refuerzan la presión para otra subida de la Fed en enero",
+   "headline_en": "Jobless claims hold at 181,000 near historic lows, reinforcing pressure for another Fed hike in January",
+   "source": "Departamento de Trabajo / Barron's"
+  },
+  {
+   "headline": "Nasdaq rebota cerca de 0.5% en la apertura tras la caída de chips del martes por las restricciones a China",
+   "headline_en": "Nasdaq rebounds about 0.5% at the open after Tuesday chip selloff on China export restrictions",
+   "source": "Yahoo Finance"
+  },
+  {
+   "headline": "El petróleo cae cerca de 3% tras descartar Trump planes inmediatos de acción militar contra Irán",
+   "headline_en": "Oil falls nearly 3% after Trump rules out immediate plans for military action against Iran",
    "source": "Investopedia"
   },
   {
-   "headline": "Futuros estables en la última sesión completa antes de Navidad; inversores esperan el dato de inflación",
-   "headline_en": "US stock futures steady before inflation data in final full session before Christmas",
-   "source": "Reuters"
-  },
-  {
-   "headline": "Trump pone en duda firmar la ley que restringe chips a China: teme una guerra comercial a gran escala",
-   "headline_en": "Trump casts doubt on signing bill restricting chip exports to China, fears large-scale trade war",
-   "source": "The Wall Street Journal"
-  },
-  {
-   "headline": "El petróleo cae cerca de 3% tras descartar Trump planes inmediatos de ataque contra Irán",
-   "headline_en": "Oil falls nearly 3% after Trump rules out immediate plans to attack Iran",
-   "source": "Reuters / Investopedia"
-  },
-  {
-   "headline": "S&P baja la calificación de Nvidia a AA- con perspectiva negativa; acciones de chips bajo presión",
-   "headline_en": "S&P lowers Nvidia credit rating to AA- with negative outlook; chip stocks under pressure",
-   "source": "S&P Global / Investopedia"
-  },
-  {
-   "headline": "Rendimiento del Tesoro a 10 años cerca de 5.02% y oro sube 0.4% a $3,620 antes del PCE",
-   "headline_en": "10-year Treasury yield near 5.02% and gold up 0.4% to $3,620 ahead of PCE",
-   "source": "Wall Street Journal"
+   "headline": "S&P baja la calificación de Nvidia a AA- con perspectiva negativa; rendimiento a 10 años cerca de 5.02%",
+   "headline_en": "S&P lowers Nvidia rating to AA- with negative outlook; 10-year Treasury yield near 5.02%",
+   "source": "S&P Global / Morningstar"
   }
  ],
  "ultima_hora": {
