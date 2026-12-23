@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-23T17:32:40.401135+00:00",
+ "updated_at": "2026-12-23T17:32:54.047342+00:00",
  "nq": {
-  "price": 27935.5,
-  "change_points": 121.0,
+  "price": 27937.5,
+  "change_points": 123.0,
   "percent_change": 0.44
  },
  "gold": {
-  "price": 3615.0,
-  "change_points": 7.7,
-  "percent_change": 0.21
+  "price": 3615.8,
+  "change_points": 8.5,
+  "percent_change": 0.24
  },
  "oil": {
   "price": 81.41,
@@ -17,34 +17,34 @@
  },
  "headlines": [
   {
-   "headline": "PCE core de noviembre sube a 3.4% anual, lo más caliente desde finales de 2023; el PCE general llega a 3.8% y suben las apuestas a otra alza de la Fed en enero",
-   "headline_en": "November core PCE rises to 3.4% year over year, hottest since late 2023; headline PCE at 3.8% lifts bets on another Fed hike in January",
-   "source": "Morningstar / Dow Jones"
+   "headline": "PCE core de noviembre sube 3.4% anual, lo más caliente desde finales de 2023; el PCE general llega a 3.8% y suben las apuestas a otra alza de la Fed en enero",
+   "headline_en": "November core PCE rises 3.4% year over year, hottest since late 2023; headline PCE at 3.8% lifts bets on another Fed hike in January",
+   "source": "Regal Discount Securities / Investopedia"
   },
   {
-   "headline": "PIB final del tercer trimestre confirmado en 4.3% anualizado y reclamos de desempleo en 181,000: la economía sigue corriendo caliente",
-   "headline_en": "Final third-quarter GDP confirmed at 4.3% annualized and jobless claims at 181,000: the economy is still running hot",
-   "source": "BEA / Barron's"
+   "headline": "PIB final del tercer trimestre confirmado en 4.3%: la economía sigue corriendo caliente",
+   "headline_en": "Final third-quarter GDP confirmed at 4.3%: the economy is still running hot",
+   "source": "Regal Discount Securities"
   },
   {
-   "headline": "Los chips siguen bajo presión por la ley que limita exportaciones a China, a la espera de la firma de Trump",
-   "headline_en": "Chip stocks remain under pressure from the bill limiting exports to China, awaiting Trump's signature",
+   "headline": "El Nasdaq cae por segundo día con los chips bajo presión: Nvidia baja 3.73% y AMD 5.24% por la ley que limita exportaciones a China",
+   "headline_en": "Nasdaq falls for a second day as chip stocks slide: Nvidia down 3.73% and AMD 5.24% on the bill limiting exports to China",
    "source": "Reuters"
   },
   {
    "headline": "S&P baja la calificación crediticia de Nvidia a AA- con perspectiva negativa",
-   "headline_en": "S&P lowers Nvidia's credit rating to AA- with a negative outlook",
+   "headline_en": "S&P lowers Nvidia credit rating to AA- with a negative outlook",
    "source": "S&P Global / Investopedia"
   },
   {
-   "headline": "El petróleo cae cerca de 3% tras descartar Trump planes inmediatos de acción militar contra Irán",
-   "headline_en": "Oil falls nearly 3% after Trump rules out immediate plans for military action against Iran",
+   "headline": "El petróleo cae cerca de 3%, con el WTI bajo $82, tras descartar Trump planes inmediatos de acción militar contra Irán",
+   "headline_en": "Oil falls nearly 3%, with WTI under $82, after Trump rules out immediate plans for military action against Iran",
    "source": "Investopedia"
   },
   {
-   "headline": "Acciones de tierras raras suben ante una posible represalia de China con nuevos controles de exportación",
-   "headline_en": "Rare earth stocks rise on possible Chinese retaliation with new export controls",
-   "source": "Reuters"
+   "headline": "La confianza del consumidor se desploma a 92.2 en diciembre, desde 102.4 en noviembre",
+   "headline_en": "Consumer confidence plunges to 92.2 in December, from 102.4 in November",
+   "source": "The Conference Board"
   }
  ],
  "ultima_hora": {
