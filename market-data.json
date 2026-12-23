@@ -1,19 +1,19 @@
 {
- "updated_at": "2026-12-23T15:00:34.380813+00:00",
+ "updated_at": "2026-12-23T15:02:24.230772+00:00",
  "nq": {
-  "price": 27963.75,
-  "change_points": 149.25,
-  "percent_change": 0.54
+  "price": 27942.75,
+  "change_points": 128.25,
+  "percent_change": 0.46
  },
  "gold": {
-  "price": 3600.4,
-  "change_points": -6.9,
-  "percent_change": -0.19
+  "price": 3596.8,
+  "change_points": -10.5,
+  "percent_change": -0.29
  },
  "oil": {
-  "price": 81.14,
-  "change_points": -3.2,
-  "percent_change": -3.79
+  "price": 81.21,
+  "change_points": -3.13,
+  "percent_change": -3.71
  },
  "headlines": [
   {
@@ -22,14 +22,14 @@
    "source": "Investopedia"
   },
   {
-   "headline": "Futuros apuntan a apertura mixta en la última sesión completa antes de Navidad; rendimiento a 10 años en 5.03%",
-   "headline_en": "Futures point to mixed open in final full session before Christmas; 10-year yield at 5.03%",
-   "source": "Investopedia"
+   "headline": "Futuros estables en la última sesión completa antes de Navidad; inversores esperan el dato de inflación",
+   "headline_en": "US stock futures steady before inflation data in final full session before Christmas",
+   "source": "Reuters"
   },
   {
    "headline": "Trump pone en duda firmar la ley que restringe chips a China: teme una guerra comercial a gran escala",
    "headline_en": "Trump casts doubt on signing bill restricting chip exports to China, fears large-scale trade war",
-   "source": "The Wall Street Journal / Investopedia"
+   "source": "The Wall Street Journal"
   },
   {
    "headline": "El petróleo cae cerca de 3% tras descartar Trump planes inmediatos de ataque contra Irán",
@@ -37,14 +37,14 @@
    "source": "Reuters / Investopedia"
   },
   {
-   "headline": "China evalúa nuevas restricciones a tierras raras en represalia por la ley de chips de EE.UU.",
-   "headline_en": "China weighs new rare earth export restrictions in retaliation for US chip law",
-   "source": "Reuters"
+   "headline": "S&P baja la calificación de Nvidia a AA- con perspectiva negativa; acciones de chips bajo presión",
+   "headline_en": "S&P lowers Nvidia credit rating to AA- with negative outlook; chip stocks under pressure",
+   "source": "S&P Global / Investopedia"
   },
   {
-   "headline": "S&P baja la calificación de Nvidia a AA- con perspectiva negativa; acciones de chips siguen bajo presión",
-   "headline_en": "S&P lowers Nvidia credit rating to AA- with negative outlook; chip stocks remain under pressure",
-   "source": "S&P Global / Investopedia"
+   "headline": "Rendimiento del Tesoro a 10 años cerca de 5.02% y oro sube 0.4% a $3,620 antes del PCE",
+   "headline_en": "10-year Treasury yield near 5.02% and gold up 0.4% to $3,620 ahead of PCE",
+   "source": "Wall Street Journal"
   }
  ],
  "ultima_hora": {
