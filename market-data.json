@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T22:32:34.251958+00:00",
+ "updated_at": "2026-12-23T22:32:38.188128+00:00",
  "nq": {
   "price": 28198.5,
   "change_points": 384.0,
@@ -17,13 +17,13 @@
  },
  "headlines": [
   {
-   "headline": "Wall Street cierra al alza: Nasdaq +1.14%, S&P 500 +0.82% y Dow sobre 50,000, liderado por el rebote de los chips",
-   "headline_en": "Wall Street closes higher: Nasdaq +1.14%, S&P 500 +0.82% and Dow above 50,000, led by chip rebound",
-   "source": "AP"
+   "headline": "Wall Street cierra al alza: Nasdaq +1.14%, S&P 500 +0.82% y Dow en 50,106, liderado por el rebote de los chips",
+   "headline_en": "Wall Street closes higher: Nasdaq +1.14%, S&P 500 +0.82% and Dow at 50,106, led by chip rebound",
+   "source": "CNBC"
   },
   {
-   "headline": "PCE core de noviembre 3.4% anual, el más caliente desde 2023; PCE general 3.8%",
-   "headline_en": "November core PCE 3.4% year-on-year, hottest since 2023; headline PCE 3.8%",
+   "headline": "PCE core de noviembre 3.4% anual, el más alto en unos tres años; PCE general 3.8%",
+   "headline_en": "November core PCE 3.4% year-on-year, highest in about three years; headline PCE 3.8%",
    "source": "BEA"
   },
   {
@@ -32,19 +32,19 @@
    "source": "BEA / Dow Jones"
   },
   {
-   "headline": "Nvidia rebota tras las dudas de Trump sobre firmar la ley de chips contra China; S&P Global bajó su crédito a AA-",
-   "headline_en": "Nvidia rebounds after Trump doubts on signing China chip bill; S&P Global cut its rating to AA-",
-   "source": "Investopedia"
+   "headline": "Trump pone en duda firmar la ley de chips contra China y advierte de una posible guerra comercial a gran escala",
+   "headline_en": "Trump casts doubt on signing China chip bill, warning of a possible large-scale trade war",
+   "source": "The Wall Street Journal"
   },
   {
-   "headline": "El petróleo cae cerca de 3% tras decir Trump que no hay planes inmediatos de acción militar contra Irán",
-   "headline_en": "Oil falls about 3% after Trump says no immediate plans for military action against Iran",
-   "source": "Investopedia"
+   "headline": "El petróleo cae cerca de 3% tras descartar Trump acción militar inmediata contra Irán",
+   "headline_en": "Oil falls about 3% after Trump rules out immediate military action against Iran",
+   "source": "Dow Jones"
   },
   {
-   "headline": "China evalúa ampliar restricciones de tierras raras en respuesta a la ley de chips de EE.UU., según fuentes citadas por Reuters",
-   "headline_en": "China weighing broader rare earth curbs in response to US chip bill, sources tell Reuters",
-   "source": "Reuters"
+   "headline": "Solicitudes de desempleo sin cambio en 181,000; pedidos de bienes duraderos caen 1.6% en noviembre",
+   "headline_en": "Jobless claims unchanged at 181,000; durable goods orders fall 1.6% in November",
+   "source": "Dow Jones"
   }
  ],
  "ultima_hora": {
