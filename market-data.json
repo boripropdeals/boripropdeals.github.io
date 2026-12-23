@@ -1,49 +1,49 @@
 {
- "updated_at": "2026-12-23T14:30:33.454715+00:00",
+ "updated_at": "2026-12-23T14:32:18.863479+00:00",
  "nq": {
-  "price": 27764.25,
-  "change_points": -50.25,
+  "price": 27763.5,
+  "change_points": -51.0,
   "percent_change": -0.18
  },
  "gold": {
-  "price": 3594.6,
-  "change_points": -12.7,
-  "percent_change": -0.35
+  "price": 3595.3,
+  "change_points": -12.0,
+  "percent_change": -0.33
  },
  "oil": {
-  "price": 81.59,
-  "change_points": -2.75,
-  "percent_change": -3.26
+  "price": 81.42,
+  "change_points": -2.92,
+  "percent_change": -3.46
  },
  "headlines": [
   {
-   "headline": "PCE de noviembre salió más caliente: 3.8% anual vs 3.7% esperado; core 3.4% como se esperaba",
-   "headline_en": "November PCE came in hotter: 3.8% year over year vs 3.7% expected; core 3.4% as expected",
-   "source": "Reuters / Barron's"
+   "headline": "PCE de noviembre salió más caliente de lo esperado: +0.1% mensual y 3.8% anual, lejos de la meta de 2% de la Fed",
+   "headline_en": "November PCE came in warmer than expected: +0.1% monthly and 3.8% year over year, well above the Fed 2% target",
+   "source": "Investopedia"
   },
   {
-   "headline": "PIB final del tercer trimestre confirmado en 4.3% y reclamos de desempleo bajan a 181,000",
-   "headline_en": "Final Q3 GDP confirmed at 4.3% and jobless claims fall to 181,000",
+   "headline": "Futuros apuntan a apertura mixta en la última sesión completa antes de Navidad; rendimiento a 10 años en 5.03%",
+   "headline_en": "Futures point to mixed open in final full session before Christmas; 10-year yield at 5.03%",
+   "source": "Investopedia"
+  },
+  {
+   "headline": "Trump pone en duda firmar la ley que restringe chips a China: teme una guerra comercial a gran escala",
+   "headline_en": "Trump casts doubt on signing bill restricting chip exports to China, fears large-scale trade war",
+   "source": "The Wall Street Journal / Investopedia"
+  },
+  {
+   "headline": "El petróleo cae cerca de 3% tras descartar Trump planes inmediatos de ataque contra Irán",
+   "headline_en": "Oil falls nearly 3% after Trump rules out immediate plans to attack Iran",
+   "source": "Reuters / Investopedia"
+  },
+  {
+   "headline": "China evalúa nuevas restricciones a tierras raras en represalia por la ley de chips de EE.UU.",
+   "headline_en": "China weighs new rare earth export restrictions in retaliation for US chip law",
    "source": "Reuters"
   },
   {
-   "headline": "Futuros recortan ganancias tras el PCE: Nasdaq-100 en rojo, Dow y S&P 500 aguantan en verde",
-   "headline_en": "Futures pare gains after PCE: Nasdaq-100 turns red while Dow and S&P 500 hold green",
-   "source": "Reuters"
-  },
-  {
-   "headline": "Trump pone en duda firmar la ley de chips contra China: teme una guerra comercial a gran escala",
-   "headline_en": "Trump casts doubt on signing China chip bill, fearing a large-scale trade war",
-   "source": "The Wall Street Journal / Reuters"
-  },
-  {
-   "headline": "El petróleo cae cerca de 3% tras descartar Trump acción militar inmediata contra Irán",
-   "headline_en": "Oil falls nearly 3% after Trump rules out immediate military action against Iran",
-   "source": "Reuters"
-  },
-  {
-   "headline": "S&P baja la calificación de Nvidia a AA- con perspectiva negativa; los chips siguen bajo presión",
-   "headline_en": "S&P cuts Nvidia rating to AA- with negative outlook; chip stocks remain under pressure",
+   "headline": "S&P baja la calificación de Nvidia a AA- con perspectiva negativa; acciones de chips siguen bajo presión",
+   "headline_en": "S&P lowers Nvidia credit rating to AA- with negative outlook; chip stocks remain under pressure",
    "source": "S&P Global / Investopedia"
   }
  ],
