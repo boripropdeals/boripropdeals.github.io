@@ -1,50 +1,50 @@
 {
- "updated_at": "2026-12-23T14:00:32.975011+00:00",
+ "updated_at": "2026-12-23T14:02:13.086301+00:00",
  "nq": {
-  "price": 27756.25,
-  "change_points": -58.25,
-  "percent_change": -0.21
+  "price": 27762.0,
+  "change_points": -52.5,
+  "percent_change": -0.19
  },
  "gold": {
-  "price": 3598.2,
-  "change_points": -9.1,
-  "percent_change": -0.25
+  "price": 3599.2,
+  "change_points": -8.1,
+  "percent_change": -0.22
  },
  "oil": {
-  "price": 81.97,
-  "change_points": -2.37,
-  "percent_change": -2.81
+  "price": 81.98,
+  "change_points": -2.36,
+  "percent_change": -2.8
  },
  "headlines": [
   {
-   "headline": "PCE de noviembre, inflación favorita de la Fed, en foco hoy: se esperaba 3.7% anual y core 3.4%",
-   "headline_en": "November PCE inflation, the Fed preferred gauge, in focus today: expected 3.7% year over year, core 3.4%",
+   "headline": "PCE de noviembre salió más caliente: 3.8% anual vs 3.7% esperado; core 3.4% como se esperaba",
+   "headline_en": "November PCE came in hotter: 3.8% year over year vs 3.7% expected; core 3.4% as expected",
+   "source": "Reuters / Barron's"
+  },
+  {
+   "headline": "PIB final del tercer trimestre confirmado en 4.3% y reclamos de desempleo bajan a 181,000",
+   "headline_en": "Final Q3 GDP confirmed at 4.3% and jobless claims fall to 181,000",
    "source": "Reuters"
   },
   {
-   "headline": "Futuros estables en el premarket: Dow +0.32%, S&P 500 +0.12% y Nasdaq-100 +0.04%",
-   "headline_en": "Futures steady premarket: Dow +0.32%, S&P 500 +0.12% and Nasdaq-100 +0.04%",
+   "headline": "Futuros recortan ganancias tras el PCE: Nasdaq-100 en rojo, Dow y S&P 500 aguantan en verde",
+   "headline_en": "Futures pare gains after PCE: Nasdaq-100 turns red while Dow and S&P 500 hold green",
    "source": "Reuters"
   },
   {
-   "headline": "Trump pone en duda firmar la ley de chips contra China y alivia el temor en semiconductores",
-   "headline_en": "Trump casts doubt on signing China chip-export bill, easing semiconductor jitters",
-   "source": "Reuters / The Wall Street Journal"
+   "headline": "Trump pone en duda firmar la ley de chips contra China: teme una guerra comercial a gran escala",
+   "headline_en": "Trump casts doubt on signing China chip bill, fearing a large-scale trade war",
+   "source": "The Wall Street Journal / Reuters"
   },
   {
    "headline": "El petróleo cae cerca de 3% tras descartar Trump acción militar inmediata contra Irán",
-   "headline_en": "Oil falls nearly 3% after Trump says no immediate military action planned against Iran",
+   "headline_en": "Oil falls nearly 3% after Trump rules out immediate military action against Iran",
    "source": "Reuters"
   },
   {
-   "headline": "Nvidia rebota 0.7% premarket: SpaceX compraría 250,000 millones de dólares en sus chips el próximo año",
-   "headline_en": "Nvidia up 0.7% premarket as SpaceX is on track to buy 250 billion dollars of its chips next year",
-   "source": "Reuters / The New York Times"
-  },
-  {
-   "headline": "La confianza del consumidor cayó 10.2 puntos a 92.2 en diciembre, muy por debajo de lo esperado",
-   "headline_en": "Consumer confidence fell 10.2 points to 92.2 in December, well below expectations",
-   "source": "The Conference Board"
+   "headline": "S&P baja la calificación de Nvidia a AA- con perspectiva negativa; los chips siguen bajo presión",
+   "headline_en": "S&P cuts Nvidia rating to AA- with negative outlook; chip stocks remain under pressure",
+   "source": "S&P Global / Investopedia"
   }
  ],
  "ultima_hora": {
