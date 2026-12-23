@@ -1,61 +1,61 @@
 {
- "updated_at": "2026-12-23T12:02:33.366891+00:00",
+ "updated_at": "2026-12-23T12:04:16.324579+00:00",
  "nq": {
-  "price": 27813.25,
-  "change_points": -1.25,
-  "percent_change": -0.0
+  "price": 27819.5,
+  "change_points": 5.0,
+  "percent_change": 0.02
  },
  "gold": {
-  "price": 3617.6,
-  "change_points": 10.3,
-  "percent_change": 0.29
+  "price": 3617.2,
+  "change_points": 9.9,
+  "percent_change": 0.27
  },
  "oil": {
-  "price": 81.69,
-  "change_points": -2.65,
-  "percent_change": -3.14
+  "price": 81.6,
+  "change_points": -2.74,
+  "percent_change": -3.25
  },
  "headlines": [
   {
-   "headline": "Wall Street cierra a la baja y corta su racha de 4 días: Nasdaq -1.08%, S&P 500 -0.42% y Dow -0.04%, arrastrados por los chips",
-   "headline_en": "Wall Street closes lower, ending its four-day winning streak: Nasdaq -1.08%, S&P 500 -0.42% and Dow -0.04%, dragged by chip stocks",
+   "headline": "Hoy 7:30am CT llega el PCE de noviembre, inflación favorita de la Fed: se espera 3.7% anual y core 3.4%",
+   "headline_en": "November PCE inflation, the Fed's preferred gauge, due today 8:30am ET: expected 3.7% year over year, core 3.4%",
    "source": "Reuters"
   },
   {
-   "headline": "La Cámara aprobó 331-0 controles más estrictos a la exportación de chips avanzados a China; el proyecto espera la firma de Trump",
-   "headline_en": "House passes stricter advanced chip export controls on China 331-0; bill awaits Trump signature",
+   "headline": "Futuros estables antes del PCE: Dow +0.32%, S&P 500 +0.12% y Nasdaq-100 +0.04% en el premarket",
+   "headline_en": "Futures steady ahead of PCE: Dow +0.32%, S&P 500 +0.12% and Nasdaq-100 +0.04% premarket",
    "source": "Reuters"
   },
   {
-   "headline": "S&P Global baja la calificación crediticia de Nvidia a AA- desde AA con perspectiva negativa; la acción cae 4.6%",
-   "headline_en": "S&P Global downgrades Nvidia credit rating to AA- from AA with negative outlook; shares fall 4.6%",
+   "headline": "Trump pone en duda firmar la ley de chips contra China: teme una «guerra comercial a gran escala»",
+   "headline_en": "Trump casts doubt on signing China chip-export bill, fearing a 'large-scale trade war'",
+   "source": "The Wall Street Journal"
+  },
+  {
+   "headline": "China evalúa restringir las tierras raras en represalia por la ley de chips de EE. UU.",
+   "headline_en": "China considers rare-earth export restrictions in retaliation for US chip legislation",
    "source": "Reuters"
   },
   {
-   "headline": "La confianza del consumidor cae a 92.2 en diciembre; el mercado espera el PCE de noviembre este miércoles con el bono a 10 años en 5.01%",
-   "headline_en": "Consumer confidence falls to 92.2 in December; markets await November PCE inflation Wednesday with the 10-year yield at 5.01%",
-   "source": "The Conference Board"
-  },
-  {
-   "headline": "El petróleo WTI sube más de 3% a unos $84.4 por ataques a instalaciones y rutas de envío en Medio Oriente",
-   "headline_en": "WTI crude rises more than 3% to about $84.4 on attacks on Middle East energy sites and shipping routes",
+   "headline": "El Brent cae 2% después de que Trump descartara acción militar inmediata contra Irán",
+   "headline_en": "Brent crude falls 2% after Trump says no immediate military action planned against Iran",
    "source": "Reuters"
   },
   {
-   "headline": "Trump impone un arancel de 100% a las importaciones de carbón de antracita desde el 11 de enero por seguridad nacional",
-   "headline_en": "Trump imposes 100% tariff on anthracite coal imports effective January 11 on national security grounds",
-   "source": "The Hindu BusinessLine"
+   "headline": "Nvidia rebota 0.7% premarket: SpaceX compraría $250,000 millones en sus chips el próximo año",
+   "headline_en": "Nvidia up 0.7% premarket as SpaceX is on track to buy $250 billion of its chips next year",
+   "source": "Reuters / The New York Times"
   }
  ],
  "ultima_hora": {
-  "headline": "Trump exige a la Fed recortar las tasas 3 puntos de golpe: promete $20 billones en 10 años",
-  "headline_en": "Trump demands the Fed cut rates by 3 full points, claiming $20 trillion in earnings over 10 years",
-  "source": "Benzinga",
+  "headline": "Trump pone en duda firmar la ley de chips contra China: teme una «guerra comercial a gran escala»; el petróleo cae tras descartar ataque inmediato a Irán",
+  "headline_en": "Trump casts doubt on signing China chip bill, fearing a 'large-scale trade war'; oil falls as he rules out immediate Iran action",
+  "source": "The Wall Street Journal / Reuters",
   "image": "",
   "images": [
-   "https://boripropdeals.github.io/breaking-visuals/2026-12-21-trump-fed-recorte.webp",
-   "https://boripropdeals.github.io/breaking-visuals/2026-12-21-trump-fed-mercado.webp",
-   "https://boripropdeals.github.io/breaking-visuals/2026-12-21-trump-fed-casa-blanca.webp"
+   "https://boripropdeals.github.io/breaking-visuals/2026-12-23-trump-chips-firma.webp",
+   "https://boripropdeals.github.io/breaking-visuals/2026-12-23-trump-chips-semiconductores.webp",
+   "https://boripropdeals.github.io/breaking-visuals/2026-12-23-trump-petroleo-iran.webp"
   ]
  }
 }
