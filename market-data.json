@@ -1,24 +1,24 @@
 {
- "updated_at": "2026-12-23T12:32:34.151499+00:00",
+ "updated_at": "2026-12-23T12:33:01.062289+00:00",
  "nq": {
-  "price": 27815.25,
-  "change_points": 0.75,
+  "price": 27815.75,
+  "change_points": 1.25,
   "percent_change": 0.0
  },
  "gold": {
-  "price": 3616.8,
-  "change_points": 9.5,
-  "percent_change": 0.26
+  "price": 3616.9,
+  "change_points": 9.6,
+  "percent_change": 0.27
  },
  "oil": {
-  "price": 81.88,
-  "change_points": -2.46,
-  "percent_change": -2.92
+  "price": 81.91,
+  "change_points": -2.43,
+  "percent_change": -2.88
  },
  "headlines": [
   {
    "headline": "Hoy 7:30am CT llega el PCE de noviembre, inflación favorita de la Fed: se espera 3.7% anual y core 3.4%",
-   "headline_en": "November PCE inflation, the Fed's preferred gauge, due today 8:30am ET: expected 3.7% year over year, core 3.4%",
+   "headline_en": "November PCE inflation, the Fed preferred gauge, due today 8:30am ET: expected 3.7% year over year, core 3.4%",
    "source": "Reuters"
   },
   {
@@ -27,24 +27,24 @@
    "source": "Reuters"
   },
   {
-   "headline": "Trump pone en duda firmar la ley de chips contra China: teme una «guerra comercial a gran escala»",
-   "headline_en": "Trump casts doubt on signing China chip-export bill, fearing a 'large-scale trade war'",
-   "source": "The Wall Street Journal"
+   "headline": "Trump pone en duda firmar la ley de chips contra China y alivia el temor en semiconductores",
+   "headline_en": "Trump casts doubt on signing China chip-export bill, easing semiconductor jitters",
+   "source": "Reuters / The Wall Street Journal"
   },
   {
-   "headline": "China evalúa restringir las tierras raras en represalia por la ley de chips de EE. UU.",
-   "headline_en": "China considers rare-earth export restrictions in retaliation for US chip legislation",
-   "source": "Reuters"
-  },
-  {
-   "headline": "El Brent cae 2% después de que Trump descartara acción militar inmediata contra Irán",
-   "headline_en": "Brent crude falls 2% after Trump says no immediate military action planned against Iran",
+   "headline": "El petróleo cae tras descartar Trump acción militar inmediata contra Irán",
+   "headline_en": "Oil falls after Trump says no immediate military action planned against Iran",
    "source": "Reuters"
   },
   {
    "headline": "Nvidia rebota 0.7% premarket: SpaceX compraría $250,000 millones en sus chips el próximo año",
    "headline_en": "Nvidia up 0.7% premarket as SpaceX is on track to buy $250 billion of its chips next year",
    "source": "Reuters / The New York Times"
+  },
+  {
+   "headline": "La confianza del consumidor cayó 10.2 puntos a 92.2 en diciembre, muy por debajo de lo esperado",
+   "headline_en": "Consumer confidence fell 10.2 points to 92.2 in December, well below expectations",
+   "source": "The Conference Board"
   }
  ],
  "ultima_hora": {
