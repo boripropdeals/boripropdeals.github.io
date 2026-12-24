@@ -1,45 +1,50 @@
 {
- "updated_at": "2026-12-24T17:00:35.122865+00:00",
+ "updated_at": "2026-12-24T17:02:30.681572+00:00",
  "nq": {
-  "price": 28325.5,
-  "change_points": 183.0,
-  "percent_change": 0.65
+  "price": 28340.25,
+  "change_points": 197.75,
+  "percent_change": 0.7
  },
  "gold": {
-  "price": 3645.0,
-  "change_points": 26.4,
-  "percent_change": 0.73
+  "price": 3646.1,
+  "change_points": 27.5,
+  "percent_change": 0.76
  },
  "oil": {
-  "price": 80.79,
-  "change_points": -0.5,
-  "percent_change": -0.62
+  "price": 80.82,
+  "change_points": -0.47,
+  "percent_change": -0.58
  },
  "headlines": [
   {
-   "headline": "Futuros de EE. UU. suben en sesión corta de Nochebuena tras extenderse la tregua comercial con China",
-   "headline_en": "US futures edge higher in thin Christmas Eve trade as US-China trade truce is extended",
+   "headline": "Wall Street sube en la sesión corta de Nochebuena impulsado por las megacaps y la tregua comercial EE. UU.-China",
+   "headline_en": "Wall Street rises in shortened Christmas Eve session on megacap gains and US-China trade truce",
    "source": "Reuters"
   },
   {
    "headline": "EE. UU. y China extienden su tregua comercial seis meses, hasta el 10 de julio de 2027",
-   "headline_en": "US and China extend trade truce by six months, through July 10, 2027",
+   "headline_en": "US and China extend trade truce by six months through July 10, 2027",
    "source": "Reuters"
   },
   {
-   "headline": "Wall Street cierra temprano hoy a la 1:00pm ET y mañana permanece cerrado por Navidad",
-   "headline_en": "Wall Street closes early today at 1:00pm ET and stays shut Friday for Christmas",
+   "headline": "Nasdaq avanza cerca de 0.7% y el Dow supera los 50,300 en el arranque del Santa Claus rally",
+   "headline_en": "Nasdaq gains about 0.7% and Dow tops 50,300 as Santa Claus rally window begins",
    "source": "Reuters"
   },
   {
-   "headline": "Arranca hoy la ventana del Santa Claus rally tras el rebote de chips del miércoles",
-   "headline_en": "Santa Claus rally window starts today after Wednesday chip-led rebound",
+   "headline": "Wall Street cierra hoy a la 1:00pm ET y mañana permanece cerrado por Navidad",
+   "headline_en": "Wall Street closes at 1:00pm ET today and remains shut Friday for Christmas",
    "source": "Reuters"
   },
   {
-   "headline": "Rendimiento del bono a 10 años se mantiene sobre 5% mientras el petróleo sigue bajando",
-   "headline_en": "10-year Treasury yield holds above 5% as oil continues to slide",
-   "source": "Barchart"
+   "headline": "El VIX cae a mínimos de más de dos meses mientras el petróleo extiende sus pérdidas",
+   "headline_en": "VIX falls to more than two-month low as oil extends losses",
+   "source": "Reuters"
+  },
+  {
+   "headline": "Inflación PCE subyacente de noviembre en 3.4% anual mantiene alta la probabilidad de alza de la Fed en enero",
+   "headline_en": "November core PCE inflation at 3.4% year over year keeps January Fed hike odds elevated",
+   "source": "Reuters"
   }
  ],
  "ultima_hora": {
