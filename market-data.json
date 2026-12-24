@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-24T16:02:33.666849+00:00",
+ "updated_at": "2026-12-24T16:02:39.486521+00:00",
  "nq": {
-  "price": 28356.25,
-  "change_points": 213.75,
+  "price": 28357.0,
+  "change_points": 214.5,
   "percent_change": 0.76
  },
  "gold": {
-  "price": 3649.8,
-  "change_points": 31.2,
-  "percent_change": 0.86
+  "price": 3650.1,
+  "change_points": 31.5,
+  "percent_change": 0.87
  },
  "oil": {
   "price": 80.85,
@@ -17,8 +17,8 @@
  },
  "headlines": [
   {
-   "headline": "Futuros de EE. UU. suben leve en la sesión corta de Nochebuena tras la extensión de la tregua con China",
-   "headline_en": "US stock futures edge higher in thin Christmas Eve trading as US-China trade truce lifts sentiment",
+   "headline": "Wall Street avanza en la sesión corta de Nochebuena, impulsado por las megacaps y la extensión de la tregua con China",
+   "headline_en": "Wall Street rises on trade optimism and megacap gains ahead of Christmas",
    "source": "Reuters"
   },
   {
@@ -27,19 +27,19 @@
    "source": "Reuters"
   },
   {
-   "headline": "Nvidia lideró el rebote de los chips el miércoles (+4.4%) y el Nasdaq subió 1.1%",
-   "headline_en": "Nvidia led Wednesday chip rebound (+4.4%) as Nasdaq climbed 1.1%",
+   "headline": "Arranca hoy la ventana del Santa Claus rally con volumen ligero de feriado",
+   "headline_en": "Santa Claus rally window begins today in thin holiday trading",
    "source": "Reuters"
   },
   {
-   "headline": "Inflación PCE núcleo en 3.4% en noviembre, máximo desde noviembre de 2023",
-   "headline_en": "Core PCE inflation at 3.4% in November, highest since November 2023",
-   "source": "Reuters"
+   "headline": "PIB del tercer trimestre crece 4.3% anualizado y las solicitudes de desempleo se mantienen en 181,000",
+   "headline_en": "Q3 GDP grows 4.3% annualized as initial jobless claims hold at 181,000",
+   "source": "Zacks / Departamento del Trabajo"
   },
   {
-   "headline": "Petróleo extiende las caídas tras descartar Trump una acción inmediata contra Irán",
-   "headline_en": "Oil extends losses after Trump rules out immediate action against Iran",
-   "source": "Reuters"
+   "headline": "Inflación PCE núcleo en 3.4% en noviembre, máximo desde noviembre de 2023, con el bono a 10 años sobre 5%",
+   "headline_en": "Core PCE inflation at 3.4% in November, highest since November 2023, with 10-year yield above 5%",
+   "source": "Reuters / BEA"
   },
   {
    "headline": "Wall Street cierra hoy temprano a la 1:00 p.m. ET y mañana permanece cerrado por Navidad",
