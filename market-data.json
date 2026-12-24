@@ -1,19 +1,19 @@
 {
- "updated_at": "2026-12-24T18:34:34.890073+00:00",
+ "updated_at": "2026-12-24T18:35:32.471304+00:00",
  "nq": {
   "price": 28272.5,
   "change_points": 130.0,
   "percent_change": 0.46
  },
  "gold": {
-  "price": 3651.3,
-  "change_points": 32.7,
-  "percent_change": 0.9
+  "price": 3650.5,
+  "change_points": 31.9,
+  "percent_change": 0.88
  },
  "oil": {
-  "price": 80.79,
-  "change_points": -0.5,
-  "percent_change": -0.62
+  "price": 80.91,
+  "change_points": -0.38,
+  "percent_change": -0.47
  },
  "headlines": [
   {
@@ -22,19 +22,19 @@
    "source": "The Motley Fool / Reuters"
   },
   {
+   "headline": "Trump dice a NBC News que firmará la ley de controles de chips contra China y descarta el veto",
+   "headline_en": "Trump tells NBC News he will sign China chip export controls bill, ruling out a veto",
+   "source": "NBC News / Reuters"
+  },
+  {
    "headline": "EE.UU. y China extienden su tregua comercial seis meses, hasta el 10 de julio de 2027",
    "headline_en": "US and China extend their trade truce by six months to July 10, 2027",
    "source": "Reuters"
   },
   {
-   "headline": "Arranca la ventana del Santa Claus rally; mercados cierran hoy 1:00pm ET y el viernes por Navidad",
-   "headline_en": "Santa Claus rally window begins; markets close at 1:00pm ET today and Friday for Christmas",
+   "headline": "Arranca la ventana del Santa Claus rally; mercados cerraron hoy 1:00pm ET y el viernes por Navidad",
+   "headline_en": "Santa Claus rally window begins; markets closed at 1:00pm ET today and Friday for Christmas",
    "source": "Reuters / NYSE"
-  },
-  {
-   "headline": "El VIX cae a mínimos de más de dos meses, cerca de 15.3, en sesión de bajo volumen",
-   "headline_en": "VIX falls to a more than two-month low near 15.3 in light holiday volume",
-   "source": "Reuters"
   },
   {
    "headline": "Inflación core PCE en 3.4% anual y el mercado valora una subida de la Fed en enero",
@@ -48,14 +48,14 @@
   }
  ],
  "ultima_hora": {
-  "headline": "Trump pone en duda firmar la ley de chips contra China: teme una «guerra comercial a gran escala»; el petróleo cae tras descartar ataque inmediato a Irán",
-  "headline_en": "Trump casts doubt on signing China chip bill, fearing a 'large-scale trade war'; oil falls as he rules out immediate Iran action",
-  "source": "The Wall Street Journal / Reuters",
+  "headline": "Trump firmará la ley de chips contra China: descarta el veto pese a advertir que «puede causar muchos problemas»",
+  "headline_en": "Trump will sign China chip export controls bill, ruling out veto despite warning it could cause many problems",
+  "source": "NBC News / Reuters",
   "image": "",
   "images": [
-   "https://boripropdeals.github.io/breaking-visuals/2026-12-23-trump-chips-firma.webp",
-   "https://boripropdeals.github.io/breaking-visuals/2026-12-23-trump-chips-semiconductores.webp",
-   "https://boripropdeals.github.io/breaking-visuals/2026-12-23-trump-petroleo-iran.webp"
+   "https://boripropdeals.github.io/breaking-visuals/2026-12-24-trump-firmara-chips-firma.webp",
+   "https://boripropdeals.github.io/breaking-visuals/2026-12-24-trump-firmara-chips-barrera.webp",
+   "https://boripropdeals.github.io/breaking-visuals/2026-12-24-trump-firmara-chips-mercado.webp"
   ]
  }
 }
