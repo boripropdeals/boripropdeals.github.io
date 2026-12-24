@@ -1,50 +1,45 @@
 {
- "updated_at": "2026-12-24T16:30:34.422916+00:00",
+ "updated_at": "2026-12-24T16:32:20.619166+00:00",
  "nq": {
-  "price": 28366.75,
-  "change_points": 224.25,
-  "percent_change": 0.8
+  "price": 28359.25,
+  "change_points": 216.75,
+  "percent_change": 0.77
  },
  "gold": {
-  "price": 3650.6,
-  "change_points": 32.0,
-  "percent_change": 0.88
+  "price": 3649.5,
+  "change_points": 30.9,
+  "percent_change": 0.85
  },
  "oil": {
-  "price": 80.97,
-  "change_points": -0.32,
-  "percent_change": -0.39
+  "price": 80.96,
+  "change_points": -0.33,
+  "percent_change": -0.41
  },
  "headlines": [
   {
-   "headline": "Wall Street avanza en la sesión corta de Nochebuena, impulsado por las megacaps y la extensión de la tregua con China",
-   "headline_en": "Wall Street rises on trade optimism and megacap gains ahead of Christmas",
+   "headline": "Futuros de EE. UU. suben en sesión corta de Nochebuena tras extenderse la tregua comercial con China",
+   "headline_en": "US futures edge higher in thin Christmas Eve trade as US-China trade truce is extended",
    "source": "Reuters"
   },
   {
    "headline": "EE. UU. y China extienden su tregua comercial seis meses, hasta el 10 de julio de 2027",
-   "headline_en": "US and China extend trade truce by six months to July 10, 2027",
+   "headline_en": "US and China extend trade truce by six months, through July 10, 2027",
    "source": "Reuters"
   },
   {
-   "headline": "Arranca hoy la ventana del Santa Claus rally con volumen ligero de feriado",
-   "headline_en": "Santa Claus rally window begins today in thin holiday trading",
+   "headline": "Wall Street cierra temprano hoy a la 1:00pm ET y mañana permanece cerrado por Navidad",
+   "headline_en": "Wall Street closes early today at 1:00pm ET and stays shut Friday for Christmas",
    "source": "Reuters"
   },
   {
-   "headline": "PIB del tercer trimestre crece 4.3% anualizado y las solicitudes de desempleo se mantienen en 181,000",
-   "headline_en": "Q3 GDP grows 4.3% annualized as initial jobless claims hold at 181,000",
-   "source": "Zacks / Departamento del Trabajo"
-  },
-  {
-   "headline": "Inflación PCE núcleo en 3.4% en noviembre, máximo desde noviembre de 2023, con el bono a 10 años sobre 5%",
-   "headline_en": "Core PCE inflation at 3.4% in November, highest since November 2023, with 10-year yield above 5%",
-   "source": "Reuters / BEA"
-  },
-  {
-   "headline": "Wall Street cierra hoy temprano a la 1:00 p.m. ET y mañana permanece cerrado por Navidad",
-   "headline_en": "Wall Street closes early today at 1:00 p.m. ET and stays shut Friday for Christmas",
+   "headline": "Arranca hoy la ventana del Santa Claus rally tras el rebote de chips del miércoles",
+   "headline_en": "Santa Claus rally window starts today after Wednesday chip-led rebound",
    "source": "Reuters"
+  },
+  {
+   "headline": "Rendimiento del bono a 10 años se mantiene sobre 5% mientras el petróleo sigue bajando",
+   "headline_en": "10-year Treasury yield holds above 5% as oil continues to slide",
+   "source": "Barchart"
   }
  ],
  "ultima_hora": {
