@@ -1,50 +1,50 @@
 {
- "updated_at": "2026-12-24T17:30:35.599929+00:00",
+ "updated_at": "2026-12-24T17:32:23.075144+00:00",
  "nq": {
-  "price": 28334.25,
-  "change_points": 191.75,
-  "percent_change": 0.68
+  "price": 28325.5,
+  "change_points": 183.0,
+  "percent_change": 0.65
  },
  "gold": {
-  "price": 3649.6,
-  "change_points": 31.0,
-  "percent_change": 0.86
+  "price": 3649.5,
+  "change_points": 30.9,
+  "percent_change": 0.85
  },
  "oil": {
-  "price": 81.09,
-  "change_points": -0.2,
-  "percent_change": -0.25
+  "price": 81.14,
+  "change_points": -0.15,
+  "percent_change": -0.18
  },
  "headlines": [
   {
-   "headline": "Wall Street sube en la sesión corta de Nochebuena impulsado por las megacaps y la tregua comercial EE. UU.-China",
-   "headline_en": "Wall Street rises in shortened Christmas Eve session on megacap gains and US-China trade truce",
+   "headline": "Wall Street sube en la sesión corta de Nochebuena impulsado por la tregua EE.UU.-China",
+   "headline_en": "Wall Street rises in shortened Christmas Eve session on US-China trade truce",
    "source": "Reuters"
   },
   {
-   "headline": "EE. UU. y China extienden su tregua comercial seis meses, hasta el 10 de julio de 2027",
-   "headline_en": "US and China extend trade truce by six months through July 10, 2027",
+   "headline": "EE.UU. y China extienden su tregua comercial seis meses, hasta el 10 de julio",
+   "headline_en": "US and China extend trade truce by six months to July 10",
    "source": "Reuters"
   },
   {
-   "headline": "Nasdaq avanza cerca de 0.7% y el Dow supera los 50,300 en el arranque del Santa Claus rally",
-   "headline_en": "Nasdaq gains about 0.7% and Dow tops 50,300 as Santa Claus rally window begins",
+   "headline": "Inflación core PCE en 3.4% anual, máximo de tres años; el bono a 10 años rinde 5.03%",
+   "headline_en": "Core PCE inflation at 3.4% year-on-year, a three-year high; 10-year yield at 5.03%",
+   "source": "BEA / CNBC"
+  },
+  {
+   "headline": "Los chips lideran el rebote y arranca la ventana del Santa Claus rally",
+   "headline_en": "Chip stocks lead the rebound as the Santa Claus rally window begins",
    "source": "Reuters"
   },
   {
-   "headline": "Wall Street cierra hoy a la 1:00pm ET y mañana permanece cerrado por Navidad",
-   "headline_en": "Wall Street closes at 1:00pm ET today and remains shut Friday for Christmas",
+   "headline": "El petróleo cae tras decir Trump que no hay ataque inminente contra Irán",
+   "headline_en": "Oil falls after Trump says no imminent attack on Iran",
    "source": "Reuters"
   },
   {
-   "headline": "El VIX cae a mínimos de más de dos meses mientras el petróleo extiende sus pérdidas",
-   "headline_en": "VIX falls to more than two-month low as oil extends losses",
-   "source": "Reuters"
-  },
-  {
-   "headline": "Inflación PCE subyacente de noviembre en 3.4% anual mantiene alta la probabilidad de alza de la Fed en enero",
-   "headline_en": "November core PCE inflation at 3.4% year over year keeps January Fed hike odds elevated",
-   "source": "Reuters"
+   "headline": "Mercados cierran temprano hoy 1:00pm ET y estarán cerrados el viernes por Navidad",
+   "headline_en": "Markets close early today at 1:00pm ET and will be shut Friday for Christmas",
+   "source": "NYSE"
   }
  ],
  "ultima_hora": {
