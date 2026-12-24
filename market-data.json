@@ -1,50 +1,50 @@
 {
- "updated_at": "2026-12-24T15:00:35.169969+00:00",
+ "updated_at": "2026-12-24T15:02:22.487121+00:00",
  "nq": {
-  "price": 28325.5,
-  "change_points": 183.0,
-  "percent_change": 0.65
+  "price": 28318.75,
+  "change_points": 176.25,
+  "percent_change": 0.63
  },
  "gold": {
-  "price": 3650.5,
-  "change_points": 31.9,
-  "percent_change": 0.88
+  "price": 3649.4,
+  "change_points": 30.8,
+  "percent_change": 0.85
  },
  "oil": {
-  "price": 80.6,
-  "change_points": -0.69,
-  "percent_change": -0.85
+  "price": 80.66,
+  "change_points": -0.63,
+  "percent_change": -0.78
  },
  "headlines": [
   {
-   "headline": "Futuros de EE. UU. suben en Nochebuena tras extender Washington y Pekín su tregua comercial seis meses, hasta el 10 de julio de 2027",
-   "headline_en": "U.S. futures edge higher on Christmas Eve after Washington and Beijing extend trade truce six months, to July 10, 2027",
-   "source": "Reuters"
+   "headline": "Futuros al alza en Nochebuena tras extenderse la tregua comercial EE.UU.-China hasta julio",
+   "headline_en": "Futures edge higher on Christmas Eve after US-China trade truce extended to July",
+   "source": "Dow Jones / Morningstar"
   },
   {
-   "headline": "Wall Street cierra hoy temprano a la 1:00 p.m. ET por Nochebuena y estará cerrado el viernes por Navidad",
-   "headline_en": "Wall Street closes early today at 1:00 p.m. ET for Christmas Eve and stays shut Friday for Christmas",
-   "source": "Reuters"
+   "headline": "Wall Street cierra temprano hoy a la 1:00pm ET y no abre el viernes por Navidad",
+   "headline_en": "Wall Street closes early today at 1:00pm ET and stays shut Friday for Christmas",
+   "source": "Zacks"
   },
   {
-   "headline": "Hoy comienza el período del rally de Santa Claus: últimas cinco sesiones del año y dos primeras de enero",
-   "headline_en": "The Santa Claus rally period begins today: last five trading days of the year and first two of January",
-   "source": "Reuters / Stock Traders Almanac"
+   "headline": "Nasdaq recupera los 25,000 y el Dow los 50,000 con el rebote de los chips; Nvidia +4.4%",
+   "headline_en": "Nasdaq reclaims 25,000 and Dow tops 50,000 as chipmakers rebound; Nvidia +4.4%",
+   "source": "Zacks / AP"
   },
   {
-   "headline": "El petróleo extiende sus pérdidas y el Brent baja de 90 dólares al aliviarse la preocupación por Medio Oriente",
-   "headline_en": "Oil extends losses with Brent below 90 dollars as Middle East supply concerns ease",
-   "source": "Dow Jones / Reuters"
+   "headline": "Inflación PCE de noviembre en 3.8% y core en 3.4%: la Fed sigue bajo presión para enero",
+   "headline_en": "November PCE inflation at 3.8% with core at 3.4% keeps Fed pressure on for January",
+   "source": "BEA"
   },
   {
-   "headline": "El miércoles el Dow cerró sobre 50,000 y el Nasdaq subió 1.14%, con Nvidia +4.4%, pese a la inflación PCE caliente",
-   "headline_en": "On Wednesday the Dow closed above 50,000 and the Nasdaq rose 1.14%, with Nvidia up 4.4%, despite hot PCE inflation",
-   "source": "Reuters"
+   "headline": "Petróleo extiende caídas: Brent bajo $90 al bajar la tensión en Medio Oriente",
+   "headline_en": "Oil extends losses with Brent below $90 as Middle East supply concerns ease",
+   "source": "Reuters / Dow Jones"
   },
   {
-   "headline": "La inflación PCE núcleo llegó a 3.4% en noviembre, máximo de tres años, y mantiene vivas las apuestas de alza de la Fed en enero",
-   "headline_en": "Core PCE inflation hit 3.4% in November, a three-year high, keeping January Fed hike bets alive",
-   "source": "BEA / Reuters"
+   "headline": "PIB del tercer trimestre confirmado en 4.3% anualizado",
+   "headline_en": "Third-quarter GDP confirmed at 4.3% annualized growth",
+   "source": "BEA"
   }
  ],
  "ultima_hora": {
