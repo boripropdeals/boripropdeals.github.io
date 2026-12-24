@@ -1,50 +1,50 @@
 {
- "updated_at": "2026-12-24T12:00:39.926046+00:00",
+ "updated_at": "2026-12-24T12:02:42.054212+00:00",
  "nq": {
-  "price": 28244.5,
-  "change_points": 430.0,
-  "percent_change": 1.55
+  "price": 28268.5,
+  "change_points": 454.0,
+  "percent_change": 1.63
  },
  "gold": {
-  "price": 3659.9,
-  "change_points": 52.6,
-  "percent_change": 1.46
+  "price": 3659.0,
+  "change_points": 51.7,
+  "percent_change": 1.43
  },
  "oil": {
-  "price": 81.12,
-  "change_points": -3.22,
-  "percent_change": -3.82
+  "price": 81.07,
+  "change_points": -3.27,
+  "percent_change": -3.88
  },
  "headlines": [
   {
-   "headline": "Wall Street cierra al alza: Nasdaq +1.14%, S&P 500 +0.82% y Dow en 50,106, liderado por el rebote de los chips",
-   "headline_en": "Wall Street closes higher: Nasdaq +1.14%, S&P 500 +0.82% and Dow at 50,106, led by chip rebound",
-   "source": "CNBC"
+   "headline": "Futuros suben tras extender EE. UU. y China su tregua comercial seis meses, hasta el 10 de julio de 2027",
+   "headline_en": "Futures edge higher after U.S. and China extend trade truce six months, to July 10, 2027",
+   "source": "Reuters"
   },
   {
-   "headline": "PCE core de noviembre 3.4% anual, el más alto en unos tres años; PCE general 3.8%",
-   "headline_en": "November core PCE 3.4% year-on-year, highest in about three years; headline PCE 3.8%",
-   "source": "BEA"
+   "headline": "Mercados cierran temprano hoy a la 1:00 p.m. ET por Nochebuena y estarán cerrados el viernes por Navidad",
+   "headline_en": "Markets close early today at 1:00 p.m. ET for Christmas Eve and stay shut Friday for Christmas",
+   "source": "Reuters"
   },
   {
-   "headline": "PIB final del tercer trimestre confirmado en 4.3% anualizado",
-   "headline_en": "Final Q3 GDP confirmed at 4.3% annualized",
-   "source": "BEA / Dow Jones"
+   "headline": "Hoy comienza el período del rally de Santa Claus, las últimas cinco sesiones del año y las dos primeras de enero",
+   "headline_en": "The Santa Claus rally period begins today, the last five trading days of the year and first two of January",
+   "source": "Reuters / Stock Trader's Almanac"
   },
   {
-   "headline": "Trump pone en duda firmar la ley de chips contra China y advierte de una posible guerra comercial a gran escala",
-   "headline_en": "Trump casts doubt on signing China chip bill, warning of a possible large-scale trade war",
-   "source": "The Wall Street Journal"
+   "headline": "El petróleo extiende sus pérdidas y el Brent baja de $90 al aliviarse los temores sobre Medio Oriente",
+   "headline_en": "Oil extends losses with Brent slipping below $90 as Middle East supply concerns ease",
+   "source": "Dow Jones Newswires"
   },
   {
-   "headline": "El petróleo cae cerca de 3% tras descartar Trump acción militar inmediata contra Irán",
-   "headline_en": "Oil falls about 3% after Trump rules out immediate military action against Iran",
-   "source": "Dow Jones"
+   "headline": "El miércoles el Dow cerró sobre 50,000 y el Nasdaq subió 1.14%, con Nvidia +4.4%, pese a la inflación PCE caliente",
+   "headline_en": "On Wednesday the Dow closed above 50,000 and the Nasdaq rose 1.14%, with Nvidia up 4.4%, despite hot PCE inflation",
+   "source": "Reuters"
   },
   {
-   "headline": "Solicitudes de desempleo sin cambio en 181,000; pedidos de bienes duraderos caen 1.6% en noviembre",
-   "headline_en": "Jobless claims unchanged at 181,000; durable goods orders fall 1.6% in November",
-   "source": "Dow Jones"
+   "headline": "El rendimiento del bono a 10 años baja a cerca de 5.02% en una sesión navideña de poco volumen",
+   "headline_en": "The 10-year Treasury yield eases to around 5.02% in thin Christmas Eve trading",
+   "source": "Dow Jones Newswires"
   }
  ],
  "ultima_hora": {
