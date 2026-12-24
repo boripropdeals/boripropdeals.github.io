@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-24T13:32:36.289949+00:00",
+ "updated_at": "2026-12-24T13:32:37.781814+00:00",
  "nq": {
   "price": 28218.0,
   "change_points": 403.5,
   "percent_change": 1.45
  },
  "gold": {
-  "price": 3654.2,
-  "change_points": 46.9,
-  "percent_change": 1.3
+  "price": 3654.4,
+  "change_points": 47.1,
+  "percent_change": 1.31
  },
  "oil": {
   "price": 80.59,
@@ -29,12 +29,12 @@
   {
    "headline": "Hoy comienza el período del rally de Santa Claus: últimas cinco sesiones del año y dos primeras de enero",
    "headline_en": "The Santa Claus rally period begins today: last five trading days of the year and first two of January",
-   "source": "Reuters / Stock Trader's Almanac"
+   "source": "Reuters / Stock Traders Almanac"
   },
   {
    "headline": "El petróleo sigue bajando: Brent cerca de $90 y WTI cerca de $81 tras descartar Trump un ataque inmediato a Irán",
    "headline_en": "Oil keeps falling: Brent near $90 and WTI near $81 after Trump ruled out an immediate strike on Iran",
-   "source": "Reuters"
+   "source": "Reuters / Dow Jones"
   },
   {
    "headline": "El miércoles el Dow cerró sobre 50,000 y el Nasdaq subió 1.14%, con Nvidia +4.4%, pese a la inflación PCE caliente",
@@ -44,7 +44,7 @@
   {
    "headline": "La inflación PCE núcleo llegó a 3.4% en noviembre, máximo de tres años, y mantiene vivas las apuestas de alza de la Fed en enero",
    "headline_en": "Core PCE inflation hit 3.4% in November, a three-year high, keeping January Fed hike bets alive",
-   "source": "Reuters"
+   "source": "BEA / Reuters"
   }
  ],
  "ultima_hora": {
