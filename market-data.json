@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-24T14:02:31.766693+00:00",
+ "updated_at": "2026-12-24T14:02:39.217060+00:00",
  "nq": {
-  "price": 28227.25,
-  "change_points": 412.75,
+  "price": 28227.0,
+  "change_points": 412.5,
   "percent_change": 1.48
  },
  "gold": {
@@ -11,14 +11,14 @@
   "percent_change": 1.41
  },
  "oil": {
-  "price": 80.53,
-  "change_points": -3.81,
-  "percent_change": -4.52
+  "price": 80.54,
+  "change_points": -3.8,
+  "percent_change": -4.51
  },
  "headlines": [
   {
-   "headline": "Futuros suben en Nochebuena tras extender EE. UU. y China su tregua comercial seis meses, hasta el 10 de julio de 2027",
-   "headline_en": "Futures edge higher on Christmas Eve after U.S. and China extend trade truce six months, to July 10, 2027",
+   "headline": "Futuros de EE. UU. suben en Nochebuena tras extender Washington y Pekín su tregua comercial seis meses, hasta el 10 de julio de 2027",
+   "headline_en": "U.S. futures edge higher on Christmas Eve after Washington and Beijing extend trade truce six months, to July 10, 2027",
    "source": "Reuters"
   },
   {
@@ -32,14 +32,14 @@
    "source": "Reuters / Stock Traders Almanac"
   },
   {
-   "headline": "El petróleo sigue bajando: Brent cerca de $90 y WTI cerca de $81 tras descartar Trump un ataque inmediato a Irán",
-   "headline_en": "Oil keeps falling: Brent near $90 and WTI near $81 after Trump ruled out an immediate strike on Iran",
-   "source": "Reuters / Dow Jones"
+   "headline": "El petróleo extiende sus pérdidas y el Brent baja de $90 al aliviarse la preocupación por Medio Oriente",
+   "headline_en": "Oil extends losses with Brent below $90 as Middle East supply concerns ease",
+   "source": "Dow Jones / Reuters"
   },
   {
    "headline": "El miércoles el Dow cerró sobre 50,000 y el Nasdaq subió 1.14%, con Nvidia +4.4%, pese a la inflación PCE caliente",
    "headline_en": "On Wednesday the Dow closed above 50,000 and the Nasdaq rose 1.14%, with Nvidia up 4.4%, despite hot PCE inflation",
-   "source": "Reuters / Zacks"
+   "source": "Reuters"
   },
   {
    "headline": "La inflación PCE núcleo llegó a 3.4% en noviembre, máximo de tres años, y mantiene vivas las apuestas de alza de la Fed en enero",
