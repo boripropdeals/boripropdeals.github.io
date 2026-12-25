@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T14:30:57.936593+00:00",
+ "updated_at": "2026-12-25T14:32:30.972581+00:00",
  "nq": {
   "price": 28272.5,
   "change_points": 130.0,
@@ -17,34 +17,34 @@
  },
  "headlines": [
   {
-   "headline": "Mercados de EE.UU. cerrados hoy por Navidad; los futuros reabren el domingo 27 a las 6:00pm ET y Wall Street el lunes 28",
-   "headline_en": "US markets closed today for Christmas; futures reopen Sunday, December 27 at 6:00pm ET and Wall Street on Monday, December 28",
-   "source": "NYSE / Nasdaq / CME"
+   "headline": "Mercados de EE.UU. cerrados hoy por Navidad; Wall Street reabre el lunes 28 de diciembre",
+   "headline_en": "US markets closed today for Christmas; Wall Street reopens Monday, December 28",
+   "source": "NYSE / Nasdaq"
   },
   {
-   "headline": "Wall Street cerró Nochebuena al alza: Dow +0.86% (50,539.15), S&P 500 +0.71% (7,430.93) y Nasdaq +0.63% (25,187.15) al arrancar el Santa Claus rally",
-   "headline_en": "Wall Street closed Christmas Eve higher: Dow +0.86% (50,539.15), S&P 500 +0.71% (7,430.93) and Nasdaq +0.63% (25,187.15) as the Santa Claus rally window begins",
-   "source": "Reuters / WSJ"
+   "headline": "Wall Street cerró Nochebuena al alza: Dow +0.86% (50,539.15), S&P 500 +0.71% (7,430.93) y Nasdaq +0.63% (25,187.15)",
+   "headline_en": "Wall Street closed Christmas Eve higher: Dow +0.86% (50,539.15), S&P 500 +0.71% (7,430.93) and Nasdaq +0.63% (25,187.15)",
+   "source": "Reuters"
   },
   {
-   "headline": "Trump firmará la ley que restringe los chips de IA a China; Beijing advierte represalias y el índice de semiconductores cayó 0.90%",
-   "headline_en": "Trump will sign the bill restricting AI chips to China; Beijing warns of retaliation and the semiconductor index fell 0.90%",
+   "headline": "Trump firmará la ley que restringe los chips de IA a China; el índice de semiconductores cayó 0.90%",
+   "headline_en": "Trump will sign the bill restricting AI chips to China; the semiconductor index fell 0.90%",
    "source": "NBC News / Reuters"
   },
   {
-   "headline": "EE.UU. y China extienden su tregua comercial seis meses, hasta julio de 2027, y alivian la presión sobre la tecnología",
-   "headline_en": "US and China extend their trade truce by six months to July 2027, easing pressure on technology shares",
+   "headline": "EE.UU. y China extienden su tregua comercial seis meses, hasta julio de 2027",
+   "headline_en": "US and China extend their trade truce by six months to July 2027",
    "source": "Reuters / AP"
   },
   {
-   "headline": "Reclamos de desempleo en 181,000, cerca de su nivel más bajo desde 1969; el VIX bajó a 14.82",
-   "headline_en": "Jobless claims at 181,000, near their lowest level since 1969; the VIX fell to 14.82",
-   "source": "Labor Department / Reuters"
+   "headline": "Tokio cayó hoy: Nikkei -0.6% con la inflación subyacente en 3.1% anual",
+   "headline_en": "Tokyo fell today: Nikkei -0.6% as core inflation rose 3.1% year over year",
+   "source": "Reuters"
   },
   {
-   "headline": "La hipoteca a 30 años subió a 7.21%; próximo catalizador: minutas de la Fed el miércoles 30 de diciembre",
-   "headline_en": "The 30-year mortgage rate rose to 7.21%; next catalyst: Fed minutes on Wednesday, December 30",
-   "source": "Freddie Mac / Federal Reserve"
+   "headline": "Reclamos de desempleo en 181,000, cerca de su nivel más bajo desde 1969; hipoteca a 30 años en 7.21%",
+   "headline_en": "Jobless claims at 181,000, near their lowest since 1969; 30-year mortgage rate at 7.21%",
+   "source": "Labor Department / Freddie Mac"
   }
  ],
  "ultima_hora": {
