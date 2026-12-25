@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T13:02:35.779445+00:00",
+ "updated_at": "2026-12-25T13:02:43.951761+00:00",
  "nq": {
   "price": 28272.5,
   "change_points": 130.0,
@@ -19,32 +19,32 @@
   {
    "headline": "Mercados de EE.UU. cerrados hoy por Navidad; Wall Street reabre el lunes 28 de diciembre",
    "headline_en": "US markets closed today for Christmas; Wall Street reopens Monday, December 28",
-   "source": "Reuters"
+   "source": "NYSE / Nasdaq"
   },
   {
    "headline": "Wall Street cerró Nochebuena al alza: Dow +0.86%, S&P 500 +0.71% y Nasdaq +0.63% al arrancar el Santa Claus rally",
    "headline_en": "Wall Street closed Christmas Eve higher: Dow +0.86%, S&P 500 +0.71% and Nasdaq +0.63% as the Santa Claus rally window begins",
-   "source": "CNBC / Reuters"
+   "source": "WSJ / Reuters"
   },
   {
    "headline": "EE.UU. y China extienden su tregua comercial seis meses, hasta el 10 de julio de 2027",
    "headline_en": "US and China extend their trade truce by six months to July 10, 2027",
-   "source": "Reuters"
+   "source": "WSJ / Reuters"
   },
   {
-   "headline": "China amenaza con contramedidas si Trump firma la ley que restringe los chips de IA avanzados",
-   "headline_en": "China threatens countermeasures if Trump signs the bill restricting advanced AI chips",
-   "source": "Reuters / NBC News"
+   "headline": "Trump firmará la ley que restringe los chips de IA a China; el índice de semiconductores cayó 0.90% en Nochebuena",
+   "headline_en": "Trump will sign the bill restricting AI chips to China; the semiconductor index fell 0.90% on Christmas Eve",
+   "source": "NBC News / Reuters"
   },
   {
    "headline": "Próximo catalizador: minutas de la Fed el miércoles 30 de diciembre; bono a 10 años en 5.03%",
    "headline_en": "Next catalyst: Fed minutes on Wednesday, December 30; 10-year Treasury yield at 5.03%",
-   "source": "Federal Reserve / CNBC"
+   "source": "Federal Reserve / WSJ"
   },
   {
-   "headline": "Hipoteca fija a 30 años sube a 7.21%, según Freddie Mac; reclamos de desempleo en 181,000",
-   "headline_en": "30-year fixed mortgage rate rises to 7.21%, Freddie Mac says; jobless claims at 181,000",
-   "source": "Freddie Mac / Labor Department"
+   "headline": "Reclamos de desempleo en 181,000 y VIX en 14.82: despidos cerca de su nivel más bajo desde 1969",
+   "headline_en": "Jobless claims at 181,000 and VIX at 14.82: layoffs near their lowest level since 1969",
+   "source": "Labor Department / Reuters"
   }
  ],
  "ultima_hora": {
