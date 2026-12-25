@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T16:30:31.232687+00:00",
+ "updated_at": "2026-12-25T16:32:18.836779+00:00",
  "nq": {
   "price": 28272.5,
   "change_points": 130.0,
@@ -19,7 +19,7 @@
   {
    "headline": "Mercados de EE.UU. cerrados hoy por Navidad; Wall Street reabre el lunes 28 de diciembre",
    "headline_en": "US markets closed today for Christmas; Wall Street reopens Monday, December 28",
-   "source": "NYSE / Nasdaq"
+   "source": "Reuters"
   },
   {
    "headline": "Wall Street cerró Nochebuena al alza: Dow +0.86% a 50,539.15, S&P 500 +0.71% a 7,430.93 y Nasdaq +0.63% a 25,187.15",
@@ -27,24 +27,24 @@
    "source": "Reuters / AP"
   },
   {
-   "headline": "Trump firmará la ley que restringe los chips de IA a China; Beijing advierte contramedidas",
-   "headline_en": "Trump will sign the bill restricting AI chips to China; Beijing warns of countermeasures",
+   "headline": "Trump dijo el jueves que firmará la ley que restringe los chips de IA a China; Beijing advierte contramedidas",
+   "headline_en": "Trump said Thursday he will sign the bill restricting AI chips to China; Beijing warns of countermeasures",
    "source": "NBC News / Reuters"
   },
   {
    "headline": "EE.UU. y China extienden su tregua comercial seis meses, hasta julio de 2027",
    "headline_en": "US and China extend their trade truce by six months, through July 2027",
-   "source": "Reuters / AP"
-  },
-  {
-   "headline": "Asia cayó en sesión navideña reducida: Nikkei -0.6% y Shanghái a la baja por los controles de chips",
-   "headline_en": "Asia fell in thin Christmas trading: Nikkei -0.6% and Shanghai lower on chip controls",
-   "source": "Reuters"
+   "source": "AP / Reuters"
   },
   {
    "headline": "La hipoteca a 30 años subió a 7.21%, desde 7.15% la semana anterior",
    "headline_en": "The 30-year mortgage rate rose to 7.21%, up from 7.15% the prior week",
    "source": "Freddie Mac"
+  },
+  {
+   "headline": "Próximo foco: las minutas de la Fed el miércoles 30 de diciembre a las 2:00pm ET",
+   "headline_en": "Next focus: Federal Reserve minutes on Wednesday, December 30 at 2:00pm ET",
+   "source": "BBN Times"
   }
  ],
  "ultima_hora": {
