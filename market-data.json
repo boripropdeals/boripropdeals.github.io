@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T20:32:34.904547+00:00",
+ "updated_at": "2026-12-25T20:32:56.455428+00:00",
  "nq": {
   "price": 28272.5,
   "change_points": 130.0,
@@ -17,29 +17,34 @@
  },
  "headlines": [
   {
-   "headline": "Mercado cerrado hoy por Navidad; Wall Street reabre el lunes 28",
-   "headline_en": "Markets closed today for Christmas; Wall Street reopens Monday the 28th",
+   "headline": "Mercado cerrado hoy por Navidad; Wall Street y futuros CME reabren el lunes 28",
+   "headline_en": "Markets closed today for Christmas; Wall Street and CME futures reopen Monday the 28th",
    "source": "Reuters"
   },
   {
-   "headline": "Cierre de Nochebuena en verde: Dow +0.86% a 50,539, S&P 500 +0.71% y Nasdaq +0.63%",
-   "headline_en": "Christmas Eve close in the green: Dow +0.86% to 50,539, S&P 500 +0.71%, Nasdaq +0.63%",
-   "source": "Reuters"
+   "headline": "Santa Claus rally arranca en verde: Dow +0.86% a 50,539, S&P 500 +0.71% y Nasdaq +0.63% en Nochebuena",
+   "headline_en": "Santa Claus rally starts in the green: Dow +0.86% to 50,539, S&P 500 +0.71%, Nasdaq +0.63% on Christmas Eve",
+   "source": "The Wall Street Journal"
   },
   {
-   "headline": "EE.UU. y China extienden su tregua comercial por seis meses",
-   "headline_en": "U.S. and China extend their trade truce by six months",
+   "headline": "EE.UU. y China extienden su tregua comercial seis meses, hasta julio de 2027",
+   "headline_en": "U.S. and China extend their trade truce by six months, through July 2027",
    "source": "Associated Press"
   },
   {
-   "headline": "Trump dijo que firmará la ley que restringe chips de IA a China; Pekín advierte contramedidas",
-   "headline_en": "Trump said he will sign the bill restricting AI chips to China; Beijing warns of countermeasures",
-   "source": "NBC News"
+   "headline": "Trump firmará la ley que restringe chips de IA a China; semiconductores cayeron 0.9%",
+   "headline_en": "Trump will sign the bill restricting AI chips to China; semiconductors fell 0.9%",
+   "source": "Reuters / NBC News"
   },
   {
-   "headline": "Hipoteca a 30 años sube a 7.21%; solicitudes de desempleo en 181,000, cerca de mínimo de 57 años",
-   "headline_en": "30-year mortgage rate rises to 7.21%; jobless claims at 181,000, near a 57-year low",
-   "source": "Freddie Mac / Labor Department"
+   "headline": "Mercado pone 85% de probabilidad a otra subida de la Fed en enero; rendimiento a 10 años sobre 5%",
+   "headline_en": "Markets price 85% odds of another Fed hike in January; 10-year yield above 5%",
+   "source": "CME FedWatch"
+  },
+  {
+   "headline": "Hipoteca a 30 años sube a 7.21%, su nivel más alto en semanas",
+   "headline_en": "30-year mortgage rate rises to 7.21%, its highest in weeks",
+   "source": "Freddie Mac"
   }
  ],
  "ultima_hora": {
