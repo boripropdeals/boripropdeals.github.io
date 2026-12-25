@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T12:02:35.306808+00:00",
+ "updated_at": "2026-12-25T12:02:51.197986+00:00",
  "nq": {
   "price": 28272.5,
   "change_points": 130.0,
@@ -17,9 +17,14 @@
  },
  "headlines": [
   {
-   "headline": "Wall Street cierra al alza en Nochebuena: Dow +0.86%, S&P 500 +0.71% y Nasdaq +0.63% en sesión corta",
-   "headline_en": "Wall Street closes higher on Christmas Eve: Dow +0.86%, S&P 500 +0.71%, Nasdaq +0.63% in shortened session",
+   "headline": "Mercados de EE.UU. cerrados hoy por Navidad; los futuros reabren el domingo 27 a las 6:00pm ET y Wall Street el lunes 28",
+   "headline_en": "US markets closed today for Christmas; futures reopen Sunday Dec 27 at 6:00pm ET and Wall Street on Monday Dec 28",
    "source": "Reuters"
+  },
+  {
+   "headline": "Wall Street cerró Nochebuena al alza: Dow +0.86%, S&P 500 +0.71% y Nasdaq +0.63% al arrancar el Santa Claus rally",
+   "headline_en": "Wall Street closed Christmas Eve higher: Dow +0.86%, S&P 500 +0.71% and Nasdaq +0.63% as Santa Claus rally window begins",
+   "source": "CNBC / Reuters"
   },
   {
    "headline": "EE.UU. y China extienden su tregua comercial seis meses, hasta el 10 de julio de 2027",
@@ -27,24 +32,19 @@
    "source": "Reuters"
   },
   {
-   "headline": "Trump dice a NBC News que firmará la ley de controles de chips contra China y descarta el veto",
-   "headline_en": "Trump tells NBC News he will sign China chip export controls bill, ruling out veto",
-   "source": "NBC News / Reuters"
-  },
-  {
-   "headline": "Arranca la ventana del Santa Claus rally; mercados cerrados el viernes por Navidad y reabren el lunes 28",
-   "headline_en": "Santa Claus rally window begins; markets closed Friday for Christmas, reopen Monday Dec 28",
+   "headline": "China amenaza con contramedidas si Trump firma la ley que restringe los chips de IA avanzados",
+   "headline_en": "China threatens countermeasures if Trump signs bill restricting advanced AI chips",
    "source": "Reuters"
   },
   {
-   "headline": "Inflación core PCE de noviembre en 3.4% anual, máximo de tres años; bono a 10 años sobre 5%",
-   "headline_en": "November core PCE inflation at 3.4% year-on-year, a three-year high; 10-year yield above 5%",
-   "source": "Reuters"
+   "headline": "Próximo catalizador: minutas de la Fed el miércoles 30 de diciembre; bono a 10 años en 5.03%",
+   "headline_en": "Next catalyst: Fed minutes on Wednesday Dec 30; 10-year Treasury yield at 5.03%",
+   "source": "Federal Reserve / CNBC"
   },
   {
-   "headline": "El petróleo baja tras el repunte previo: crudo de EE.UU. cerca de $80.60 por barril",
-   "headline_en": "Oil eases after prior jump: US crude near $80.60 a barrel",
-   "source": "Reuters"
+   "headline": "Hipoteca fija a 30 años sube a 7.21%, según Freddie Mac; reclamos de desempleo en 181,000",
+   "headline_en": "30-year fixed mortgage rate rises to 7.21%, Freddie Mac says; jobless claims at 181,000",
+   "source": "Freddie Mac / Labor Department"
   }
  ],
  "ultima_hora": {
