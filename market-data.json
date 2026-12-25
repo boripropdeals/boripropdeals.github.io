@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T19:32:35.308048+00:00",
+ "updated_at": "2026-12-25T19:32:57.562692+00:00",
  "nq": {
   "price": 28272.5,
   "change_points": 130.0,
@@ -37,14 +37,14 @@
    "source": "AP / Reuters"
   },
   {
-   "headline": "Inflación PCE subyacente en 3.4% anual; el mercado ve 85% de probabilidad de subida de la Fed en enero",
-   "headline_en": "Core PCE inflation at 3.4% year over year; markets see 85% odds of a Fed rate hike in January",
-   "source": "Reuters / CME FedWatch"
-  },
-  {
    "headline": "La hipoteca a 30 años subió a 7.21%, desde 7.15% la semana anterior",
    "headline_en": "The 30-year mortgage rate rose to 7.21%, up from 7.15% the prior week",
    "source": "Freddie Mac"
+  },
+  {
+   "headline": "Solicitudes iniciales de desempleo en 181,000, por debajo de las 190,000 esperadas; rendimiento a 10 años en 5.03%",
+   "headline_en": "Initial jobless claims at 181,000, below the 190,000 expected; 10-year Treasury yield at 5.03%",
+   "source": "Departamento del Trabajo / Reuters"
   }
  ],
  "ultima_hora": {
