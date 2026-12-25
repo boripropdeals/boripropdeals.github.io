@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T21:32:38.361821+00:00",
+ "updated_at": "2026-12-25T21:33:45.021608+00:00",
  "nq": {
   "price": 28272.5,
   "change_points": 130.0,
@@ -17,34 +17,34 @@
  },
  "headlines": [
   {
-   "headline": "Mercado cerrado hoy por Navidad; Wall Street y futuros CME reabren el lunes 28",
-   "headline_en": "Markets closed today for Christmas; Wall Street and CME futures reopen Monday the 28th",
-   "source": "Reuters"
+   "headline": "Mercado cerrado hoy por Navidad; Wall Street reabre el lunes 28 y los futuros CME el domingo en la noche",
+   "headline_en": "Markets closed today for Christmas; Wall Street reopens Monday the 28th and CME futures Sunday evening",
+   "source": "BBN Times"
   },
   {
    "headline": "Santa Claus rally arranca en verde: Dow +0.86% a 50,539, S&P 500 +0.71% y Nasdaq +0.63% en Nochebuena",
    "headline_en": "Santa Claus rally starts in the green: Dow +0.86% to 50,539, S&P 500 +0.71%, Nasdaq +0.63% on Christmas Eve",
-   "source": "The Wall Street Journal"
+   "source": "Reuters"
   },
   {
-   "headline": "EE.UU. y China extienden su tregua comercial seis meses, hasta el 10 de julio de 2027",
-   "headline_en": "U.S. and China extend their trade truce by six months, through July 10, 2027",
-   "source": "The Wall Street Journal"
+   "headline": "EE.UU. y China extienden su tregua comercial seis meses, hasta julio de 2027",
+   "headline_en": "U.S. and China extend their trade truce by six months, through July 2027",
+   "source": "Associated Press"
   },
   {
    "headline": "Trump firmará la ley que restringe chips de IA a China; semiconductores cayeron 0.9% el jueves",
    "headline_en": "Trump will sign the bill restricting AI chips to China; semiconductors fell 0.9% on Thursday",
-   "source": "Reuters / NBC News"
-  },
-  {
-   "headline": "Inflación subyacente de Tokio sube a 3.1% en diciembre; Nikkei cae 0.6% en Navidad",
-   "headline_en": "Tokyo core inflation rises to 3.1% in December; Nikkei falls 0.6% on Christmas Day",
-   "source": "Associated Press / Reuters"
+   "source": "NBC News / Associated Press"
   },
   {
    "headline": "Hipoteca a 30 años sube a 7.21%, de vuelta sobre 7%",
    "headline_en": "30-year mortgage rate rises to 7.21%, back above 7%",
    "source": "Freddie Mac"
+  },
+  {
+   "headline": "Mercado precio 85% de probabilidad de otra subida de la Fed en enero",
+   "headline_en": "Markets price 85% odds of another Fed rate hike in January",
+   "source": "CME FedWatch"
   }
  ],
  "ultima_hora": {
