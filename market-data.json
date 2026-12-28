@@ -1,30 +1,30 @@
 {
- "updated_at": "2026-12-28T16:32:39.399066+00:00",
+ "updated_at": "2026-12-28T16:32:58.364580+00:00",
  "nq": {
-  "price": 28015.0,
-  "change_points": -257.5,
-  "percent_change": -0.91
+  "price": 28011.5,
+  "change_points": -261.0,
+  "percent_change": -0.92
  },
  "gold": {
-  "price": 3605.2,
-  "change_points": -41.5,
-  "percent_change": -1.14
+  "price": 3605.7,
+  "change_points": -41.0,
+  "percent_change": -1.12
  },
  "oil": {
-  "price": 79.72,
-  "change_points": -1.21,
-  "percent_change": -1.5
+  "price": 79.69,
+  "change_points": -1.24,
+  "percent_change": -1.53
  },
  "headlines": [
   {
-   "headline": "Nasdaq cae 0.8% tras el ataque de EE.UU. a Cuba; Dow -0.3% y S&P 500 -0.5%",
-   "headline_en": "Nasdaq falls 0.8% after U.S. strikes Cuba; Dow -0.3% and S&P 500 -0.5%",
-   "source": "Investopedia"
+   "headline": "Nasdaq 100 cae 0.86%, S&P 500 -0.50% y Dow -0.23% por chips y riesgo geopolítico",
+   "headline_en": "Nasdaq 100 falls 0.86%, S&P 500 -0.50% and Dow -0.23% on chips and geopolitical risk",
+   "source": "Barchart"
   },
   {
-   "headline": "Nvidia, AMD y Micron caen cerca de 2% por los controles de chips a China",
-   "headline_en": "Nvidia, AMD and Micron fall about 2% on China chip export controls",
-   "source": "Investopedia"
+   "headline": "Nvidia e Intel caen 2.7% y Micron 3.3% por los controles de chips a China",
+   "headline_en": "Nvidia and Intel fall 2.7% and Micron 3.3% on China chip controls",
+   "source": "Reuters"
   },
   {
    "headline": "Trump deja que la ley de controles de chips de IA a China entre en vigor sin su firma",
@@ -32,19 +32,19 @@
    "source": "Reuters"
   },
   {
-   "headline": "Tesla baja 3% y lidera la caída de las grandes tecnológicas",
-   "headline_en": "Tesla drops 3%, leading big tech lower",
-   "source": "Investopedia"
+   "headline": "Déficit comercial de bienes de noviembre se amplía a $162,700 millones, peor de lo esperado",
+   "headline_en": "November goods trade deficit widens to $162.7 billion, worse than expected",
+   "source": "Barchart"
   },
   {
-   "headline": "Bitcoin cotiza en $48,600; Strategy y Coinbase caen cerca de 4%",
-   "headline_en": "Bitcoin trades at $48,600; Strategy and Coinbase fall about 4%",
-   "source": "Investopedia"
+   "headline": "Manufactura de Dallas Fed cae a -1.9, mínimo de 8 meses",
+   "headline_en": "Dallas Fed manufacturing falls to -1.9, an 8-month low",
+   "source": "Barchart"
   },
   {
-   "headline": "Petróleo WTI baja a $80.33 tras saltar sobre $82; oro -1.3% y bono a 10 años en 5.03%",
-   "headline_en": "WTI oil falls to $80.33 after spiking above $82; gold -1.3%, 10-year yield at 5.03%",
-   "source": "Investopedia"
+   "headline": "Minutas de la Fed el miércoles; el mercado ve 83% de probabilidad de otra subida en enero",
+   "headline_en": "Fed minutes due Wednesday; markets price 83% odds of another January hike",
+   "source": "Barchart"
   }
  ],
  "ultima_hora": {
