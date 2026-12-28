@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-28T22:02:35.355011+00:00",
+ "updated_at": "2026-12-28T22:03:40.312170+00:00",
  "nq": {
-  "price": 28206.5,
-  "change_points": -66.0,
-  "percent_change": -0.23
+  "price": 28200.25,
+  "change_points": -72.25,
+  "percent_change": -0.26
  },
  "gold": {
-  "price": 3607.4,
-  "change_points": -39.3,
-  "percent_change": -1.08
+  "price": 3607.0,
+  "change_points": -39.7,
+  "percent_change": -1.09
  },
  "oil": {
   "price": 80.08,
@@ -19,12 +19,12 @@
   {
    "headline": "Wall Street cierra en rojo y el Santa Claus rally se pausa: Nasdaq -0.38%, S&P 500 -0.16% y Dow -0.11%",
    "headline_en": "Wall Street closes lower as Santa Claus rally pauses: Nasdaq -0.38%, S&P 500 -0.16%, Dow -0.11%",
-   "source": "Yahoo Finance"
+   "source": "CNBC"
   },
   {
-   "headline": "Trump advierte que EE.UU. puede ir hasta el final en Cuba tras el ataque de precisión en La Habana; Cuba rompe relaciones diplomáticas",
-   "headline_en": "Trump warns U.S. may go all the way in Cuba after precision strike on Havana; Cuba severs diplomatic ties",
-   "source": "White House / Reuters"
+   "headline": "Cuba pide reunión de emergencia del Consejo de Seguridad de la ONU tras el ataque de precisión de EE.UU. en La Habana",
+   "headline_en": "Cuba calls for emergency UN Security Council meeting after U.S. precision strike on Havana",
+   "source": "Reuters"
   },
   {
    "headline": "La ley de controles de chips de IA a China entra en vigor el 1 de enero sin la firma de Trump y presiona a la tecnología",
@@ -32,19 +32,19 @@
    "source": "Reuters"
   },
   {
-   "headline": "Micron cae cerca de 2% tras retirar el Pentágono a la china CXMT de su lista de empresas militares",
-   "headline_en": "Micron falls about 2% after Pentagon removes China's CXMT from military companies list",
-   "source": "Department of Defense"
-  },
-  {
-   "headline": "OpenAI crece más lento de lo previsto y no alcanza sus metas internas del cuarto trimestre",
-   "headline_en": "OpenAI grows more slowly than expected, missing internal Q4 targets",
-   "source": "Financial Times"
+   "headline": "Los semiconductores rebotan y cierran en verde pese al susto inicial por la ley de chips; Nvidia termina prácticamente plano",
+   "headline_en": "Chip stocks rebound to close higher despite early chip-law scare; Nvidia ends roughly flat",
+   "source": "CNBC"
   },
   {
    "headline": "El déficit comercial de bienes de EE.UU. sube a $162,700 millones en noviembre",
    "headline_en": "U.S. goods trade deficit widens to $162.7 billion in November",
    "source": "Census Bureau"
+  },
+  {
+   "headline": "El mercado mira las minutas de la Fed del miércoles con cerca de 85% de probabilidad de otra subida de tasas en enero",
+   "headline_en": "Markets eye Wednesday Fed minutes with about 85% odds of another January rate hike",
+   "source": "CME FedWatch"
   }
  ],
  "ultima_hora": {
