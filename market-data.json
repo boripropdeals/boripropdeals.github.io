@@ -1,19 +1,19 @@
 {
- "updated_at": "2026-12-28T13:02:33.494136+00:00",
+ "updated_at": "2026-12-28T13:03:15.635953+00:00",
  "nq": {
-  "price": 27996.0,
-  "change_points": -276.5,
-  "percent_change": -0.98
+  "price": 27997.0,
+  "change_points": -275.5,
+  "percent_change": -0.97
  },
  "gold": {
-  "price": 3608.4,
-  "change_points": -38.3,
-  "percent_change": -1.05
+  "price": 3609.6,
+  "change_points": -37.1,
+  "percent_change": -1.02
  },
  "oil": {
-  "price": 80.93,
-  "change_points": 0.0,
-  "percent_change": 0.0
+  "price": 80.91,
+  "change_points": -0.02,
+  "percent_change": -0.02
  },
  "headlines": [
   {
@@ -42,9 +42,9 @@
    "source": "Reuters"
   },
   {
-   "headline": "El oro baja y el petróleo se mantiene cerca de $81 tras el anuncio del ataque a Cuba",
-   "headline_en": "Gold falls and oil holds near $81 after the Cuba strike announcement",
-   "source": "WSJ"
+   "headline": "Hoy se subastan notas del Tesoro a 2 y 5 años y sale la encuesta manufacturera de la Fed de Dallas",
+   "headline_en": "Two- and five-year Treasury note auctions and the Dallas Fed Texas manufacturing survey are due today",
+   "source": "CNBC"
   }
  ],
  "ultima_hora": {
