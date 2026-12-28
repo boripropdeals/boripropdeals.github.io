@@ -1,56 +1,56 @@
 {
- "updated_at": "2026-12-28T17:02:33.606798+00:00",
+ "updated_at": "2026-12-28T17:03:47.997952+00:00",
  "nq": {
-  "price": 28071.5,
-  "change_points": -201.0,
-  "percent_change": -0.71
+  "price": 28078.5,
+  "change_points": -194.0,
+  "percent_change": -0.69
  },
  "gold": {
-  "price": 3603.8,
-  "change_points": -42.9,
+  "price": 3603.7,
+  "change_points": -43.0,
   "percent_change": -1.18
  },
  "oil": {
-  "price": 79.59,
-  "change_points": -1.34,
-  "percent_change": -1.66
+  "price": 79.57,
+  "change_points": -1.36,
+  "percent_change": -1.68
  },
  "headlines": [
   {
-   "headline": "Nasdaq 100 cae 0.86%, S&P 500 -0.50% y Dow -0.23% por chips y riesgo geopolítico",
-   "headline_en": "Nasdaq 100 falls 0.86%, S&P 500 -0.50% and Dow -0.23% on chips and geopolitical risk",
-   "source": "Barchart"
+   "headline": "Nasdaq cae cerca de 0.8%, S&P 500 -0.5% y Dow -0.3% tras el ataque de EE.UU. a Cuba",
+   "headline_en": "Nasdaq falls about 0.8%, S&P 500 -0.5% and Dow -0.3% after U.S. strikes on Cuba",
+   "source": "Investopedia"
   },
   {
-   "headline": "Nvidia e Intel caen 2.7% y Micron 3.3% por los controles de chips a China",
-   "headline_en": "Nvidia and Intel fall 2.7% and Micron 3.3% on China chip controls",
-   "source": "Reuters"
+   "headline": "Nvidia, AMD y Micron caen cerca de 2% por la ley de controles de chips de IA a China",
+   "headline_en": "Nvidia, AMD and Micron fall about 2% on AI chip export controls on China",
+   "source": "Investopedia"
   },
   {
-   "headline": "Trump deja que la ley de controles de chips de IA a China entre en vigor sin su firma",
-   "headline_en": "Trump lets AI chip export controls on China become law without his signature",
+   "headline": "Trump deja que la ley de controles de chips a China entre en vigor sin su firma el 1 de enero",
+   "headline_en": "Trump lets China chip export controls become law without his signature on January 1",
    "source": "Reuters"
   },
   {
    "headline": "Déficit comercial de bienes de noviembre se amplía a $162,700 millones, peor de lo esperado",
    "headline_en": "November goods trade deficit widens to $162.7 billion, worse than expected",
-   "source": "Barchart"
+   "source": "XTB"
   },
   {
-   "headline": "Manufactura de Dallas Fed cae a -1.9, mínimo de 8 meses",
-   "headline_en": "Dallas Fed manufacturing falls to -1.9, an 8-month low",
-   "source": "Barchart"
+   "headline": "Ventas navideñas en EE.UU. suben 5.0%-5.7% e impulsan a las minoristas",
+   "headline_en": "U.S. holiday sales rise 5.0%-5.7%, lifting retailers",
+   "source": "Visa / Mastercard"
   },
   {
-   "headline": "Minutas de la Fed el miércoles; el mercado ve 83% de probabilidad de otra subida en enero",
-   "headline_en": "Fed minutes due Wednesday; markets price 83% odds of another January hike",
-   "source": "Barchart"
+   "headline": "Minutas de la Fed el miércoles; el mercado ve cerca de 85% de probabilidad de otra subida en enero",
+   "headline_en": "Fed minutes due Wednesday; markets price about 85% odds of another January hike",
+   "source": "XTB"
   }
  ],
  "ultima_hora": {
-  "headline": "Trump anuncia un ataque de precisión de EE.UU. contra Cuba y los futuros del Nasdaq caen cerca de 1.1%",
-  "headline_en": "Trump announces U.S. precision strike on Cuba, Nasdaq futures fall about 1.1%",
-  "source": "WSJ / Reuters",
+  "headline": "Trump dice que EE.UU. puede ir hasta el final en Cuba tras el ataque de precisión en La Habana; el Nasdaq sigue en rojo",
+  "headline_en": "Trump says U.S. may go all the way in Cuba after precision strike on Havana; Nasdaq stays in the red",
+  "source": "USA Today / Reuters",
   "image": "",
   "images": [
    "https://boripropdeals.github.io/breaking-visuals/2026-12-28-trump-cuba-puerto-habana.webp",
