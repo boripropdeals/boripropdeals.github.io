@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T12:34:44.124819+00:00",
+ "updated_at": "2026-12-28T12:34:46.462415+00:00",
  "nq": {
   "price": 27965.75,
   "change_points": -306.75,
@@ -17,13 +17,13 @@
  },
  "headlines": [
   {
-   "headline": "Futuros del Nasdaq caen cerca de 1.1% tras el ataque de EE.UU. contra Cuba anunciado por Trump",
-   "headline_en": "Nasdaq futures fall about 1.1% after Trump announces U.S. strike on Cuba",
-   "source": "WSJ / Reuters"
+   "headline": "Futuros de EE.UU. caen tras el ataque contra Cuba y las restricciones de chips a China",
+   "headline_en": "U.S. stock futures fall as Cuba strikes and looming chip curbs sap risk appetite",
+   "source": "Reuters"
   },
   {
-   "headline": "Trump no firmará la ley que endurece los controles de chips de IA a China, pero dejará que entre en vigor",
-   "headline_en": "Trump will not sign the bill tightening AI chip export controls on China, but will let it become law",
+   "headline": "Trump dejará que la ley que endurece los controles de chips de IA a China entre en vigor sin su firma",
+   "headline_en": "Trump will let the bill tightening AI chip export controls on China become law without his signature",
    "source": "Reuters"
   },
   {
@@ -32,18 +32,18 @@
    "source": "Reuters"
   },
   {
+   "headline": "China evalúa restricciones a tierras raras en represalia por la ley de chips, según Reuters",
+   "headline_en": "China is weighing rare-earth export restrictions in retaliation for the chip bill, Reuters reported",
+   "source": "Reuters"
+  },
+  {
    "headline": "El mercado espera el miércoles las minutas de la reunión de diciembre de la Fed",
    "headline_en": "Markets await Wednesday minutes from the Fed December meeting",
    "source": "Reuters"
   },
   {
-   "headline": "El Tesoro subasta $183 mil millones en notas esta semana en la última semana de trading de 2026",
-   "headline_en": "Treasury sells $183 billion in notes this week in the final trading week of 2026",
-   "source": "FinFlash"
-  },
-  {
-   "headline": "Oro baja cerca de 0.7% y el petróleo se mantiene cerca de $81 tras el ataque a Cuba",
-   "headline_en": "Gold falls about 0.7% and oil holds near $81 after the Cuba strike",
+   "headline": "El oro baja y el petróleo se mantiene cerca de $81 tras el anuncio del ataque a Cuba",
+   "headline_en": "Gold falls and oil holds near $81 after the Cuba strike announcement",
    "source": "WSJ"
   }
  ],
