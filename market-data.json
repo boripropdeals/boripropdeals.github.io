@@ -1,19 +1,19 @@
 {
- "updated_at": "2026-12-28T13:32:48.639351+00:00",
+ "updated_at": "2026-12-28T13:33:30.435002+00:00",
  "nq": {
-  "price": 28026.5,
-  "change_points": -246.0,
-  "percent_change": -0.87
+  "price": 28032.25,
+  "change_points": -240.25,
+  "percent_change": -0.85
  },
  "gold": {
-  "price": 3598.8,
-  "change_points": -47.9,
-  "percent_change": -1.31
+  "price": 3599.2,
+  "change_points": -47.5,
+  "percent_change": -1.3
  },
  "oil": {
-  "price": 81.04,
-  "change_points": 0.11,
-  "percent_change": 0.14
+  "price": 81.0,
+  "change_points": 0.07,
+  "percent_change": 0.09
  },
  "headlines": [
   {
@@ -32,19 +32,19 @@
    "source": "Reuters"
   },
   {
-   "headline": "China evalúa restricciones a tierras raras en represalia por la ley de chips, según Reuters",
-   "headline_en": "China is weighing rare-earth export restrictions in retaliation for the chip bill, Reuters reported",
-   "source": "Reuters"
+   "headline": "Trump llama a la Fed el enemigo más peligroso del país antes de las minutas del miércoles",
+   "headline_en": "Trump calls the Fed the country most dangerous enemy ahead of Wednesday minutes",
+   "source": "CNBC"
   },
   {
    "headline": "El mercado espera el miércoles las minutas de la reunión de diciembre de la Fed",
    "headline_en": "Markets await Wednesday minutes from the Fed December meeting",
-   "source": "Reuters"
+   "source": "WSJ"
   },
   {
-   "headline": "Hoy se subastan notas del Tesoro a 2 y 5 años y sale la encuesta manufacturera de la Fed de Dallas",
-   "headline_en": "Two- and five-year Treasury note auctions and the Dallas Fed Texas manufacturing survey are due today",
-   "source": "CNBC"
+   "headline": "Última semana de trading de 2026 con volumen bajo por las fiestas y el Santa Claus rally en riesgo",
+   "headline_en": "Last trading week of 2026 with low holiday volume and the Santa Claus rally at risk",
+   "source": "Reuters"
   }
  ],
  "ultima_hora": {
