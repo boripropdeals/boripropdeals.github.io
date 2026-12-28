@@ -1,35 +1,35 @@
 {
- "updated_at": "2026-12-28T17:32:37.002796+00:00",
+ "updated_at": "2026-12-28T17:33:28.407529+00:00",
  "nq": {
-  "price": 28086.5,
-  "change_points": -186.0,
+  "price": 28086.75,
+  "change_points": -185.75,
   "percent_change": -0.66
  },
  "gold": {
-  "price": 3602.7,
-  "change_points": -44.0,
-  "percent_change": -1.21
+  "price": 3601.9,
+  "change_points": -44.8,
+  "percent_change": -1.23
  },
  "oil": {
-  "price": 79.52,
-  "change_points": -1.41,
-  "percent_change": -1.74
+  "price": 79.54,
+  "change_points": -1.39,
+  "percent_change": -1.72
  },
  "headlines": [
   {
-   "headline": "Nasdaq cae cerca de 0.8%, S&P 500 -0.5% y Dow -0.3% tras el ataque de EE.UU. a Cuba",
-   "headline_en": "Nasdaq falls about 0.8%, S&P 500 -0.5% and Dow -0.3% after U.S. strikes on Cuba",
-   "source": "Investopedia"
-  },
-  {
-   "headline": "Nvidia, AMD y Micron caen cerca de 2% por la ley de controles de chips de IA a China",
-   "headline_en": "Nvidia, AMD and Micron fall about 2% on AI chip export controls on China",
-   "source": "Investopedia"
-  },
-  {
-   "headline": "Trump deja que la ley de controles de chips a China entre en vigor sin su firma el 1 de enero",
-   "headline_en": "Trump lets China chip export controls become law without his signature on January 1",
+   "headline": "Wall Street cae: Nasdaq -0.9%, S&P 500 -0.5% y Dow -0.3% por Cuba y los chips a China",
+   "headline_en": "Wall Street falls: Nasdaq -0.9%, S&P 500 -0.5% and Dow -0.3% on Cuba and China chip curbs",
    "source": "Reuters"
+  },
+  {
+   "headline": "Nvidia cae 2.3% y Micron 3.2% por los controles de chips de IA a China",
+   "headline_en": "Nvidia falls 2.3% and Micron 3.2% on AI chip export controls on China",
+   "source": "Reuters"
+  },
+  {
+   "headline": "OpenAI crece más lento de lo previsto y presiona a las acciones de IA",
+   "headline_en": "OpenAI grows more slowly than expected, pressuring AI stocks",
+   "source": "Financial Times"
   },
   {
    "headline": "Déficit comercial de bienes de noviembre se amplía a $162,700 millones, peor de lo esperado",
@@ -42,9 +42,9 @@
    "source": "Visa / Mastercard"
   },
   {
-   "headline": "Minutas de la Fed el miércoles; el mercado ve cerca de 85% de probabilidad de otra subida en enero",
-   "headline_en": "Fed minutes due Wednesday; markets price about 85% odds of another January hike",
-   "source": "XTB"
+   "headline": "Minutas de la Fed el miércoles; el rendimiento del bono a 10 años se mantiene cerca de 5.03%",
+   "headline_en": "Fed minutes due Wednesday; 10-year Treasury yield holds near 5.03%",
+   "source": "Investopedia"
   }
  ],
  "ultima_hora": {
