@@ -1,61 +1,61 @@
 {
- "updated_at": "2026-12-28T12:04:45.779334+00:00",
+ "updated_at": "2026-12-28T12:05:39.150927+00:00",
  "nq": {
-  "price": 27983.0,
-  "change_points": -289.5,
-  "percent_change": -1.02
+  "price": 27974.5,
+  "change_points": -298.0,
+  "percent_change": -1.05
  },
  "gold": {
-  "price": 3610.4,
-  "change_points": -36.3,
-  "percent_change": -1.0
+  "price": 3609.4,
+  "change_points": -37.3,
+  "percent_change": -1.02
  },
  "oil": {
-  "price": 81.26,
-  "change_points": 0.33,
-  "percent_change": 0.41
+  "price": 81.19,
+  "change_points": 0.26,
+  "percent_change": 0.32
  },
  "headlines": [
   {
-   "headline": "Mercado cerrado hoy por Navidad; Wall Street reabre el lunes 28 y los futuros CME el domingo en la noche",
-   "headline_en": "Markets closed today for Christmas; Wall Street reopens Monday the 28th and CME futures Sunday evening",
+   "headline": "Futuros del Nasdaq caen cerca de 1.1% tras el ataque de EE.UU. contra Cuba anunciado por Trump",
+   "headline_en": "Nasdaq futures fall about 1.1% after Trump announces U.S. strike on Cuba",
+   "source": "WSJ / Reuters"
+  },
+  {
+   "headline": "Trump no firmará la ley que endurece los controles de chips de IA a China, pero dejará que entre en vigor",
+   "headline_en": "Trump will not sign the bill tightening AI chip export controls on China, but will let it become law",
    "source": "Reuters"
   },
   {
-   "headline": "Santa Claus rally arranca en verde: Dow +0.86% a 50,539, S&P 500 +0.71% y Nasdaq +0.63% en Nochebuena",
-   "headline_en": "Santa Claus rally starts in the green: Dow +0.86% to 50,539, S&P 500 +0.71%, Nasdaq +0.63% on Christmas Eve",
+   "headline": "Nvidia, Intel y Micron caen en premarket por los controles de chips a China",
+   "headline_en": "Nvidia, Intel and Micron fall in premarket on China chip curbs",
    "source": "Reuters"
   },
   {
-   "headline": "EE.UU. y China extienden su tregua comercial seis meses, hasta julio de 2027",
-   "headline_en": "U.S. and China extend their trade truce by six months, through July 2027",
-   "source": "Associated Press"
-  },
-  {
-   "headline": "China advierte contramedidas si la ley de chips de EE.UU. entra en vigor; Trump confirmó que la firmará",
-   "headline_en": "China warns of countermeasures if the U.S. chip bill becomes law; Trump confirmed he will sign it",
+   "headline": "El mercado espera el miércoles las minutas de la reunión de diciembre de la Fed",
+   "headline_en": "Markets await Wednesday minutes from the Fed December meeting",
    "source": "Reuters"
   },
   {
-   "headline": "Hipoteca a 30 años sube a 7.21%, de vuelta sobre 7%",
-   "headline_en": "30-year mortgage rate rises to 7.21%, back above 7%",
-   "source": "Freddie Mac"
+   "headline": "El Tesoro subasta $183 mil millones en notas esta semana en la última semana de trading de 2026",
+   "headline_en": "Treasury sells $183 billion in notes this week in the final trading week of 2026",
+   "source": "FinFlash"
   },
   {
-   "headline": "Nikkei cae 0.6% en Navidad con inflación núcleo de Tokio en 3.1%",
-   "headline_en": "Nikkei falls 0.6% on Christmas as Tokyo core inflation rises to 3.1%",
-   "source": "Reuters"
+   "headline": "Oro baja cerca de 0.7% y el petróleo se mantiene cerca de $81 tras el ataque a Cuba",
+   "headline_en": "Gold falls about 0.7% and oil holds near $81 after the Cuba strike",
+   "source": "WSJ"
   }
  ],
  "ultima_hora": {
-  "headline": "Trump firmará la ley de chips contra China: descarta el veto pese a advertir que «puede causar muchos problemas»",
-  "headline_en": "Trump will sign China chip export controls bill, ruling out veto despite warning it could cause many problems",
-  "source": "NBC News / Reuters",
+  "headline": "Trump anuncia un ataque de precisión de EE.UU. contra Cuba y los futuros del Nasdaq caen cerca de 1.1%",
+  "headline_en": "Trump announces U.S. precision strike on Cuba, Nasdaq futures fall about 1.1%",
+  "source": "WSJ / Reuters",
   "image": "",
   "images": [
-   "https://boripropdeals.github.io/breaking-visuals/2026-12-24-trump-firmara-chips-firma.webp",
-   "https://boripropdeals.github.io/breaking-visuals/2026-12-24-trump-firmara-chips-barrera.webp",
-   "https://boripropdeals.github.io/breaking-visuals/2026-12-24-trump-firmara-chips-mercado.webp"
+   "https://boripropdeals.github.io/breaking-visuals/2026-12-28-trump-cuba-puerto-habana.webp",
+   "https://boripropdeals.github.io/breaking-visuals/2026-12-28-trump-cuba-caribe-drones.webp",
+   "https://boripropdeals.github.io/breaking-visuals/2026-12-28-trump-cuba-mercado-caida.webp"
   ]
  }
 }
