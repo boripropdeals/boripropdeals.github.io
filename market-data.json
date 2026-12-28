@@ -1,25 +1,25 @@
 {
- "updated_at": "2026-12-28T19:36:33.423978+00:00",
+ "updated_at": "2026-12-28T19:37:09.725250+00:00",
  "nq": {
-  "price": 28167.5,
-  "change_points": -105.0,
-  "percent_change": -0.37
+  "price": 28162.0,
+  "change_points": -110.5,
+  "percent_change": -0.39
  },
  "gold": {
-  "price": 3603.7,
-  "change_points": -43.0,
-  "percent_change": -1.18
+  "price": 3602.5,
+  "change_points": -44.2,
+  "percent_change": -1.21
  },
  "oil": {
-  "price": 79.85,
-  "change_points": -1.08,
-  "percent_change": -1.33
+  "price": 79.91,
+  "change_points": -1.02,
+  "percent_change": -1.26
  },
  "headlines": [
   {
-   "headline": "Wall Street recorta pérdidas al mediodía: el Dow casi plano y el Nasdaq sigue en rojo por Cuba y los chips",
-   "headline_en": "Wall Street trims losses at midday: Dow nearly flat, Nasdaq stays red on Cuba and chips",
-   "source": "The Wall Street Journal"
+   "headline": "Wall Street baja al mediodía: el Nasdaq cae 0.69% y el S&P 500 0.35% por Cuba y los chips",
+   "headline_en": "Wall Street lower at midday: Nasdaq down 0.69% and S&P 500 down 0.35% on Cuba and chips",
+   "source": "Reuters"
   },
   {
    "headline": "Trump advierte a Cuba contra represalias y dice que EE.UU. actuará por tierra contra el narcotráfico desde México",
@@ -37,14 +37,14 @@
    "source": "Financial Times"
   },
   {
-   "headline": "Trump llama a la Fed el enemigo más peligroso de EE.UU. y exige tasas más bajas antes de las minutas del miércoles",
-   "headline_en": "Trump calls the Fed the most dangerous enemy of the U.S. and demands lower rates ahead of Wednesday minutes",
-   "source": "CNBC"
-  },
-  {
    "headline": "El déficit comercial de bienes de noviembre se amplía a $162,700 millones, peor de lo esperado",
    "headline_en": "November goods trade deficit widens to $162.7 billion, worse than expected",
    "source": "XTB"
+  },
+  {
+   "headline": "Trump llama a la Fed el enemigo más peligroso de EE.UU.; el mercado espera las minutas del miércoles",
+   "headline_en": "Trump calls the Fed the most dangerous enemy of the U.S.; market awaits Wednesday minutes",
+   "source": "CNBC"
   }
  ],
  "ultima_hora": {
