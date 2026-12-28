@@ -1,49 +1,49 @@
 {
- "updated_at": "2026-12-28T20:02:34.339344+00:00",
+ "updated_at": "2026-12-28T20:02:53.879066+00:00",
  "nq": {
-  "price": 28157.5,
-  "change_points": -115.0,
-  "percent_change": -0.41
+  "price": 28151.5,
+  "change_points": -121.0,
+  "percent_change": -0.43
  },
  "gold": {
-  "price": 3604.3,
-  "change_points": -42.4,
-  "percent_change": -1.16
+  "price": 3603.9,
+  "change_points": -42.8,
+  "percent_change": -1.17
  },
  "oil": {
-  "price": 79.94,
-  "change_points": -0.99,
-  "percent_change": -1.22
+  "price": 79.97,
+  "change_points": -0.96,
+  "percent_change": -1.19
  },
  "headlines": [
   {
-   "headline": "Wall Street baja al mediodía: el Nasdaq cae 0.69% y el S&P 500 0.35% por Cuba y los chips",
-   "headline_en": "Wall Street lower at midday: Nasdaq down 0.69% and S&P 500 down 0.35% on Cuba and chips",
-   "source": "Reuters"
+   "headline": "Wall Street sigue en rojo en la tarde: el Nasdaq lidera las caídas por Cuba y los controles de chips a China",
+   "headline_en": "Wall Street stays in the red in the afternoon: Nasdaq leads declines on Cuba and China chip controls",
+   "source": "MarketWatch"
   },
   {
-   "headline": "Trump advierte a Cuba contra represalias y dice que EE.UU. actuará por tierra contra el narcotráfico desde México",
-   "headline_en": "Trump warns Cuba against retaliation and says U.S. will act on land against drug trafficking from Mexico",
+   "headline": "El VIX sube más de 8% mientras cruceros y aerolíneas caen tras el ataque de EE.UU. en La Habana",
+   "headline_en": "VIX jumps more than 8% as cruise lines and airlines fall after U.S. strike on Havana",
    "source": "W Street / Charles Payne"
   },
   {
-   "headline": "Nvidia y Micron caen: la ley de controles de chips de IA a China entra en vigor el 1 de enero sin la firma de Trump",
-   "headline_en": "Nvidia and Micron fall: AI chip export controls on China become law Jan. 1 without Trump signature",
+   "headline": "Nvidia y Micron presionan al sector tecnológico: la ley de chips de IA entra en vigor el 1 de enero sin firma de Trump",
+   "headline_en": "Nvidia and Micron pressure tech: AI chip export law takes effect Jan. 1 without Trump signature",
    "source": "Morningstar / Dow Jones"
   },
   {
    "headline": "OpenAI crece más lento de lo previsto y no alcanza sus metas internas del cuarto trimestre",
-   "headline_en": "OpenAI grows more slowly than expected, missing internal Q4 revenue targets",
+   "headline_en": "OpenAI grows more slowly than expected, missing internal Q4 targets",
    "source": "Financial Times"
   },
   {
-   "headline": "El déficit comercial de bienes de noviembre se amplía a $162,700 millones, peor de lo esperado",
-   "headline_en": "November goods trade deficit widens to $162.7 billion, worse than expected",
-   "source": "XTB"
+   "headline": "Ventas navideñas en EE.UU. suben 5.7% según Mastercard; Dollar Tree lidera el S&P 500",
+   "headline_en": "U.S. holiday retail sales rise 5.7% per Mastercard; Dollar Tree leads the S&P 500",
+   "source": "W Street / Mastercard"
   },
   {
-   "headline": "Trump llama a la Fed el enemigo más peligroso de EE.UU.; el mercado espera las minutas del miércoles",
-   "headline_en": "Trump calls the Fed the most dangerous enemy of the U.S.; market awaits Wednesday minutes",
+   "headline": "El mercado espera las minutas de la Fed del miércoles tras el ataque de Trump a la Reserva Federal",
+   "headline_en": "Market awaits Wednesday Fed minutes after Trump attacks the Federal Reserve",
    "source": "CNBC"
   }
  ],
