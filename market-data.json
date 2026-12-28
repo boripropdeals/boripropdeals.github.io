@@ -1,24 +1,24 @@
 {
- "updated_at": "2026-12-28T18:32:48.476234+00:00",
+ "updated_at": "2026-12-28T18:33:14.827930+00:00",
  "nq": {
-  "price": 28089.5,
-  "change_points": -183.0,
+  "price": 28088.5,
+  "change_points": -184.0,
   "percent_change": -0.65
  },
  "gold": {
-  "price": 3603.1,
-  "change_points": -43.6,
-  "percent_change": -1.2
+  "price": 3603.5,
+  "change_points": -43.2,
+  "percent_change": -1.18
  },
  "oil": {
-  "price": 79.94,
-  "change_points": -0.99,
-  "percent_change": -1.22
+  "price": 79.91,
+  "change_points": -1.02,
+  "percent_change": -1.26
  },
  "headlines": [
   {
-   "headline": "Wall Street sigue en rojo al mediodía: Nasdaq -0.7%, S&P 500 -0.35% y Dow -0.1% por Cuba y los chips a China",
-   "headline_en": "Wall Street stays red at midday: Nasdaq -0.7%, S&P 500 -0.35% and Dow -0.1% on Cuba and China chip curbs",
+   "headline": "Wall Street sigue en rojo: el Nasdaq lidera las caídas por el ataque a Cuba y los controles de chips a China",
+   "headline_en": "Wall Street stays red: Nasdaq leads losses on Cuba strike and China chip curbs",
    "source": "Reuters"
   },
   {
@@ -33,18 +33,18 @@
   },
   {
    "headline": "Trump llama a la Fed el enemigo más peligroso de EE.UU. y exige tasas más bajas antes de las minutas del miércoles",
-   "headline_en": "Trump calls the Fed Americas most dangerous enemy and demands lower rates ahead of Wednesdays minutes",
+   "headline_en": "Trump calls the Fed the most dangerous enemy of the U.S. and demands lower rates ahead of Wednesday minutes",
    "source": "CNBC"
   },
   {
-   "headline": "Déficit comercial de bienes de noviembre se amplía a $162,700 millones, peor de lo esperado",
+   "headline": "El déficit comercial de bienes de noviembre se amplía a $162,700 millones, peor de lo esperado",
    "headline_en": "November goods trade deficit widens to $162.7 billion, worse than expected",
    "source": "XTB"
   },
   {
-   "headline": "El oro cae cerca de 1.2% y el petróleo retrocede tras el repunte inicial por el ataque a Cuba",
-   "headline_en": "Gold falls about 1.2% and oil pulls back after initial spike on Cuba strike",
-   "source": "Investopedia"
+   "headline": "La FAA prohíbe vuelos sobre Cuba y American Airlines cancela los vuelos de hoy a la isla",
+   "headline_en": "FAA bans flights over Cuba and American Airlines cancels todays flights to the island",
+   "source": "Yahoo Finance"
   }
  ],
  "ultima_hora": {
