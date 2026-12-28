@@ -1,49 +1,49 @@
 {
- "updated_at": "2026-12-28T14:32:37.012375+00:00",
+ "updated_at": "2026-12-28T14:33:06.211716+00:00",
  "nq": {
-  "price": 28092.5,
-  "change_points": -180.0,
+  "price": 28090.5,
+  "change_points": -182.0,
   "percent_change": -0.64
  },
  "gold": {
-  "price": 3607.3,
-  "change_points": -39.4,
-  "percent_change": -1.08
+  "price": 3607.9,
+  "change_points": -38.8,
+  "percent_change": -1.06
  },
  "oil": {
-  "price": 80.69,
-  "change_points": -0.24,
-  "percent_change": -0.3
+  "price": 80.7,
+  "change_points": -0.23,
+  "percent_change": -0.28
  },
  "headlines": [
   {
-   "headline": "Futuros de EE.UU. caen tras el ataque contra Cuba y las restricciones de chips a China",
-   "headline_en": "U.S. stock futures fall as Cuba strikes and looming chip curbs sap risk appetite",
-   "source": "Reuters"
+   "headline": "Futuros caen tras el ataque de EE.UU. a Cuba; Nvidia lidera la baja de los chips",
+   "headline_en": "Futures fall after U.S. strikes Cuba; Nvidia leads chip stocks lower",
+   "source": "Investopedia"
   },
   {
-   "headline": "Trump dejará que la ley que endurece los controles de chips de IA a China entre en vigor sin su firma",
-   "headline_en": "Trump will let the bill tightening AI chip export controls on China become law without his signature",
-   "source": "Reuters"
+   "headline": "La ley que endurece los controles de chips de IA a China entra en vigor el 1 de enero sin la firma de Trump",
+   "headline_en": "AI chip export controls on China become law January 1 without Trump signature",
+   "source": "Bloomberg"
   },
   {
-   "headline": "Nvidia, Intel y Micron caen en premarket por los controles de chips a China",
-   "headline_en": "Nvidia, Intel and Micron fall in premarket on China chip curbs",
-   "source": "Reuters"
+   "headline": "Nvidia, AMD e Intel caen cerca de 2% y Micron 3% en premarket",
+   "headline_en": "Nvidia, AMD and Intel fall about 2% and Micron 3% in premarket",
+   "source": "Investopedia"
   },
   {
-   "headline": "El Departamento de Estado pide a los estadounidenses en Cuba resguardarse tras el ataque al Puerto de La Habana",
-   "headline_en": "State Department urges Americans in Cuba to shelter in place after strike on Port of Havana",
-   "source": "USA Today"
+   "headline": "Trump llama a la Fed el enemigo más peligroso; el mercado ve 85% de alza en enero",
+   "headline_en": "Trump calls the Fed the most dangerous enemy; markets see 85% odds of a January hike",
+   "source": "XTB"
   },
   {
-   "headline": "El mercado espera el miércoles las minutas de la Fed con 85% de probabilidad de alza en enero",
-   "headline_en": "Markets await Wednesday Fed minutes with 85% odds of a January rate hike",
-   "source": "Reuters"
+   "headline": "El petróleo se estabiliza bajo $81 tras saltar sobre $82; el oro cae 1.3%",
+   "headline_en": "Oil stabilizes under $81 after spiking above $82; gold falls 1.3%",
+   "source": "Investopedia"
   },
   {
-   "headline": "El oro cae cerca de 1.3% y el petróleo se estabiliza tras el pico por el ataque a Cuba",
-   "headline_en": "Gold falls about 1.3% and oil stabilizes after spiking on the Cuba strike",
+   "headline": "Última semana del año: S&P 500 y Nasdaq suben más de 8% en 2026",
+   "headline_en": "Final trading week: S&P 500 and Nasdaq up more than 8% in 2026",
    "source": "Investopedia"
   }
  ],
