@@ -1,35 +1,40 @@
 {
- "updated_at": "2026-12-28T18:00:37.745046+00:00",
+ "updated_at": "2026-12-28T18:02:38.906511+00:00",
  "nq": {
-  "price": 28059.25,
-  "change_points": -213.25,
-  "percent_change": -0.75
+  "price": 28047.5,
+  "change_points": -225.0,
+  "percent_change": -0.8
  },
  "gold": {
-  "price": 3602.3,
-  "change_points": -44.4,
+  "price": 3602.1,
+  "change_points": -44.6,
   "percent_change": -1.22
  },
  "oil": {
-  "price": 79.51,
-  "change_points": -1.42,
-  "percent_change": -1.75
+  "price": 79.5,
+  "change_points": -1.43,
+  "percent_change": -1.77
  },
  "headlines": [
   {
-   "headline": "Wall Street cae: Nasdaq -0.9%, S&P 500 -0.5% y Dow -0.3% por Cuba y los chips a China",
-   "headline_en": "Wall Street falls: Nasdaq -0.9%, S&P 500 -0.5% and Dow -0.3% on Cuba and China chip curbs",
+   "headline": "Wall Street sigue en rojo al mediodía: Nasdaq -0.7%, S&P 500 -0.35% y Dow -0.1% por Cuba y los chips a China",
+   "headline_en": "Wall Street stays red at midday: Nasdaq -0.7%, S&P 500 -0.35% and Dow -0.1% on Cuba and China chip curbs",
    "source": "Reuters"
   },
   {
-   "headline": "Nvidia cae 2.3% y Micron 3.2% por los controles de chips de IA a China",
-   "headline_en": "Nvidia falls 2.3% and Micron 3.2% on AI chip export controls on China",
+   "headline": "Nvidia cae 2.3% y Micron 3.2%: la ley de controles de chips de IA a China entra en vigor el 1 de enero sin la firma de Trump",
+   "headline_en": "Nvidia falls 2.3% and Micron 3.2%: AI chip export controls on China become law Jan. 1 without Trump signature",
    "source": "Reuters"
   },
   {
-   "headline": "OpenAI crece más lento de lo previsto y presiona a las acciones de IA",
-   "headline_en": "OpenAI grows more slowly than expected, pressuring AI stocks",
+   "headline": "OpenAI crece más lento de lo previsto y no alcanza sus metas internas del cuarto trimestre",
+   "headline_en": "OpenAI grows more slowly than expected, missing internal Q4 revenue targets",
    "source": "Financial Times"
+  },
+  {
+   "headline": "Trump llama a la Fed el enemigo más peligroso de EE.UU. y exige tasas más bajas antes de las minutas del miércoles",
+   "headline_en": "Trump calls the Fed Americas most dangerous enemy and demands lower rates ahead of Wednesdays minutes",
+   "source": "CNBC"
   },
   {
    "headline": "Déficit comercial de bienes de noviembre se amplía a $162,700 millones, peor de lo esperado",
@@ -37,13 +42,8 @@
    "source": "XTB"
   },
   {
-   "headline": "Ventas navideñas en EE.UU. suben 5.0%-5.7% e impulsan a las minoristas",
-   "headline_en": "U.S. holiday sales rise 5.0%-5.7%, lifting retailers",
-   "source": "Visa / Mastercard"
-  },
-  {
-   "headline": "Minutas de la Fed el miércoles; el rendimiento del bono a 10 años se mantiene cerca de 5.03%",
-   "headline_en": "Fed minutes due Wednesday; 10-year Treasury yield holds near 5.03%",
+   "headline": "El oro cae cerca de 1.2% y el petróleo retrocede tras el repunte inicial por el ataque a Cuba",
+   "headline_en": "Gold falls about 1.2% and oil pulls back after initial spike on Cuba strike",
    "source": "Investopedia"
   }
  ],
