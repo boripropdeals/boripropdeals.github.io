@@ -1,35 +1,40 @@
 {
- "updated_at": "2026-12-28T21:02:43.352387+00:00",
+ "updated_at": "2026-12-28T21:04:36.698873+00:00",
  "nq": {
-  "price": 28137.5,
-  "change_points": -135.0,
+  "price": 28136.0,
+  "change_points": -136.5,
   "percent_change": -0.48
  },
  "gold": {
-  "price": 3605.1,
-  "change_points": -41.6,
+  "price": 3605.2,
+  "change_points": -41.5,
   "percent_change": -1.14
  },
  "oil": {
-  "price": 80.16,
-  "change_points": -0.77,
-  "percent_change": -0.95
+  "price": 80.2,
+  "change_points": -0.73,
+  "percent_change": -0.9
  },
  "headlines": [
   {
-   "headline": "Wall Street sigue en rojo en la tarde: el Nasdaq lidera las caídas por Cuba y los controles de chips a China",
-   "headline_en": "Wall Street stays in the red in the afternoon: Nasdaq leads declines on Cuba and China chip controls",
-   "source": "MarketWatch"
+   "headline": "Wall Street sigue en rojo en la tarde: el Nasdaq cae cerca de 0.4% por Cuba y los controles de chips a China",
+   "headline_en": "Wall Street stays in the red in the afternoon: Nasdaq down about 0.4% on Cuba and China chip controls",
+   "source": "Associated Press"
   },
   {
-   "headline": "El VIX sube más de 8% mientras cruceros y aerolíneas caen tras el ataque de EE.UU. en La Habana",
-   "headline_en": "VIX jumps more than 8% as cruise lines and airlines fall after U.S. strike on Havana",
-   "source": "W Street / Charles Payne"
+   "headline": "Cuba rompe sus relaciones diplomáticas con EE.UU. tras el ataque al programa de drones y misiles en La Habana",
+   "headline_en": "Cuba severs diplomatic ties with the U.S. after strike on Havana drone and missile program",
+   "source": "Associated Press"
   },
   {
-   "headline": "Nvidia y Micron presionan al sector tecnológico: la ley de chips de IA entra en vigor el 1 de enero sin firma de Trump",
-   "headline_en": "Nvidia and Micron pressure tech: AI chip export law takes effect Jan. 1 without Trump signature",
-   "source": "Morningstar / Dow Jones"
+   "headline": "Nvidia y Micron presionan a la tecnología: la ley de chips de IA entra en vigor el viernes sin firma de Trump",
+   "headline_en": "Nvidia and Micron pressure tech: AI chip export law takes effect Friday without Trump signature",
+   "source": "Reuters"
+  },
+  {
+   "headline": "Las acciones de tierras raras se disparan ante una posible represalia de China por la ley de chips",
+   "headline_en": "Rare-earth stocks surge on possible China retaliation over chip export law",
+   "source": "Reuters"
   },
   {
    "headline": "OpenAI crece más lento de lo previsto y no alcanza sus metas internas del cuarto trimestre",
@@ -39,12 +44,7 @@
   {
    "headline": "El déficit comercial de bienes de EE.UU. sube a récord de $162,700 millones en noviembre",
    "headline_en": "U.S. goods trade deficit widens to record $162.7 billion in November",
-   "source": "Nasdaq / Benzinga"
-  },
-  {
-   "headline": "El mercado espera las minutas de la Fed del miércoles tras el ataque de Trump a la Reserva Federal",
-   "headline_en": "Market awaits Wednesday Fed minutes after Trump attacks the Federal Reserve",
-   "source": "CNBC"
+   "source": "Census Bureau"
   }
  ],
  "ultima_hora": {
