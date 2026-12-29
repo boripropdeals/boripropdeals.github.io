@@ -1,50 +1,50 @@
 {
- "updated_at": "2026-12-29T19:32:35.328201+00:00",
+ "updated_at": "2026-12-29T19:33:09.996630+00:00",
  "nq": {
-  "price": 27993.25,
-  "change_points": -191.5,
+  "price": 27992.75,
+  "change_points": -192.0,
   "percent_change": -0.68
  },
  "gold": {
-  "price": 3555.0,
-  "change_points": -48.1,
-  "percent_change": -1.33
+  "price": 3555.4,
+  "change_points": -47.7,
+  "percent_change": -1.32
  },
  "oil": {
-  "price": 78.84,
-  "change_points": -1.05,
-  "percent_change": -1.31
+  "price": 78.85,
+  "change_points": -1.04,
+  "percent_change": -1.3
  },
  "headlines": [
   {
-   "headline": "Wall Street baja al mediodía: S&P 500 y Nasdaq caen cerca de 0.3% en sesión navideña de poco volumen",
-   "headline_en": "Wall Street slips at midday: S&P 500 and Nasdaq fall about 0.3% in quiet holiday trading",
-   "source": "Reuters / WSJ"
+   "headline": "Wall Street amplía las caídas en la tarde: el Nasdaq baja 0.74% y el S&P 500 0.56% en una sesión de fin de año con poco volumen",
+   "headline_en": "Wall Street losses deepen into the afternoon: Nasdaq down 0.74% and S&P 500 down 0.56% in thin year-end trading",
+   "source": "WSJ"
   },
   {
-   "headline": "Tecnológicas y chips lastran al mercado antes de que el viernes entre en vigor la restricción de chips avanzados a China",
-   "headline_en": "Tech and chip stocks drag on the market ahead of Friday restrictions on advanced chip sales to China",
-   "source": "WSJ / Reuters"
+   "headline": "Las acciones de chips siguen bajo presión antes de que el viernes entre en vigor la ley que restringe la venta de chips avanzados de IA a China",
+   "headline_en": "Chip stocks stay under pressure ahead of Friday's law restricting advanced AI chip sales to China",
+   "source": "WSJ"
   },
   {
-   "headline": "Axios: Trump evalúa reanudar operaciones de combate mayores en Irán en las próximas semanas; Vance se reúne hoy con el asesor de seguridad israelí",
-   "headline_en": "Axios: Trump weighs resuming major combat operations in Iran in coming weeks; Vance meets Israeli security adviser today",
-   "source": "Axios"
-  },
-  {
-   "headline": "El rendimiento del bono a 10 años se mantiene sobre 5%, su nivel más alto desde el 4 de diciembre, y presiona a las acciones",
-   "headline_en": "10-year Treasury yield holds above 5%, highest since December 4, pressuring stocks",
+   "headline": "Alphabet cae cerca de 0.9% después de que Google revelara que un hacker robó códigos de dos modelos de IA Gemini",
+   "headline_en": "Alphabet falls about 0.9% after Google said a hacker stole code from two Gemini AI models",
    "source": "Reuters"
   },
   {
-   "headline": "Alphabet cae cerca de 0.9% tras revelar Google el robo de códigos de dos modelos de IA Gemini",
-   "headline_en": "Alphabet falls about 0.9% after Google says hacker stole codes of two Gemini AI models",
+   "headline": "El rendimiento del bono del Tesoro a 10 años se mantiene sobre 5%, su nivel más alto desde el 4 de diciembre, antes de la subasta de hoy y las minutas de la Fed de mañana",
+   "headline_en": "10-year Treasury yield holds above 5%, highest since December 4, ahead of today's auction and Wednesday's Fed minutes",
    "source": "Reuters"
   },
   {
-   "headline": "El mercado espera las minutas de la Fed del miércoles y la subasta de notas a 7 años de hoy; energía es el único sector en verde",
-   "headline_en": "Markets await Wednesday Fed minutes and today's 7-year note auction; energy is the only sector higher",
-   "source": "Reuters / WSJ"
+   "headline": "Energía es el único sector del S&P 500 en verde (+0.7%) tras nuevos ataques a petroleros en el estrecho de Ormuz que sostienen el crudo",
+   "headline_en": "Energy is the only S&P 500 sector higher (+0.7%) as attacks on tankers in the Strait of Hormuz support crude",
+   "source": "Reuters"
+  },
+  {
+   "headline": "Los mercados vigilan Taiwán tras el comentario de Trump de que la isla es parte de China; el ataque del lunes a Cuba tuvo impacto limitado",
+   "headline_en": "Markets watch Taiwan after Trump called the island part of China; Monday's Cuba strike had limited market impact",
+   "source": "WSJ / CNN"
   }
  ],
  "ultima_hora": {
