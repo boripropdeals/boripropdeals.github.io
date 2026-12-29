@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-29T21:32:34.030030+00:00",
+ "updated_at": "2026-12-29T21:32:50.389213+00:00",
  "nq": {
-  "price": 28001.25,
-  "change_points": -183.5,
+  "price": 28002.0,
+  "change_points": -182.75,
   "percent_change": -0.65
  },
  "gold": {
@@ -17,8 +17,8 @@
  },
  "headlines": [
   {
-   "headline": "Wall Street retrocede: nerviosismo por la IA, rendimientos en alza y tensión por Cuba frenan el apetito por riesgo",
-   "headline_en": "Wall Street slips as AI jitters, rising yields and Cuba tensions curb risk appetite",
+   "headline": "Wall Street retrocede: la cautela con la IA, los rendimientos en alza y la tensión por Cuba frenan el apetito por riesgo",
+   "headline_en": "Wall Street slips as AI caution, rising yields and Cuba tensions curb risk appetite",
    "source": "Reuters"
   },
   {
@@ -27,23 +27,23 @@
    "source": "Reuters"
   },
   {
-   "headline": "Alphabet baja tras revelar que un hacker copió código de dos modelos Gemini de IA",
-   "headline_en": "Alphabet falls after disclosing a hacker copied code from two Gemini AI models",
+   "headline": "Google confirma que un hacker robó código de dos modelos Gemini de IA durante Navidad",
+   "headline_en": "Google says hacker stole code from two Gemini AI models over Christmas",
    "source": "Reuters"
   },
   {
-   "headline": "Cuba rompió relaciones diplomáticas con Washington tras el bombardeo a instalaciones militares en La Habana",
-   "headline_en": "Cuba severed diplomatic ties with Washington after US bombing of military facilities in Havana",
+   "headline": "Cuba rompió relaciones diplomáticas con Washington tras el ataque de EE.UU. en La Habana y no ha habido represalias militares",
+   "headline_en": "Cuba severed diplomatic ties with Washington after US strike on Havana, with no military retaliation so far",
    "source": "Reuters"
   },
   {
-   "headline": "El mercado espera mañana las minutas de la Fed en busca de pistas sobre la trayectoria de tasas",
-   "headline_en": "Markets await Wednesday Fed minutes for clues on the interest rate outlook",
+   "headline": "El mercado espera mañana las minutas de la Fed en busca de pistas sobre la trayectoria de tasas en 2027",
+   "headline_en": "Markets await Wednesday Fed minutes for clues on the 2027 interest rate path",
    "source": "Reuters"
   },
   {
-   "headline": "La ley de controles a chips avanzados hacia China entrará en vigor sin la firma de Trump",
-   "headline_en": "Law curbing Chinese access to advanced US chip technology to take effect without Trump signature",
+   "headline": "Los controles a la exportación de chips avanzados hacia China entrarán en vigor el 1 de enero sin la firma de Trump",
+   "headline_en": "Curbs on advanced chip exports to China take effect January 1 without Trump signature",
    "source": "Reuters"
   }
  ],
