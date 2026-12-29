@@ -1,50 +1,50 @@
 {
- "updated_at": "2026-12-29T17:30:36.722615+00:00",
+ "updated_at": "2026-12-29T17:32:29.515976+00:00",
  "nq": {
-  "price": 28103.0,
-  "change_points": -81.75,
-  "percent_change": -0.29
+  "price": 28112.0,
+  "change_points": -72.75,
+  "percent_change": -0.26
  },
  "gold": {
-  "price": 3571.7,
-  "change_points": -31.4,
-  "percent_change": -0.87
+  "price": 3570.5,
+  "change_points": -32.6,
+  "percent_change": -0.9
  },
  "oil": {
-  "price": 79.16,
-  "change_points": -0.73,
-  "percent_change": -0.91
+  "price": 79.2,
+  "change_points": -0.69,
+  "percent_change": -0.86
  },
  "headlines": [
   {
-   "headline": "Wall Street mixto: la debilidad de los chips presiona al Nasdaq y el bono a 10 años supera el 5%",
-   "headline_en": "Stocks mixed as chipmaker weakness pressures the Nasdaq and the 10-year Treasury yield tops 5%",
-   "source": "Barchart"
+   "headline": "Wall Street cae al mediodía: las tecnológicas y los chips lastran al S&P 500 y el bono a 10 años supera el 5%",
+   "headline_en": "Wall Street slips at midday as tech and chip stocks drag the S&P 500 and the 10-year yield tops 5%",
+   "source": "WSJ / Reuters"
   },
   {
-   "headline": "Trump permitirá que las nuevas restricciones a los chips de IA para China se conviertan en ley sin su firma",
-   "headline_en": "Trump will allow new China AI chip restrictions to become law without his signature",
-   "source": "CNBC TV18"
+   "headline": "Trump enfrenta presión por el ataque a Cuba; Rubio hablaría hoy con altos funcionarios cubanos",
+   "headline_en": "Trump faces mounting questions over Cuba strikes as Rubio is set to speak with senior Cuban officials Tuesday",
+   "source": "Reuters"
   },
   {
-   "headline": "El petróleo se mantiene firme cerca de $90 tras nuevos ataques a petroleros en el estrecho de Ormuz",
-   "headline_en": "Oil holds near $90 after fresh tanker attacks in the Strait of Hormuz",
-   "source": "XTB"
+   "headline": "Taiwán rechaza que Trump lo llame parte de China y defiende la cadena de chips con EE.UU.",
+   "headline_en": "Taiwan pushes back against Trump suggesting the island is part of China, defending the chip supply chain with the U.S.",
+   "source": "AP"
   },
   {
-   "headline": "Inversores esperan las minutas de la Fed del miércoles; el mercado descuenta otra subida de tasas en enero",
-   "headline_en": "Investors await Wednesday Fed minutes as markets price another January rate hike",
-   "source": "CNBC TV18"
+   "headline": "Las restricciones a chips avanzados para China presionan al sector antes de convertirse en ley el viernes",
+   "headline_en": "Chip stocks under pressure ahead of U.S. restrictions on advanced chip sales to China set to become law Friday",
+   "source": "WSJ"
   },
   {
-   "headline": "Asia rebota liderada por los chips: Nikkei +1.35% y Kospi +1.93%",
-   "headline_en": "Asia rebounds led by chip stocks: Nikkei +1.35% and Kospi +1.93%",
-   "source": "Upstox"
+   "headline": "El mercado descuenta cerca de 83% de probabilidad de otra subida de la Fed en enero, antes de las minutas del miércoles",
+   "headline_en": "Markets price about an 83% chance of another Fed hike in January ahead of Wednesday's minutes",
+   "source": "Reuters"
   },
   {
-   "headline": "Los precios de vivienda en EE.UU. suben 2.45% anual en octubre, menos que en septiembre",
-   "headline_en": "US home prices rise 2.45% year over year in October, easing from September",
-   "source": "Barchart"
+   "headline": "El dólar se mantiene fuerte y el petróleo cerca de $90 por tensiones en Cuba y Ormuz",
+   "headline_en": "Dollar stands strong and oil holds near $90 on Cuba and Hormuz tensions",
+   "source": "Reuters"
   }
  ],
  "ultima_hora": {
