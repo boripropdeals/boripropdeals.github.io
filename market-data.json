@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-29T16:32:31.774374+00:00",
+ "updated_at": "2026-12-29T16:32:34.724082+00:00",
  "nq": {
-  "price": 28134.0,
-  "change_points": -50.75,
-  "percent_change": -0.18
+  "price": 28131.25,
+  "change_points": -53.5,
+  "percent_change": -0.19
  },
  "gold": {
   "price": 3574.7,
@@ -11,40 +11,40 @@
   "percent_change": -0.79
  },
  "oil": {
-  "price": 79.66,
-  "change_points": -0.23,
-  "percent_change": -0.29
+  "price": 79.63,
+  "change_points": -0.26,
+  "percent_change": -0.33
  },
  "headlines": [
   {
-   "headline": "Futuros de EE.UU. a la baja: Nasdaq cede cerca de 0.3% con el rendimiento del bono a 10 años en máximo de cuatro semanas, sobre 5%",
-   "headline_en": "U.S. futures fall: Nasdaq down about 0.3% as 10-year Treasury yield hits four-week high above 5%",
-   "source": "Dow Jones / Morningstar"
-  },
-  {
-   "headline": "Acciones de chips bajo presión por los nuevos límites de EE.UU. a exportaciones de chips de IA a China",
-   "headline_en": "Chip stocks under pressure from new U.S. curbs on AI chip exports to China",
+   "headline": "Wall Street sin rumbo este martes: la tecnología oscila entre ganancias y pérdidas con el bono a 10 años sobre 5%",
+   "headline_en": "Wall Street muted Tuesday as tech swings and the 10-year Treasury yield stays above 5%",
    "source": "Reuters"
   },
   {
-   "headline": "Asia cierra en verde pese a la tensión por Cuba: Kospi sube 1.9% y Nikkei 1.35%",
-   "headline_en": "Asia closes higher despite Cuba tensions: Kospi up 1.9% and Nikkei up 1.35%",
-   "source": "Dow Jones / Morningstar"
+   "headline": "Alphabet cae 0.9% tras revelar Google que un hacker robó códigos de dos modelos Gemini",
+   "headline_en": "Alphabet falls 0.9% after Google says a hacker stole codes of two Gemini AI models",
+   "source": "Reuters"
   },
   {
-   "headline": "Petróleo apoyado tras ataques a petroleros en el estrecho de Ormuz; Brent ronda los $91",
-   "headline_en": "Oil supported after tanker attacks in the Strait of Hormuz; Brent near $91",
+   "headline": "Chips bajo presión: EE.UU. endurece los límites a las exportaciones de chips de IA a China",
+   "headline_en": "Chip stocks under pressure as the U.S. tightens AI chip export curbs on China",
+   "source": "Barchart"
+  },
+  {
+   "headline": "Energía sube 1% con el petróleo tras ataques a petroleros en el estrecho de Ormuz",
+   "headline_en": "Energy stocks rise 1% with oil after tanker attacks in the Strait of Hormuz",
    "source": "Reuters"
   },
   {
    "headline": "Inversores esperan las minutas de la Fed del miércoles; el mercado descuenta otra subida de tasas en enero",
-   "headline_en": "Investors await Wednesday Fed minutes; markets price another rate hike in January",
-   "source": "Barchart"
+   "headline_en": "Investors await Wednesday Fed minutes as markets price another January rate hike",
+   "source": "CNBC TV18"
   },
   {
-   "headline": "Precios de viviendas en EE.UU. suben 2.45% interanual en octubre, según Case-Shiller",
-   "headline_en": "U.S. home prices rise 2.45% year over year in October, Case-Shiller shows",
-   "source": "Barchart"
+   "headline": "IonQ salta 14.5% al entrar al índice S&P MidCap 400 el 4 de enero",
+   "headline_en": "IonQ jumps 14.5% as it is set to join the S&P MidCap 400 on January 4",
+   "source": "Reuters"
   }
  ],
  "ultima_hora": {
