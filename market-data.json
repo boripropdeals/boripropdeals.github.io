@@ -1,49 +1,49 @@
 {
- "updated_at": "2026-12-29T13:32:35.499042+00:00",
+ "updated_at": "2026-12-29T13:32:47.477516+00:00",
  "nq": {
   "price": 28140.0,
   "change_points": -44.75,
   "percent_change": -0.16
  },
  "gold": {
-  "price": 3602.6,
-  "change_points": -0.5,
-  "percent_change": -0.01
+  "price": 3601.9,
+  "change_points": -1.2,
+  "percent_change": -0.03
  },
  "oil": {
-  "price": 79.79,
-  "change_points": -0.1,
-  "percent_change": -0.13
+  "price": 79.77,
+  "change_points": -0.12,
+  "percent_change": -0.15
  },
  "headlines": [
   {
-   "headline": "Futuros de EE.UU. a la baja: Nasdaq -0.3% mientras el rendimiento a 10 años sube a 5.09%, máximo en casi 4 semanas",
-   "headline_en": "U.S. futures fall: Nasdaq down 0.3% as 10-year Treasury yield rises to 5.09%, near four-week high",
+   "headline": "Futuros de EE.UU. a la baja: Nasdaq -0.3% mientras el rendimiento del Tesoro a 10 años toca máximo de cuatro semanas",
+   "headline_en": "U.S. futures fall: Nasdaq down 0.3% as 10-year Treasury yield hits four-week high",
    "source": "Wall Street Journal"
   },
   {
-   "headline": "Persisten los temores por Cuba y los chips de IA: Intel cae 1.1% y AMD y Broadcom bajan 0.6% en premercado",
-   "headline_en": "AI trade and Cuba jitters persist: Intel falls 1.1%, AMD and Broadcom drop 0.6% premarket",
+   "headline": "Persisten los temores por Cuba y las restricciones de chips de IA a China; los rendimientos suben y presionan a Wall Street",
+   "headline_en": "U.S. stock futures slip as AI trade and Cuba jitters persist; yields jump",
    "source": "Reuters"
   },
   {
-   "headline": "La ley que limita exportar chips avanzados a China entra en vigor el 1 de enero sin la firma de Trump",
-   "headline_en": "Law curbing advanced chip exports to China takes effect January 1 without Trump signature",
+   "headline": "Asia cierra en verde tras la venta del lunes: Kospi sube casi 2% y Nikkei avanza 1.4%",
+   "headline_en": "Asian stocks rise after Monday selloff: Kospi up nearly 2%, Nikkei gains 1.4%",
+   "source": "XTB"
+  },
+  {
+   "headline": "Dos petroleros atacados en el estrecho de Ormuz apoyan al crudo; Irán rechaza conversaciones sin levantar sanciones",
+   "headline_en": "Two oil tankers attacked in Strait of Hormuz support crude; Iran rejects talks unless sanctions are lifted",
    "source": "Reuters"
   },
   {
-   "headline": "Petróleo al alza tras rechazar Irán conversaciones directas con EE.UU.: Brent $90.46 y WTI $80.34",
-   "headline_en": "Oil rises after Iran rejects direct talks with U.S.: Brent $90.46 and WTI $80.34",
-   "source": "Wall Street Journal"
+   "headline": "Bitcoin cae por debajo de $50,000 en medio de liquidez reducida por las fiestas",
+   "headline_en": "Bitcoin falls below $50,000 amid subdued holiday trading liquidity",
+   "source": "XTB"
   },
   {
-   "headline": "Asia cierra en verde con esperanza de que el ataque a Cuba no escale: Kospi +1.9% y Nikkei +1.35%",
-   "headline_en": "Asian stocks rise on hopes U.S. attack on Cuba will not escalate: Kospi +1.9%, Nikkei +1.35%",
-   "source": "Wall Street Journal"
-  },
-  {
-   "headline": "El mercado espera las minutas de la Fed del miércoles tras la subida de tasas de diciembre",
-   "headline_en": "Investors await Wednesday Fed minutes after December rate hike",
+   "headline": "El mercado espera los precios de vivienda Case-Shiller de hoy y las minutas de la Fed del miércoles",
+   "headline_en": "Investors await today Case-Shiller home prices and Wednesday Fed minutes",
    "source": "Reuters"
   }
  ],
