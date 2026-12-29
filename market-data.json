@@ -1,48 +1,48 @@
 {
- "updated_at": "2026-12-29T13:02:33.090813+00:00",
+ "updated_at": "2026-12-29T13:02:54.706407+00:00",
  "nq": {
-  "price": 28118.25,
-  "change_points": -66.5,
-  "percent_change": -0.24
+  "price": 28119.75,
+  "change_points": -65.0,
+  "percent_change": -0.23
  },
  "gold": {
-  "price": 3602.0,
-  "change_points": -1.1,
-  "percent_change": -0.03
+  "price": 3601.6,
+  "change_points": -1.5,
+  "percent_change": -0.04
  },
  "oil": {
-  "price": 79.88,
-  "change_points": -0.01,
-  "percent_change": -0.01
+  "price": 79.91,
+  "change_points": 0.02,
+  "percent_change": 0.03
  },
  "headlines": [
   {
-   "headline": "Los futuros de EE.UU. bajan mientras suben los rendimientos y persisten los temores por Cuba y los chips de IA",
-   "headline_en": "US stock futures slip as yields jump and AI trade and Cuba jitters persist",
+   "headline": "Futuros de EE.UU. a la baja: Nasdaq -0.3% mientras el rendimiento a 10 años sube a 5.09%, máximo en casi 4 semanas",
+   "headline_en": "U.S. futures fall: Nasdaq down 0.3% as 10-year Treasury yield rises to 5.09%, near four-week high",
+   "source": "Wall Street Journal"
+  },
+  {
+   "headline": "Persisten los temores por Cuba y los chips de IA: Intel cae 1.1% y AMD y Broadcom bajan 0.6% en premercado",
+   "headline_en": "AI trade and Cuba jitters persist: Intel falls 1.1%, AMD and Broadcom drop 0.6% premarket",
    "source": "Reuters"
   },
   {
-   "headline": "El rendimiento del bono a 10 años supera el 5% por primera vez desde el 4 de diciembre y presiona a las acciones",
-   "headline_en": "10-year Treasury yield rises above 5% for first time since December 4, pressuring stocks",
+   "headline": "La ley que limita exportar chips avanzados a China entra en vigor el 1 de enero sin la firma de Trump",
+   "headline_en": "Law curbing advanced chip exports to China takes effect January 1 without Trump signature",
    "source": "Reuters"
   },
   {
-   "headline": "Los futuros del Nasdaq 100 caen 0.4% ante la venta de bonos que amenaza el rally de Santa Claus",
-   "headline_en": "Nasdaq 100 futures slide 0.4% as bond selloff threatens Santa rally hopes",
-   "source": "Barrons"
+   "headline": "Petróleo al alza tras rechazar Irán conversaciones directas con EE.UU.: Brent $90.46 y WTI $80.34",
+   "headline_en": "Oil rises after Iran rejects direct talks with U.S.: Brent $90.46 and WTI $80.34",
+   "source": "Wall Street Journal"
   },
   {
-   "headline": "Intel cae 1.1% y AMD y Broadcom bajan 0.6% en premercado ante los límites a exportar chips a China",
-   "headline_en": "Intel falls 1.1% and AMD and Broadcom drop 0.6% premarket ahead of China chip export curbs",
-   "source": "Reuters"
+   "headline": "Asia cierra en verde con esperanza de que el ataque a Cuba no escale: Kospi +1.9% y Nikkei +1.35%",
+   "headline_en": "Asian stocks rise on hopes U.S. attack on Cuba will not escalate: Kospi +1.9%, Nikkei +1.35%",
+   "source": "Wall Street Journal"
   },
   {
-   "headline": "Asia sube por alivio ante la falta de represalia cubana: Kospi cerca de 2% y Nikkei 1.4%",
-   "headline_en": "Asia rises on relief over no Cuban retaliation: Kospi up nearly 2% and Nikkei 1.4%",
-   "source": "XTB"
-  },
-  {
-   "headline": "Los inversionistas esperan las minutas de la Fed del miércoles tras la subida de tasas de diciembre",
+   "headline": "El mercado espera las minutas de la Fed del miércoles tras la subida de tasas de diciembre",
    "headline_en": "Investors await Wednesday Fed minutes after December rate hike",
    "source": "Reuters"
   }
