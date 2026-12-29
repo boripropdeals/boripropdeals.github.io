@@ -1,49 +1,49 @@
 {
- "updated_at": "2026-12-29T18:00:33.232575+00:00",
+ "updated_at": "2026-12-29T18:02:24.142050+00:00",
  "nq": {
-  "price": 28090.5,
-  "change_points": -94.25,
-  "percent_change": -0.33
+  "price": 28095.0,
+  "change_points": -89.75,
+  "percent_change": -0.32
  },
  "gold": {
-  "price": 3562.2,
-  "change_points": -40.9,
+  "price": 3561.9,
+  "change_points": -41.2,
   "percent_change": -1.14
  },
  "oil": {
-  "price": 79.27,
-  "change_points": -0.62,
-  "percent_change": -0.78
+  "price": 79.32,
+  "change_points": -0.57,
+  "percent_change": -0.71
  },
  "headlines": [
   {
-   "headline": "Wall Street cae al mediodía: las tecnológicas y los chips lastran al S&P 500 y el bono a 10 años supera el 5%",
-   "headline_en": "Wall Street slips at midday as tech and chip stocks drag the S&P 500 and the 10-year yield tops 5%",
-   "source": "WSJ / Reuters"
+   "headline": "Wall Street cae este martes: los chips lastran al mercado y el bono a 10 años supera el 5%",
+   "headline_en": "Wall Street slips Tuesday as chip stocks drag and the 10-year Treasury yield tops 5%",
+   "source": "Associated Press / CNBC"
   },
   {
-   "headline": "Trump enfrenta presión por el ataque a Cuba; Rubio hablaría hoy con altos funcionarios cubanos",
-   "headline_en": "Trump faces mounting questions over Cuba strikes as Rubio is set to speak with senior Cuban officials Tuesday",
+   "headline": "Las acciones de chips siguen bajo presión antes de que el viernes entre en vigor la ley que restringe ventas avanzadas a China",
+   "headline_en": "Chip stocks remain under pressure ahead of Friday law restricting advanced chip sales to China",
    "source": "Reuters"
   },
   {
-   "headline": "Taiwán rechaza que Trump lo llame parte de China y defiende la cadena de chips con EE.UU.",
-   "headline_en": "Taiwan pushes back against Trump suggesting the island is part of China, defending the chip supply chain with the U.S.",
-   "source": "AP"
-  },
-  {
-   "headline": "Las restricciones a chips avanzados para China presionan al sector antes de convertirse en ley el viernes",
-   "headline_en": "Chip stocks under pressure ahead of U.S. restrictions on advanced chip sales to China set to become law Friday",
-   "source": "WSJ"
-  },
-  {
-   "headline": "El mercado descuenta cerca de 83% de probabilidad de otra subida de la Fed en enero, antes de las minutas del miércoles",
-   "headline_en": "Markets price about an 83% chance of another Fed hike in January ahead of Wednesday's minutes",
+   "headline": "Trump dejará que la ley de controles de chips a China entre en vigor sin su firma el 1 de enero",
+   "headline_en": "Trump will let China chip export control bill become law without his signature on January 1",
    "source": "Reuters"
   },
   {
-   "headline": "El dólar se mantiene fuerte y el petróleo cerca de $90 por tensiones en Cuba y Ormuz",
-   "headline_en": "Dollar stands strong and oil holds near $90 on Cuba and Hormuz tensions",
+   "headline": "El mercado espera las minutas de la Fed del miércoles tras la subida de diciembre, con alta probabilidad descontada de otra subida en enero",
+   "headline_en": "Markets await Wednesday Fed minutes after December hike, with a January hike largely priced in",
+   "source": "Reuters / CNBC"
+  },
+  {
+   "headline": "Las bolsas globales siguen bajo presión y el dólar gana tras el ataque de EE.UU. a Cuba; el Consejo de Seguridad de la ONU se reúne hoy",
+   "headline_en": "Global stocks stay under pressure and dollar gains after U.S. strike on Cuba as UN Security Council meets Tuesday",
+   "source": "Reuters / WSJ"
+  },
+  {
+   "headline": "El Brent se mantiene cerca de $90 por las tensiones en Cuba y el estrecho de Ormuz",
+   "headline_en": "Brent holds near $90 on Cuba and Strait of Hormuz tensions",
    "source": "Reuters"
   }
  ],
