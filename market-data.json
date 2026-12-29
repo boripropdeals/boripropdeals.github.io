@@ -1,19 +1,19 @@
 {
- "updated_at": "2026-12-29T16:00:34.251722+00:00",
+ "updated_at": "2026-12-29T16:02:27.671738+00:00",
  "nq": {
-  "price": 28175.25,
-  "change_points": -9.5,
-  "percent_change": -0.03
+  "price": 28163.0,
+  "change_points": -21.75,
+  "percent_change": -0.08
  },
  "gold": {
-  "price": 3573.4,
-  "change_points": -29.7,
-  "percent_change": -0.82
+  "price": 3573.1,
+  "change_points": -30.0,
+  "percent_change": -0.83
  },
  "oil": {
-  "price": 80.1,
-  "change_points": 0.21,
-  "percent_change": 0.26
+  "price": 80.06,
+  "change_points": 0.17,
+  "percent_change": 0.21
  },
  "headlines": [
   {
@@ -22,29 +22,29 @@
    "source": "Dow Jones / Morningstar"
   },
   {
-   "headline": "Acciones de chips bajo presión por los nuevos límites a exportaciones de IA a China que entran en vigor el 1 de enero",
-   "headline_en": "Chip stocks under pressure as new AI export curbs on China take effect January 1",
+   "headline": "Acciones de chips bajo presión por los nuevos límites de EE.UU. a exportaciones de chips de IA a China",
+   "headline_en": "Chip stocks under pressure from new U.S. curbs on AI chip exports to China",
    "source": "Reuters"
-  },
-  {
-   "headline": "Petróleo sube tras ataques a petroleros en el estrecho de Ormuz; Brent ronda los $91",
-   "headline_en": "Oil rises after tanker attacks in the Strait of Hormuz; Brent near $91",
-   "source": "Reuters"
-  },
-  {
-   "headline": "ONU se reúne de emergencia por los ataques de EE.UU. a Cuba; La Habana cortó relaciones diplomáticas con Washington",
-   "headline_en": "UN holds emergency meeting over U.S. strikes on Cuba; Havana severed diplomatic ties with Washington",
-   "source": "USA Today"
-  },
-  {
-   "headline": "Mercado espera las minutas de la Fed del miércoles mientras Trump exige tasas más bajas",
-   "headline_en": "Investors await Wednesday Fed minutes as Trump demands lower rates",
-   "source": "Dow Jones / Morningstar"
   },
   {
    "headline": "Asia cierra en verde pese a la tensión por Cuba: Kospi sube 1.9% y Nikkei 1.35%",
    "headline_en": "Asia closes higher despite Cuba tensions: Kospi up 1.9% and Nikkei up 1.35%",
    "source": "Dow Jones / Morningstar"
+  },
+  {
+   "headline": "Petróleo apoyado tras ataques a petroleros en el estrecho de Ormuz; Brent ronda los $91",
+   "headline_en": "Oil supported after tanker attacks in the Strait of Hormuz; Brent near $91",
+   "source": "Reuters"
+  },
+  {
+   "headline": "Inversores esperan las minutas de la Fed del miércoles; el mercado descuenta otra subida de tasas en enero",
+   "headline_en": "Investors await Wednesday Fed minutes; markets price another rate hike in January",
+   "source": "Barchart"
+  },
+  {
+   "headline": "Precios de viviendas en EE.UU. suben 2.45% interanual en octubre, según Case-Shiller",
+   "headline_en": "U.S. home prices rise 2.45% year over year in October, Case-Shiller shows",
+   "source": "Barchart"
   }
  ],
  "ultima_hora": {
