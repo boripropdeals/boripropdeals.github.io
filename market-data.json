@@ -1,13 +1,13 @@
 {
- "updated_at": "2026-12-29T22:02:33.338518+00:00",
+ "updated_at": "2026-12-29T22:02:36.633664+00:00",
  "nq": {
   "price": 28007.5,
   "change_points": -177.25,
   "percent_change": -0.63
  },
  "gold": {
-  "price": 3555.2,
-  "change_points": -47.9,
+  "price": 3555.3,
+  "change_points": -47.8,
   "percent_change": -1.33
  },
  "oil": {
@@ -17,34 +17,29 @@
  },
  "headlines": [
   {
-   "headline": "Wall Street retrocede: la cautela con la IA, los rendimientos en alza y la tensión por Cuba frenan el apetito por riesgo",
-   "headline_en": "Wall Street slips as AI caution, rising yields and Cuba tensions curb risk appetite",
-   "source": "Reuters"
+   "headline": "Wall Street cierra en rojo por segundo día: Nasdaq -0.61%, S&P 500 -0.34% y Dow -0.05% por la caída tecnológica",
+   "headline_en": "Wall Street closes lower for a second day: Nasdaq -0.61%, S&P 500 -0.34% and Dow -0.05% as tech slides",
+   "source": "Investopedia"
   },
   {
-   "headline": "El rendimiento del bono del Tesoro a 10 años se mantiene sobre 5%, en su nivel más alto desde el 4 de diciembre",
-   "headline_en": "10-year Treasury yield holds above 5%, at its highest level since December 4",
-   "source": "Reuters"
+   "headline": "Micron se hunde 4.5% y los chips caen antes de que los controles de exportación a China entren en vigor el 1 de enero",
+   "headline_en": "Micron sinks 4.5% as chip stocks fall ahead of China export curbs taking effect January 1",
+   "source": "AP"
   },
   {
-   "headline": "Google confirma que un hacker robó código de dos modelos Gemini de IA durante Navidad",
-   "headline_en": "Google says hacker stole code from two Gemini AI models over Christmas",
-   "source": "Reuters"
+   "headline": "El rendimiento del bono del Tesoro a 10 años cierra en 5.06% tras una débil subasta de notas a 7 años",
+   "headline_en": "10-year Treasury yield closes at 5.06% after a soft 7-year note auction",
+   "source": "CNBC"
   },
   {
-   "headline": "Cuba rompió relaciones diplomáticas con Washington tras el ataque de EE.UU. en La Habana y no ha habido represalias militares",
-   "headline_en": "Cuba severed diplomatic ties with Washington after US strike on Havana, with no military retaliation so far",
-   "source": "Reuters"
+   "headline": "El oro cae 1.4% a cerca de $3,555 y el dólar toca su nivel más alto desde principios de 2025",
+   "headline_en": "Gold drops 1.4% to around $3,555 as the dollar hits its highest level since early 2025",
+   "source": "Investopedia"
   },
   {
-   "headline": "El mercado espera mañana las minutas de la Fed en busca de pistas sobre la trayectoria de tasas en 2027",
-   "headline_en": "Markets await Wednesday Fed minutes for clues on the 2027 interest rate path",
-   "source": "Reuters"
-  },
-  {
-   "headline": "Los controles a la exportación de chips avanzados hacia China entrarán en vigor el 1 de enero sin la firma de Trump",
-   "headline_en": "Curbs on advanced chip exports to China take effect January 1 without Trump signature",
-   "source": "Reuters"
+   "headline": "El mercado espera mañana a las 2:00pm ET las minutas de la Fed de diciembre en busca de pistas sobre más alzas en 2027",
+   "headline_en": "Markets await Wednesday 2:00pm ET December Fed minutes for clues on further 2027 rate hikes",
+   "source": "Investopedia"
   }
  ],
  "ultima_hora": {
