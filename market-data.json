@@ -1,50 +1,50 @@
 {
- "updated_at": "2026-12-29T15:00:32.755191+00:00",
+ "updated_at": "2026-12-29T15:02:26.413565+00:00",
  "nq": {
-  "price": 28149.75,
-  "change_points": -35.0,
-  "percent_change": -0.12
+  "price": 28137.0,
+  "change_points": -47.75,
+  "percent_change": -0.17
  },
  "gold": {
-  "price": 3587.4,
-  "change_points": -15.7,
-  "percent_change": -0.44
+  "price": 3591.5,
+  "change_points": -11.6,
+  "percent_change": -0.32
  },
  "oil": {
-  "price": 80.2,
-  "change_points": 0.31,
-  "percent_change": 0.39
+  "price": 80.25,
+  "change_points": 0.36,
+  "percent_change": 0.45
  },
  "headlines": [
   {
-   "headline": "Futuros de EE.UU. a la baja en la apertura: Nasdaq cede cerca de 0.3% con el rendimiento del bono a 10 años en máximo de cuatro semanas, sobre 5%",
-   "headline_en": "U.S. futures fall at the open: Nasdaq down about 0.3% as 10-year Treasury yield hits four-week high above 5%",
-   "source": "Dow Jones / WSJ"
+   "headline": "Futuros de EE.UU. a la baja: Nasdaq cede cerca de 0.3% con el rendimiento del bono a 10 años en máximo de cuatro semanas, sobre 5%",
+   "headline_en": "U.S. futures fall: Nasdaq down about 0.3% as 10-year Treasury yield hits four-week high above 5%",
+   "source": "Dow Jones / Morningstar"
   },
   {
-   "headline": "Acciones de chips bajo presión en premarket: AMD, Arm, Intel y Marvell caen cerca de 1% por dudas sobre el trade de IA",
-   "headline_en": "Chip stocks under pressure premarket: AMD, Arm, Intel and Marvell fall about 1% on AI trade concerns",
-   "source": "Investopedia"
-  },
-  {
-   "headline": "Petróleo sube por ataques en Ormuz: Brent cerca de $91 tras dos petroleros alcanzados cerca de Omán",
-   "headline_en": "Oil rises on Hormuz attacks: Brent near $91 after two tankers struck near Oman",
+   "headline": "Acciones de chips bajo presión antes de la apertura por los nuevos límites a exportaciones de IA a China que entran en vigor el 1 de enero",
+   "headline_en": "Chip stocks under pressure premarket as new AI export curbs on China take effect January 1",
    "source": "Reuters"
   },
   {
-   "headline": "Consejo de Seguridad de la ONU se reúne de emergencia hoy por el ataque a Cuba; Trump lo llamó fase uno y advirtió que puede ir hasta el final",
-   "headline_en": "UN Security Council meets in emergency session today over Cuba strike; Trump called it phase one and warned U.S. may go all the way",
-   "source": "The Times"
+   "headline": "Petróleo sube tras ataques a dos petroleros cerca de Omán en el estrecho de Ormuz; Brent ronda los $91",
+   "headline_en": "Oil rises after two tankers struck near Oman in the Strait of Hormuz; Brent near $91",
+   "source": "Reuters"
   },
   {
-   "headline": "Mercado espera las minutas de la Fed del miércoles en medio de la tensión entre Trump y el presidente de la Fed, Kevin Warsh",
-   "headline_en": "Investors await Wednesday Fed minutes amid tensions between Trump and Fed Chair Kevin Warsh",
-   "source": "WSJ"
+   "headline": "ONU se reúne de emergencia hoy por los ataques de EE.UU. a Cuba; La Habana cortó relaciones diplomáticas con Washington",
+   "headline_en": "UN holds emergency meeting today over U.S. strikes on Cuba; Havana severed diplomatic ties with Washington",
+   "source": "USA Today"
   },
   {
-   "headline": "Bitcoin sigue bajo $50,000 tras el hackeo a Coinbase, estimado en $86 millones de fondos corporativos; fondos de clientes no afectados",
-   "headline_en": "Bitcoin stays below $50,000 after Coinbase hack estimated at $86 million in corporate funds; customer funds unaffected",
-   "source": "Dow Jones / Barrons"
+   "headline": "Mercado espera las minutas de la Fed del miércoles mientras Trump exige tasas más bajas tras el alza de diciembre",
+   "headline_en": "Investors await Wednesday Fed minutes as Trump demands lower rates after December hike",
+   "source": "Dow Jones / Morningstar"
+  },
+  {
+   "headline": "Asia cierra en verde pese a la tensión por Cuba: Kospi sube 1.9% y Nikkei 1.35%",
+   "headline_en": "Asia closes higher despite Cuba tensions: Kospi up 1.9% and Nikkei up 1.35%",
+   "source": "Dow Jones / Morningstar"
   }
  ],
  "ultima_hora": {
