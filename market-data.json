@@ -1,19 +1,19 @@
 {
- "updated_at": "2026-12-29T19:02:33.917010+00:00",
+ "updated_at": "2026-12-29T19:02:57.734927+00:00",
  "nq": {
-  "price": 28026.5,
-  "change_points": -158.25,
+  "price": 28028.25,
+  "change_points": -156.5,
   "percent_change": -0.56
  },
  "gold": {
-  "price": 3558.9,
-  "change_points": -44.2,
-  "percent_change": -1.23
+  "price": 3559.1,
+  "change_points": -44.0,
+  "percent_change": -1.22
  },
  "oil": {
-  "price": 79.03,
-  "change_points": -0.86,
-  "percent_change": -1.08
+  "price": 79.02,
+  "change_points": -0.87,
+  "percent_change": -1.09
  },
  "headlines": [
   {
@@ -22,14 +22,14 @@
    "source": "Reuters / WSJ"
   },
   {
-   "headline": "Las tecnológicas y los chips lastran al mercado antes de que el viernes entre en vigor la restricción de chips avanzados a China",
+   "headline": "Tecnológicas y chips lastran al mercado antes de que el viernes entre en vigor la restricción de chips avanzados a China",
    "headline_en": "Tech and chip stocks drag on the market ahead of Friday restrictions on advanced chip sales to China",
    "source": "WSJ / Reuters"
   },
   {
-   "headline": "Alphabet cae cerca de 0.9% tras revelar Google el robo de códigos de dos modelos de IA Gemini",
-   "headline_en": "Alphabet falls about 0.9% after Google says hacker stole codes of two Gemini AI models",
-   "source": "Reuters"
+   "headline": "Axios: Trump evalúa reanudar operaciones de combate mayores en Irán en las próximas semanas; Vance se reúne hoy con el asesor de seguridad israelí",
+   "headline_en": "Axios: Trump weighs resuming major combat operations in Iran in coming weeks; Vance meets Israeli security adviser today",
+   "source": "Axios"
   },
   {
    "headline": "El rendimiento del bono a 10 años se mantiene sobre 5%, su nivel más alto desde el 4 de diciembre, y presiona a las acciones",
@@ -37,14 +37,14 @@
    "source": "Reuters"
   },
   {
-   "headline": "Energía es el único sector del S&P 500 en verde, apoyado por el petróleo, mientras el resto retrocede",
-   "headline_en": "Energy is the only S&P 500 sector higher, supported by oil, as the rest retreat",
+   "headline": "Alphabet cae cerca de 0.9% tras revelar Google el robo de códigos de dos modelos de IA Gemini",
+   "headline_en": "Alphabet falls about 0.9% after Google says hacker stole codes of two Gemini AI models",
    "source": "Reuters"
   },
   {
-   "headline": "El mercado espera las minutas de la Fed del miércoles tras la subida de diciembre; IonQ sube al entrar al S&P MidCap 400",
-   "headline_en": "Markets await Wednesday Fed minutes after December hike; IonQ jumps on joining S&P MidCap 400",
-   "source": "Reuters"
+   "headline": "El mercado espera las minutas de la Fed del miércoles y la subasta de notas a 7 años de hoy; energía es el único sector en verde",
+   "headline_en": "Markets await Wednesday Fed minutes and today's 7-year note auction; energy is the only sector higher",
+   "source": "Reuters / WSJ"
   }
  ],
  "ultima_hora": {
