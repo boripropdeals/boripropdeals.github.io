@@ -1,25 +1,25 @@
 {
- "updated_at": "2026-12-29T14:32:36.361186+00:00",
+ "updated_at": "2026-12-29T14:32:52.517958+00:00",
  "nq": {
-  "price": 28138.0,
-  "change_points": -46.75,
-  "percent_change": -0.17
+  "price": 28134.25,
+  "change_points": -50.5,
+  "percent_change": -0.18
  },
  "gold": {
-  "price": 3600.2,
-  "change_points": -2.9,
-  "percent_change": -0.08
+  "price": 3601.1,
+  "change_points": -2.0,
+  "percent_change": -0.06
  },
  "oil": {
-  "price": 79.85,
-  "change_points": -0.04,
-  "percent_change": -0.05
+  "price": 79.88,
+  "change_points": -0.01,
+  "percent_change": -0.01
  },
  "headlines": [
   {
-   "headline": "Futuros de EE.UU. a la baja antes de la apertura: Nasdaq cede cerca de 0.3% con el bono a 10 años sobre 5%",
-   "headline_en": "U.S. futures slip before the open: Nasdaq down about 0.3% as 10-year Treasury yield rises above 5%",
-   "source": "Reuters"
+   "headline": "Futuros de EE.UU. a la baja en la apertura: Nasdaq cede cerca de 0.3% con el rendimiento del bono a 10 años en máximo de cuatro semanas, sobre 5%",
+   "headline_en": "U.S. futures fall at the open: Nasdaq down about 0.3% as 10-year Treasury yield hits four-week high above 5%",
+   "source": "Dow Jones / WSJ"
   },
   {
    "headline": "Acciones de chips bajo presión en premarket: AMD, Arm, Intel y Marvell caen cerca de 1% por dudas sobre el trade de IA",
@@ -27,24 +27,24 @@
    "source": "Investopedia"
   },
   {
-   "headline": "Asia cierra en verde tras la venta del lunes: Kospi sube 1.9% y Nikkei avanza 1.35%",
-   "headline_en": "Asian stocks close higher after Monday selloff: Kospi up 1.9%, Nikkei gains 1.35%",
-   "source": "Dow Jones / Morningstar"
-  },
-  {
-   "headline": "Cuba rompió relaciones diplomáticas con Washington tras los ataques de EE.UU. en La Habana; persiste la incertidumbre geopolítica",
-   "headline_en": "Cuba severed diplomatic ties with Washington after U.S. strikes in Havana; geopolitical uncertainty persists",
+   "headline": "Petróleo sube por ataques en Ormuz: Brent cerca de $91 tras dos petroleros alcanzados cerca de Omán",
+   "headline_en": "Oil rises on Hormuz attacks: Brent near $91 after two tankers struck near Oman",
    "source": "Reuters"
   },
   {
-   "headline": "Petróleo Brent cerca de $90 con dos petroleros atacados en el estrecho de Ormuz, según Reuters",
-   "headline_en": "Brent crude near $90 as two oil tankers attacked in Strait of Hormuz, Reuters reports",
-   "source": "XTB / Reuters"
+   "headline": "Consejo de Seguridad de la ONU se reúne de emergencia hoy por el ataque a Cuba; Trump lo llamó fase uno y advirtió que puede ir hasta el final",
+   "headline_en": "UN Security Council meets in emergency session today over Cuba strike; Trump called it phase one and warned U.S. may go all the way",
+   "source": "The Times"
   },
   {
-   "headline": "Mercado espera las minutas de la Fed del miércoles tras la subida de diciembre; rendimiento a 10 años en máximo de casi cuatro semanas",
-   "headline_en": "Investors await Wednesday Fed minutes after December hike; 10-year yield near four-week high",
-   "source": "Reuters / Dow Jones"
+   "headline": "Mercado espera las minutas de la Fed del miércoles en medio de la tensión entre Trump y el presidente de la Fed, Kevin Warsh",
+   "headline_en": "Investors await Wednesday Fed minutes amid tensions between Trump and Fed Chair Kevin Warsh",
+   "source": "WSJ"
+  },
+  {
+   "headline": "Bitcoin sigue bajo $50,000 tras el hackeo a Coinbase, estimado en $86 millones de fondos corporativos; fondos de clientes no afectados",
+   "headline_en": "Bitcoin stays below $50,000 after Coinbase hack estimated at $86 million in corporate funds; customer funds unaffected",
+   "source": "Dow Jones / Barrons"
   }
  ],
  "ultima_hora": {
