@@ -1,24 +1,24 @@
 {
- "updated_at": "2026-12-30T14:02:38.930563+00:00",
+ "updated_at": "2026-12-30T14:32:12.758417+00:00",
  "nq": {
-  "price": 28150.25,
-  "change_points": 129.5,
+  "price": 28150.5,
+  "change_points": 129.75,
   "percent_change": 0.46
  },
  "gold": {
-  "price": 3548.3,
-  "change_points": -15.9,
-  "percent_change": -0.45
+  "price": 3555.2,
+  "change_points": -9.0,
+  "percent_change": -0.25
  },
  "oil": {
-  "price": 77.03,
-  "change_points": -1.9,
-  "percent_change": -2.41
+  "price": 77.31,
+  "change_points": -1.62,
+  "percent_change": -2.05
  },
  "headlines": [
   {
-   "headline": "Futuros del Nasdaq suben cerca de 0.5% con los chips recuperándose; Wall Street espera las minutas de la Fed",
-   "headline_en": "Nasdaq futures rise about 0.5% as chip stocks recover; Wall Street awaits Fed minutes",
+   "headline": "Futuros del Nasdaq suben cerca de 0.5% con los chips recuperándose tras dos días de pérdidas; Wall Street espera las minutas de la Fed",
+   "headline_en": "Nasdaq futures rise about 0.5% as chip stocks recover after two losing sessions; Wall Street awaits Fed minutes",
    "source": "Reuters"
   },
   {
@@ -27,8 +27,8 @@
    "source": "Reuters"
   },
   {
-   "headline": "Google confirma que un hacker robó código de dos modelos de IA Gemini; las dudas sobre la IA persisten",
-   "headline_en": "Google confirms hacker stole code from two Gemini AI models; AI doubts persist",
+   "headline": "Google confirma que un hacker robó código de dos modelos de IA Gemini; las dudas sobre el trade de IA persisten",
+   "headline_en": "Google confirms hacker stole code from two Gemini AI models; AI trade doubts persist",
    "source": "Reuters"
   },
   {
@@ -42,9 +42,9 @@
    "source": "Upstox"
   },
   {
-   "headline": "Mercados atentos a la relación EE.UU.-Cuba tras el ataque a instalaciones militares en La Habana el lunes",
-   "headline_en": "Markets watch U.S.-Cuba developments after strike on military facilities in Havana on Monday",
-   "source": "Reuters"
+   "headline": "Nueva ley que restringe el acceso de China a chips avanzados de EE.UU. entra en vigor el 1 de enero",
+   "headline_en": "New law further restricting China access to advanced U.S. chips takes effect January 1",
+   "source": "Trade and Ticker"
   }
  ],
  "ultima_hora": {
