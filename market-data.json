@@ -1,33 +1,33 @@
 {
- "updated_at": "2026-12-30T13:32:36.227746+00:00",
+ "updated_at": "2026-12-30T14:02:38.930563+00:00",
  "nq": {
-  "price": 28173.0,
-  "change_points": 152.25,
-  "percent_change": 0.54
+  "price": 28150.25,
+  "change_points": 129.5,
+  "percent_change": 0.46
  },
  "gold": {
-  "price": 3534.4,
-  "change_points": -29.8,
-  "percent_change": -0.84
+  "price": 3548.3,
+  "change_points": -15.9,
+  "percent_change": -0.45
  },
  "oil": {
-  "price": 76.97,
-  "change_points": -1.96,
-  "percent_change": -2.48
+  "price": 77.03,
+  "change_points": -1.9,
+  "percent_change": -2.41
  },
  "headlines": [
   {
-   "headline": "Futuros del Nasdaq lideran el rebote con los chips recuperándose; Wall Street espera las minutas de la Fed",
-   "headline_en": "Nasdaq futures lead rebound as chip stocks recover; Wall Street awaits Fed minutes",
+   "headline": "Futuros del Nasdaq suben cerca de 0.5% con los chips recuperándose; Wall Street espera las minutas de la Fed",
+   "headline_en": "Nasdaq futures rise about 0.5% as chip stocks recover; Wall Street awaits Fed minutes",
    "source": "Reuters"
   },
   {
-   "headline": "Minutas de la Fed hoy a las 2:00pm ET: el mercado da 85% de probabilidad a otra subida de tasas en enero",
+   "headline": "Minutas de la Fed hoy a la 1:00pm CT: el mercado da 85% de probabilidad a otra subida de tasas en enero",
    "headline_en": "Fed minutes due today at 2:00pm ET: market prices 85% chance of another rate hike in January",
    "source": "Reuters"
   },
   {
-   "headline": "Google confirma que un hacker robó código de dos modelos de IA Gemini; dudas sobre la IA persisten",
+   "headline": "Google confirma que un hacker robó código de dos modelos de IA Gemini; las dudas sobre la IA persisten",
    "headline_en": "Google confirms hacker stole code from two Gemini AI models; AI doubts persist",
    "source": "Reuters"
   },
@@ -37,8 +37,8 @@
    "source": "Morningstar / Dow Jones"
   },
   {
-   "headline": "El petróleo cae ante el aumento de inventarios en EE.UU. y el informe oficial de hoy",
-   "headline_en": "Oil falls on rising U.S. inventories ahead of official report today",
+   "headline": "El petróleo cae más de 2% ante el aumento de inventarios en EE.UU. antes del informe oficial de hoy",
+   "headline_en": "Oil falls more than 2% on rising U.S. inventories ahead of official report today",
    "source": "Upstox"
   },
   {
