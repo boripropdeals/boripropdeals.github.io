@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T21:32:21.029375+00:00",
+ "updated_at": "2026-12-30T22:02:16.572107+00:00",
  "nq": {
   "price": 27793.0,
   "change_points": -227.75,
@@ -17,29 +17,29 @@
  },
  "headlines": [
   {
-   "headline": "Wall Street cae por tercer día: las minutas de la Fed confirman más subidas de tasas en 2027",
-   "headline_en": "Wall Street falls for a third day as Fed minutes confirm more rate hikes in 2027",
-   "source": "WSJ"
+   "headline": "Wall Street cae por tercer día: las minutas de la Fed apuntan a más subidas de tasas en 2027",
+   "headline_en": "Wall Street falls for a third day as Fed minutes point to more rate hikes in 2027",
+   "source": "AP"
   },
   {
-   "headline": "El Nasdaq pierde casi 1% en venta generalizada de fin de año",
-   "headline_en": "Nasdaq drops nearly 1% in broad year-end selloff",
-   "source": "Barron's"
+   "headline": "El S&P 500 cierra -0.84% y el Nasdaq -0.83% en venta generalizada de fin de año",
+   "headline_en": "S&P 500 closes down 0.84% and Nasdaq 0.83% in broad year-end selloff",
+   "source": "AP"
   },
   {
-   "headline": "Tesla y SpaceX caen tras reporte de uso de Anthropic para entrenar su IA",
-   "headline_en": "Tesla and SpaceX fall on report engineers used Anthropic to train their AI",
-   "source": "WSJ / NYT"
-  },
-  {
-   "headline": "Nvidia y Micron siguen bajo presión por la ley de chips a China que entra en vigor el 1 de enero",
-   "headline_en": "Nvidia and Micron stay under pressure as China chip export law takes effect Jan. 1",
+   "headline": "Nvidia cae 2.5% bajo presión por chips rivales y la ley de exportación a China",
+   "headline_en": "Nvidia falls 2.5% under pressure from rival chips and China export law",
    "source": "Reuters"
   },
   {
-   "headline": "Las acciones de ciberseguridad suben tras el robo de código de Gemini a Google",
+   "headline": "Las acciones de ciberseguridad suben tras el robo de código Gemini a Google",
    "headline_en": "Cybersecurity stocks rally after Google Gemini code theft",
    "source": "TradingView"
+  },
+  {
+   "headline": "El PMI de Chicago baja a 53.9 en diciembre, por debajo de lo esperado",
+   "headline_en": "Chicago PMI eases to 53.9 in December, below expectations",
+   "source": "AP"
   }
  ],
  "ultima_hora": {
