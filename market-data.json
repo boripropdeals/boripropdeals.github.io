@@ -1,50 +1,50 @@
 {
- "updated_at": "2026-12-30T15:02:16.762977+00:00",
+ "updated_at": "2026-12-30T15:32:22.179237+00:00",
  "nq": {
-  "price": 28155.25,
-  "change_points": 134.5,
-  "percent_change": 0.48
+  "price": 28097.25,
+  "change_points": 76.5,
+  "percent_change": 0.27
  },
  "gold": {
-  "price": 3558.9,
-  "change_points": -5.3,
-  "percent_change": -0.15
+  "price": 3562.1,
+  "change_points": -2.1,
+  "percent_change": -0.06
  },
  "oil": {
-  "price": 76.89,
-  "change_points": -2.04,
-  "percent_change": -2.58
+  "price": 76.87,
+  "change_points": -2.06,
+  "percent_change": -2.61
  },
  "headlines": [
   {
-   "headline": "Futuros del Nasdaq suben cerca de 0.5% con los chips recuperándose tras dos sesiones de pérdidas; la Fed es el evento del día",
-   "headline_en": "Nasdaq futures rise about 0.5% as chip stocks recover after two losing sessions; Fed minutes are the day main event",
-   "source": "Reuters"
+   "headline": "S&P 500 y Nasdaq abren al alza: las acciones de IA se recuperan antes de las minutas de la Fed",
+   "headline_en": "S&P 500 and Nasdaq open higher as AI stocks recover before Fed minutes",
+   "source": "PiQ Markets"
   },
   {
-   "headline": "Minutas de la Fed hoy a la 1:00pm CT: el mercado da 85% de probabilidad a otra subida de tasas en enero",
-   "headline_en": "Fed minutes due today at 2:00pm ET: market prices 85% chance of another rate hike in January",
-   "source": "Reuters"
+   "headline": "Las minutas de la Fed (1:00pm CT) son el evento principal: el mercado descuenta 85% de probabilidad de otra alza en enero",
+   "headline_en": "Fed minutes (2:00pm ET) are the main event: markets price an 85% chance of another hike in January",
+   "source": "TheStreet Pro"
   },
   {
-   "headline": "Google confirma que un hacker robó código de dos modelos de IA Gemini; persisten las dudas sobre el trade de IA",
-   "headline_en": "Google confirms hacker stole code from two Gemini AI models; AI trade doubts persist",
-   "source": "Reuters"
+   "headline": "El S&P 500 selló su primer death cross desde abril de 2025 tras caer 0.3% el martes",
+   "headline_en": "S&P 500 sealed its first death cross since April 2025 after falling 0.3% Tuesday",
+   "source": "TheStreet Pro"
   },
   {
-   "headline": "El petróleo cae más de 2% ante el aumento de inventarios en EE.UU. antes del informe oficial de hoy",
-   "headline_en": "Oil falls more than 2% on rising U.S. inventories ahead of official report today",
-   "source": "Upstox"
+   "headline": "El petróleo cae 2.6% tras un aumento sorpresa en los inventarios de crudo de EE. UU.",
+   "headline_en": "Oil slides 2.6% after a surprise jump in U.S. crude stockpiles",
+   "source": "TheStreet Pro"
   },
   {
-   "headline": "Rendimiento del bono del Tesoro a 10 años se mantiene sobre 5% en comercio ligero de fin de año",
-   "headline_en": "10-year Treasury yield holds above 5% in thin year-end trading",
-   "source": "Reuters"
+   "headline": "Google confirma que un hacker robó código de dos modelos de IA Gemini en Navidad",
+   "headline_en": "Google says a hacker stole code from two Gemini AI models over Christmas",
+   "source": "Regal Discount Securities"
   },
   {
-   "headline": "Nueva ley que restringe el acceso de China a chips avanzados de EE.UU. entra en vigor el 1 de enero",
-   "headline_en": "New law further restricting China access to advanced U.S. chips takes effect January 1",
-   "source": "Trade and Ticker"
+   "headline": "El dólar va camino a su cierre más alto desde febrero de 2025 y el bono a 10 años rinde 5.09%",
+   "headline_en": "Dollar on track for its highest close since February 2025 as 10-year yield hits 5.09%",
+   "source": "TheStreet Pro"
   }
  ],
  "ultima_hora": {
