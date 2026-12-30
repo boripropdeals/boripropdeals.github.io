@@ -1,24 +1,24 @@
 {
- "updated_at": "2026-12-30T14:32:12.758417+00:00",
+ "updated_at": "2026-12-30T15:02:16.762977+00:00",
  "nq": {
-  "price": 28150.5,
-  "change_points": 129.75,
-  "percent_change": 0.46
+  "price": 28155.25,
+  "change_points": 134.5,
+  "percent_change": 0.48
  },
  "gold": {
-  "price": 3555.2,
-  "change_points": -9.0,
-  "percent_change": -0.25
+  "price": 3558.9,
+  "change_points": -5.3,
+  "percent_change": -0.15
  },
  "oil": {
-  "price": 77.31,
-  "change_points": -1.62,
-  "percent_change": -2.05
+  "price": 76.89,
+  "change_points": -2.04,
+  "percent_change": -2.58
  },
  "headlines": [
   {
-   "headline": "Futuros del Nasdaq suben cerca de 0.5% con los chips recuperándose tras dos días de pérdidas; Wall Street espera las minutas de la Fed",
-   "headline_en": "Nasdaq futures rise about 0.5% as chip stocks recover after two losing sessions; Wall Street awaits Fed minutes",
+   "headline": "Futuros del Nasdaq suben cerca de 0.5% con los chips recuperándose tras dos sesiones de pérdidas; la Fed es el evento del día",
+   "headline_en": "Nasdaq futures rise about 0.5% as chip stocks recover after two losing sessions; Fed minutes are the day main event",
    "source": "Reuters"
   },
   {
@@ -27,19 +27,19 @@
    "source": "Reuters"
   },
   {
-   "headline": "Google confirma que un hacker robó código de dos modelos de IA Gemini; las dudas sobre el trade de IA persisten",
+   "headline": "Google confirma que un hacker robó código de dos modelos de IA Gemini; persisten las dudas sobre el trade de IA",
    "headline_en": "Google confirms hacker stole code from two Gemini AI models; AI trade doubts persist",
    "source": "Reuters"
-  },
-  {
-   "headline": "Rendimiento del bono del Tesoro a 10 años se mantiene sobre 5% en comercio ligero de fin de año",
-   "headline_en": "10-year Treasury yield holds above 5% in thin year-end trading",
-   "source": "Morningstar / Dow Jones"
   },
   {
    "headline": "El petróleo cae más de 2% ante el aumento de inventarios en EE.UU. antes del informe oficial de hoy",
    "headline_en": "Oil falls more than 2% on rising U.S. inventories ahead of official report today",
    "source": "Upstox"
+  },
+  {
+   "headline": "Rendimiento del bono del Tesoro a 10 años se mantiene sobre 5% en comercio ligero de fin de año",
+   "headline_en": "10-year Treasury yield holds above 5% in thin year-end trading",
+   "source": "Reuters"
   },
   {
    "headline": "Nueva ley que restringe el acceso de China a chips avanzados de EE.UU. entra en vigor el 1 de enero",
