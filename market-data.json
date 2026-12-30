@@ -1,50 +1,50 @@
 {
- "updated_at": "2026-12-30T20:02:27.265688+00:00",
+ "updated_at": "2026-12-30T20:32:24.440647+00:00",
  "nq": {
-  "price": 27729.5,
-  "change_points": -291.25,
-  "percent_change": -1.04
+  "price": 27698.25,
+  "change_points": -322.5,
+  "percent_change": -1.15
  },
  "gold": {
-  "price": 3539.8,
-  "change_points": -24.4,
-  "percent_change": -0.68
+  "price": 3532.4,
+  "change_points": -31.8,
+  "percent_change": -0.89
  },
  "oil": {
-  "price": 76.63,
-  "change_points": -2.3,
-  "percent_change": -2.91
+  "price": 76.35,
+  "change_points": -2.58,
+  "percent_change": -3.27
  },
  "headlines": [
   {
-   "headline": "Minutas de la Fed: casi todos los funcionarios prevén más subidas de tasas; algunos vieron mérito en 50 puntos básicos",
-   "headline_en": "Fed minutes: almost all officials expect more rate hikes; some saw merit in a 50-basis-point move",
-   "source": "Reserva Federal / Investopedia"
+   "headline": "Minutas de la Fed: funcionarios respaldaron la subida de diciembre y señalaron más aumentos tras estancarse la inflación",
+   "headline_en": "Fed minutes: officials backed December rate hike, signaled support for future increases after inflation stalled",
+   "source": "MarketWatch"
   },
   {
-   "headline": "Wall Street cae por tercer día tras las minutas: Nasdaq -1.4% y S&P 500 -1.2% en la tarde",
-   "headline_en": "Wall Street falls for a third day after Fed minutes: Nasdaq -1.4% and S&P 500 -1.2% in afternoon trade",
-   "source": "CNBC"
+   "headline": "Wall Street cae a mediodía: Nasdaq -0.7%, S&P 500 -0.6% y Dow -0.7% en volumen ligero de fin de año",
+   "headline_en": "Wall Street lower at midday: Nasdaq -0.7%, S&P 500 -0.6% and Dow -0.7% in light year-end volume",
+   "source": "WaveRider"
   },
   {
-   "headline": "Los chips lideran la caída: Nvidia baja más de 3% y AMD, Broadcom e Intel cerca de 2%",
-   "headline_en": "Chip stocks lead the drop: Nvidia down over 3%, AMD, Broadcom and Intel about 2%",
-   "source": "Investopedia"
+   "headline": "Rendimiento del bono a 10 años supera el 5%, máximo desde principios de diciembre, presionando a las acciones",
+   "headline_en": "10-year Treasury yield above 5%, highest since early December, pressuring stocks",
+   "source": "Reuters"
   },
   {
-   "headline": "La ciberseguridad sube tras el robo de código Gemini de Google: CrowdStrike y Zscaler ganan más de 3%",
-   "headline_en": "Cybersecurity stocks rise after Google Gemini code theft: CrowdStrike and Zscaler gain over 3%",
-   "source": "Investopedia"
+   "headline": "Google confirma que un hacker robó código de dos modelos Gemini; acciones de ciberseguridad suben",
+   "headline_en": "Google confirms hacker stole code from two Gemini AI models; cybersecurity stocks jump",
+   "source": "Reuters"
   },
   {
-   "headline": "El petróleo retrocede y el oro cae a $3,535; el dólar toca su nivel más alto desde principios de 2025",
-   "headline_en": "Oil retreats and gold falls to $3,535; dollar hits highest level since early 2025",
-   "source": "Investopedia / WSJ"
+   "headline": "Mercado descuenta ~85% de probabilidad de otra subida de la Fed en enero",
+   "headline_en": "Markets price ~85% chance of another Fed rate hike in January",
+   "source": "CME FedWatch / Reuters"
   },
   {
-   "headline": "El rendimiento del bono a 10 años se mantiene en 5.06% y el mercado precio 85% de subida de la Fed en enero",
-   "headline_en": "10-year Treasury yield holds at 5.06% as markets price 85% odds of a January Fed hike",
-   "source": "CME FedWatch / CNBC"
+   "headline": "Se desvanece el rally de Santa Claus: acciones caen por segunda sesión ante dudas sobre la IA",
+   "headline_en": "Santa Claus rally fades as stocks slide for a second session on AI trade worries",
+   "source": "Moneywise / Reuters"
   }
  ],
  "ultima_hora": {
