@@ -1,44 +1,49 @@
 {
- "updated_at": "2026-12-30T22:02:16.572107+00:00",
+ "updated_at": "2026-12-30T22:32:16.483639+00:00",
  "nq": {
-  "price": 27793.0,
-  "change_points": -227.75,
-  "percent_change": -0.81
+  "price": 27801.5,
+  "change_points": -219.25,
+  "percent_change": -0.78
  },
  "gold": {
-  "price": 3532.4,
-  "change_points": -31.8,
-  "percent_change": -0.89
+  "price": 3537.0,
+  "change_points": -27.2,
+  "percent_change": -0.76
  },
  "oil": {
-  "price": 77.07,
-  "change_points": -1.86,
-  "percent_change": -2.36
+  "price": 77.43,
+  "change_points": -1.5,
+  "percent_change": -1.9
  },
  "headlines": [
   {
-   "headline": "Wall Street cae por tercer día: las minutas de la Fed apuntan a más subidas de tasas en 2027",
-   "headline_en": "Wall Street falls for a third day as Fed minutes point to more rate hikes in 2027",
+   "headline": "Wall Street cae por tercer día: las minutas de la Fed apuntan a más subidas de tasas",
+   "headline_en": "Wall Street falls for a third day as Fed minutes point to more rate hikes",
    "source": "AP"
   },
   {
-   "headline": "El S&P 500 cierra -0.84% y el Nasdaq -0.83% en venta generalizada de fin de año",
-   "headline_en": "S&P 500 closes down 0.84% and Nasdaq 0.83% in broad year-end selloff",
-   "source": "AP"
+   "headline": "Nasdaq cierra -0.83% en 24,729 y el Dow pierde los 50,000 puntos",
+   "headline_en": "Nasdaq closes down 0.83% at 24,729 as Dow slips below 50,000",
+   "source": "AP / CNBC"
   },
   {
-   "headline": "Nvidia cae 2.5% bajo presión por chips rivales y la ley de exportación a China",
-   "headline_en": "Nvidia falls 2.5% under pressure from rival chips and China export law",
-   "source": "Reuters"
+   "headline": "Casi todos los funcionarios de la Fed ven probable otra subida en enero",
+   "headline_en": "Almost all Fed officials see another rate hike as likely in January",
+   "source": "Federal Reserve"
   },
   {
-   "headline": "Las acciones de ciberseguridad suben tras el robo de código Gemini a Google",
-   "headline_en": "Cybersecurity stocks rally after Google Gemini code theft",
-   "source": "TradingView"
+   "headline": "Nvidia, Apple y Meta lideran la caída: cinco gigantes pierden unos $367 mil millones",
+   "headline_en": "Nvidia, Apple and Meta lead slide as five giants lose about $367 billion",
+   "source": "CNBC"
   },
   {
-   "headline": "El PMI de Chicago baja a 53.9 en diciembre, por debajo de lo esperado",
-   "headline_en": "Chicago PMI eases to 53.9 in December, below expectations",
+   "headline": "El rendimiento del bono a 10 años se mantiene cerca de 5.06%",
+   "headline_en": "10-year Treasury yield holds near 5.06%",
+   "source": "CNBC"
+  },
+  {
+   "headline": "Mañana es la última sesión de 2026, con solicitudes de desempleo en la mañana",
+   "headline_en": "Tomorrow is the final trading session of 2026, with jobless claims due in the morning",
    "source": "AP"
   }
  ],
