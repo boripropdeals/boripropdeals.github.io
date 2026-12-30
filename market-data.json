@@ -1,50 +1,50 @@
 {
- "updated_at": "2026-12-30T18:02:19.196512+00:00",
+ "updated_at": "2026-12-30T18:32:27.076982+00:00",
  "nq": {
-  "price": 27864.25,
-  "change_points": -156.5,
-  "percent_change": -0.56
+  "price": 27792.5,
+  "change_points": -228.25,
+  "percent_change": -0.81
  },
  "gold": {
-  "price": 3529.5,
-  "change_points": -34.7,
-  "percent_change": -0.97
+  "price": 3528.6,
+  "change_points": -35.6,
+  "percent_change": -1.0
  },
  "oil": {
-  "price": 76.89,
-  "change_points": -2.04,
-  "percent_change": -2.58
+  "price": 76.98,
+  "change_points": -1.95,
+  "percent_change": -2.47
  },
  "headlines": [
   {
-   "headline": "Wall Street mixto antes de las minutas de la Fed: Nasdaq sube levemente y el Dow retrocede",
-   "headline_en": "Wall Street mixed ahead of Fed minutes: Nasdaq edges up, Dow slips",
-   "source": "24/7 Wall St."
+   "headline": "Wall Street cae a mínimos de la sesión en trading ligero antes de las minutas de la Fed de la 1:00pm CT",
+   "headline_en": "Wall Street drops to session lows in thin trading ahead of Fed minutes at 2pm ET",
+   "source": "Dow Jones"
   },
   {
-   "headline": "Minutas de la Fed hoy a la 1:00pm CT: el mercado descuenta 85% de probabilidad de otra alza en enero",
-   "headline_en": "Fed minutes due today at 2pm ET: markets price an 85% chance of another hike in January",
+   "headline": "El mercado descuenta 85% de probabilidad de otra alza de tasas en enero, según CME FedWatch",
+   "headline_en": "Markets price an 85% chance of another rate hike in January, per CME FedWatch",
    "source": "CME FedWatch / Reuters"
   },
   {
-   "headline": "El bono a 10 años ronda 5.06% y mantiene presión sobre las tecnológicas",
-   "headline_en": "10-year Treasury yield hovers near 5.06%, keeping pressure on tech stocks",
-   "source": "Investing.com"
+   "headline": "El bono a 10 años ronda 5.06% y el Nasdaq sigue bajo 25,000 tras la caída del martes",
+   "headline_en": "10-year Treasury yield near 5.06% as Nasdaq stays below 25,000 after Tuesday drop",
+   "source": "TradingView"
   },
   {
-   "headline": "Google confirma que un hacker robó código de dos modelos Gemini de IA",
-   "headline_en": "Google confirms a hacker stole code from two Gemini AI models",
+   "headline": "Google confirma que un hacker robó código de dos modelos Gemini de IA; Alphabet cayó 1.6% el martes",
+   "headline_en": "Google confirms hacker stole code from two Gemini AI models; Alphabet fell 1.6% Tuesday",
    "source": "Reuters"
   },
   {
-   "headline": "El petróleo cae cerca de 2.6% por un alza sorpresiva de inventarios en EE.UU.",
-   "headline_en": "Oil slides about 2.6% on a surprise jump in U.S. stockpiles",
-   "source": "Reuters"
+   "headline": "El petróleo cae por un alza de 5 millones de barriles en inventarios de crudo de EE.UU.",
+   "headline_en": "Oil falls as U.S. crude stockpiles post a 5 million barrel weekly increase",
+   "source": "EIA / Dow Jones"
   },
   {
-   "headline": "Ciberseguridad al alza tras el robo a Google: CrowdStrike y Palo Alto Networks suben más de 5%",
-   "headline_en": "Cybersecurity stocks rally after Google theft: CrowdStrike and Palo Alto Networks jump over 5%",
-   "source": "24/7 Wall St."
+   "headline": "Chicago PMI baja a 53.9 en diciembre desde 57.4 en noviembre",
+   "headline_en": "Chicago Business Barometer slows to 53.9 in December from 57.4 in November",
+   "source": "MNI Indicators"
   }
  ],
  "ultima_hora": {
