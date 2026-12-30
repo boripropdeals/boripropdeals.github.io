@@ -1,50 +1,50 @@
 {
- "updated_at": "2026-12-30T19:02:32.181656+00:00",
+ "updated_at": "2026-12-30T19:32:50.134049+00:00",
  "nq": {
-  "price": 27792.5,
-  "change_points": -228.25,
-  "percent_change": -0.81
+  "price": 27729.5,
+  "change_points": -291.25,
+  "percent_change": -1.04
  },
  "gold": {
-  "price": 3528.6,
-  "change_points": -35.6,
-  "percent_change": -1.0
+  "price": 3539.8,
+  "change_points": -24.4,
+  "percent_change": -0.68
  },
  "oil": {
-  "price": 76.98,
-  "change_points": -1.95,
-  "percent_change": -2.47
+  "price": 76.63,
+  "change_points": -2.3,
+  "percent_change": -2.91
  },
  "headlines": [
   {
-   "headline": "Wall Street cae por tercer día seguido: el Nasdaq baja cerca de 1% y el S&P 500 0.9% antes de las minutas de la Fed",
-   "headline_en": "Wall Street slides for a third straight day: Nasdaq down nearly 1% and S&P 500 0.9% ahead of Fed minutes",
-   "source": "WSJ / Barron's"
+   "headline": "Minutas de la Fed: casi todos los funcionarios prevén más subidas de tasas y un par vio mérito en un aumento de 50 puntos básicos en diciembre",
+   "headline_en": "Fed minutes: almost all officials expect more rate hikes and a couple saw merit in a 50-basis-point increase in December",
+   "source": "Reserva Federal"
   },
   {
-   "headline": "Minutas de la Fed de diciembre a la 1:00pm CT: el mercado descuenta 85% de probabilidad de otra subida de tasas en enero",
-   "headline_en": "December Fed minutes due 2:00pm ET: markets price an 85% chance of another rate hike in January",
-   "source": "Reuters / CME FedWatch"
+   "headline": "Wall Street extiende la caída por tercer día: el S&P 500 bajaba cerca de 1% tras las minutas de la Fed",
+   "headline_en": "Wall Street extends slide for a third day: S&P 500 down about 1% after Fed minutes",
+   "source": "eOption"
   },
   {
-   "headline": "El rendimiento del bono a 10 años se mantiene sobre 5% y presiona a las tecnológicas",
-   "headline_en": "10-year Treasury yield holds above 5%, pressuring technology stocks",
-   "source": "CNBC"
+   "headline": "El Nasdaq cerró el martes bajo 25,000 y el S&P 500 selló su primer death cross desde abril de 2025",
+   "headline_en": "Nasdaq closed Tuesday below 25,000 and S&P 500 sealed its first death cross since April 2025",
+   "source": "TradingView / TheStreet Pro"
   },
   {
-   "headline": "Nvidia y Meta caen cerca de 2% por dudas sobre la IA; la ciberseguridad sube tras el robo de código de Gemini de Google",
-   "headline_en": "Nvidia and Meta fall about 2% on AI doubts; cybersecurity rises after Google Gemini code theft",
-   "source": "Reuters / Yahoo Finance"
+   "headline": "El PMI de Chicago de diciembre bajó a 53.9 frente a 56.0 esperado y 57.4 en noviembre",
+   "headline_en": "December Chicago PMI fell to 53.9 versus 56.0 expected and 57.4 in November",
+   "source": "MNI / eOption"
   },
   {
-   "headline": "El oro baja y el dólar toca máximo de 21 meses a la espera de las minutas de la Fed",
-   "headline_en": "Gold falls and dollar hits a 21-month high ahead of Fed minutes",
-   "source": "WSJ"
+   "headline": "Alphabet confirmó que un hacker robó código de dos modelos Gemini de IA; la ciberseguridad sube",
+   "headline_en": "Alphabet confirmed a hacker stole code from two Gemini AI models; cybersecurity stocks rise",
+   "source": "PiQ Markets"
   },
   {
-   "headline": "El petróleo retrocede tras un aumento de inventarios en EE. UU. reportado por API",
-   "headline_en": "Oil retreats after API reports a build in U.S. crude inventories",
-   "source": "API / Reuters"
+   "headline": "El oro baja y el dólar toca máximo de 21 meses; el petróleo retrocede tras aumento de inventarios en EE. UU.",
+   "headline_en": "Gold falls and dollar hits a 21-month high; oil retreats after U.S. crude stockpile build",
+   "source": "WSJ / TheStreet Pro"
   }
  ],
  "ultima_hora": {
