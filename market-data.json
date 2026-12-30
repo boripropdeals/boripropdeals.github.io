@@ -1,24 +1,24 @@
 {
- "updated_at": "2026-12-30T13:02:32.518501+00:00",
+ "updated_at": "2026-12-30T13:32:36.227746+00:00",
  "nq": {
-  "price": 28190.25,
-  "change_points": 169.5,
-  "percent_change": 0.6
+  "price": 28173.0,
+  "change_points": 152.25,
+  "percent_change": 0.54
  },
  "gold": {
-  "price": 3538.0,
-  "change_points": -26.2,
-  "percent_change": -0.74
+  "price": 3534.4,
+  "change_points": -29.8,
+  "percent_change": -0.84
  },
  "oil": {
-  "price": 76.71,
-  "change_points": -2.22,
-  "percent_change": -2.81
+  "price": 76.97,
+  "change_points": -1.96,
+  "percent_change": -2.48
  },
  "headlines": [
   {
-   "headline": "Futuros del Nasdaq suben cerca de 0.3% tras dos sesiones en baja; Wall Street espera las minutas de la Fed",
-   "headline_en": "Nasdaq futures rise about 0.3% after two down sessions as Wall Street awaits Fed minutes",
+   "headline": "Futuros del Nasdaq lideran el rebote con los chips recuperándose; Wall Street espera las minutas de la Fed",
+   "headline_en": "Nasdaq futures lead rebound as chip stocks recover; Wall Street awaits Fed minutes",
    "source": "Reuters"
   },
   {
@@ -27,8 +27,8 @@
    "source": "Reuters"
   },
   {
-   "headline": "Google confirma que un hacker robó código de dos modelos de IA Gemini; Alphabet cae en premercado",
-   "headline_en": "Google confirms hacker stole code from two Gemini AI models; Alphabet slips premarket",
+   "headline": "Google confirma que un hacker robó código de dos modelos de IA Gemini; dudas sobre la IA persisten",
+   "headline_en": "Google confirms hacker stole code from two Gemini AI models; AI doubts persist",
    "source": "Reuters"
   },
   {
@@ -37,13 +37,13 @@
    "source": "Morningstar / Dow Jones"
   },
   {
-   "headline": "Ley que restringe chips avanzados a China entra en vigor el 1 de enero sin la firma de Trump",
-   "headline_en": "Law restricting advanced chip sales to China takes effect Jan. 1 without Trump signature",
-   "source": "WSJ"
+   "headline": "El petróleo cae ante el aumento de inventarios en EE.UU. y el informe oficial de hoy",
+   "headline_en": "Oil falls on rising U.S. inventories ahead of official report today",
+   "source": "Upstox"
   },
   {
-   "headline": "Dudas sobre la IA y tensión EE.UU.-Cuba mantienen cautelosos a los inversores",
-   "headline_en": "AI doubts and U.S.-Cuba tensions keep investors cautious",
+   "headline": "Mercados atentos a la relación EE.UU.-Cuba tras el ataque a instalaciones militares en La Habana el lunes",
+   "headline_en": "Markets watch U.S.-Cuba developments after strike on military facilities in Havana on Monday",
    "source": "Reuters"
   }
  ],
