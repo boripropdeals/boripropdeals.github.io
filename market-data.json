@@ -1,50 +1,50 @@
 {
- "updated_at": "2026-12-30T08:46:45.098868+00:00",
+ "updated_at": "2026-12-30T12:02:28.835385+00:00",
  "nq": {
-  "price": 28065.5,
-  "change_points": 44.75,
-  "percent_change": 0.16
+  "price": 28119.25,
+  "change_points": 98.5,
+  "percent_change": 0.35
  },
  "gold": {
-  "price": 3566.8,
-  "change_points": 2.6,
-  "percent_change": 0.07
+  "price": 3547.8,
+  "change_points": -16.4,
+  "percent_change": -0.46
  },
  "oil": {
-  "price": 77.82,
-  "change_points": -1.11,
-  "percent_change": -1.41
+  "price": 76.62,
+  "change_points": -2.31,
+  "percent_change": -2.93
  },
  "headlines": [
   {
-   "headline": "Wall Street cierra en rojo por segundo día: Nasdaq -0.61%, S&P 500 -0.34% y Dow -0.05% por la caída tecnológica",
-   "headline_en": "Wall Street closes lower for a second day: Nasdaq -0.61%, S&P 500 -0.34% and Dow -0.05% as tech slides",
-   "source": "Investopedia"
-  },
-  {
-   "headline": "Los chips se hunden: el ETF SOXX cae casi 2%, Micron y Arm cerca de -4% y Nvidia, AMD y Broadcom más de -1%",
-   "headline_en": "Chip stocks sink: SOXX ETF falls nearly 2%, Micron and Arm around -4%, Nvidia, AMD and Broadcom over -1%",
-   "source": "Investopedia"
-  },
-  {
-   "headline": "Alphabet cae tras revelar Google que un hacker robó código de dos modelos Gemini",
-   "headline_en": "Alphabet falls after Google says a hacker stole code from two Gemini AI models",
+   "headline": "Futuros mixtos y Nasdaq +0.3% antes de las minutas de la Fed",
+   "headline_en": "Futures muted, Nasdaq +0.3% ahead of Fed minutes",
    "source": "Reuters"
   },
   {
-   "headline": "El rendimiento del bono del Tesoro a 10 años sube a cerca de 5.07%, cerca de su nivel más alto del mes",
-   "headline_en": "10-year Treasury yield rises to around 5.07%, near its highest level of the month",
-   "source": "Investopedia"
+   "headline": "Hacker robó código de dos modelos Gemini de Google; Alphabet cae en premarket",
+   "headline_en": "Hacker stole code from two Google Gemini AI models; Alphabet slips premarket",
+   "source": "Reuters"
   },
   {
-   "headline": "El oro cae 1.4% a cerca de $3,555 y el dólar toca su nivel más alto desde principios de 2025",
-   "headline_en": "Gold drops 1.4% to around $3,555 as the dollar hits its highest level since early 2025",
-   "source": "Investopedia"
+   "headline": "Bono a 10 años supera 5.07% y mercado descuenta 85% de alza de la Fed en enero",
+   "headline_en": "10-year Treasury yield tops 5.07% as markets price 85% chance of January Fed hike",
+   "source": "Reuters / CME FedWatch"
   },
   {
-   "headline": "El mercado espera mañana las minutas de la Fed de diciembre en busca de pistas sobre más alzas en 2027",
-   "headline_en": "Markets await Wednesday December Fed minutes for clues on further 2027 rate hikes",
-   "source": "Investopedia"
+   "headline": "Tensión EE.UU.-Cuba tras ataque en La Habana mantiene cautela geopolítica",
+   "headline_en": "US-Cuba tensions after Havana strike keep geopolitical caution elevated",
+   "source": "Reuters"
+  },
+  {
+   "headline": "Restricciones de chips a China entrarán en vigor el viernes y presionan semiconductores",
+   "headline_en": "China chip restrictions set to become law Friday, pressuring semiconductors",
+   "source": "Reuters"
+  },
+  {
+   "headline": "Se desvanece el rally de Santa tras dos sesiones a la baja; Nasdaq cayó 0.61% el martes",
+   "headline_en": "Santa Claus rally fades after two down sessions; Nasdaq fell 0.61% Tuesday",
+   "source": "Reuters"
   }
  ],
  "ultima_hora": {
