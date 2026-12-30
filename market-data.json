@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T20:32:24.440647+00:00",
+ "updated_at": "2026-12-30T21:02:43.549080+00:00",
  "nq": {
   "price": 27698.25,
   "change_points": -322.5,
@@ -17,34 +17,34 @@
  },
  "headlines": [
   {
-   "headline": "Minutas de la Fed: funcionarios respaldaron la subida de diciembre y señalaron más aumentos tras estancarse la inflación",
-   "headline_en": "Fed minutes: officials backed December rate hike, signaled support for future increases after inflation stalled",
-   "source": "MarketWatch"
-  },
-  {
-   "headline": "Wall Street cae a mediodía: Nasdaq -0.7%, S&P 500 -0.6% y Dow -0.7% en volumen ligero de fin de año",
-   "headline_en": "Wall Street lower at midday: Nasdaq -0.7%, S&P 500 -0.6% and Dow -0.7% in light year-end volume",
-   "source": "WaveRider"
-  },
-  {
-   "headline": "Rendimiento del bono a 10 años supera el 5%, máximo desde principios de diciembre, presionando a las acciones",
-   "headline_en": "10-year Treasury yield above 5%, highest since early December, pressuring stocks",
+   "headline": "Minutas de la Fed: casi todos los funcionarios ven más subidas de tasas en 2027 con la inflación estancada en nivel elevado",
+   "headline_en": "Fed minutes: almost all officials see further rate hikes in 2027 with inflation stuck at an elevated level",
    "source": "Reuters"
   },
   {
-   "headline": "Google confirma que un hacker robó código de dos modelos Gemini; acciones de ciberseguridad suben",
-   "headline_en": "Google confirms hacker stole code from two Gemini AI models; cybersecurity stocks jump",
+   "headline": "Wall Street cae por tercera sesión cerca de 1%: Dow -500 puntos y Nasdaq en rojo tras las minutas de la Fed",
+   "headline_en": "Wall Street slides for a third session, down about 1%: Dow off 500 points and Nasdaq in the red after Fed minutes",
+   "source": "Reuters / Barron's"
+  },
+  {
+   "headline": "SpaceX cae 3.7% tras reporte de que sus ingenieros usaron modelos de Anthropic para entrenar Grok; resurge la duda sobre el trade de IA",
+   "headline_en": "SpaceX falls 3.7% after report its engineers used Anthropic AI models to train Grok; AI trade doubts resurface",
+   "source": "Reuters / New York Times"
+  },
+  {
+   "headline": "Inversionistas se refugian en ciberseguridad: CrowdStrike sube 4.1% y Palo Alto Networks 3.3% tras ciberataques con IA",
+   "headline_en": "Investors flock to cybersecurity: CrowdStrike up 4.1% and Palo Alto Networks up 3.3% after AI-driven cyberattacks",
    "source": "Reuters"
   },
   {
-   "headline": "Mercado descuenta ~85% de probabilidad de otra subida de la Fed en enero",
-   "headline_en": "Markets price ~85% chance of another Fed rate hike in January",
-   "source": "CME FedWatch / Reuters"
+   "headline": "PMI de Chicago cae a 53.9 en diciembre, por debajo del pronóstico de 56.0-56.6",
+   "headline_en": "Chicago PMI falls to 53.9 in December, below forecasts of 56.0-56.6",
+   "source": "ISM Chicago"
   },
   {
-   "headline": "Se desvanece el rally de Santa Claus: acciones caen por segunda sesión ante dudas sobre la IA",
-   "headline_en": "Santa Claus rally fades as stocks slide for a second session on AI trade worries",
-   "source": "Moneywise / Reuters"
+   "headline": "Rendimiento del bono del Tesoro a 10 años se mantiene cerca de 5.06%, presionando las valuaciones tecnológicas",
+   "headline_en": "10-year Treasury yield holds near 5.06%, pressuring tech valuations",
+   "source": "Reuters"
   }
  ],
  "ultima_hora": {
