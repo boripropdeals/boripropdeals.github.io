@@ -1,50 +1,45 @@
 {
- "updated_at": "2026-12-30T15:32:22.179237+00:00",
+ "updated_at": "2026-12-30T16:02:23.931179+00:00",
  "nq": {
-  "price": 28097.25,
-  "change_points": 76.5,
-  "percent_change": 0.27
+  "price": 27980.0,
+  "change_points": -40.75,
+  "percent_change": -0.15
  },
  "gold": {
-  "price": 3562.1,
-  "change_points": -2.1,
-  "percent_change": -0.06
+  "price": 3548.4,
+  "change_points": -15.8,
+  "percent_change": -0.44
  },
  "oil": {
-  "price": 76.87,
-  "change_points": -2.06,
-  "percent_change": -2.61
+  "price": 76.93,
+  "change_points": -2.0,
+  "percent_change": -2.53
  },
  "headlines": [
   {
-   "headline": "S&P 500 y Nasdaq abren al alza: las acciones de IA se recuperan antes de las minutas de la Fed",
-   "headline_en": "S&P 500 and Nasdaq open higher as AI stocks recover before Fed minutes",
-   "source": "PiQ Markets"
+   "headline": "Futuros del Nasdaq lideran el rebote (+0.5%) antes de las minutas de la Fed",
+   "headline_en": "Nasdaq futures lead the rebound (+0.5%) ahead of Fed minutes",
+   "source": "Reuters"
   },
   {
-   "headline": "Las minutas de la Fed (1:00pm CT) son el evento principal: el mercado descuenta 85% de probabilidad de otra alza en enero",
-   "headline_en": "Fed minutes (2:00pm ET) are the main event: markets price an 85% chance of another hike in January",
-   "source": "TheStreet Pro"
+   "headline": "Minutas de la Fed hoy 1:00pm CT: el mercado busca pistas de más alzas en 2027 tras subir a 4.00%-4.25%",
+   "headline_en": "Fed minutes today at 2:00pm ET: markets look for clues on more 2027 hikes after raising to 4.00%-4.25%",
+   "source": "Reuters"
   },
   {
-   "headline": "El S&P 500 selló su primer death cross desde abril de 2025 tras caer 0.3% el martes",
-   "headline_en": "S&P 500 sealed its first death cross since April 2025 after falling 0.3% Tuesday",
-   "source": "TheStreet Pro"
+   "headline": "Acciones de ciberseguridad saltan tras revelarse robo de código de Gemini AI de Alphabet",
+   "headline_en": "Cybersecurity stocks jump after Alphabet disclosed theft of Gemini AI code",
+   "source": "Reuters"
   },
   {
-   "headline": "El petróleo cae 2.6% tras un aumento sorpresa en los inventarios de crudo de EE. UU.",
-   "headline_en": "Oil slides 2.6% after a surprise jump in U.S. crude stockpiles",
-   "source": "TheStreet Pro"
+   "headline": "Petróleo cae cerca de 2% por aumento de inventarios en EE.UU. pese a tensión geopolítica",
+   "headline_en": "Oil falls nearly 2% on U.S. stockpile build despite geopolitical tension",
+   "source": "Reuters"
   },
   {
-   "headline": "Google confirma que un hacker robó código de dos modelos de IA Gemini en Navidad",
-   "headline_en": "Google says a hacker stole code from two Gemini AI models over Christmas",
-   "source": "Regal Discount Securities"
-  },
-  {
-   "headline": "El dólar va camino a su cierre más alto desde febrero de 2025 y el bono a 10 años rinde 5.09%",
-   "headline_en": "Dollar on track for its highest close since February 2025 as 10-year yield hits 5.09%",
-   "source": "TheStreet Pro"
+   "headline": "Rendimiento del bono a 10 años sobre 5% y dólar fuerte presionan a las tecnológicas",
+   "headline_en": "10-year Treasury yield above 5% and strong dollar pressure tech stocks",
+   "source": "Dow Jones"
   }
  ],
  "ultima_hora": {
