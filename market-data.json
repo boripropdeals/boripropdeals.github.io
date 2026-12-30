@@ -1,45 +1,50 @@
 {
- "updated_at": "2026-12-30T16:02:23.931179+00:00",
+ "updated_at": "2026-12-30T16:32:20.362436+00:00",
  "nq": {
-  "price": 27980.0,
-  "change_points": -40.75,
-  "percent_change": -0.15
+  "price": 27931.75,
+  "change_points": -89.0,
+  "percent_change": -0.32
  },
  "gold": {
-  "price": 3548.4,
-  "change_points": -15.8,
-  "percent_change": -0.44
+  "price": 3543.7,
+  "change_points": -20.5,
+  "percent_change": -0.58
  },
  "oil": {
-  "price": 76.93,
-  "change_points": -2.0,
-  "percent_change": -2.53
+  "price": 76.8,
+  "change_points": -2.13,
+  "percent_change": -2.7
  },
  "headlines": [
   {
-   "headline": "Futuros del Nasdaq lideran el rebote (+0.5%) antes de las minutas de la Fed",
-   "headline_en": "Nasdaq futures lead the rebound (+0.5%) ahead of Fed minutes",
+   "headline": "Minutas de la Fed hoy 1:00pm CT: el mercado busca pistas de más alzas en 2027 tras subir la tasa a 4.00%-4.25%",
+   "headline_en": "Fed minutes today at 2:00pm ET: markets look for clues on more 2027 hikes after raising rates to 4.00%-4.25%",
+   "source": "Reuters / Dow Jones"
+  },
+  {
+   "headline": "Futuros del Nasdaq intentan rebotar tras dos sesiones en rojo, con cautela por la IA",
+   "headline_en": "Nasdaq futures try to rebound after two down sessions, amid AI caution",
    "source": "Reuters"
   },
   {
-   "headline": "Minutas de la Fed hoy 1:00pm CT: el mercado busca pistas de más alzas en 2027 tras subir a 4.00%-4.25%",
-   "headline_en": "Fed minutes today at 2:00pm ET: markets look for clues on more 2027 hikes after raising to 4.00%-4.25%",
-   "source": "Reuters"
-  },
-  {
-   "headline": "Acciones de ciberseguridad saltan tras revelarse robo de código de Gemini AI de Alphabet",
-   "headline_en": "Cybersecurity stocks jump after Alphabet disclosed theft of Gemini AI code",
-   "source": "Reuters"
-  },
-  {
-   "headline": "Petróleo cae cerca de 2% por aumento de inventarios en EE.UU. pese a tensión geopolítica",
-   "headline_en": "Oil falls nearly 2% on U.S. stockpile build despite geopolitical tension",
-   "source": "Reuters"
-  },
-  {
-   "headline": "Rendimiento del bono a 10 años sobre 5% y dólar fuerte presionan a las tecnológicas",
-   "headline_en": "10-year Treasury yield above 5% and strong dollar pressure tech stocks",
+   "headline": "Rendimiento del bono a 10 años cerca de 5.07% presiona a las tecnológicas",
+   "headline_en": "10-year Treasury yield near 5.07% pressures tech stocks",
    "source": "Dow Jones"
+  },
+  {
+   "headline": "Acciones de ciberseguridad suben tras revelarse el robo de código de Gemini AI de Google",
+   "headline_en": "Cybersecurity stocks rise after Google disclosed theft of Gemini AI code",
+   "source": "Reuters"
+  },
+  {
+   "headline": "Petróleo cae por aumento de inventarios en EE.UU. pese a la tensión geopolítica",
+   "headline_en": "Oil falls on U.S. stockpile build despite geopolitical tension",
+   "source": "Reuters"
+  },
+  {
+   "headline": "Chips bajo presión: la ley que restringe ventas avanzadas a China entrará en vigor el viernes",
+   "headline_en": "Chip stocks under pressure as law restricting advanced sales to China takes effect Friday",
+   "source": "Reuters / WSJ"
   }
  ],
  "ultima_hora": {
