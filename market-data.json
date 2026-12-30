@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T16:32:20.362436+00:00",
+ "updated_at": "2026-12-30T17:02:15.478348+00:00",
  "nq": {
   "price": 27931.75,
   "change_points": -89.0,
@@ -17,34 +17,29 @@
  },
  "headlines": [
   {
-   "headline": "Minutas de la Fed hoy 1:00pm CT: el mercado busca pistas de más alzas en 2027 tras subir la tasa a 4.00%-4.25%",
-   "headline_en": "Fed minutes today at 2:00pm ET: markets look for clues on more 2027 hikes after raising rates to 4.00%-4.25%",
-   "source": "Reuters / Dow Jones"
+   "headline": "S&P 500 y Nasdaq abren al alza: las acciones de IA se recuperan antes de las minutas de la Fed",
+   "headline_en": "S&P 500 and Nasdaq open higher as AI stocks recover before Fed minutes",
+   "source": "PiQ Markets"
   },
   {
-   "headline": "Futuros del Nasdaq intentan rebotar tras dos sesiones en rojo, con cautela por la IA",
-   "headline_en": "Nasdaq futures try to rebound after two down sessions, amid AI caution",
-   "source": "Reuters"
+   "headline": "Google confirma que un hacker robó código de dos modelos Gemini de IA",
+   "headline_en": "Google says hacker stole code from two Gemini AI models",
+   "source": "Alphabet / PiQ Markets"
   },
   {
-   "headline": "Rendimiento del bono a 10 años cerca de 5.07% presiona a las tecnológicas",
-   "headline_en": "10-year Treasury yield near 5.07% pressures tech stocks",
-   "source": "Dow Jones"
+   "headline": "Minutas de la Fed hoy a la 1:00pm CT: el mercado descuenta 85% de probabilidad de alza en enero",
+   "headline_en": "Fed minutes due today at 2pm ET: markets price 85% chance of January hike",
+   "source": "CME FedWatch / TheStreet Pro"
   },
   {
-   "headline": "Acciones de ciberseguridad suben tras revelarse el robo de código de Gemini AI de Google",
-   "headline_en": "Cybersecurity stocks rise after Google disclosed theft of Gemini AI code",
-   "source": "Reuters"
+   "headline": "El petróleo cae 2.6% por alza sorpresiva de inventarios en EE.UU.; dólar en máximo desde febrero 2025",
+   "headline_en": "Oil slides 2.6% on surprise U.S. stockpile jump; dollar at highest since February 2025",
+   "source": "TheStreet Pro"
   },
   {
-   "headline": "Petróleo cae por aumento de inventarios en EE.UU. pese a la tensión geopolítica",
-   "headline_en": "Oil falls on U.S. stockpile build despite geopolitical tension",
-   "source": "Reuters"
-  },
-  {
-   "headline": "Chips bajo presión: la ley que restringe ventas avanzadas a China entrará en vigor el viernes",
-   "headline_en": "Chip stocks under pressure as law restricting advanced sales to China takes effect Friday",
-   "source": "Reuters / WSJ"
+   "headline": "El S&P 500 selló su primer death cross desde abril 2025; los semiconductores rebotan",
+   "headline_en": "S&P 500 sealed its first death cross since April 2025; semiconductors bounce back",
+   "source": "TheStreet Pro"
   }
  ],
  "ultima_hora": {
