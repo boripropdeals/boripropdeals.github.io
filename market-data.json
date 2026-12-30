@@ -1,49 +1,49 @@
 {
- "updated_at": "2026-12-30T12:02:28.835385+00:00",
+ "updated_at": "2026-12-30T12:32:20.585025+00:00",
  "nq": {
-  "price": 28119.25,
-  "change_points": 98.5,
-  "percent_change": 0.35
+  "price": 28160.75,
+  "change_points": 140.0,
+  "percent_change": 0.5
  },
  "gold": {
-  "price": 3547.8,
-  "change_points": -16.4,
-  "percent_change": -0.46
+  "price": 3544.5,
+  "change_points": -19.7,
+  "percent_change": -0.55
  },
  "oil": {
-  "price": 76.62,
-  "change_points": -2.31,
-  "percent_change": -2.93
+  "price": 76.79,
+  "change_points": -2.14,
+  "percent_change": -2.71
  },
  "headlines": [
   {
-   "headline": "Futuros mixtos y Nasdaq +0.3% antes de las minutas de la Fed",
-   "headline_en": "Futures muted, Nasdaq +0.3% ahead of Fed minutes",
+   "headline": "Futuros del Nasdaq suben 0.3% mientras Wall Street espera las minutas de la Fed",
+   "headline_en": "Nasdaq futures rise 0.3% as Wall Street awaits Fed minutes",
    "source": "Reuters"
   },
   {
-   "headline": "Hacker robó código de dos modelos Gemini de Google; Alphabet cae en premarket",
-   "headline_en": "Hacker stole code from two Google Gemini AI models; Alphabet slips premarket",
+   "headline": "Minutas de la Fed hoy 2:00pm ET: mercado da 85% a otra subida de tasas en enero",
+   "headline_en": "Fed minutes due 2:00pm ET today: market prices 85% chance of another rate hike in January",
    "source": "Reuters"
   },
   {
-   "headline": "Bono a 10 años supera 5.07% y mercado descuenta 85% de alza de la Fed en enero",
-   "headline_en": "10-year Treasury yield tops 5.07% as markets price 85% chance of January Fed hike",
-   "source": "Reuters / CME FedWatch"
-  },
-  {
-   "headline": "Tensión EE.UU.-Cuba tras ataque en La Habana mantiene cautela geopolítica",
-   "headline_en": "US-Cuba tensions after Havana strike keep geopolitical caution elevated",
+   "headline": "Google confirma que un hacker robó código de dos modelos Gemini de IA",
+   "headline_en": "Google confirms hacker stole code from two Gemini AI models",
    "source": "Reuters"
   },
   {
-   "headline": "Restricciones de chips a China entrarán en vigor el viernes y presionan semiconductores",
-   "headline_en": "China chip restrictions set to become law Friday, pressuring semiconductors",
+   "headline": "Rendimiento del bono a 10 años se mantiene sobre 5% ante presión inflacionaria",
+   "headline_en": "10-year Treasury yield holds above 5% amid inflation pressure",
+   "source": "Morningstar / Dow Jones"
+  },
+  {
+   "headline": "Mercados vigilan tensión EE.UU.-Cuba tras ataques en La Habana el lunes",
+   "headline_en": "Markets watch U.S.-Cuba tensions after Monday strikes in Havana",
    "source": "Reuters"
   },
   {
-   "headline": "Se desvanece el rally de Santa tras dos sesiones a la baja; Nasdaq cayó 0.61% el martes",
-   "headline_en": "Santa Claus rally fades after two down sessions; Nasdaq fell 0.61% Tuesday",
+   "headline": "Dudas sobre la IA apagan el rally de Santa Claus tras dos sesiones en baja",
+   "headline_en": "AI doubts dim Santa Claus rally hopes after two down sessions",
    "source": "Reuters"
   }
  ],
