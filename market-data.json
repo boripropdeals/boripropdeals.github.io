@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T17:32:51.186730+00:00",
+ "updated_at": "2026-12-30T18:02:19.196512+00:00",
  "nq": {
   "price": 27864.25,
   "change_points": -156.5,
@@ -17,34 +17,34 @@
  },
  "headlines": [
   {
-   "headline": "Wall Street mixto y casi plano: Nasdaq +0.10% y Dow -0.17% a la espera de las minutas de la Fed a la 1:00pm CT",
-   "headline_en": "Wall Street mixed and little changed: Nasdaq +0.10%, Dow -0.17% ahead of Fed minutes at 2pm ET",
+   "headline": "Wall Street mixto antes de las minutas de la Fed: Nasdaq sube levemente y el Dow retrocede",
+   "headline_en": "Wall Street mixed ahead of Fed minutes: Nasdaq edges up, Dow slips",
    "source": "24/7 Wall St."
   },
   {
-   "headline": "Minutas de la Fed hoy: el mercado descuenta 85% de probabilidad de otra alza en enero",
-   "headline_en": "Fed minutes due today: markets price an 85% chance of another hike in January",
-   "source": "CME FedWatch / TheStreet Pro"
+   "headline": "Minutas de la Fed hoy a la 1:00pm CT: el mercado descuenta 85% de probabilidad de otra alza en enero",
+   "headline_en": "Fed minutes due today at 2pm ET: markets price an 85% chance of another hike in January",
+   "source": "CME FedWatch / Reuters"
   },
   {
-   "headline": "El rendimiento del bono a 10 años ronda 5.06% y presiona a las tecnológicas",
-   "headline_en": "10-year Treasury yield hovers near 5.06%, pressuring tech stocks",
-   "source": "TheStreet Pro"
+   "headline": "El bono a 10 años ronda 5.06% y mantiene presión sobre las tecnológicas",
+   "headline_en": "10-year Treasury yield hovers near 5.06%, keeping pressure on tech stocks",
+   "source": "Investing.com"
   },
   {
-   "headline": "El petróleo WTI cae cerca de 2.6% por un alza sorpresiva de inventarios en EE.UU.",
-   "headline_en": "WTI crude slides about 2.6% on a surprise jump in U.S. stockpiles",
-   "source": "TheStreet Pro"
+   "headline": "Google confirma que un hacker robó código de dos modelos Gemini de IA",
+   "headline_en": "Google confirms a hacker stole code from two Gemini AI models",
+   "source": "Reuters"
   },
   {
-   "headline": "El S&P 500 selló su primer death cross desde abril 2025; los semiconductores rebotan",
-   "headline_en": "S&P 500 sealed its first death cross since April 2025; semiconductors bounce back",
-   "source": "TheStreet Pro"
+   "headline": "El petróleo cae cerca de 2.6% por un alza sorpresiva de inventarios en EE.UU.",
+   "headline_en": "Oil slides about 2.6% on a surprise jump in U.S. stockpiles",
+   "source": "Reuters"
   },
   {
-   "headline": "Google confirma que un hacker robó código de dos modelos Gemini de IA; Alphabet cayó 1.6% el martes",
-   "headline_en": "Google says a hacker stole code from two Gemini AI models; Alphabet fell 1.6% on Tuesday",
-   "source": "Alphabet / PiQ Markets"
+   "headline": "Ciberseguridad al alza tras el robo a Google: CrowdStrike y Palo Alto Networks suben más de 5%",
+   "headline_en": "Cybersecurity stocks rally after Google theft: CrowdStrike and Palo Alto Networks jump over 5%",
+   "source": "24/7 Wall St."
   }
  ],
  "ultima_hora": {
