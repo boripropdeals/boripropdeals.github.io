@@ -1,50 +1,50 @@
 {
- "updated_at": "2026-12-31T12:03:31.747245+00:00",
+ "updated_at": "2026-12-31T12:32:37.582841+00:00",
  "nq": {
-  "price": 27711.0,
-  "change_points": -108.25,
-  "percent_change": -0.39
+  "price": 27662.5,
+  "change_points": -156.75,
+  "percent_change": -0.56
  },
  "gold": {
-  "price": 3563.6,
-  "change_points": 30.0,
-  "percent_change": 0.85
+  "price": 3567.0,
+  "change_points": 33.4,
+  "percent_change": 0.95
  },
  "oil": {
-  "price": 81.06,
-  "change_points": 4.7,
-  "percent_change": 6.16
+  "price": 80.69,
+  "change_points": 4.33,
+  "percent_change": 5.67
  },
  "headlines": [
   {
-   "headline": "Futuros en rojo en la última sesión de 2026: el petróleo salta y presiona a Wall Street",
-   "headline_en": "Futures in the red on the final session of 2026 as oil jumps and pressures Wall Street",
-   "source": "Dow Jones / Morningstar"
+   "headline": "Futuros en rojo en la última sesión de 2026: Nasdaq -0.4% con el petróleo disparado",
+   "headline_en": "Futures in the red on the final session of 2026: Nasdaq -0.4% as oil surges",
+   "source": "Reuters / WSJ"
   },
   {
-   "headline": "Minutas de la Fed duras: casi todos los funcionarios ven más subidas de tasas en 2027",
-   "headline_en": "Hawkish Fed minutes: almost all officials see more rate hikes in 2027",
+   "headline": "Minutas de la Fed duras: casi todos ven más subidas de tasas en 2027; bono a 10 años cerca de 5.15%",
+   "headline_en": "Hawkish Fed minutes: almost all officials see more rate hikes in 2027; 10-year yield near 5.15%",
    "source": "Federal Reserve / Barchart"
   },
   {
-   "headline": "Trump impone arancel de 15% al cobre refinado desde el 1 de enero; el cobre se dispara",
-   "headline_en": "Trump imposes 15% tariff on refined copper from January 1; copper surges",
-   "source": "Barron's"
+   "headline": "Trump impone arancel de 15% al cobre refinado desde el 1 de enero de 2027, 30% en 2028",
+   "headline_en": "Trump imposes 15% tariff on refined copper from January 1, 2027, rising to 30% in 2028",
+   "source": "Barchart / TradingView"
   },
   {
-   "headline": "El rendimiento del bono a 10 años sube cerca de 5.15% por temores de inflación",
-   "headline_en": "10-year Treasury yield climbs near 5.15% on inflation concerns",
-   "source": "Dow Jones / Morningstar"
+   "headline": "Wall Street cierra su año más débil desde 2022 por dudas sobre la IA y las tasas",
+   "headline_en": "Wall Street set for weakest year since 2022 as AI jitters and rate hikes dent appetite",
+   "source": "Reuters"
   },
   {
-   "headline": "Hoy 7:30am CT: solicitudes de desempleo, último dato laboral de 2026",
-   "headline_en": "Today 7:30am CT: jobless claims, the final labor print of 2026",
+   "headline": "Hoy 7:30am CT: solicitudes de desempleo, se esperan 188K vs 181K previas",
+   "headline_en": "Today 7:30am CT: jobless claims expected at 188K vs 181K prior",
    "source": "Barchart"
   },
   {
-   "headline": "Chips e IA siguen bajo presión: Nvidia y Meta cayeron más de 2% el miércoles",
-   "headline_en": "Chips and AI remain under pressure: Nvidia and Meta fell more than 2% Wednesday",
-   "source": "Barchart"
+   "headline": "Tercera caída seguida el miércoles: S&P 500 -0.84% y Nasdaq -0.83%",
+   "headline_en": "Third straight decline Wednesday: S&P 500 -0.84% and Nasdaq -0.83%",
+   "source": "Reuters / Barchart"
   }
  ],
  "ultima_hora": {
