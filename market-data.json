@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T16:32:29.635569+00:00",
+ "updated_at": "2026-12-31T17:02:29.314321+00:00",
  "nq": {
   "price": 27434.25,
   "change_points": -385.0,
@@ -17,22 +17,22 @@
  },
  "headlines": [
   {
-   "headline": "Trump evalúa nuevos ataques contra Irán: el petróleo salta más de 5% y Wall Street cae en la última sesión de 2026",
-   "headline_en": "Trump weighs new strikes on Iran: oil jumps over 5% and Wall Street falls in the final session of 2026",
+   "headline": "Trump evalúa nuevos ataques contra Irán: el petróleo salta más de 6% y Wall Street cae en la última sesión de 2026",
+   "headline_en": "Trump weighs new strikes on Iran: oil jumps over 6% and Wall Street falls in the final session of 2026",
    "source": "The Wall Street Journal"
   },
   {
-   "headline": "Wall Street extiende la caída para cerrar 2026, con el Nasdaq liderando las pérdidas",
-   "headline_en": "Wall Street extends its slide to close 2026, with the Nasdaq leading losses",
+   "headline": "Wall Street cierra 2026 con su año más débil desde 2022; el S&P 500 encadena 4 meses de caída",
+   "headline_en": "Wall Street closes 2026 with its weakest year since 2022; S&P 500 posts fourth straight monthly decline",
+   "source": "Reuters"
+  },
+  {
+   "headline": "El bono a 10 años supera el 5.1% y cerraría el año sobre 5% por primera vez desde 2001",
+   "headline_en": "10-year Treasury yield tops 5.1%, set for first year-end close above 5% since 2001",
    "source": "Dow Jones / Morningstar"
   },
   {
-   "headline": "Rendimientos en máximos: el bono a 10 años sube a ~5.14% ante el temor inflacionario por el petróleo",
-   "headline_en": "Yields at highs: 10-year Treasury rises to ~5.14% on oil-driven inflation fears",
-   "source": "The Wall Street Journal"
-  },
-  {
-   "headline": "Minutas duras de la Fed: casi todos ven más subidas de tasas en 2027",
+   "headline": "Minutas duras de la Fed: casi todos los funcionarios ven más subidas de tasas en 2027",
    "headline_en": "Hawkish Fed minutes: almost all officials see more rate hikes in 2027",
    "source": "Federal Reserve / Dow Jones"
   },
@@ -42,15 +42,15 @@
    "source": "Dow Jones"
   },
   {
-   "headline": "Solicitudes de desempleo en 188K en la semana que terminó el 26 de diciembre",
-   "headline_en": "Jobless claims at 188K in the week ending December 26",
-   "source": "The Wall Street Journal"
+   "headline": "Solicitudes de desempleo en 188K en la semana que terminó el 26 de diciembre, bajo lo esperado",
+   "headline_en": "Jobless claims at 188K in week ending December 26, below expectations",
+   "source": "Departamento del Trabajo / Dow Jones"
   }
  ],
  "ultima_hora": {
   "headline": "Trump evalúa nuevos ataques contra Irán: el petróleo salta ~6% y los futuros caen en la última sesión de 2026",
   "headline_en": "Trump weighs new strikes on Iran: oil jumps ~6% and futures fall on the final session of 2026",
-  "source": "The Wall Street Journal / Barron's",
+  "source": "The Wall Street Journal / Barrons",
   "image": "",
   "images": [
    "https://boripropdeals.github.io/breaking-visuals/2026-12-31-trump-iran-ormuz-petroleros.webp",
