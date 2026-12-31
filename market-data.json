@@ -1,35 +1,35 @@
 {
- "updated_at": "2026-12-31T14:02:56.792716+00:00",
+ "updated_at": "2026-12-31T14:32:11.845938+00:00",
  "nq": {
-  "price": 27601.5,
-  "change_points": -217.75,
-  "percent_change": -0.78
+  "price": 27700.75,
+  "change_points": -118.5,
+  "percent_change": -0.43
  },
  "gold": {
-  "price": 3564.0,
-  "change_points": 30.4,
-  "percent_change": 0.86
+  "price": 3583.6,
+  "change_points": 50.0,
+  "percent_change": 1.41
  },
  "oil": {
-  "price": 80.71,
-  "change_points": 4.35,
-  "percent_change": 5.7
+  "price": 80.39,
+  "change_points": 4.03,
+  "percent_change": 5.28
  },
  "headlines": [
   {
-   "headline": "Futuros en rojo en la última sesión de 2026: Nasdaq cerca de -0.55% con el petróleo disparado",
-   "headline_en": "Futures in the red on the final session of 2026: Nasdaq near -0.55% as oil surges",
-   "source": "The Wall Street Journal"
-  },
-  {
-   "headline": "Trump evalúa nuevos ataques contra Irán y el Brent salta ~6% sobre $89",
-   "headline_en": "Trump weighs new strikes on Iran as Brent jumps ~6% above $89",
+   "headline": "Futuros en rojo en la última sesión de 2026: Nasdaq cerca de -0.4% con el petróleo disparado",
+   "headline_en": "Futures in the red on the final session of 2026: Nasdaq near -0.4% as oil surges",
    "source": "The Wall Street Journal / Reuters"
   },
   {
-   "headline": "Solicitudes de desempleo suben a 188K vs 190K esperado; continuas caen a 1.637M, mínimo de 2026",
-   "headline_en": "Jobless claims rise to 188K vs 190K expected; continuing claims fall to 1.637M, lowest of 2026",
-   "source": "Departamento de Trabajo / MarketWatch"
+   "headline": "Trump evalúa nuevos ataques contra Irán y el Brent salta más de 5% cerca de $89",
+   "headline_en": "Trump weighs new strikes on Iran as Brent jumps more than 5% near $89",
+   "source": "The Wall Street Journal / Barron's"
+  },
+  {
+   "headline": "Solicitudes de desempleo suben a 188K en la semana que terminó el 26 de diciembre",
+   "headline_en": "Jobless claims rise to 188K in the week ending December 26",
+   "source": "The Wall Street Journal"
   },
   {
    "headline": "Minutas de la Fed duras: casi todos ven más subidas de tasas en 2027; bono a 10 años cerca de 5.14%",
@@ -42,9 +42,9 @@
    "source": "Reuters / Barron's"
   },
   {
-   "headline": "Wall Street encamina su año más débil: S&P 500 cerca de +6.7% en 2026 tras tres caídas seguidas",
-   "headline_en": "Wall Street heads for a weaker year: S&P 500 near +6.7% in 2026 after three straight declines",
-   "source": "Barchart / Reuters"
+   "headline": "Wall Street encamina su año más débil desde 2022 tras tres caídas seguidas",
+   "headline_en": "Wall Street heads for its weakest year since 2022 after three straight declines",
+   "source": "Reuters"
   }
  ],
  "ultima_hora": {
