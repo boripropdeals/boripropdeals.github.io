@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T14:48:36.908289+00:00",
+ "updated_at": "2027-01-01T15:42:27.432975+00:00",
  "nq": {
   "price": 27471.0,
   "change_points": -348.25,
@@ -17,34 +17,34 @@
  },
  "headlines": [
   {
-   "headline": "Mercados de EE. UU. cerrados por Año Nuevo: Wall Street cerró 2026 con cuatro caídas seguidas y reabre el lunes 4 de enero",
-   "headline_en": "U.S. markets closed for New Year's Day: Wall Street ended 2026 with four straight declines and reopens Monday, January 4",
+   "headline": "Mercados de EE. UU. cerrados por Año Nuevo; reabren el lunes 4 de enero",
+   "headline_en": "US markets closed for New Years Day; reopen Monday, January 4",
+   "source": "NYSE / AP"
+  },
+  {
+   "headline": "Wall Street cerró 2026 a la baja: S&P 500 -0.90% y Nasdaq -0.96% en la última sesión",
+   "headline_en": "Wall Street ended 2026 lower: S&P 500 -0.90% and Nasdaq -0.96% in the final session",
    "source": "Reuters"
   },
   {
-   "headline": "Trump dice que no hay nada inminente sobre nuevos ataques contra Irán tras el salto de ~7% del Brent a $90.33",
-   "headline_en": "Trump says nothing imminent on new Iran strikes after Brent jumped ~7% to $90.33",
-   "source": "CNBC / The Wall Street Journal"
+   "headline": "El petróleo salta cerca de 6-7% ante reportes de que Trump evalúa nuevos ataques contra Irán",
+   "headline_en": "Oil jumps about 6-7% on reports Trump is weighing new strikes on Iran",
+   "source": "Dow Jones"
   },
   {
-   "headline": "Entra en vigor el arancel de 15% de Trump al cobre refinado importado; subirá a 30% en 2028",
-   "headline_en": "Trump's 15% tariff on imported refined copper takes effect; it rises to 30% in 2028",
-   "source": "Barron's"
+   "headline": "Entra en vigor el arancel de 15% a las importaciones de cobre refinado en EE. UU.",
+   "headline_en": "15% US tariff on refined copper imports takes effect January 1",
+   "source": "Dow Jones"
   },
   {
-   "headline": "El rendimiento del bono a 10 años cerró 2026 en 5.2%, su cierre de año más alto desde 1999",
-   "headline_en": "The 10-year Treasury yield ended 2026 at 5.2%, its highest year-end close since 1999",
-   "source": "Bloomberg"
-  },
-  {
-   "headline": "Traders apuestan por tres alzas de tasas de la Fed en la primera mitad de 2027 ante la inflación persistente",
-   "headline_en": "Traders bet on three Fed rate hikes in the first half of 2027 as inflation persists",
+   "headline": "Rendimiento del bono a 10 años cierra 2026 en 5.21%, máximo de fin de año desde 2001, con la Fed inclinada a más alzas",
+   "headline_en": "10-year Treasury yield ends 2026 at 5.21%, highest year-end since 2001, as Fed leans toward more hikes",
    "source": "Reuters"
   },
   {
-   "headline": "La semana que viene trae ISM, JOLTS y el reporte de empleo de diciembre el viernes 8 de enero",
-   "headline_en": "Next week brings ISM, JOLTS and the December payrolls report on Friday, January 8",
-   "source": "Reuters"
+   "headline": "Trump eleva a 35% los aranceles a vehículos y autopartes de Canadá",
+   "headline_en": "Trump raises tariffs on Canadian vehicles and auto parts to 35%",
+   "source": "CNBC"
   }
  ],
  "ultima_hora": {
