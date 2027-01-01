@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T20:48:40.184717+00:00",
+ "updated_at": "2027-01-01T21:44:53.613475+00:00",
  "nq": {
   "price": 27471.0,
   "change_points": -348.25,
@@ -17,18 +17,13 @@
  },
  "headlines": [
   {
+   "headline": "Trump habría decidido nuevos ataques contra Irán, según fuentes citadas por el New York Post",
+   "headline_en": "Trump has reportedly decided on new strikes on Iran, sources tell the New York Post",
+   "source": "New York Post"
+  },
+  {
    "headline": "Mercados de EE. UU. cerrados por Año Nuevo; reabren el lunes 4 de enero",
    "headline_en": "US markets closed for New Year's Day; reopen Monday, January 4",
-   "source": "Dow Jones"
-  },
-  {
-   "headline": "Trump dice que no hay ataques inminentes contra Irán, pero el petróleo sigue elevado por la tensión en Ormuz",
-   "headline_en": "Trump says no imminent Iran strikes, but oil stays elevated on Strait of Hormuz tensions",
-   "source": "Reuters / Dow Jones"
-  },
-  {
-   "headline": "Wall Street cerró 2026 a la baja: S&P 500 -0.90% y Nasdaq -0.96% en la última sesión",
-   "headline_en": "Wall Street ended 2026 lower: S&P 500 -0.90% and Nasdaq -0.96% in the final session",
    "source": "Dow Jones"
   },
   {
@@ -42,20 +37,25 @@
    "source": "CNBC"
   },
   {
-   "headline": "Minutas hawkish de la Fed: casi todos los oficiales ven más alzas; rendimiento a 10 años cierra 2026 sobre 5.2%",
-   "headline_en": "Hawkish Fed minutes: almost all officials see more hikes; 10-year yield ends 2026 above 5.2%",
-   "source": "Reuters"
+   "headline": "Wall Street cerró 2026 a la baja: S&P 500 -0.90% y Nasdaq -0.96% en la última sesión",
+   "headline_en": "Wall Street ended 2026 lower: S&P 500 -0.90% and Nasdaq -0.96% in the final session",
+   "source": "Dow Jones"
+  },
+  {
+   "headline": "Minutas hawkish de la Fed: casi todos los oficiales ven más alzas en 2027",
+   "headline_en": "Hawkish Fed minutes: almost all officials see more rate hikes in 2027",
+   "source": "CNBC"
   }
  ],
  "ultima_hora": {
-  "headline": "Trump evalúa nuevos ataques contra Irán: el petróleo salta ~6% y los futuros caen en la última sesión de 2026",
-  "headline_en": "Trump weighs new strikes on Iran: oil jumps ~6% and futures fall on the final session of 2026",
-  "source": "The Wall Street Journal / Barron’s",
+  "headline": "ÚLTIMA HORA: Trump habría decidido nuevos ataques contra Irán, según fuentes del New York Post",
+  "headline_en": "BREAKING: Trump has reportedly decided on new strikes on Iran, New York Post sources say",
+  "source": "New York Post",
   "image": "",
   "images": [
-   "https://boripropdeals.github.io/breaking-visuals/2026-12-31-trump-iran-ormuz-petroleros.webp",
-   "https://boripropdeals.github.io/breaking-visuals/2026-12-31-trump-iran-portaaviones.webp",
-   "https://boripropdeals.github.io/breaking-visuals/2026-12-31-trump-iran-petroleo-mercado.webp"
+   "https://boripropdeals.github.io/breaking-visuals/2027-01-01-trump-iran-portaaviones-atardecer.webp",
+   "https://boripropdeals.github.io/breaking-visuals/2027-01-01-trump-iran-ormuz-petroleros.webp",
+   "https://boripropdeals.github.io/breaking-visuals/2027-01-01-trump-iran-cazas-noche.webp"
   ]
  }
 }
